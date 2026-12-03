@@ -1,0 +1,16 @@
+name: Suggest or correct a case
+description: Share an original code-to-video example or request a correction.
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original post URL
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Case evidence or correction
+      description: Explain what code contributes and include the relevant creator, publication date, and public prompt or timestamp when available.
+    validations:
+      required: true

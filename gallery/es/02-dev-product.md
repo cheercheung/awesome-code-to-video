@@ -1,0 +1,9 @@
+# 🧑‍💻 Vídeos de productos para desarrolladores y repositorios
+
+[Awesome Code to Video](../../README_es.md)
+
+[Lanzamiento de películas y promociones de productos.](01-launch-promo.md) · [Vídeos de productos para desarrolladores y repositorios](02-dev-product.md) · [Explicadores y tutoriales](03-explainer.md) · [Animación de datos e informes.](04-data-report.md) · [Arte generativo y gráficos en movimiento.](05-generative-motion.md) · [Cortometrajes narrativos renderizados con código Renders](06-code-film.md) · [3D y Blender](07-3d-render.md) · [Remakes de anuncios y estilos Código](08-remake.md) · [más activos generados](09-code-plus-ai-assets.md) · [Comparaciones breves del mismo modelo](arena.md)
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://x.com/nateparrott/status/2108331084660592900"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0618-1-frame-4f6075a63f4d7594.webp" alt="Vista previa · Registro de cambios visual para tres funciones del repositorio" width="320"></a><br><a href="../../README_es.md#case-30"><b>Registro de cambios visual para tres funciones del repositorio</b></a><br><a href="https://x.com/nateparrott">@nateparrott</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/makwanatejas170/status/2096555742597988400"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp" alt="Vista previa · Utilice la habilidad de sabor de movimiento para crear el vídeo de lanzamiento de Atomik Growth" width="320"></a><br><a href="../../README_es.md#case-31"><b>Utilice la habilidad de sabor de movimiento para crear el vídeo de lanzamiento de Atomik Growth</b></a><br><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · 2026-09-06</td></tr>
+</table>

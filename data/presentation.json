@@ -1,0 +1,23 @@
+{
+  "quick_start_position": "before-first-case",
+  "menu_layout": "centralized-single-table",
+  "acknowledge_layout": "inline-comma",
+  "banner_policy": "shared-r2",
+  "banner_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/banner-8df7aca6c5604c14.webp",
+  "media_policy": "representative-visual",
+  "video_playback": "original-post",
+  "localization_fallback": "block",
+  "locales": [
+    "en",
+    "es",
+    "pt",
+    "ja",
+    "ko",
+    "de",
+    "fr",
+    "tr",
+    "zh-TW",
+    "zh-CN",
+    "ru"
+  ]
+}
