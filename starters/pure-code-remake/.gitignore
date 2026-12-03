@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+out/
+iter/
+ref/*
+!ref/.gitkeep
+public/*
+!public/.gitkeep

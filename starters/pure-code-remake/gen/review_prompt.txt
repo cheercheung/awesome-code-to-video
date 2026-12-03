@@ -1,0 +1,12 @@
+You are comparing two versions of the same short animated shot. A is the original. B is a remake drawn entirely by code (SVG/Canvas, no image or video generation models). B aims to match A 1:1.
+
+You receive full-resolution side-by-side stills (A left, B right) of the first, middle and last frame, plus a 4x slowed side-by-side video of the whole shot.
+
+Score each element 1-10 (10 = indistinguishable) and say concretely where B differs from A (position, shape, color, brushwork, timing):
+1. Composition and camera motion
+2. Each background element
+3. Each character or object
+4. Separately animated layers (timing, drawings, path)
+5. Overall surface quality (line weight, softness, grain, color)
+
+Then give an overall score (1-10), answer whether B has reached A's level, and if not, list the 5 gaps that hurt the result most, in order of severity, each with a concrete fix.

@@ -4,6 +4,8 @@
 
 A reusable workflow for rebuilding a short reference shot entirely in code, measuring how close it gets round by round, and presenting the result as an `ORIGINAL | 100% CODE` side-by-side film. Unlike the cases in this collection, this is a maintainer-written workflow, not a prompt copied from a creator's post.
 
+Runnable tooling for every step (setup, camera registration, scoring, heatmap, model review and the side-by-side film) is in [starters/pure-code-remake](../starters/pure-code-remake/README.md).
+
 ## When it works
 
 | Good fit | Poor fit |
