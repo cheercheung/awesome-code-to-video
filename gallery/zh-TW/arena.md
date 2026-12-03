@@ -8,20 +8,17 @@
 | --- | --- |
 | [單個 Three.js 檔案在三個模型上測試](#case-43) | Evaluation |
 | [兩個模型在BridgeBench lava燈上](#case-44) | Evaluation |
-| [四個模特在腳踏車上動畫一場電影](#case-45) | Evaluation |
-| [四個模型在三維液體運動測試](#case-46) | Evaluation |
-| [Astra 和 Fable 在編碼動畫上進行了測試](#case-47) | Evaluation |
-| [一份二戰簡報有兩個解釋工具](#case-227) | Evaluation |
-| [纽约雨夜与秋景对比](#case-228) | Evaluation |
-| [兩隻 SVG 鵜鶘穿越五個季節](#case-229) | Evaluation |
-| [兩個動畫使用不同的資源選擇運行](#case-230) | Evaluation |
-| [雨夜东京胡同双模测试](#case-231) | Evaluation |
-| [關於提示的分享提示](#case-232) | Evaluation |
-| [姬路城与五任务四模型实验](#case-233) | Evaluation |
-| [四码画双模型动画测试](#case-234) | Evaluation |
-| [產品電影簡介在Remotion中拍攝兩次](#case-235) | Evaluation |
-| [將四模型循環 Pelican SVG 與逆運動學進行比較](#case-236) | Evaluation |
-| [福斯 SVG 循環比較](#case-237) | Evaluation |
+| [四個模型在三維液體運動測試](#case-45) | Evaluation |
+| [Astra 和 Fable 在編碼動畫上進行了測試](#case-46) | Evaluation |
+| [一份二戰簡報有兩個解釋工具](#case-218) | Evaluation |
+| [纽约雨夜与秋景对比](#case-219) | Evaluation |
+| [兩個動畫使用不同的資源選擇運行](#case-220) | Evaluation |
+| [雨夜东京胡同双模测试](#case-221) | Evaluation |
+| [關於提示的分享提示](#case-222) | Evaluation |
+| [姬路城与五任务四模型实验](#case-223) | Evaluation |
+| [四码画双模型动画测试](#case-224) | Evaluation |
+| [產品電影簡介在Remotion中拍攝兩次](#case-225) | Evaluation |
+| [福斯 SVG 循環比較](#case-226) | Evaluation |
 
 <a id="case-43"></a>
 ### 案例 43: [單個 Three.js 檔案在三個模型上測試](https://x.com/AI_Screening/status/2113688082474221830) (作者 [@AI_Screening](https://x.com/AI_Screening))
@@ -53,21 +50,7 @@ Type: Evaluation | Date: 2026-09-04
 ---
 
 <a id="case-45"></a>
-### 案例 45: [四個模特在腳踏車上動畫一場電影](https://x.com/rubenssoto_ai/status/2110192618269221048) (作者 [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**原創文章顯示SVG腳踏車測試在Opus 5.5,Gemini 4 Argon,GPT-6.1 Sol和GPT-6 Astra.**
-
-<a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="預覽 · 四個模特在腳踏車上動畫一場電影" width="520"></a>
-
-- 報告型號 · Gemini 4
-- 來源指標快照 (2026-10-15) · 637 喜歡, 111,880 瀏覽次數
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-46"></a>
-### 案例 46: [四個模型在三維液體運動測試](https://x.com/ann_nnng/status/2110234900616126769) (作者 [@ann_nnng](https://x.com/ann_nnng))
+### 案例 45: [四個模型在三維液體運動測試](https://x.com/ann_nnng/status/2110234900616126769) (作者 [@ann_nnng](https://x.com/ann_nnng))
 
 **創作者在四個模型中比較相同的滑動效果,使用 Three.js 與 WebGL.**
 
@@ -81,8 +64,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-47"></a>
-### 案例 47: [Astra 和 Fable 在編碼動畫上進行了測試](https://x.com/leo114119/status/2117209849842761983) (作者 [@leo114119](https://x.com/leo114119))
+<a id="case-46"></a>
+### 案例 46: [Astra 和 Fable 在編碼動畫上進行了測試](https://x.com/leo114119/status/2117209849842761983) (作者 [@leo114119](https://x.com/leo114119))
 
 **創作者展示了兩個瀏覽器程式碼動畫，並對腳本和視覺細節進行了定性比較.**
 
@@ -95,8 +78,8 @@ Type: Evaluation | Date: 2026-11-02
 
 ---
 
-<a id="case-227"></a>
-### 案例 227: [一份二戰簡報有兩個解釋工具](https://x.com/motion_so/status/2108614312684380287) (作者 [@motion_so](https://x.com/motion_so))
+<a id="case-218"></a>
+### 案例 218: [一份二戰簡報有兩個解釋工具](https://x.com/motion_so/status/2108614312684380287) (作者 [@motion_so](https://x.com/motion_so))
 
 **向 Claude Motion 和 Motion 發送相同的提示。**
 
@@ -119,8 +102,8 @@ Type: Evaluation | Date: 2026-10-09
 
 ---
 
-<a id="case-228"></a>
-### 案例 228: [纽约雨夜与秋景对比](https://x.com/thehypedotnews/status/2110153216772202945) (作者 [@thehypedotnews](https://x.com/thehypedotnews))
+<a id="case-219"></a>
+### 案例 219: [纽约雨夜与秋景对比](https://x.com/thehypedotnews/status/2110153216772202945) (作者 [@thehypedotnews](https://x.com/thehypedotnews))
 
 **雨夜纽约街道和秋季公园的视频采样观察，两种模型标注以及耗时/成本重叠。**
 
@@ -136,30 +119,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-229"></a>
-### 案例 229: [兩隻 SVG 鵜鶘穿越五個季節](https://x.com/marcthecreatorr/status/2120151349924938083) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Fable 5.2 和 Gemini 4 Hydrogen 收到相同的動畫 SVG 簡介，以及來源報告各自的時間和成本.**
-
-<a href="https://x.com/marcthecreatorr/status/2120151349924938083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp" alt="預覽 · 兩隻 SVG 鵜鶘穿越五個季節" width="520"></a>
-
-- 報告型號 · Fable 5.2, Gemini 4 Hydrogen
-- 技術組合 · SVG
-
-**提示詞:**
-
-```
-create an svg of a pelican riding a bicycle across five animated seasons.
-```
-
-[提示詞](../../prompts/ctv-0641.md)
-
-Type: Evaluation | Date: 2026-11-10
-
----
-
-<a id="case-230"></a>
-### 案例 230: [兩個動畫使用不同的資源選擇運行](https://x.com/SahilPanhotra/status/2117591930100195752) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-220"></a>
+### 案例 220: [兩個動畫使用不同的資源選擇運行](https://x.com/SahilPanhotra/status/2117591930100195752) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **Fable 5.5 和 GPT 6.1 Sol 收到簡報。**
 
@@ -174,8 +135,8 @@ Type: Evaluation | Date: 2026-11-03
 
 ---
 
-<a id="case-231"></a>
-### 案例 231: [雨夜东京胡同双模测试](https://x.com/anxuanng/status/2110833108228706461) (作者 [@anxuanng](https://x.com/anxuanng))
+<a id="case-221"></a>
+### 案例 221: [雨夜东京胡同双模测试](https://x.com/anxuanng/status/2110833108228706461) (作者 [@anxuanng](https://x.com/anxuanng))
 
 **報告了 Opus Wet Streets 和 Argon Wooden Studios 的相同鏡頭、焦距和模糊約束之間的差異（作者錄製的九十六分鐘與八十九分鐘）.**
 
@@ -189,8 +150,8 @@ Type: Evaluation | Date: 2026-10-15
 
 ---
 
-<a id="case-232"></a>
-### 案例 232: [關於提示的分享提示](https://x.com/motion_so/status/2109412370175115294) (作者 [@motion_so](https://x.com/motion_so))
+<a id="case-222"></a>
+### 案例 222: [關於提示的分享提示](https://x.com/motion_so/status/2109412370175115294) (作者 [@motion_so](https://x.com/motion_so))
 
 **原始貼文在同一教育主題上比較了 Claude Motion 和 Motion.**
 
@@ -211,8 +172,8 @@ Type: Evaluation | Date: 2026-10-11
 
 ---
 
-<a id="case-233"></a>
-### 案例 233: [姬路城与五任务四模型实验](https://x.com/petergyang/status/2110116795516661832) (作者 [@petergyang](https://x.com/petergyang))
+<a id="case-223"></a>
+### 案例 223: [姬路城与五任务四模型实验](https://x.com/petergyang/status/2110116795516661832) (作者 [@petergyang](https://x.com/petergyang))
 
 **視訊採樣觀察逐步展示了姬路城的四個模型，並為相同測試提供了具體場景。**
 
@@ -227,8 +188,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-234"></a>
-### 案例 234: [四码画双模型动画测试](https://x.com/ThatSalariedGuy/status/2110340959338971611) (作者 [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
+<a id="case-224"></a>
+### 案例 224: [四码画双模型动画测试](https://x.com/ThatSalariedGuy/status/2110340959338971611) (作者 [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
 
 **作者給出了解析度、幀率以及對比目標。**
 
@@ -243,8 +204,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-235"></a>
-### 案例 235: [產品電影簡介在Remotion中拍攝兩次](https://x.com/HelloVyom/status/2110991617423454328) (作者 [@HelloVyom](https://x.com/HelloVyom))
+<a id="case-225"></a>
+### 案例 225: [產品電影簡介在Remotion中拍攝兩次](https://x.com/HelloVyom/status/2110991617423454328) (作者 [@HelloVyom](https://x.com/HelloVyom))
 
 **Gemini 4 Argon 和 Opus 5.5 收到相同的簡短.**
 
@@ -258,25 +219,8 @@ Type: Evaluation | Date: 2026-10-16
 
 ---
 
-<a id="case-236"></a>
-### 案例 236: [將四模型循環 Pelican SVG 與逆運動學進行比較](https://x.com/Lonely__MH/status/2096786035623748083) (作者 [@Lonely__MH](https://x.com/Lonely__MH))
-
-**四個模型的踏板和腿部連動動畫，提示相同。**
-
-透過 ZenMux 運行 Astra、Opus5、Gemini3.7Flash 和 GLM5.3Flash.
-
-<a href="https://x.com/Lonely__MH/status/2096786035623748083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp" alt="預覽 · 將四模型循環 Pelican SVG 與逆運動學進行比較" width="520"></a>
-
-- 報告型號 · GPT-6 Astra
-- 技術組合 · SVG
-- 來源指標快照 (2026-09-08) · 15 喜歡, 3,473 瀏覽次數
-
-Type: Evaluation | Date: 2026-09-07
-
----
-
-<a id="case-237"></a>
-### 案例 237: [福斯 SVG 循環比較](https://x.com/marcthecreatorr/status/2125254550416175477) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-226"></a>
+### 案例 226: [福斯 SVG 循環比較](https://x.com/marcthecreatorr/status/2125254550416175477) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **Opus 5.6 與 Opus 5.5 動畫 SVG 短片。**
 

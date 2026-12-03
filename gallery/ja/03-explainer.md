@@ -11,9 +11,9 @@
 | [Canvas のダイナミックなビジュアルと TTS ナレーション](#case-10) | Tutorial |
 | [After Effects フォント アニメーションを自動的に作成するチュートリアル](#case-11) | Tutorial |
 | [プロンプトから回答までの 7 つのステップ](#case-12) | Tutorial |
-| [クローンナレーション付きの 3D 溶接解説ビデオを作成する](#case-72) | Tutorial |
-| [5つの筋力トレーニング立体解説動画](#case-73) | Tutorial |
-| [合成ナレーション付き Excalidraw 説明者](#case-74) | Tutorial |
+| [クローンナレーション付きの 3D 溶接解説ビデオを作成する](#case-71) | Tutorial |
+| [5つの筋力トレーニング立体解説動画](#case-72) | Tutorial |
+| [合成ナレーション付き Excalidraw 説明者](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### ケース 8: [1 つの記事が 2 つのアニメーション解説に変わりました](https://x.com/koumei_ai5566/status/2108319598735130977) (投稿者 [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -93,8 +93,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### ケース 72: [クローンナレーション付きの 3D 溶接解説ビデオを作成する](https://x.com/akira_papa_IT/status/2096918149350457778) (投稿者 [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### ケース 71: [クローンナレーション付きの 3D 溶接解説ビデオを作成する](https://x.com/akira_papa_IT/status/2096918149350457778) (投稿者 [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **は、加熱位置と、はんだ線やはんだごてを外す手順を示す 3D ティーチングビデオです。**
 
@@ -110,8 +110,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### ケース 73: [5つの筋力トレーニング立体解説動画](https://x.com/akira_papa_IT/status/2096939041354658303) (投稿者 [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### ケース 72: [5つの筋力トレーニング立体解説動画](https://x.com/akira_papa_IT/status/2096939041354658303) (投稿者 [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **カメラの動き、ターゲットの筋肉の点滅、人物像、クローンのダビング、BGM を含むビデオ。**
 
@@ -127,8 +127,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### ケース 74: [合成ナレーション付き Excalidraw 説明者](https://x.com/wshuyi/status/2096393490439749875) (投稿者 [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### ケース 73: [合成ナレーション付き Excalidraw 説明者](https://x.com/wshuyi/status/2096393490439749875) (投稿者 [@wshuyi](https://x.com/wshuyi))
 
 **著者は、リサーチ、Excalidraw の操作、録音、音声合成、アセンブリにまたがるワークフローを説明し、それをスキルとしてパッケージ化します.**
 

@@ -11,49 +11,41 @@
 | [12 アートスタイルを通じてアニメ化された猫](#case-20) | Demo |
 | [視覚的なアニメーションコントロールを備えた粒子スクイド](#case-21) | Demo |
 | [海景の線画から油絵までのステップバイステップ](#case-22) | Demo |
-| [ピクセルごとにレンダリングされた編集可能なモーション グラフィックス](#case-77) | Demo |
-| [コードで作成された Katana シーケンス](#case-78) | Demo |
-| [双子座が描く感動の風景](#case-79) | Demo |
-| [JavaScript ニューヨークのスカイラインの描画](#case-80) | Demo |
-| [デビンの参照画像をフリーレン SVG に転送](#case-81) | Demo |
-| [ロングラン後の Katana のモーションスタディ](#case-82) | Demo |
-| [公開ブリーフからの抽象的なモーション スタディ](#case-83) | Demo |
-| [ツリーアニメーションで語るライフサイクル](#case-84) | Demo |
-| [ペリカン SVG アニメーション](#case-85) | Demo |
-| [ワンプロンプトのモーションデザインスタディ](#case-86) | Demo |
-| [45 秒のダイナミック グラフィックスと公開プロンプト ワード](#case-87) | Demo |
-| [小さなアニメーションアクセントを備えたコードペイントされた画像](#case-88) | Demo |
-| [SVG の反重力 CLI リファレンス ビデオ](#case-89) | Demo |
-| [Katana の 3 次元モーション グラフィックス](#case-90) | Demo |
-| [After Effects で特殊効果とモーション グラフィックを生成する](#case-91) | Demo |
-| [マンハッタンの写真をコード化した油絵](#case-92) | Demo |
-| [SVG モデル好みの風刺アニメーション](#case-93) | Demo |
-| [アニメーション絵画と合成オーディオ](#case-94) | Demo |
-| [花火のあるピクセルアートの島](#case-95) | Demo |
-| [ブラックホールへの旅のアニメーション シーンを作成する](#case-96) | Demo |
-| [コードベースのモーション シーケンスの調整](#case-97) | Demo |
-| [SVG として描かれたサイクリング ペリカン](#case-98) | Demo |
-| [Claude Motionで作ったショートアニメーション](#case-99) | Demo |
-| [SVG の Nintendo Switch モーション](#case-100) | Demo |
-| [編集可能なフレームを備えたモーション グラフィック](#case-101) | Demo |
-| [1 つのタイムラインでの生成と編集](#case-102) | Demo |
-| [オンスクリーンコントロールパネルを備えたサイクリングペリカン](#case-103) | Demo |
-| [SVG クレジット カード マシンの性能テスト アイソメトリック スタイルのスワイプ マシン リファレンスを示す](#case-104) | Demo |
-| [Gemini Carbon と Flash でプログラムされたアニメーション](#case-105) | Demo |
-| [デビン SVG ペリカンライド](#case-106) | Demo |
-| [SVG ペリカン クラシック テスト](#case-107) | Demo |
-| [Pelican アニメーションは SVG のツール選択テストをバイパスします](#case-108) | Demo |
-| [4 枚の写真をコード化してシーン ビデオを生成します](#case-109) | Demo |
-| [HyperFrames ダイナミックな効果を備えた 15 秒間のテキスト スタッキング フィードバック](#case-110) | Demo |
-| [Astra は、コンピューターの使用を通じて Rive ステート マシン アニメーションを作成します](#case-111) | Demo |
-| [SVG JS なしのペリカン アニメーション](#case-112) | Demo |
-| [デイジーベル SVG スペクトル](#case-113) | Demo |
-| [コードを使用して ASCII およびバイナリの動的なセルフポートレートを生成します](#case-114) | Demo |
-| [7 層のダイナミックな幾何学的構成アニメーション](#case-115) | Demo |
-| [ペリカン SVG の生成とアニメーション](#case-116) | Demo |
-| [動くカリグラフィーマシン](#case-117) | Demo |
-| [単一ファイルの音楽アニメーション](#case-118) | Demo |
-| [走る牛のアニメーション テスト](#case-119) | Demo |
+| [ピクセルごとにレンダリングされた編集可能なモーション グラフィックス](#case-76) | Demo |
+| [コードで作成された Katana シーケンス](#case-77) | Demo |
+| [双子座が描く感動の風景](#case-78) | Demo |
+| [JavaScript ニューヨークのスカイラインの描画](#case-79) | Demo |
+| [デビンの参照画像をフリーレン SVG に転送](#case-80) | Demo |
+| [ロングラン後の Katana のモーションスタディ](#case-81) | Demo |
+| [公開ブリーフからの抽象的なモーション スタディ](#case-82) | Demo |
+| [ツリーアニメーションで語るライフサイクル](#case-83) | Demo |
+| [ワンプロンプトのモーションデザインスタディ](#case-84) | Demo |
+| [45 秒のダイナミック グラフィックスと公開プロンプト ワード](#case-85) | Demo |
+| [小さなアニメーションアクセントを備えたコードペイントされた画像](#case-86) | Demo |
+| [SVG の反重力 CLI リファレンス ビデオ](#case-87) | Demo |
+| [Katana の 3 次元モーション グラフィックス](#case-88) | Demo |
+| [After Effects で特殊効果とモーション グラフィックを生成する](#case-89) | Demo |
+| [マンハッタンの写真をコード化した油絵](#case-90) | Demo |
+| [SVG モデル好みの風刺アニメーション](#case-91) | Demo |
+| [アニメーション絵画と合成オーディオ](#case-92) | Demo |
+| [花火のあるピクセルアートの島](#case-93) | Demo |
+| [ブラックホールへの旅のアニメーション シーンを作成する](#case-94) | Demo |
+| [コードベースのモーション シーケンスの調整](#case-95) | Demo |
+| [Claude Motionで作ったショートアニメーション](#case-96) | Demo |
+| [SVG の Nintendo Switch モーション](#case-97) | Demo |
+| [編集可能なフレームを備えたモーション グラフィック](#case-98) | Demo |
+| [1 つのタイムラインでの生成と編集](#case-99) | Demo |
+| [SVG クレジット カード マシンの性能テスト アイソメトリック スタイルのスワイプ マシン リファレンスを示す](#case-100) | Demo |
+| [Gemini Carbon と Flash でプログラムされたアニメーション](#case-101) | Demo |
+| [4 枚の写真をコード化してシーン ビデオを生成します](#case-102) | Demo |
+| [HyperFrames ダイナミックな効果を備えた 15 秒間のテキスト スタッキング フィードバック](#case-103) | Demo |
+| [Astra は、コンピューターの使用を通じて Rive ステート マシン アニメーションを作成します](#case-104) | Demo |
+| [デイジーベル SVG スペクトル](#case-105) | Demo |
+| [コードを使用して ASCII およびバイナリの動的なセルフポートレートを生成します](#case-106) | Demo |
+| [7 層のダイナミックな幾何学的構成アニメーション](#case-107) | Demo |
+| [動くカリグラフィーマシン](#case-108) | Demo |
+| [単一ファイルの音楽アニメーション](#case-109) | Demo |
+| [走る牛のアニメーション テスト](#case-110) | Demo |
 
 <a id="case-18"></a>
 ### ケース 18: [ドットプリント風クラゲ、灯台、リング](https://x.com/kevin_t_ngo/status/2099477219877978289) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -127,8 +119,8 @@ Type: Demo | Date: 2026-09-22
 
 ---
 
-<a id="case-77"></a>
-### ケース 77: [ピクセルごとにレンダリングされた編集可能なモーション グラフィックス](https://x.com/higgsfield_ai/status/2108378429737628038) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-76"></a>
+### ケース 76: [ピクセルごとにレンダリングされた編集可能なモーション グラフィックス](https://x.com/higgsfield_ai/status/2108378429737628038) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作成者はすべてのフレームをコードに帰属させ、結果のシーケンスを編集可能であると説明します.**
 
@@ -140,8 +132,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-78"></a>
-### ケース 78: [コードで作成された Katana シーケンス](https://x.com/adilinthewild/status/2108311819660177652) (投稿者 [@adilinthewild](https://x.com/adilinthewild))
+<a id="case-77"></a>
+### ケース 77: [コードで作成された Katana シーケンス](https://x.com/adilinthewild/status/2108311819660177652) (投稿者 [@adilinthewild](https://x.com/adilinthewild))
 
 **ソースは、Claude Motion と Katana で作成された完全にコードベースのモーション スタディを示しています.**
 
@@ -154,8 +146,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-79"></a>
-### ケース 79: [双子座が描く感動の風景](https://x.com/Google/status/2121004369617485896) (投稿者 [@Google](https://x.com/Google))
+<a id="case-78"></a>
+### ケース 78: [双子座が描く感動の風景](https://x.com/Google/status/2121004369617485896) (投稿者 [@Google](https://x.com/Google))
 
 **デモでは Google AI Studio の Gemini 4 Hydrogen を使用して風景をアニメーション コードとして生成します.**
 
@@ -167,8 +159,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-80"></a>
-### ケース 80: [JavaScript ニューヨークのスカイラインの描画](https://x.com/chetaslua/status/2109896242704912818) (投稿者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-79"></a>
+### ケース 79: [JavaScript ニューヨークのスカイラインの描画](https://x.com/chetaslua/status/2109896242704912818) (投稿者 [@chetaslua](https://x.com/chetaslua))
 
 **ビデオサンプリング観察：ニューヨークの街並みの描画とフレーム内の明暗の変化。**
 
@@ -191,8 +183,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-81"></a>
-### ケース 81: [デビンの参照画像をフリーレン SVG に転送](https://x.com/notjazii/status/2110104441760403923) (投稿者 [@notjazii](https://x.com/notjazii))
+<a id="case-80"></a>
+### ケース 80: [デビンの参照画像をフリーレン SVG に転送](https://x.com/notjazii/status/2110104441760403923) (投稿者 [@notjazii](https://x.com/notjazii))
 
 **SVG のポートレートとフリーレンのキャラクターの部分的な動きを観察するためのビデオ サンプリング。**
 
@@ -208,8 +200,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-82"></a>
-### ケース 82: [ロングラン後の Katana のモーションスタディ](https://x.com/higgsfield_ai/status/2108372803464692139) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-81"></a>
+### ケース 81: [ロングラン後の Katana のモーションスタディ](https://x.com/higgsfield_ai/status/2108372803464692139) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **ソースは、Claude Motion と Katana をこのモーション スタディに 3 時間作業させたと報告しています.**
 
@@ -222,8 +214,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-83"></a>
-### ケース 83: [公開ブリーフからの抽象的なモーション スタディ](https://x.com/notjazii/status/2117221957104239010) (投稿者 [@notjazii](https://x.com/notjazii))
+<a id="case-82"></a>
+### ケース 82: [公開ブリーフからの抽象的なモーション スタディ](https://x.com/notjazii/status/2117221957104239010) (投稿者 [@notjazii](https://x.com/notjazii))
 
 **ソースでは、Fable に無制限のアニメーションの概要を与え、その結果が約 1 時間で報告されていると説明しています.**
 
@@ -236,8 +228,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-84"></a>
-### ケース 84: [ツリーアニメーションで語るライフサイクル](https://x.com/notjazii/status/2117972258090357164) (投稿者 [@notjazii](https://x.com/notjazii))
+<a id="case-83"></a>
+### ケース 83: [ツリーアニメーションで語るライフサイクル](https://x.com/notjazii/status/2117972258090357164) (投稿者 [@notjazii](https://x.com/notjazii))
 
 **ソースは、Fable 5.5 でアニメーション化されたツリーのライフ サイクルを示しています.**
 
@@ -250,25 +242,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-85"></a>
-### ケース 85: [ペリカン SVG アニメーション](https://x.com/DeryaTR_/status/2096000334418038940) (投稿者 [@DeryaTR_](https://x.com/DeryaTR_))
-
-**ペリカン SVG アニメーション。**
-
-著者は、Astra によって生成された SVG GIF 画面記録と製品の説明を示しています。未検証の SVG ソース コード.
-
-<a href="https://x.com/DeryaTR_/status/2096000334418038940"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="プレビュー · ペリカン SVG アニメーション" width="520"></a>
-
-- 報告されたモデル · GPT-6 Astra
-- スタック · SVG
-- ソースメトリクスのスナップショット (2026-09-06) · 313 の「いいね！」, 21,518 再生数
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-86"></a>
-### ケース 86: [ワンプロンプトのモーションデザインスタディ](https://x.com/Saccc_c/status/2105985484472377531) (投稿者 [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-84"></a>
+### ケース 84: [ワンプロンプトのモーションデザインスタディ](https://x.com/Saccc_c/status/2105985484472377531) (投稿者 [@Saccc_c](https://x.com/Saccc_c))
 
 **著者は、1 つの命令から生成された Fable 5.5 モーション スタディを提示し、元の投稿でそのテスト コンテキストをリンクしています.**
 
@@ -282,8 +257,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-87"></a>
-### ケース 87: [45 秒のダイナミック グラフィックスと公開プロンプト ワード](https://x.com/IamEmily2050/status/2111381391246320012) (投稿者 [@IamEmily2050](https://x.com/IamEmily2050))
+<a id="case-85"></a>
+### ケース 85: [45 秒のダイナミック グラフィックスと公開プロンプト ワード](https://x.com/IamEmily2050/status/2111381391246320012) (投稿者 [@IamEmily2050](https://x.com/IamEmily2050))
 
 **原文で説明されているタスクと製品。**
 
@@ -306,8 +281,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-88"></a>
-### ケース 88: [小さなアニメーションアクセントを備えたコードペイントされた画像](https://x.com/chetaslua/status/2119981510199808368) (投稿者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-86"></a>
+### ケース 86: [小さなアニメーションアクセントを備えたコードペイントされた画像](https://x.com/chetaslua/status/2119981510199808368) (投稿者 [@chetaslua](https://x.com/chetaslua))
 
 **ソースは、Fable 5.2 を使用してコードで画像を描画し、その結果に微妙な動きを追加すると報告しています.**
 
@@ -320,8 +295,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-89"></a>
-### ケース 89: [SVG の反重力 CLI リファレンス ビデオ](https://x.com/HarshithLucky3/status/2110250886706712728) (投稿者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-87"></a>
+### ケース 87: [SVG の反重力 CLI リファレンス ビデオ](https://x.com/HarshithLucky3/status/2110250886706712728) (投稿者 [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **著者は、最初の実行には約 20 分かかったが、その後のプロンプトはなく、フレームごとの類似性や成功率を検証することなく、元のフィルムを並べて表示したと報告しています.**
 
@@ -335,8 +310,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-90"></a>
-### ケース 90: [Katana の 3 次元モーション グラフィックス](https://x.com/higgsfield_ai/status/2108423513480876234) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-88"></a>
+### ケース 88: [Katana の 3 次元モーション グラフィックス](https://x.com/higgsfield_ai/status/2108423513480876234) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **著者は、Claude と Higgsfield Katana のコードを通じてシーケンスされた 3D グラフィックスを示しています.**
 
@@ -348,8 +323,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-91"></a>
-### ケース 91: [After Effects で特殊効果とモーション グラフィックを生成する](https://x.com/icreatelife/status/2096261585249370516) (投稿者 [@icreatelife](https://x.com/icreatelife))
+<a id="case-89"></a>
+### ケース 89: [After Effects で特殊効果とモーション グラフィックを生成する](https://x.com/icreatelife/status/2096261585249370516) (投稿者 [@icreatelife](https://x.com/icreatelife))
 
 **特殊効果/モーション グラフィックス ビデオ。**
 
@@ -365,8 +340,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-92"></a>
-### ケース 92: [マンハッタンの写真をコード化した油絵](https://x.com/_philschmid/status/2110064538569560107) (投稿者 [@_philschmid](https://x.com/_philschmid))
+<a id="case-90"></a>
+### ケース 90: [マンハッタンの写真をコード化した油絵](https://x.com/_philschmid/status/2110064538569560107) (投稿者 [@_philschmid](https://x.com/_philschmid))
 
 **ビデオサンプリング観察、写真入力プロンプト、および元の画像とレンダリングを並べて表示する油絵再構築インターフェイス.**
 
@@ -380,8 +355,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-93"></a>
-### ケース 93: [SVG モデル好みの風刺アニメーション](https://x.com/HarshithLucky3/status/2110050746700116479) (投稿者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-91"></a>
+### ケース 91: [SVG モデル好みの風刺アニメーション](https://x.com/HarshithLucky3/status/2110050746700116479) (投稿者 [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **ビデオサンプリング観察 GEMINI HATER/ME タグを使用した漫画のキャラクターとセリフのアニメーション.**
 
@@ -395,8 +370,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-94"></a>
-### ケース 94: [アニメーション絵画と合成オーディオ](https://x.com/kickingkeys/status/2119945841997672698) (投稿者 [@kickingkeys](https://x.com/kickingkeys))
+<a id="case-92"></a>
+### ケース 92: [アニメーション絵画と合成オーディオ](https://x.com/kickingkeys/status/2119945841997672698) (投稿者 [@kickingkeys](https://x.com/kickingkeys))
 
 **作成者はコード内で画像とサウンドの両方をレンダリングし、ソース スレッドで実行されるマッチド プロンプト モデルをさらにリンクします.**
 
@@ -409,8 +384,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-95"></a>
-### ケース 95: [花火のあるピクセルアートの島](https://x.com/abhinavflac/status/2117693193429139965) (投稿者 [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-93"></a>
+### ケース 93: [花火のあるピクセルアートの島](https://x.com/abhinavflac/status/2117693193429139965) (投稿者 [@abhinavflac](https://x.com/abhinavflac))
 
 **このクリップは、村の活動、ボート、滝、ランタン、花火をアニメーション化します。**
 
@@ -425,8 +400,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-96"></a>
-### ケース 96: [ブラックホールへの旅のアニメーション シーンを作成する](https://x.com/omarsar0/status/2096692234196283511) (投稿者 [@omarsar0](https://x.com/omarsar0))
+<a id="case-94"></a>
+### ケース 94: [ブラックホールへの旅のアニメーション シーンを作成する](https://x.com/omarsar0/status/2096692234196283511) (投稿者 [@omarsar0](https://x.com/omarsar0))
 
 **JavaScript およびカスタム WebGL /GLSL シェーダ駆動アニメーション.**
 
@@ -440,8 +415,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-97"></a>
-### ケース 97: [コードベースのモーション シーケンスの調整](https://x.com/higgsfield_ai/status/2108318576470089979) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-95"></a>
+### ケース 95: [コードベースのモーション シーケンスの調整](https://x.com/higgsfield_ai/status/2108318576470089979) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **デモでは、Claude Motion と Katana を使用して、既存のシーケンスを完全に再生成することなく調整します.**
 
@@ -454,23 +429,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-98"></a>
-### ケース 98: [SVG として描かれたサイクリング ペリカン](https://x.com/ItsmeAjayKV/status/2116461400931565791) (投稿者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
-
-**著者は Fable 5.5 を使用して、アニメーション ベンチマークを SVG として生成します.**
-
-<a href="https://x.com/marmaduke091/status/2116301812907258341"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="プレビュー · SVG として描かれたサイクリング ペリカン" width="520"></a>
-
-- 報告されたモデル · Fable 5.5
-- スタック · SVG
-- ソースメトリクスのスナップショット (2026-11-02) · 82 の「いいね！」, 4,203 再生数
-
-Type: Demo | Date: 2026-10-31
-
----
-
-<a id="case-99"></a>
-### ケース 99: [Claude Motionで作ったショートアニメーション](https://x.com/drewfallon12/status/2108335303102537835) (投稿者 [@drewfallon12](https://x.com/drewfallon12))
+<a id="case-96"></a>
+### ケース 96: [Claude Motionで作ったショートアニメーション](https://x.com/drewfallon12/status/2108335303102537835) (投稿者 [@drewfallon12](https://x.com/drewfallon12))
 
 **著者は、プロダクション ベンチマークが提供されていない Claude Motion の完成したモーション サンプルを投稿しています.**
 
@@ -483,8 +443,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-100"></a>
-### ケース 100: [SVG の Nintendo Switch モーション](https://x.com/ishuagra02/status/2105779174921359470) (投稿者 [@ishuagra02](https://x.com/ishuagra02))
+<a id="case-97"></a>
+### ケース 97: [SVG の Nintendo Switch モーション](https://x.com/ishuagra02/status/2105779174921359470) (投稿者 [@ishuagra02](https://x.com/ishuagra02))
 
 **作者は Fable 5.5 を使用してハンドヘルド コンソールを中心に SVG ビジュアルを構築し、アニメーション出力を共有しています.**
 
@@ -506,8 +466,8 @@ Type: Demo | Date: 2026-10-01
 
 ---
 
-<a id="case-101"></a>
-### ケース 101: [編集可能なフレームを備えたモーション グラフィック](https://x.com/higgsfield_ai/status/2108318230574227524) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-98"></a>
+### ケース 98: [編集可能なフレームを備えたモーション グラフィック](https://x.com/higgsfield_ai/status/2108318230574227524) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作成者は Claude Motion と Katana での 1 回の実行を報告し、生成されたビジュアルは編集可能であると説明しています.**
 
@@ -520,8 +480,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-102"></a>
-### ケース 102: [1 つのタイムラインでの生成と編集](https://x.com/higgsfield_ai/status/2108346535499227448) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-99"></a>
+### ケース 99: [1 つのタイムラインでの生成と編集](https://x.com/higgsfield_ai/status/2108346535499227448) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **ソースは、同じコードベースの制作フロー内で Claude Motion と Katana を示しています.**
 
@@ -534,22 +494,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-103"></a>
-### ケース 103: [オンスクリーンコントロールパネルを備えたサイクリングペリカン](https://x.com/leo114119/status/2113228446398877911) (投稿者 [@leo114119](https://x.com/leo114119))
-
-**作成者は Kimi K3.1 テストのアニメーション記録を共有し、そのレイアウト、色、コントロールを指摘します.**
-
-<a href="https://x.com/leo114119/status/2113228446398877911"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="プレビュー · オンスクリーンコントロールパネルを備えたサイクリングペリカン" width="520"></a>
-
-- 報告されたモデル · Kimi K3.1
-- ソースメトリクスのスナップショット (2026-10-23) · 42 の「いいね！」, 11,297 再生数
-
-Type: Demo | Date: 2026-10-22
-
----
-
-<a id="case-104"></a>
-### ケース 104: [SVG クレジット カード マシンの性能テスト アイソメトリック スタイルのスワイプ マシン リファレンスを示す](https://x.com/mirochill/status/2106431107516514517) (投稿者 [@mirochill](https://x.com/mirochill))
+<a id="case-100"></a>
+### ケース 100: [SVG クレジット カード マシンの性能テスト アイソメトリック スタイルのスワイプ マシン リファレンスを示す](https://x.com/mirochill/status/2106431107516514517) (投稿者 [@mirochill](https://x.com/mirochill))
 
 **独自のビデオは、さまざまなモデルの歴史的なミッション リファレンスです.**
 
@@ -563,8 +509,8 @@ Type: Demo | Date: 2026-10-03
 
 ---
 
-<a id="case-105"></a>
-### ケース 105: [Gemini Carbon と Flash でプログラムされたアニメーション](https://x.com/AnikaCodes/status/2116055328005685507) (投稿者 [@AnikaCodes](https://x.com/AnikaCodes))
+<a id="case-101"></a>
+### ケース 101: [Gemini Carbon と Flash でプログラムされたアニメーション](https://x.com/AnikaCodes/status/2116055328005685507) (投稿者 [@AnikaCodes](https://x.com/AnikaCodes))
 
 **ソースでは、2 つの Gemini 4 バリアントがアニメーション コードを作成したとされています。**
 
@@ -579,65 +525,8 @@ Type: Demo | Date: 2026-10-30
 
 ---
 
-<a id="case-106"></a>
-### ケース 106: [デビン SVG ペリカンライド](https://x.com/LiuweijiaVip/status/2110048380412199047) (投稿者 [@LiuweijiaVip](https://x.com/LiuweijiaVip))
-
-**ビデオサンプリング観察 デビンは、グリーン車に乗ってボタンを制御するペリカンを生成しました。**
-
- Devin の特定のパラメータと完全な手順は、元のテキストに準拠しています。不明な部分は埋められません.
-
-<a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="プレビュー · デビン SVG ペリカンライド" width="520"></a>
-
-- 報告されたモデル · Gemini 4
-- スタック · SVG
-- ソースメトリクスのスナップショット (2026-10-15) · 31 の「いいね！」, 16,981 再生数
-
-**プロンプト:**
-
-```
-创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制
-```
-
-[プロンプト](../../prompts/ctv-0281.md)
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-107"></a>
-### ケース 107: [SVG ペリカン クラシック テスト](https://x.com/berryxia/status/2110153188192248026) (投稿者 [@berryxia](https://x.com/berryxia))
-
-**ビデオ サンプル観察海岸の背景に赤い自転車、速度計、SVG ペリカン.**
-
-<a href="https://x.com/berryxia/status/2110153188192248026"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="プレビュー · SVG ペリカン クラシック テスト" width="520"></a>
-
-- 報告されたモデル · Gemini 4
-- スタック · SVG
-- ソースメトリクスのスナップショット (2026-10-15) · 26 の「いいね！」, 8,927 再生数
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-108"></a>
-### ケース 108: [Pelican アニメーションは SVG のツール選択テストをバイパスします](https://x.com/GKev1n/status/2110346623847170289) (投稿者 [@GKev1n](https://x.com/GKev1n))
-
-**作成者は、モデルが SVG コードの代わりに画像およびグラフィックスのパイプラインを呼び出すと報告しています。**
-
-ツールのルーティングの違いを保持することは、SVG 機能の成功と同等ではありません.
-
-<a href="https://x.com/GKev1n/status/2110346623847170289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="プレビュー · Pelican アニメーションは SVG のツール選択テストをバイパスします" width="520"></a>
-
-- 報告されたモデル · Gemini 4
-- スタック · SVG
-- ソースメトリクスのスナップショット (2026-10-15) · 22 の「いいね！」, 17,066 再生数
-
-Type: Demo | Date: 2026-10-14
-
----
-
-<a id="case-109"></a>
-### ケース 109: [4 枚の写真をコード化してシーン ビデオを生成します](https://x.com/ai_ai_ailover/status/2096175723614703738) (投稿者 [@ai_ai_ailover](https://x.com/ai_ai_ailover))
+<a id="case-102"></a>
+### ケース 102: [4 枚の写真をコード化してシーン ビデオを生成します](https://x.com/ai_ai_ailover/status/2096175723614703738) (投稿者 [@ai_ai_ailover](https://x.com/ai_ai_ailover))
 
 **著者は Astra を使用して、Codex で 4 枚の写真をコード生成ビデオに変換しました。**
 
@@ -652,8 +541,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-110"></a>
-### ケース 110: [HyperFrames ダイナミックな効果を備えた 15 秒間のテキスト スタッキング フィードバック](https://x.com/SahilPanhotra/status/2110703103679115541) (投稿者 [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-103"></a>
+### ケース 103: [HyperFrames ダイナミックな効果を備えた 15 秒間のテキスト スタッキング フィードバック](https://x.com/SahilPanhotra/status/2110703103679115541) (投稿者 [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **画面の周囲に大量のテキストが表示される問題を報告します。**
 
@@ -669,8 +558,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-111"></a>
-### ケース 111: [Astra は、コンピューターの使用を通じて Rive ステート マシン アニメーションを作成します](https://x.com/dashiAIxz/status/2097152855526576253) (投稿者 [@dashiAIxz](https://x.com/dashiAIxz))
+<a id="case-104"></a>
+### ケース 104: [Astra は、コンピューターの使用を通じて Rive ステート マシン アニメーションを作成します](https://x.com/dashiAIxz/status/2097152855526576253) (投稿者 [@dashiAIxz](https://x.com/dashiAIxz))
 
 **Rive アニメーション エフェクトには、ステート マシンを通じて実装されるモデル描画およびアニメーション制御用の静的スタイルが含まれています。**
 
@@ -685,23 +574,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-112"></a>
-### ケース 112: [SVG JS なしのペリカン アニメーション](https://x.com/procesor_x/status/2110056817728369054) (投稿者 [@procesor_x](https://x.com/procesor_x))
-
-**ビデオサンプリング観察 HTML / SVG 海辺で緑色の自転車に乗るペリカンのアニメーション.**
-
-<a href="https://x.com/procesor_x/status/2110056817728369054"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="プレビュー · SVG JS なしのペリカン アニメーション" width="520"></a>
-
-- 報告されたモデル · Gemini 4
-- スタック · SVG
-- ソースメトリクスのスナップショット (2026-10-15) · 18 の「いいね！」, 2,000 再生数
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-113"></a>
-### ケース 113: [デイジーベル SVG スペクトル](https://x.com/AdamHoltererer/status/2110039082764280146) (投稿者 [@AdamHoltererer](https://x.com/AdamHoltererer))
+<a id="case-105"></a>
+### ケース 105: [デイジーベル SVG スペクトル](https://x.com/AdamHoltererer/status/2110039082764280146) (投稿者 [@AdamHoltererer](https://x.com/AdamHoltererer))
 
 **ビデオサンプリング観察デイジーベルスペクトル曲線パネルは検証音声を監視しません.**
 
@@ -715,8 +589,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-114"></a>
-### ケース 114: [コードを使用して ASCII およびバイナリの動的なセルフポートレートを生成します](https://x.com/Skoorbkaz/status/2096390330597736853) (投稿者 [@Skoorbkaz](https://x.com/Skoorbkaz))
+<a id="case-106"></a>
+### ケース 106: [コードを使用して ASCII およびバイナリの動的なセルフポートレートを生成します](https://x.com/Skoorbkaz/status/2096390330597736853) (投稿者 [@Skoorbkaz](https://x.com/Skoorbkaz))
 
 **2891 フレームのグラフィック アニメーション、合成音楽、ニューラル音声ナレーション。**
 
@@ -731,8 +605,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-115"></a>
-### ケース 115: [7 層のダイナミックな幾何学的構成アニメーション](https://x.com/0xArtix/status/2096359972724527171) (投稿者 [@0xArtix](https://x.com/0xArtix))
+<a id="case-107"></a>
+### ケース 107: [7 層のダイナミックな幾何学的構成アニメーション](https://x.com/0xArtix/status/2096359972724527171) (投稿者 [@0xArtix](https://x.com/0xArtix))
 
 **448 枚のパネル、連続的に変形する 7 層の Blender 幾何学アート.**
 
@@ -746,24 +620,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-116"></a>
-### ケース 116: [ペリカン SVG の生成とアニメーション](https://x.com/simonw/status/2094938927727804684) (投稿者 [@simonw](https://x.com/simonw))
-
-**Max ファイルは Pelican SVG を生成し、それを個別にアニメーション化します。**
-
-費用と段階的なプロセスが開示されています。それは一発ではありません.
-
-<a href="https://x.com/simonw/status/2094938927727804684"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="プレビュー · ペリカン SVG の生成とアニメーション" width="520"></a>
-
-- 報告されたモデル · Fable 5.1
-- スタック · SVG
-
-Type: Demo | Date: 2026-09-02
-
----
-
-<a id="case-117"></a>
-### ケース 117: [動くカリグラフィーマシン](https://x.com/lemomo_ai/status/2125250592243155013) (投稿者 [@lemomo_ai](https://x.com/lemomo_ai))
+<a id="case-108"></a>
+### ケース 108: [動くカリグラフィーマシン](https://x.com/lemomo_ai/status/2125250592243155013) (投稿者 [@lemomo_ai](https://x.com/lemomo_ai))
 
 **作成者は Opus 5.6 に独自の主題を選択し、マシンのアニメーション ビデオを作成するように依頼しました.**
 
@@ -775,8 +633,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-118"></a>
-### ケース 118: [単一ファイルの音楽アニメーション](https://x.com/notjazii/status/2125517704031621562) (投稿者 [@notjazii](https://x.com/notjazii))
+<a id="case-109"></a>
+### ケース 109: [単一ファイルの音楽アニメーション](https://x.com/notjazii/status/2125517704031621562) (投稿者 [@notjazii](https://x.com/notjazii))
 
 **opus 5.6 制作の音楽アニメーション。**
 
@@ -790,8 +648,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-119"></a>
-### ケース 119: [走る牛のアニメーション テスト](https://x.com/GKev1n/status/2125159991808061883) (投稿者 [@GKev1n](https://x.com/GKev1n))
+<a id="case-110"></a>
+### ケース 110: [走る牛のアニメーション テスト](https://x.com/GKev1n/status/2125159991808061883) (投稿者 [@GKev1n](https://x.com/GKev1n))
 
 **作成者はシングルプロンプトアニメーションのトライアルの結果を共有し、牛の動きの欠点を指摘します.**
 

@@ -11,49 +11,41 @@
 | [貓動畫透過12種藝術風格](#case-20) | Demo |
 | [粒子板與可見的動畫控制](#case-21) | Demo |
 | [一步一步從白描到油畫海景](#case-22) | Demo |
-| [逐像素渲染的可編輯運動圖形](#case-77) | Demo |
-| [用程式碼寫的 Katana 序列](#case-78) | Demo |
-| [雙子座畫的動人風景](#case-79) | Demo |
-| [JavaScript 紐約天際線圖](#case-80) | Demo |
-| [Devin 參考影像傳送至 Frieren SVG](#case-81) | Demo |
-| [長跑後的武士刀運動研究](#case-82) | Demo |
-| [公開簡報中的抽象運動研究](#case-83) | Demo |
-| [以樹動畫形式講述的生命週期](#case-84) | Demo |
-| [鵜鶘 SVG 動畫](#case-85) | Demo |
-| [一次性運動設計研究](#case-86) | Demo |
-| [45秒動態圖形及公開提示詞](#case-87) | Demo |
-| [帶有小動畫強調的程式碼繪製圖像](#case-88) | Demo |
-| [SVG 的反重力 CLI 參考視頻](#case-89) | Demo |
-| [Katana 中的三維動態圖形](#case-90) | Demo |
-| [在 After Effects 中產生特效與動態圖形](#case-91) | Demo |
-| [曼哈頓照片編碼油畫](#case-92) | Demo |
-| [SVG 模型偏好諷刺動畫](#case-93) | Demo |
-| [動畫繪畫與合成音頻](#case-94) | Demo |
-| [像素藝術島與煙火](#case-95) | Demo |
-| [進入黑洞動畫場景](#case-96) | Demo |
-| [調整基於程式碼的運動序列](#case-97) | Demo |
-| [一隻騎行鵜鶘，繪製為 SVG](#case-98) | Demo |
-| [Claude Motion 製作的短動畫](#case-99) | Demo |
-| [SVG 中的任天堂 Switch 動作](#case-100) | Demo |
-| [具有可編輯幀的動態圖形](#case-101) | Demo |
-| [在一條時間線上產生和編輯](#case-102) | Demo |
-| [附螢幕控制面板的騎乘鵜鶘](#case-103) | Demo |
-| [SVG刷卡機效能測試](#case-104) | Demo |
-| [使用 Gemini Carbon 和 Flash 編程的動畫](#case-105) | Demo |
-| [德文 SVG 鵜鶘騎行](#case-106) | Demo |
-| [SVG 鵜鶘經典測試](#case-107) | Demo |
-| [Pelican 動畫繞過 SVG 的工具選擇測試](#case-108) | Demo |
-| [四張照片編碼生成場景視頻](#case-109) | Demo |
-| [HyperFrames 十五秒文字堆疊回饋，搭配動態效果](#case-110) | Demo |
-| [Astra 透過電腦建立 Rive 狀態機動畫](#case-111) | Demo |
-| [SVG 鵜鶘動畫 無JS](#case-112) | Demo |
-| [雛菊貝爾 SVG 頻譜](#case-113) | Demo |
-| [使用代碼產生 ASCII 和二進位動態自畫像](#case-114) | Demo |
-| [七層動態幾何構圖動畫](#case-115) | Demo |
-| [Pelican SVG 生成與動畫](#case-116) | Demo |
-| [運動中的書法機](#case-117) | Demo |
-| [單檔音樂動畫](#case-118) | Demo |
-| [奔跑的牛動畫測試](#case-119) | Demo |
+| [逐像素渲染的可編輯運動圖形](#case-76) | Demo |
+| [用程式碼寫的 Katana 序列](#case-77) | Demo |
+| [雙子座畫的動人風景](#case-78) | Demo |
+| [JavaScript 紐約天際線圖](#case-79) | Demo |
+| [Devin 參考影像傳送至 Frieren SVG](#case-80) | Demo |
+| [長跑後的武士刀運動研究](#case-81) | Demo |
+| [公開簡報中的抽象運動研究](#case-82) | Demo |
+| [以樹動畫形式講述的生命週期](#case-83) | Demo |
+| [一次性運動設計研究](#case-84) | Demo |
+| [45秒動態圖形及公開提示詞](#case-85) | Demo |
+| [帶有小動畫強調的程式碼繪製圖像](#case-86) | Demo |
+| [SVG 的反重力 CLI 參考視頻](#case-87) | Demo |
+| [Katana 中的三維動態圖形](#case-88) | Demo |
+| [在 After Effects 中產生特效與動態圖形](#case-89) | Demo |
+| [曼哈頓照片編碼油畫](#case-90) | Demo |
+| [SVG 模型偏好諷刺動畫](#case-91) | Demo |
+| [動畫繪畫與合成音頻](#case-92) | Demo |
+| [像素藝術島與煙火](#case-93) | Demo |
+| [進入黑洞動畫場景](#case-94) | Demo |
+| [調整基於程式碼的運動序列](#case-95) | Demo |
+| [Claude Motion 製作的短動畫](#case-96) | Demo |
+| [SVG 中的任天堂 Switch 動作](#case-97) | Demo |
+| [具有可編輯幀的動態圖形](#case-98) | Demo |
+| [在一條時間線上產生和編輯](#case-99) | Demo |
+| [SVG刷卡機效能測試](#case-100) | Demo |
+| [使用 Gemini Carbon 和 Flash 編程的動畫](#case-101) | Demo |
+| [四張照片編碼生成場景視頻](#case-102) | Demo |
+| [HyperFrames 十五秒文字堆疊回饋，搭配動態效果](#case-103) | Demo |
+| [Astra 透過電腦建立 Rive 狀態機動畫](#case-104) | Demo |
+| [雛菊貝爾 SVG 頻譜](#case-105) | Demo |
+| [使用代碼產生 ASCII 和二進位動態自畫像](#case-106) | Demo |
+| [七層動態幾何構圖動畫](#case-107) | Demo |
+| [運動中的書法機](#case-108) | Demo |
+| [單檔音樂動畫](#case-109) | Demo |
+| [奔跑的牛動畫測試](#case-110) | Demo |
 
 <a id="case-18"></a>
 ### 案例 18: [點印風格水母、燈塔、戒指](https://x.com/kevin_t_ngo/status/2099477219877978289) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -127,8 +119,8 @@ Type: Demo | Date: 2026-09-22
 
 ---
 
-<a id="case-77"></a>
-### 案例 77: [逐像素渲染的可編輯運動圖形](https://x.com/higgsfield_ai/status/2108378429737628038) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-76"></a>
+### 案例 76: [逐像素渲染的可編輯運動圖形](https://x.com/higgsfield_ai/status/2108378429737628038) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作者將所有影格歸因於程式碼，並將產生的序列描述為可編輯.**
 
@@ -140,8 +132,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-78"></a>
-### 案例 78: [用程式碼寫的 Katana 序列](https://x.com/adilinthewild/status/2108311819660177652) (作者 [@adilinthewild](https://x.com/adilinthewild))
+<a id="case-77"></a>
+### 案例 77: [用程式碼寫的 Katana 序列](https://x.com/adilinthewild/status/2108311819660177652) (作者 [@adilinthewild](https://x.com/adilinthewild))
 
 **此原始碼展示了使用 Claude Motion 和 Katana 創建的完全基於程式碼的運動研究.**
 
@@ -154,8 +146,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-79"></a>
-### 案例 79: [雙子座畫的動人風景](https://x.com/Google/status/2121004369617485896) (作者 [@Google](https://x.com/Google))
+<a id="case-78"></a>
+### 案例 78: [雙子座畫的動人風景](https://x.com/Google/status/2121004369617485896) (作者 [@Google](https://x.com/Google))
 
 **此示範使用 Google AI Studio 中的 Gemini 4 Hydrogen 產生風景作為動畫程式碼.**
 
@@ -167,8 +159,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-80"></a>
-### 案例 80: [JavaScript 紐約天際線圖](https://x.com/chetaslua/status/2109896242704912818) (作者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-79"></a>
+### 案例 79: [JavaScript 紐約天際線圖](https://x.com/chetaslua/status/2109896242704912818) (作者 [@chetaslua](https://x.com/chetaslua))
 
 **影片取樣觀察：紐約天際線繪製以及畫面明暗變化。**
 
@@ -191,8 +183,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-81"></a>
-### 案例 81: [Devin 參考影像傳送至 Frieren SVG](https://x.com/notjazii/status/2110104441760403923) (作者 [@notjazii](https://x.com/notjazii))
+<a id="case-80"></a>
+### 案例 80: [Devin 參考影像傳送至 Frieren SVG](https://x.com/notjazii/status/2110104441760403923) (作者 [@notjazii](https://x.com/notjazii))
 
 **影片取樣，觀察 SVG 肖像和 Frieren 角色的部分動作。**
 
@@ -208,8 +200,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-82"></a>
-### 案例 82: [長跑後的武士刀運動研究](https://x.com/higgsfield_ai/status/2108372803464692139) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-81"></a>
+### 案例 81: [長跑後的武士刀運動研究](https://x.com/higgsfield_ai/status/2108372803464692139) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **消息來源報告讓 Claude Motion 和 Katana 進行了三個小時的運動研究.**
 
@@ -222,8 +214,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-83"></a>
-### 案例 83: [公開簡報中的抽象運動研究](https://x.com/notjazii/status/2117221957104239010) (作者 [@notjazii](https://x.com/notjazii))
+<a id="case-82"></a>
+### 案例 82: [公開簡報中的抽象運動研究](https://x.com/notjazii/status/2117221957104239010) (作者 [@notjazii](https://x.com/notjazii))
 
 **這個消息來源描述了《神鬼寓言》的開放式動畫簡介，並報告了大約一個小時的結果.**
 
@@ -236,8 +228,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-84"></a>
-### 案例 84: [以樹動畫形式講述的生命週期](https://x.com/notjazii/status/2117972258090357164) (作者 [@notjazii](https://x.com/notjazii))
+<a id="case-83"></a>
+### 案例 83: [以樹動畫形式講述的生命週期](https://x.com/notjazii/status/2117972258090357164) (作者 [@notjazii](https://x.com/notjazii))
 
 **原始碼顯示了使用 Fable 5.5 製作的樹生命週期動畫.**
 
@@ -250,25 +242,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-85"></a>
-### 案例 85: [鵜鶘 SVG 動畫](https://x.com/DeryaTR_/status/2096000334418038940) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
-
-**鵜鶘 SVG 動畫。**
-
-作者展示了Astra生成的SVG GIF螢幕錄製以及產品說明。未經驗證的 SVG 原始碼.
-
-<a href="https://x.com/DeryaTR_/status/2096000334418038940"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="預覽 · 鵜鶘 SVG 動畫" width="520"></a>
-
-- 報告型號 · GPT-6 Astra
-- 技術組合 · SVG
-- 來源指標快照 (2026-09-06) · 313 喜歡, 21,518 瀏覽次數
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-86"></a>
-### 案例 86: [一次性運動設計研究](https://x.com/Saccc_c/status/2105985484472377531) (作者 [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-84"></a>
+### 案例 84: [一次性運動設計研究](https://x.com/Saccc_c/status/2105985484472377531) (作者 [@Saccc_c](https://x.com/Saccc_c))
 
 **作者提出了從一條指令生成的 Fable 5.5 運動研究，並在原始帖子中鏈接了他們的測試上下文.**
 
@@ -282,8 +257,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-87"></a>
-### 案例 87: [45秒動態圖形及公開提示詞](https://x.com/IamEmily2050/status/2111381391246320012) (作者 [@IamEmily2050](https://x.com/IamEmily2050))
+<a id="case-85"></a>
+### 案例 85: [45秒動態圖形及公開提示詞](https://x.com/IamEmily2050/status/2111381391246320012) (作者 [@IamEmily2050](https://x.com/IamEmily2050))
 
 **原文中所描述的任務和產品。**
 
@@ -306,8 +281,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-88"></a>
-### 案例 88: [帶有小動畫強調的程式碼繪製圖像](https://x.com/chetaslua/status/2119981510199808368) (作者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-86"></a>
+### 案例 86: [帶有小動畫強調的程式碼繪製圖像](https://x.com/chetaslua/status/2119981510199808368) (作者 [@chetaslua](https://x.com/chetaslua))
 
 **來源報告使用 Fable 5.2 在程式碼中繪製影像並向結果添加微妙的運動.**
 
@@ -320,8 +295,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-89"></a>
-### 案例 89: [SVG 的反重力 CLI 參考視頻](https://x.com/HarshithLucky3/status/2110250886706712728) (作者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-87"></a>
+### 案例 87: [SVG 的反重力 CLI 參考視頻](https://x.com/HarshithLucky3/status/2110250886706712728) (作者 [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **作者報告，第一次運行大約需要二十分鐘，沒有後續提示，並排顯示原始影片，沒有逐幀驗證相似性或成功率.**
 
@@ -335,8 +310,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-90"></a>
-### 案例 90: [Katana 中的三維動態圖形](https://x.com/higgsfield_ai/status/2108423513480876234) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-88"></a>
+### 案例 88: [Katana 中的三維動態圖形](https://x.com/higgsfield_ai/status/2108423513480876234) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作者展示了透過 Claude 和 Higgsfield Katana 中的代碼排序的 3D 圖形.**
 
@@ -348,8 +323,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-91"></a>
-### 案例 91: [在 After Effects 中產生特效與動態圖形](https://x.com/icreatelife/status/2096261585249370516) (作者 [@icreatelife](https://x.com/icreatelife))
+<a id="case-89"></a>
+### 案例 89: [在 After Effects 中產生特效與動態圖形](https://x.com/icreatelife/status/2096261585249370516) (作者 [@icreatelife](https://x.com/icreatelife))
 
 **特效/動態圖形影片。**
 
@@ -365,8 +340,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-92"></a>
-### 案例 92: [曼哈頓照片編碼油畫](https://x.com/_philschmid/status/2110064538569560107) (作者 [@_philschmid](https://x.com/_philschmid))
+<a id="case-90"></a>
+### 案例 90: [曼哈頓照片編碼油畫](https://x.com/_philschmid/status/2110064538569560107) (作者 [@_philschmid](https://x.com/_philschmid))
 
 **影片採樣觀察、照片輸入提示、原圖與效果圖並置的油畫重構介面.**
 
@@ -380,8 +355,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-93"></a>
-### 案例 93: [SVG 模型偏好諷刺動畫](https://x.com/HarshithLucky3/status/2110050746700116479) (作者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-91"></a>
+### 案例 91: [SVG 模型偏好諷刺動畫](https://x.com/HarshithLucky3/status/2110050746700116479) (作者 [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **影片採樣觀察 帶有GEMINI HATER/ME標籤的卡通人物和台詞動畫.**
 
@@ -395,8 +370,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-94"></a>
-### 案例 94: [動畫繪畫與合成音頻](https://x.com/kickingkeys/status/2119945841997672698) (作者 [@kickingkeys](https://x.com/kickingkeys))
+<a id="case-92"></a>
+### 案例 92: [動畫繪畫與合成音頻](https://x.com/kickingkeys/status/2119945841997672698) (作者 [@kickingkeys](https://x.com/kickingkeys))
 
 **創建者在程式碼中渲染圖像和聲音，並連結在來源執行緒中運行的進一步匹配提示模型.**
 
@@ -409,8 +384,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-95"></a>
-### 案例 95: [像素藝術島與煙火](https://x.com/abhinavflac/status/2117693193429139965) (作者 [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-93"></a>
+### 案例 93: [像素藝術島與煙火](https://x.com/abhinavflac/status/2117693193429139965) (作者 [@abhinavflac](https://x.com/abhinavflac))
 
 **該剪輯為村莊活動、船隻、瀑布、燈籠和煙火賦予動畫效果。**
 
@@ -425,8 +400,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-96"></a>
-### 案例 96: [進入黑洞動畫場景](https://x.com/omarsar0/status/2096692234196283511) (作者 [@omarsar0](https://x.com/omarsar0))
+<a id="case-94"></a>
+### 案例 94: [進入黑洞動畫場景](https://x.com/omarsar0/status/2096692234196283511) (作者 [@omarsar0](https://x.com/omarsar0))
 
 **JavaScript 和自訂 WebGL /GLSL 著色器驅動的動畫.**
 
@@ -440,8 +415,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-97"></a>
-### 案例 97: [調整基於程式碼的運動序列](https://x.com/higgsfield_ai/status/2108318576470089979) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-95"></a>
+### 案例 95: [調整基於程式碼的運動序列](https://x.com/higgsfield_ai/status/2108318576470089979) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **此示範使用 Claude Motion 和 Katana 來調整現有序列，而無需完全重新產生它.**
 
@@ -454,23 +429,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-98"></a>
-### 案例 98: [一隻騎行鵜鶘，繪製為 SVG](https://x.com/ItsmeAjayKV/status/2116461400931565791) (作者 [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
-
-**作者使用Fable 5.5產生動畫基準作為SVG.**
-
-<a href="https://x.com/marmaduke091/status/2116301812907258341"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="預覽 · 一隻騎行鵜鶘，繪製為 SVG" width="520"></a>
-
-- 報告型號 · Fable 5.5
-- 技術組合 · SVG
-- 來源指標快照 (2026-11-02) · 82 喜歡, 4,203 瀏覽次數
-
-Type: Demo | Date: 2026-10-31
-
----
-
-<a id="case-99"></a>
-### 案例 99: [Claude Motion 製作的短動畫](https://x.com/drewfallon12/status/2108335303102537835) (作者 [@drewfallon12](https://x.com/drewfallon12))
+<a id="case-96"></a>
+### 案例 96: [Claude Motion 製作的短動畫](https://x.com/drewfallon12/status/2108335303102537835) (作者 [@drewfallon12](https://x.com/drewfallon12))
 
 **作者發布了 Claude Motion 的完成運動範例，未提供生產基準.**
 
@@ -483,8 +443,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-100"></a>
-### 案例 100: [SVG 中的任天堂 Switch 動作](https://x.com/ishuagra02/status/2105779174921359470) (作者 [@ishuagra02](https://x.com/ishuagra02))
+<a id="case-97"></a>
+### 案例 97: [SVG 中的任天堂 Switch 動作](https://x.com/ishuagra02/status/2105779174921359470) (作者 [@ishuagra02](https://x.com/ishuagra02))
 
 **作者使用 Fable 5.5 圍繞手持式控制台建立 SVG 視覺效果並分享動畫輸出.**
 
@@ -506,8 +466,8 @@ Type: Demo | Date: 2026-10-01
 
 ---
 
-<a id="case-101"></a>
-### 案例 101: [具有可編輯幀的動態圖形](https://x.com/higgsfield_ai/status/2108318230574227524) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-98"></a>
+### 案例 98: [具有可編輯幀的動態圖形](https://x.com/higgsfield_ai/status/2108318230574227524) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作者報告了 Claude Motion 和 Katana 中的單次運行，並將生成的視覺效果描述為可編輯.**
 
@@ -520,8 +480,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-102"></a>
-### 案例 102: [在一條時間線上產生和編輯](https://x.com/higgsfield_ai/status/2108346535499227448) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-99"></a>
+### 案例 99: [在一條時間線上產生和編輯](https://x.com/higgsfield_ai/status/2108346535499227448) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **原始程式碼在相同的基於程式碼的生產流程中演示了 Claude Motion 和 Katana.**
 
@@ -534,22 +494,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-103"></a>
-### 案例 103: [附螢幕控制面板的騎乘鵜鶘](https://x.com/leo114119/status/2113228446398877911) (作者 [@leo114119](https://x.com/leo114119))
-
-**創作者分享了 Kimi K3.1 測試的動畫錄製，並指出了其佈局、顏色和控件.**
-
-<a href="https://x.com/leo114119/status/2113228446398877911"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="預覽 · 附螢幕控制面板的騎乘鵜鶘" width="520"></a>
-
-- 報告型號 · Kimi K3.1
-- 來源指標快照 (2026-10-23) · 42 喜歡, 11,297 瀏覽次數
-
-Type: Demo | Date: 2026-10-22
-
----
-
-<a id="case-104"></a>
-### 案例 104: [SVG刷卡機效能測試](https://x.com/mirochill/status/2106431107516514517) (作者 [@mirochill](https://x.com/mirochill))
+<a id="case-100"></a>
+### 案例 100: [SVG刷卡機效能測試](https://x.com/mirochill/status/2106431107516514517) (作者 [@mirochill](https://x.com/mirochill))
 
 **自己的影片顯示等距風格刷機參考是不同型號的歷史任務參考.**
 
@@ -563,8 +509,8 @@ Type: Demo | Date: 2026-10-03
 
 ---
 
-<a id="case-105"></a>
-### 案例 105: [使用 Gemini Carbon 和 Flash 編程的動畫](https://x.com/AnikaCodes/status/2116055328005685507) (作者 [@AnikaCodes](https://x.com/AnikaCodes))
+<a id="case-101"></a>
+### 案例 101: [使用 Gemini Carbon 和 Flash 編程的動畫](https://x.com/AnikaCodes/status/2116055328005685507) (作者 [@AnikaCodes](https://x.com/AnikaCodes))
 
 **此來源將動畫代碼歸功於兩個 Gemini 4 變體。**
 
@@ -579,65 +525,8 @@ Type: Demo | Date: 2026-10-30
 
 ---
 
-<a id="case-106"></a>
-### 案例 106: [德文 SVG 鵜鶘騎行](https://x.com/LiuweijiaVip/status/2110048380412199047) (作者 [@LiuweijiaVip](https://x.com/LiuweijiaVip))
-
-**視訊採樣觀察 Devin 生成了一隻騎著綠色汽車並控制按鈕的鵜鶘。**
-
- Devin的具體參數和完整步驟以原文為準。未知部分不會填寫.
-
-<a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="預覽 · 德文 SVG 鵜鶘騎行" width="520"></a>
-
-- 報告型號 · Gemini 4
-- 技術組合 · SVG
-- 來源指標快照 (2026-10-15) · 31 喜歡, 16,981 瀏覽次數
-
-**提示詞:**
-
-```
-创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制
-```
-
-[提示詞](../../prompts/ctv-0281.md)
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-107"></a>
-### 案例 107: [SVG 鵜鶘經典測試](https://x.com/berryxia/status/2110153188192248026) (作者 [@berryxia](https://x.com/berryxia))
-
-**影片樣本觀察紅色自行車、車速表和 SVG 鵜鶘在海岸背景.**
-
-<a href="https://x.com/berryxia/status/2110153188192248026"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="預覽 · SVG 鵜鶘經典測試" width="520"></a>
-
-- 報告型號 · Gemini 4
-- 技術組合 · SVG
-- 來源指標快照 (2026-10-15) · 26 喜歡, 8,927 瀏覽次數
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-108"></a>
-### 案例 108: [Pelican 動畫繞過 SVG 的工具選擇測試](https://x.com/GKev1n/status/2110346623847170289) (作者 [@GKev1n](https://x.com/GKev1n))
-
-**作者報告說該模型調用圖像和圖形管道而不是 SVG 代碼。**
-
-保留工具佈線差異並不等於 SVG 功能成功.
-
-<a href="https://x.com/GKev1n/status/2110346623847170289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="預覽 · Pelican 動畫繞過 SVG 的工具選擇測試" width="520"></a>
-
-- 報告型號 · Gemini 4
-- 技術組合 · SVG
-- 來源指標快照 (2026-10-15) · 22 喜歡, 17,066 瀏覽次數
-
-Type: Demo | Date: 2026-10-14
-
----
-
-<a id="case-109"></a>
-### 案例 109: [四張照片編碼生成場景視頻](https://x.com/ai_ai_ailover/status/2096175723614703738) (作者 [@ai_ai_ailover](https://x.com/ai_ai_ailover))
+<a id="case-102"></a>
+### 案例 102: [四張照片編碼生成場景視頻](https://x.com/ai_ai_ailover/status/2096175723614703738) (作者 [@ai_ai_ailover](https://x.com/ai_ai_ailover))
 
 **作者使用 Astra 將 4 張照片轉換為 Codex 中的程式碼產生影片。**
 
@@ -652,8 +541,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-110"></a>
-### 案例 110: [HyperFrames 十五秒文字堆疊回饋，搭配動態效果](https://x.com/SahilPanhotra/status/2110703103679115541) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-103"></a>
+### 案例 103: [HyperFrames 十五秒文字堆疊回饋，搭配動態效果](https://x.com/SahilPanhotra/status/2110703103679115541) (作者 [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **報告畫面周圍有大量文字的問題。**
 
@@ -669,8 +558,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-111"></a>
-### 案例 111: [Astra 透過電腦建立 Rive 狀態機動畫](https://x.com/dashiAIxz/status/2097152855526576253) (作者 [@dashiAIxz](https://x.com/dashiAIxz))
+<a id="case-104"></a>
+### 案例 104: [Astra 透過電腦建立 Rive 狀態機動畫](https://x.com/dashiAIxz/status/2097152855526576253) (作者 [@dashiAIxz](https://x.com/dashiAIxz))
 
 **Rive 動畫效果包括模型繪製的靜態樣式和透過狀態機實現的動畫控制。**
 
@@ -685,23 +574,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-112"></a>
-### 案例 112: [SVG 鵜鶘動畫 無JS](https://x.com/procesor_x/status/2110056817728369054) (作者 [@procesor_x](https://x.com/procesor_x))
-
-**影片採樣觀察 HTML / SVG 海邊鵜鶘騎綠色自行車的動畫.**
-
-<a href="https://x.com/procesor_x/status/2110056817728369054"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="預覽 · SVG 鵜鶘動畫 無JS" width="520"></a>
-
-- 報告型號 · Gemini 4
-- 技術組合 · SVG
-- 來源指標快照 (2026-10-15) · 18 喜歡, 2,000 瀏覽次數
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-113"></a>
-### 案例 113: [雛菊貝爾 SVG 頻譜](https://x.com/AdamHoltererer/status/2110039082764280146) (作者 [@AdamHoltererer](https://x.com/AdamHoltererer))
+<a id="case-105"></a>
+### 案例 105: [雛菊貝爾 SVG 頻譜](https://x.com/AdamHoltererer/status/2110039082764280146) (作者 [@AdamHoltererer](https://x.com/AdamHoltererer))
 
 **視訊採樣觀察Daisy Bell頻譜曲線面板不監聽驗證音訊.**
 
@@ -715,8 +589,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-114"></a>
-### 案例 114: [使用代碼產生 ASCII 和二進位動態自畫像](https://x.com/Skoorbkaz/status/2096390330597736853) (作者 [@Skoorbkaz](https://x.com/Skoorbkaz))
+<a id="case-106"></a>
+### 案例 106: [使用代碼產生 ASCII 和二進位動態自畫像](https://x.com/Skoorbkaz/status/2096390330597736853) (作者 [@Skoorbkaz](https://x.com/Skoorbkaz))
 
 **2891 張圖形動畫、合成音樂和神經語音旁白。**
 
@@ -731,8 +605,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-115"></a>
-### 案例 115: [七層動態幾何構圖動畫](https://x.com/0xArtix/status/2096359972724527171) (作者 [@0xArtix](https://x.com/0xArtix))
+<a id="case-107"></a>
+### 案例 107: [七層動態幾何構圖動畫](https://x.com/0xArtix/status/2096359972724527171) (作者 [@0xArtix](https://x.com/0xArtix))
 
 **448塊面板，7層連續變形Blender幾何藝術.**
 
@@ -746,24 +620,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-116"></a>
-### 案例 116: [Pelican SVG 生成與動畫](https://x.com/simonw/status/2094938927727804684) (作者 [@simonw](https://x.com/simonw))
-
-**Max 檔案產生 Pelican SVG，然後單獨進行動畫處理。**
-
-成本和逐步過程已公開。這不是一擊必殺的.
-
-<a href="https://x.com/simonw/status/2094938927727804684"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="預覽 · Pelican SVG 生成與動畫" width="520"></a>
-
-- 報告型號 · Fable 5.1
-- 技術組合 · SVG
-
-Type: Demo | Date: 2026-09-02
-
----
-
-<a id="case-117"></a>
-### 案例 117: [運動中的書法機](https://x.com/lemomo_ai/status/2125250592243155013) (作者 [@lemomo_ai](https://x.com/lemomo_ai))
+<a id="case-108"></a>
+### 案例 108: [運動中的書法機](https://x.com/lemomo_ai/status/2125250592243155013) (作者 [@lemomo_ai](https://x.com/lemomo_ai))
 
 **作者要求Opus 5.6選擇自己的主題，然後製作機器的動畫視頻.**
 
@@ -775,8 +633,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-118"></a>
-### 案例 118: [單檔音樂動畫](https://x.com/notjazii/status/2125517704031621562) (作者 [@notjazii](https://x.com/notjazii))
+<a id="case-109"></a>
+### 案例 109: [單檔音樂動畫](https://x.com/notjazii/status/2125517704031621562) (作者 [@notjazii](https://x.com/notjazii))
 
 **opus 5.6 製作的音樂動畫。**
 
@@ -790,8 +648,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-119"></a>
-### 案例 119: [奔跑的牛動畫測試](https://x.com/GKev1n/status/2125159991808061883) (作者 [@GKev1n](https://x.com/GKev1n))
+<a id="case-110"></a>
+### 案例 110: [奔跑的牛動畫測試](https://x.com/GKev1n/status/2125159991808061883) (作者 [@GKev1n](https://x.com/GKev1n))
 
 **創作者分享單提示動畫測驗的結果並指出牛隻運動的缺點.**
 

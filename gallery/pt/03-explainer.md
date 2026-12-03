@@ -11,9 +11,9 @@
 | [Visuais dinâmicos em tela e narração TTS](#case-10) | Tutorial |
 | [Tutorial de criação automática de animação de fonte do After Effects](#case-11) | Tutorial |
 | [Sete etapas do prompt à resposta](#case-12) | Tutorial |
-| [Crie um vídeo instrutivo de soldagem 3D com narração clonada](#case-72) | Tutorial |
-| [Vídeo explicativo tridimensional de cinco treinamentos de força](#case-73) | Tutorial |
-| [Excalidraw com narração sintetizada](#case-74) | Tutorial |
+| [Crie um vídeo instrutivo de soldagem 3D com narração clonada](#case-71) | Tutorial |
+| [Vídeo explicativo tridimensional de cinco treinamentos de força](#case-72) | Tutorial |
+| [Excalidraw com narração sintetizada](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### Caso 8: [Um artigo se transformou em dois explicadores animados](https://x.com/koumei_ai5566/status/2108319598735130977) (por [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -93,8 +93,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### Caso 72: [Crie um vídeo instrutivo de soldagem 3D com narração clonada](https://x.com/akira_papa_IT/status/2096918149350457778) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### Caso 71: [Crie um vídeo instrutivo de soldagem 3D com narração clonada](https://x.com/akira_papa_IT/status/2096918149350457778) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **é um vídeo de ensino tridimensional que mostra a posição de aquecimento e a sequência de remoção do fio de solda e do ferro de solda.**
 
@@ -110,8 +110,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### Caso 73: [Vídeo explicativo tridimensional de cinco treinamentos de força](https://x.com/akira_papa_IT/status/2096939041354658303) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### Caso 72: [Vídeo explicativo tridimensional de cinco treinamentos de força](https://x.com/akira_papa_IT/status/2096939041354658303) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **Vídeo com movimento de câmera, flash muscular alvo, figura humana, dublagem de clones e BGM.**
 
@@ -127,8 +127,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### Caso 74: [Excalidraw com narração sintetizada](https://x.com/wshuyi/status/2096393490439749875) (por [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### Caso 73: [Excalidraw com narração sintetizada](https://x.com/wshuyi/status/2096393490439749875) (por [@wshuyi](https://x.com/wshuyi))
 
 **O autor descreve um fluxo de trabalho que abrange pesquisa, operações do Excalidraw, gravação, síntese de voz e montagem e, em seguida, empacota-o como uma habilidade Notação.**
 

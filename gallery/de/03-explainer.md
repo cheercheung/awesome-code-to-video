@@ -11,9 +11,9 @@
 | [Canvas dynamische Visuals und TTS-Kommentar](#case-10) | Tutorial |
 | [Tutorial zum automatischen Erstellen von After Effects-Schriftanimationen](#case-11) | Tutorial |
 | [Sieben Schritte von der Eingabeaufforderung zur Antwort](#case-12) | Tutorial |
-| [Erstellen Sie ein 3D-Schweißanleitungsvideo mit geklontem Kommentar](#case-72) | Tutorial |
-| [Fünf dreidimensionales Erklärungsvideo zum Krafttraining](#case-73) | Tutorial |
-| [Excalidraw-Erklärer mit synthetisierter Erzählung](#case-74) | Tutorial |
+| [Erstellen Sie ein 3D-Schweißanleitungsvideo mit geklontem Kommentar](#case-71) | Tutorial |
+| [Fünf dreidimensionales Erklärungsvideo zum Krafttraining](#case-72) | Tutorial |
+| [Excalidraw-Erklärer mit synthetisierter Erzählung](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### Fall 8: [Aus einem Artikel wurden zwei animierte Erklärer](https://x.com/koumei_ai5566/status/2108319598735130977) (von [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -93,8 +93,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### Fall 72: [Erstellen Sie ein 3D-Schweißanleitungsvideo mit geklontem Kommentar](https://x.com/akira_papa_IT/status/2096918149350457778) (von [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### Fall 71: [Erstellen Sie ein 3D-Schweißanleitungsvideo mit geklontem Kommentar](https://x.com/akira_papa_IT/status/2096918149350457778) (von [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **ist ein dreidimensionales Lehrvideo, das die Heizposition und die Reihenfolge beim Entfernen von Lötdraht und Lötkolben zeigt.**
 
@@ -110,8 +110,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### Fall 73: [Fünf dreidimensionales Erklärungsvideo zum Krafttraining](https://x.com/akira_papa_IT/status/2096939041354658303) (von [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### Fall 72: [Fünf dreidimensionales Erklärungsvideo zum Krafttraining](https://x.com/akira_papa_IT/status/2096939041354658303) (von [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **Video mit Kamerabewegung, blinkendem Zielmuskel, menschlicher Figur, Klon-Überspielung und Hintergrundmusik.**
 
@@ -127,8 +127,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### Fall 74: [Excalidraw-Erklärer mit synthetisierter Erzählung](https://x.com/wshuyi/status/2096393490439749875) (von [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### Fall 73: [Excalidraw-Erklärer mit synthetisierter Erzählung](https://x.com/wshuyi/status/2096393490439749875) (von [@wshuyi](https://x.com/wshuyi))
 
 **Der Autor beschreibt einen Arbeitsablauf, der Recherche, Excalidraw-Operationen, Aufnahme, Sprachsynthese und Assemblierung umfasst, und packt ihn dann als Fertigkeit.**
 

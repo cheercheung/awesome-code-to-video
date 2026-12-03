@@ -11,29 +11,29 @@
 | [Blender Arka oda kısa filmi](#case-25) | Demo |
 | [Tamamen kodla oluşturulmuş kısa bir anlatım](#case-26) | Demo |
 | [Piyano çalan bir yaratık ve kara bir kedi](#case-27) | Demo |
-| [İnsanlığın ilerlemesi ve önümüzdeki 30 yıl](#case-120) | Demo |
-| [Dinozorların pastel boya tarihi](#case-121) | Demo |
-| [Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon](#case-122) | Demo |
-| [Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses](#case-123) | Demo |
-| [Hayali bir Sarılma Yüzü olayı](#case-124) | Demo |
-| [Dev bir robot meteor yakalıyor](#case-125) | Demo |
-| [Bir HTML oluşturucuda 42 saniyelik animasyon](#case-126) | Demo |
-| [JavaScript ve Python ile birleştirilmiş kısa bir model](#case-127) | Demo |
-| [İki dakikalık kısa Three.js'de sekiz dünya](#case-128) | Demo |
-| [Kodla işlenmiş bir medeniyet tarihi](#case-129) | Demo |
-| [Bilimin sinematik tarihi](#case-130) | Demo |
-| [Three.js'de oluşturulan anime tarzı aksiyon](#case-131) | Demo |
-| [Otomatik bir kuş hayat buluyor](#case-132) | Demo |
-| [Prosedürel sahnelerde insanlık tarihi](#case-133) | Demo |
-| [Bombay pazarında altı çekim](#case-134) | Demo |
-| [Çubuk figürlü kısa darbe çerçeveleri](#case-135) | Demo |
-| [Ayrı planlama ve uygulamayla pençe kısa](#case-136) | Demo |
-| [Terkedilmiş Şehirdeki Son Tren'in kısa filmini oluşturmak için Blender'yi kullanın](#case-137) | Demo |
-| [Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin](#case-138) | Demo |
-| [Brittany sokak sahnesi kısa filmi](#case-139) | Demo |
-| [Three.js'de Çay Gezisi](#case-140) | Demo |
-| [Kodla oluşturulmuş kısa anime](#case-141) | Demo |
-| [Voksellerle New York'un dört yüzyılı](#case-142) | Demo |
+| [İnsanlığın ilerlemesi ve önümüzdeki 30 yıl](#case-111) | Demo |
+| [Dinozorların pastel boya tarihi](#case-112) | Demo |
+| [Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon](#case-113) | Demo |
+| [Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses](#case-114) | Demo |
+| [Hayali bir Sarılma Yüzü olayı](#case-115) | Demo |
+| [Dev bir robot meteor yakalıyor](#case-116) | Demo |
+| [Bir HTML oluşturucuda 42 saniyelik animasyon](#case-117) | Demo |
+| [JavaScript ve Python ile birleştirilmiş kısa bir model](#case-118) | Demo |
+| [İki dakikalık kısa Three.js'de sekiz dünya](#case-119) | Demo |
+| [Kodla işlenmiş bir medeniyet tarihi](#case-120) | Demo |
+| [Bilimin sinematik tarihi](#case-121) | Demo |
+| [Three.js'de oluşturulan anime tarzı aksiyon](#case-122) | Demo |
+| [Otomatik bir kuş hayat buluyor](#case-123) | Demo |
+| [Prosedürel sahnelerde insanlık tarihi](#case-124) | Demo |
+| [Bombay pazarında altı çekim](#case-125) | Demo |
+| [Çubuk figürlü kısa darbe çerçeveleri](#case-126) | Demo |
+| [Ayrı planlama ve uygulamayla pençe kısa](#case-127) | Demo |
+| [Terkedilmiş Şehirdeki Son Tren'in kısa filmini oluşturmak için Blender'yi kullanın](#case-128) | Demo |
+| [Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin](#case-129) | Demo |
+| [Brittany sokak sahnesi kısa filmi](#case-130) | Demo |
+| [Three.js'de Çay Gezisi](#case-131) | Demo |
+| [Kodla oluşturulmuş kısa anime](#case-132) | Demo |
+| [Voksellerle New York'un dört yüzyılı](#case-133) | Demo |
 
 <a id="case-23"></a>
 ### Örnek 23: [JavaScript'de bir meyve sineğinin hayatı](https://x.com/kevin_t_ngo/status/2099858454043349342) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -114,8 +114,8 @@ Type: Demo | Date: 2026-09-25
 
 ---
 
-<a id="case-120"></a>
-### Örnek 120: [İnsanlığın ilerlemesi ve önümüzdeki 30 yıl](https://x.com/imjustnewatai/status/2106081142143168580) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
+<a id="case-111"></a>
+### Örnek 111: [İnsanlığın ilerlemesi ve önümüzdeki 30 yıl](https://x.com/imjustnewatai/status/2106081142143168580) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
 
 **Kaynak, yazarına göre tek bir brifingden yapılmış, orijinal müzikli üç dakikalık bir animasyon filmi gösteriyor.**
 
@@ -136,8 +136,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-121"></a>
-### Örnek 121: [Dinozorların pastel boya tarihi](https://x.com/kevin_t_ngo/status/2104638743634391408) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+<a id="case-112"></a>
+### Örnek 112: [Dinozorların pastel boya tarihi](https://x.com/kevin_t_ngo/status/2104638743634391408) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
 **Yaratıcı, Sonnet 5.5'in bu film için animasyonlu kareleri JavaScript'de bir dakikadan kısa sürede çizdiğini söylüyor.**
 
@@ -150,8 +150,8 @@ Type: Demo | Date: 2026-09-28
 
 ---
 
-<a id="case-122"></a>
-### Örnek 122: [Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon](https://x.com/0xMovez/status/2117987052419428576) (yazan [@0xMovez](https://x.com/0xMovez))
+<a id="case-113"></a>
+### Örnek 113: [Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon](https://x.com/0xMovez/status/2117987052419428576) (yazan [@0xMovez](https://x.com/0xMovez))
 
 **Yazar, sekiz ekibin paralel çalışmasını ve kabaca üç saat süren, kodla oluşturulmuş bir sonucu rapor ediyor.**
 
@@ -165,8 +165,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-123"></a>
-### Örnek 123: [Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses](https://x.com/chetaslua/status/2117224839010459987) (yazan [@chetaslua](https://x.com/chetaslua))
+<a id="case-114"></a>
+### Örnek 114: [Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses](https://x.com/chetaslua/status/2117224839010459987) (yazan [@chetaslua](https://x.com/chetaslua))
 
 **Yazar, 66 saniyelik kısa bir süre için Python'deki resimleri, müzikleri ve efektleri oluşturma konusunda Fable 5.5'ye teşekkür eder.**
 
@@ -181,8 +181,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-124"></a>
-### Örnek 124: [Hayali bir Sarılma Yüzü olayı](https://x.com/chetaslua/status/2105884276864782557) (yazan [@chetaslua](https://x.com/chetaslua))
+<a id="case-115"></a>
+### Örnek 115: [Hayali bir Sarılma Yüzü olayı](https://x.com/chetaslua/status/2105884276864782557) (yazan [@chetaslua](https://x.com/chetaslua))
 
 **Kaynak, kodu ve Blender'yi görsel iletişim hattı olarak tanımlar ve sözlü ses için ElevenLabs sağlanır.**
 
@@ -196,8 +196,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-125"></a>
-### Örnek 125: [Dev bir robot meteor yakalıyor](https://x.com/seeconvm/status/2119052317227987018) (yazan [@seeconvm](https://x.com/seeconvm))
+<a id="case-116"></a>
+### Örnek 116: [Dev bir robot meteor yakalıyor](https://x.com/seeconvm/status/2119052317227987018) (yazan [@seeconvm](https://x.com/seeconvm))
 
 **İçerik oluşturucu yalnızca koddan oluşan kısa bir video yayınlıyor ve prodüksiyonun altı temsilci ekibine bölündüğünü anlatıyor.**
 
@@ -210,8 +210,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-126"></a>
-### Örnek 126: [Bir HTML oluşturucuda 42 saniyelik animasyon](https://x.com/0xMovez/status/2117700681867903169) (yazan [@0xMovez](https://x.com/0xMovez))
+<a id="case-117"></a>
+### Örnek 117: [Bir HTML oluşturucuda 42 saniyelik animasyon](https://x.com/0xMovez/status/2117700681867903169) (yazan [@0xMovez](https://x.com/0xMovez))
 
 **Three.js kısa filmi, yaratıcısına göre kodla oluşturulan kareleri ve sentezlenmiş sesi kullanıyor.**
 
@@ -225,8 +225,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-127"></a>
-### Örnek 127: [JavaScript ve Python ile birleştirilmiş kısa bir model](https://x.com/devteamdrew/status/2118008142403649662) (yazan [@devteamdrew](https://x.com/devteamdrew))
+<a id="case-118"></a>
+### Örnek 118: [JavaScript ve Python ile birleştirilmiş kısa bir model](https://x.com/devteamdrew/status/2118008142403649662) (yazan [@devteamdrew](https://x.com/devteamdrew))
 
 **İçerik oluşturucu, kod tarafından oluşturulan çerçeveleri ve birden fazla temsilci ekibinde 19 saatlik prodüksiyonu rapor ediyor.**
 
@@ -240,8 +240,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-128"></a>
-### Örnek 128: [İki dakikalık kısa Three.js'de sekiz dünya](https://x.com/0xMovez/status/2121001440470577157) (yazan [@0xMovez](https://x.com/0xMovez))
+<a id="case-119"></a>
+### Örnek 119: [İki dakikalık kısa Three.js'de sekiz dünya](https://x.com/0xMovez/status/2121001440470577157) (yazan [@0xMovez](https://x.com/0xMovez))
 
 **Yaratıcı, görsellerin Three.js'de yapıldığı 16 çekim ve kabaca 3.000 işlenmiş kare bildiriyor.**
 
@@ -255,8 +255,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-129"></a>
-### Örnek 129: [Kodla işlenmiş bir medeniyet tarihi](https://x.com/ziwenxu_/status/2105983571848741045) (yazan [@ziwenxu_](https://x.com/ziwenxu_))
+<a id="case-120"></a>
+### Örnek 120: [Kodla işlenmiş bir medeniyet tarihi](https://x.com/ziwenxu_/status/2105983571848741045) (yazan [@ziwenxu_](https://x.com/ziwenxu_))
 
 **Video, erken uygarlıktan günümüze kadar olan kısa bir hikayeyi ele alıyor.**
 
@@ -279,8 +279,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-130"></a>
-### Örnek 130: [Bilimin sinematik tarihi](https://x.com/DeryaTR_/status/2119974354260013293) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-121"></a>
+### Örnek 121: [Bilimin sinematik tarihi](https://x.com/DeryaTR_/status/2119974354260013293) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
 
 **3D film, bilimsel keşifleri erken tarihten spekülatif bir geleceğe kadar takip ediyor.**
 
@@ -293,8 +293,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-131"></a>
-### Örnek 131: [Three.js'de oluşturulan anime tarzı aksiyon](https://x.com/anstapnever/status/2119772039037014524) (yazan [@anstapnever](https://x.com/anstapnever))
+<a id="case-122"></a>
+### Örnek 122: [Three.js'de oluşturulan anime tarzı aksiyon](https://x.com/anstapnever/status/2119772039037014524) (yazan [@anstapnever](https://x.com/anstapnever))
 
 **Yazar, kaynak görüntü oluşturma olmadan Three.js ile oluşturulmuş 78 saniyelik bir animasyon dizisini anlatıyor.**
 
@@ -308,8 +308,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-132"></a>
-### Örnek 132: [Otomatik bir kuş hayat buluyor](https://x.com/camperaigg/status/2117666378174050352) (yazan [@camperaigg](https://x.com/camperaigg))
+<a id="case-123"></a>
+### Örnek 123: [Otomatik bir kuş hayat buluyor](https://x.com/camperaigg/status/2117666378174050352) (yazan [@camperaigg](https://x.com/camperaigg))
 
 **Yazar, Claude Code'den sahne sanatı, animasyon ve müziği birleştiren 60 saniyelik bir kısa film istediğini bildiriyor.**
 
@@ -322,8 +322,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-133"></a>
-### Örnek 133: [Prosedürel sahnelerde insanlık tarihi](https://x.com/blueemi99/status/2106041578204655748) (yazan [@blueemi99](https://x.com/blueemi99))
+<a id="case-124"></a>
+### Örnek 124: [Prosedürel sahnelerde insanlık tarihi](https://x.com/blueemi99/status/2106041578204655748) (yazan [@blueemi99](https://x.com/blueemi99))
 
 **İçerik oluşturucu, modelleri ve animasyonlu sahneleri kod halinde yaklaşık bir saatten fazla oluşturduğunu bildiriyor.**
 
@@ -336,8 +336,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-134"></a>
-### Örnek 134: [Bombay pazarında altı çekim](https://x.com/higgsfield_ai/status/2119918834841010320) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-125"></a>
+### Örnek 125: [Bombay pazarında altı çekim](https://x.com/higgsfield_ai/status/2119918834841010320) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yaratıcı, çarşıyı Three.js'de çizdiğini ve sonucu 21,5 saniyelik bir filme dönüştürdüğünü bildiriyor.**
 
@@ -351,8 +351,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-135"></a>
-### Örnek 135: [Çubuk figürlü kısa darbe çerçeveleri](https://x.com/camperaigg/status/2117717189059026969) (yazan [@camperaigg](https://x.com/camperaigg))
+<a id="case-126"></a>
+### Örnek 126: [Çubuk figürlü kısa darbe çerçeveleri](https://x.com/camperaigg/status/2117717189059026969) (yazan [@camperaigg](https://x.com/camperaigg))
 
 **Hareket etüdü, stilize bir düello sırasında ani vurgu çerçeveleri kullanır.**
 
@@ -375,8 +375,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-136"></a>
-### Örnek 136: [Ayrı planlama ve uygulamayla pençe kısa](https://x.com/kloss_xyz/status/2119910613828980846) (yazan [@kloss_xyz](https://x.com/kloss_xyz))
+<a id="case-127"></a>
+### Örnek 127: [Ayrı planlama ve uygulamayla pençe kısa](https://x.com/kloss_xyz/status/2119910613828980846) (yazan [@kloss_xyz](https://x.com/kloss_xyz))
 
 **Yazar, özet için Fable 5.2'yi, prodüksiyon için Opus 5.5'yi ve görseller için Python ile Blender'yi kullandı.**
 
@@ -390,8 +390,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-137"></a>
-### Örnek 137: [Terkedilmiş Şehirdeki Son Tren'in kısa filmini oluşturmak için Blender'yi kullanın](https://x.com/pankajkumar_dev/status/2096523790884987199) (yazan [@pankajkumar_dev](https://x.com/pankajkumar_dev))
+<a id="case-128"></a>
+### Örnek 128: [Terkedilmiş Şehirdeki Son Tren'in kısa filmini oluşturmak için Blender'yi kullanın](https://x.com/pankajkumar_dev/status/2096523790884987199) (yazan [@pankajkumar_dev](https://x.com/pankajkumar_dev))
 
 **Bakım treni kısa filmi ve yağmur, sis ve Brutalist mimaride Blender sahnesi.**
 
@@ -407,8 +407,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-138"></a>
-### Örnek 138: [Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin](https://x.com/Firisis_/status/2096389164279214456) (yazan [@Firisis_](https://x.com/Firisis_))
+<a id="case-129"></a>
+### Örnek 129: [Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin](https://x.com/Firisis_/status/2096389164279214456) (yazan [@Firisis_](https://x.com/Firisis_))
 
 **Haritalar, başlıklar, resimler, geçişler ve müzikleri içeren bir seyahat videosu.**
 
@@ -424,8 +424,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-139"></a>
-### Örnek 139: [Brittany sokak sahnesi kısa filmi](https://x.com/thomas_guilcher/status/2095845691373351276) (yazan [@thomas_guilcher](https://x.com/thomas_guilcher))
+<a id="case-130"></a>
+### Örnek 130: [Brittany sokak sahnesi kısa filmi](https://x.com/thomas_guilcher/status/2095845691373351276) (yazan [@thomas_guilcher](https://x.com/thomas_guilcher))
 
 **Brittany sokak sahnesi kısa filmi.**
 
@@ -440,8 +440,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-140"></a>
-### Örnek 140: [Three.js'de Çay Gezisi](https://x.com/chetaslua/status/2125253343480275008) (yazan [@chetaslua](https://x.com/chetaslua))
+<a id="case-131"></a>
+### Örnek 131: [Three.js'de Çay Gezisi](https://x.com/chetaslua/status/2125253343480275008) (yazan [@chetaslua](https://x.com/chetaslua))
 
 **İçerik oluşturucu, klibi Three.js ile ilişkilendiriyor ve hiçbir harici varlık bildirmiyor.**
 
@@ -453,8 +453,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-141"></a>
-### Örnek 141: [Kodla oluşturulmuş kısa anime](https://x.com/chetaslua/status/2125331978891461023) (yazan [@chetaslua](https://x.com/chetaslua))
+<a id="case-132"></a>
+### Örnek 132: [Kodla oluşturulmuş kısa anime](https://x.com/chetaslua/status/2125331978891461023) (yazan [@chetaslua](https://x.com/chetaslua))
 
 **Saf kod, harici varlık kullanılmaz.**
 
@@ -468,8 +468,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-142"></a>
-### Örnek 142: [Voksellerle New York'un dört yüzyılı](https://x.com/LeeLinAI123/status/2125362983278682164) (yazan [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-133"></a>
+### Örnek 133: [Voksellerle New York'un dört yüzyılı](https://x.com/LeeLinAI123/status/2125362983278682164) (yazan [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **Yaratıcının 30 saniye kodlu bir zaman çizgisinde yaklaşık 158.000 kubik kullanıldığını bildirdi.**
 

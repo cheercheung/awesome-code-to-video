@@ -11,30 +11,30 @@
 | [Рекламный ролик игрушек 1990-х годов в Blender.](#case-3) | Demo |
 | [HTML в стиле Machine Age](#case-4) | Demo |
 | [Шесть линий запуска короткого фильма в HyperFrames](#case-5) | Demo |
-| [Автомобильный рекламный ролик с кодовой визуализацией](#case-48) | Demo |
-| [Титулы, инфографика и заключительная анимация](#case-49) | Demo |
-| [HyperFrames запускается с местной рассказкой](#case-50) | Demo |
-| [Референсный презентационный фильм, созданный в коде](#case-51) | Demo |
-| [Приводной материал HyperFrames прицеп](#case-52) | Demo |
-| [Kimi K3.1 запускает видео в Three.js](#case-53) | Demo |
-| [Брендовое видео в стиле Netflix](#case-54) | Demo |
-| [Видео запуска, созданное в едином рабочем пространстве](#case-55) | Demo |
-| [Рабочий процесс запуска от съемки до завершения](#case-56) | Demo |
-| [Blender Анимация открытия программы новостей](#case-57) | Demo |
-| [Анимированный талисман бренда](#case-58) | Demo |
-| [Персональное вступление и медиа-кит с прокруткой](#case-59) | Demo |
-| [Интерфейс продукта, разобранный в 3D.](#case-60) | Demo |
-| [Рекламный ролик продукта, полностью построенный на коде.](#case-61) | Demo |
-| [HyperFrames опубликовать видео](#case-62) | Demo |
-| [Реклама умных часов Canvas и процесс TTS](#case-63) | Demo |
-| [Запуск AntSeed в Three.js](#case-64) | Demo |
-| [Неправильная типографика для рекламной акции.](#case-65) | Demo |
-| [Создайте объявление Tender Scout в Remotion](#case-66) | Demo |
-| [Тизер из брифа моушн-дизайнера.](#case-67) | Demo |
-| [Оркестровый предварительный ремикс в Three.js](#case-68) | Demo |
-| [Создайте вступительное видео продолжительностью от 30 до 60 секунд для AdCar TV.](#case-69) | Demo |
-| [Создание 3D-рекламы электронных книг для книг J-POP 3.0](#case-70) | Demo |
-| [24-секундный короткометражный фильм, посвящённый выпуску космической тематики](#case-71) | Demo |
+| [Автомобильный рекламный ролик с кодовой визуализацией](#case-47) | Demo |
+| [Титулы, инфографика и заключительная анимация](#case-48) | Demo |
+| [HyperFrames запускается с местной рассказкой](#case-49) | Demo |
+| [Референсный презентационный фильм, созданный в коде](#case-50) | Demo |
+| [Приводной материал HyperFrames прицеп](#case-51) | Demo |
+| [Kimi K3.1 запускает видео в Three.js](#case-52) | Demo |
+| [Брендовое видео в стиле Netflix](#case-53) | Demo |
+| [Видео запуска, созданное в едином рабочем пространстве](#case-54) | Demo |
+| [Рабочий процесс запуска от съемки до завершения](#case-55) | Demo |
+| [Blender Анимация открытия программы новостей](#case-56) | Demo |
+| [Анимированный талисман бренда](#case-57) | Demo |
+| [Персональное вступление и медиа-кит с прокруткой](#case-58) | Demo |
+| [Интерфейс продукта, разобранный в 3D.](#case-59) | Demo |
+| [Рекламный ролик продукта, полностью построенный на коде.](#case-60) | Demo |
+| [HyperFrames опубликовать видео](#case-61) | Demo |
+| [Реклама умных часов Canvas и процесс TTS](#case-62) | Demo |
+| [Запуск AntSeed в Three.js](#case-63) | Demo |
+| [Неправильная типографика для рекламной акции.](#case-64) | Demo |
+| [Создайте объявление Tender Scout в Remotion](#case-65) | Demo |
+| [Тизер из брифа моушн-дизайнера.](#case-66) | Demo |
+| [Оркестровый предварительный ремикс в Three.js](#case-67) | Demo |
+| [Создайте вступительное видео продолжительностью от 30 до 60 секунд для AdCar TV.](#case-68) | Demo |
+| [Создание 3D-рекламы электронных книг для книг J-POP 3.0](#case-69) | Demo |
+| [24-секундный короткометражный фильм, посвящённый выпуску космической тематики](#case-70) | Demo |
 
 <a id="case-1"></a>
 ### Пример 1: [Рекламный ролик BridgeMind в Remotion](https://x.com/bridgemindai/status/2095963477542056143) (автор [@bridgemindai](https://x.com/bridgemindai))
@@ -119,8 +119,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-48"></a>
-### Пример 48: [Автомобильный рекламный ролик с кодовой визуализацией](https://x.com/higgsfield_ai/status/2108312022429602298) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-47"></a>
+### Пример 47: [Автомобильный рекламный ролик с кодовой визуализацией](https://x.com/higgsfield_ai/status/2108312022429602298) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Хиггсфилд использует Claude Motion и Katana для автомобильной рекламы, изображенные сцены которой автор приписывает коду.**
 
@@ -133,8 +133,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-49"></a>
-### Пример 49: [Титулы, инфографика и заключительная анимация](https://x.com/burkenstocks/status/2108297521114271997) (автор [@burkenstocks](https://x.com/burkenstocks))
+<a id="case-48"></a>
+### Пример 48: [Титулы, инфографика и заключительная анимация](https://x.com/burkenstocks/status/2108297521114271997) (автор [@burkenstocks](https://x.com/burkenstocks))
 
 **Источник демонстрирует использование Claude Motion для небольших анимированных фрагментов, образующих видео.**
 
@@ -147,8 +147,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-50"></a>
-### Пример 50: [HyperFrames запускается с местной рассказкой](https://x.com/SuguruKun_ai/status/2096133389107769703) (автор [@SuguruKun_ai](https://x.com/SuguruKun_ai))
+<a id="case-49"></a>
+### Пример 49: [HyperFrames запускается с местной рассказкой](https://x.com/SuguruKun_ai/status/2096133389107769703) (автор [@SuguruKun_ai](https://x.com/SuguruKun_ai))
 
 **Источник кредитов HyperFrames для изображений и Voicebox для локально генерируемой рассказы в собственном голосе автора.**
 
@@ -162,8 +162,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-51"></a>
-### Пример 51: [Референсный презентационный фильм, созданный в коде](https://x.com/higgsfield_ai/status/2108370085178138694) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-50"></a>
+### Пример 50: [Референсный презентационный фильм, созданный в коде](https://x.com/higgsfield_ai/status/2108370085178138694) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Автор публикует подсказку, в которой просит Клода и Катану проверить композиции исходного видео и перевести их в движение, управляемое кодом.**
 
@@ -176,8 +176,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-52"></a>
-### Пример 52: [Приводной материал HyperFrames прицеп](https://x.com/genevieve__h/status/2110133407351017847) (автор [@genevieve__h](https://x.com/genevieve__h))
+<a id="case-51"></a>
+### Пример 51: [Приводной материал HyperFrames прицеп](https://x.com/genevieve__h/status/2110133407351017847) (автор [@genevieve__h](https://x.com/genevieve__h))
 
 **Наблюдение за выборкой видео Введение в трейлере HyperFrames и различные прилагаемые материалы Lyria Music описаны только в соответствии с источником.**
 
@@ -194,8 +194,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-53"></a>
-### Пример 53: [Kimi K3.1 запускает видео в Three.js](https://x.com/Bhavani_00007/status/2113683399680700591) (автор [@Bhavani_00007](https://x.com/Bhavani_00007))
+<a id="case-52"></a>
+### Пример 52: [Kimi K3.1 запускает видео в Three.js](https://x.com/Bhavani_00007/status/2113683399680700591) (автор [@Bhavani_00007](https://x.com/Bhavani_00007))
 
 **Источник сообщает о тематическом презентационном фильме, созданном с использованием Kimi K3.1 и Three.js.**
 
@@ -211,8 +211,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-54"></a>
-### Пример 54: [Брендовое видео в стиле Netflix](https://x.com/zentalksai/status/2113710465797009464) (автор [@zentalksai](https://x.com/zentalksai))
+<a id="case-53"></a>
+### Пример 53: [Брендовое видео в стиле Netflix](https://x.com/zentalksai/status/2113710465797009464) (автор [@zentalksai](https://x.com/zentalksai))
 
 **Источник представляет эксперимент по брендингу Kimi K3.1 и описывает анимацию креатива полностью с помощью сгенерированного кода.**
 
@@ -226,8 +226,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-55"></a>
-### Пример 55: [Видео запуска, созданное в едином рабочем пространстве](https://x.com/axultan/status/2108339788701126724) (автор [@axultan](https://x.com/axultan))
+<a id="case-54"></a>
+### Пример 54: [Видео запуска, созданное в едином рабочем пространстве](https://x.com/axultan/status/2108339788701126724) (автор [@axultan](https://x.com/axultan))
 
 **Автор сообщает об использовании Claude Motion и Katana от планирования до постпродакшена с одночасовым сквозным циклом.**
 
@@ -240,8 +240,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-56"></a>
-### Пример 56: [Рабочий процесс запуска от съемки до завершения](https://x.com/higgsfield_ai/status/2108362169163358365) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-55"></a>
+### Пример 55: [Рабочий процесс запуска от съемки до завершения](https://x.com/higgsfield_ai/status/2108362169163358365) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Создатель сравнивает обычный рабочий процесс съемки и дизайна с производством Клода и Катаны и сообщает о двухчасовой работе.**
 
@@ -253,8 +253,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-57"></a>
-### Пример 57: [Blender Анимация открытия программы новостей](https://x.com/higgsfield_ai/status/2096320620862841139) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-56"></a>
+### Пример 56: [Blender Анимация открытия программы новостей](https://x.com/higgsfield_ai/status/2096320620862841139) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Фильм открытия новостей с Землей, орбитальными элементами и динамичными титрами.**
 
@@ -268,8 +268,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-58"></a>
-### Пример 58: [Анимированный талисман бренда](https://x.com/higgsfield_ai/status/2108322424492339297) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-57"></a>
+### Пример 57: [Анимированный талисман бренда](https://x.com/higgsfield_ai/status/2108322424492339297) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Создатель объединил Claude Motion и Катану, чтобы оживить фирменный талисман.**
 
@@ -282,8 +282,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-59"></a>
-### Пример 59: [Персональное вступление и медиа-кит с прокруткой](https://x.com/chasen_liao/status/2114194687959740679) (автор [@chasen_liao](https://x.com/chasen_liao))
+<a id="case-58"></a>
+### Пример 58: [Персональное вступление и медиа-кит с прокруткой](https://x.com/chasen_liao/status/2114194687959740679) (автор [@chasen_liao](https://x.com/chasen_liao))
 
 **Автор создал два видеоролика Remotion с помощью Claude Code и DeepSeek V4.1 Flash, включая 52-секундный медиакит.**
 
@@ -297,8 +297,8 @@ Type: Demo | Date: 2026-10-25
 
 ---
 
-<a id="case-60"></a>
-### Пример 60: [Интерфейс продукта, разобранный в 3D.](https://x.com/higgsfield_ai/status/2108324188100686223) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-59"></a>
+### Пример 59: [Интерфейс продукта, разобранный в 3D.](https://x.com/higgsfield_ai/status/2108324188100686223) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **В опубликованном описании Strata Claude Motion и Katana просят превратить экраны пользовательского интерфейса в многослойный трехмерный стартовый фильм.**
 
@@ -319,8 +319,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-61"></a>
-### Пример 61: [Рекламный ролик продукта, полностью построенный на коде.](https://x.com/higgsfield_ai/status/2108337982231228481) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-60"></a>
+### Пример 60: [Рекламный ролик продукта, полностью построенный на коде.](https://x.com/higgsfield_ai/status/2108337982231228481) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Источник приписывает Claude Motion и Katana рекламный ролик на основе кода первого прохода.**
 
@@ -333,8 +333,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-62"></a>
-### Пример 62: [HyperFrames опубликовать видео](https://x.com/hanifproduktif/status/2110182874913910978) (автор [@hanifproduktif](https://x.com/hanifproduktif))
+<a id="case-61"></a>
+### Пример 61: [HyperFrames опубликовать видео](https://x.com/hanifproduktif/status/2110182874913910978) (автор [@hanifproduktif](https://x.com/hanifproduktif))
 
 **Уточните разделение работ и инструментов.**
 
@@ -350,8 +350,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-63"></a>
-### Пример 63: [Реклама умных часов Canvas и процесс TTS](https://x.com/Majin_AppSheet/status/2110267143912837215) (автор [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+<a id="case-62"></a>
+### Пример 62: [Реклама умных часов Canvas и процесс TTS](https://x.com/Majin_AppSheet/status/2110267143912837215) (автор [@Majin_AppSheet](https://x.com/Majin_AppSheet))
 
 **Исходное описание Canvas TTS, изображения Nano Banana и отдельно созданный синтез музыки Автоматическое редактирование записи экрана — это всего лишь следующий шаг.**
 
@@ -365,8 +365,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-64"></a>
-### Пример 64: [Запуск AntSeed в Three.js](https://x.com/AntSeed/status/2113717837168566696) (автор [@AntSeed](https://x.com/AntSeed))
+<a id="case-63"></a>
+### Пример 63: [Запуск AntSeed в Three.js](https://x.com/AntSeed/status/2113717837168566696) (автор [@AntSeed](https://x.com/AntSeed))
 
 **Команда AntSeed сообщает об использовании Kimi K3.1 Pro для точки запуска Three.js и сообщает о цене 0,1016 доллара США за запуск.**
 
@@ -380,8 +380,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-65"></a>
-### Пример 65: [Неправильная типографика для рекламной акции.](https://x.com/higgsfield_ai/status/2108330828216565858) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-64"></a>
+### Пример 64: [Неправильная типографика для рекламной акции.](https://x.com/higgsfield_ai/status/2108330828216565858) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Автор идентифицирует кинетический текст, глюки и переходы между сценами как слои, отрисованные кодом, в этом ролике Katana.**
 
@@ -394,8 +394,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-66"></a>
-### Пример 66: [Создайте объявление Tender Scout в Remotion](https://x.com/Abdullah_Ops1/status/2096249736349024682) (автор [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
+<a id="case-65"></a>
+### Пример 65: [Создайте объявление Tender Scout в Remotion](https://x.com/Abdullah_Ops1/status/2096249736349024682) (автор [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
 
 **Полное рекламное видео.**
 
@@ -411,8 +411,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-67"></a>
-### Пример 67: [Тизер из брифа моушн-дизайнера.](https://x.com/higgsfield_ai/status/2108400820198985759) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-66"></a>
+### Пример 66: [Тизер из брифа моушн-дизайнера.](https://x.com/higgsfield_ai/status/2108400820198985759) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Автор приписывает Claude Motion и Katana первую визуализированную версию тизера запуска.**
 
@@ -425,8 +425,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-68"></a>
-### Пример 68: [Оркестровый предварительный ремикс в Three.js](https://x.com/marcthecreatorr/status/2113702615263359305) (автор [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-67"></a>
+### Пример 67: [Оркестровый предварительный ремикс в Three.js](https://x.com/marcthecreatorr/status/2113702615263359305) (автор [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **Создатель сообщает о многократном ремейке предстартового фильма, в котором каждый видимый кадр нарисован в Three.js.**
 
@@ -439,8 +439,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-69"></a>
-### Пример 69: [Создайте вступительное видео продолжительностью от 30 до 60 секунд для AdCar TV.](https://x.com/d4m1n/status/2096258259459964963) (автор [@d4m1n](https://x.com/d4m1n))
+<a id="case-68"></a>
+### Пример 68: [Создайте вступительное видео продолжительностью от 30 до 60 секунд для AdCar TV.](https://x.com/d4m1n/status/2096258259459964963) (автор [@d4m1n](https://x.com/d4m1n))
 
 **Видео, представляющее бренд, 3D-анимация автомобиля и звуковое сопровождение.**
 
@@ -457,8 +457,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-70"></a>
-### Пример 70: [Создание 3D-рекламы электронных книг для книг J-POP 3.0](https://x.com/TeKe0824/status/2096563405041889687) (автор [@TeKe0824](https://x.com/TeKe0824))
+<a id="case-69"></a>
+### Пример 69: [Создание 3D-рекламы электронных книг для книг J-POP 3.0](https://x.com/TeKe0824/status/2096563405041889687) (автор [@TeKe0824](https://x.com/TeKe0824))
 
 **— это трехмерная модель электронной книги и рекламный фильм, который можно читать всю книгу.**
 
@@ -474,8 +474,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-71"></a>
-### Пример 71: [24-секундный короткометражный фильм, посвящённый выпуску космической тематики](https://x.com/takamasa045/status/2096068927415849406) (автор [@takamasa045](https://x.com/takamasa045))
+<a id="case-70"></a>
+### Пример 70: [24-секундный короткометражный фильм, посвящённый выпуску космической тематики](https://x.com/takamasa045/status/2096068927415849406) (автор [@takamasa045](https://x.com/takamasa045))
 
 **Автор создал 24-секундное праздничное видео о запуске Astra и сбросе квот, используя Astra, HyperFrames и ElevenLabs в качестве производственных инструментов.**
 

@@ -11,9 +11,9 @@
 | [Canvas 動態視覺效果與 TTS 旁白](#case-10) | Tutorial |
 | [自動建立After Effects字體動畫教學](#case-11) | Tutorial |
 | [從提示到回答的七個步驟](#case-12) | Tutorial |
-| [創建帶有克隆旁白的 3D 焊接教學視頻](#case-72) | Tutorial |
-| [五力訓練三維講解視頻](#case-73) | Tutorial |
-| [Excalidraw 解譯器與合成旁白](#case-74) | Tutorial |
+| [創建帶有克隆旁白的 3D 焊接教學視頻](#case-71) | Tutorial |
+| [五力訓練三維講解視頻](#case-72) | Tutorial |
+| [Excalidraw 解譯器與合成旁白](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### 案例 8: [一篇文章變成兩篇動畫解說](https://x.com/koumei_ai5566/status/2108319598735130977) (作者 [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -93,8 +93,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### 案例 72: [創建帶有克隆旁白的 3D 焊接教學視頻](https://x.com/akira_papa_IT/status/2096918149350457778) (作者 [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### 案例 71: [創建帶有克隆旁白的 3D 焊接教學視頻](https://x.com/akira_papa_IT/status/2096918149350457778) (作者 [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **是三維教學視頻，展示了加熱位置以及移除焊錫絲和烙鐵的順序。**
 
@@ -110,8 +110,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### 案例 73: [五力訓練三維講解視頻](https://x.com/akira_papa_IT/status/2096939041354658303) (作者 [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### 案例 72: [五力訓練三維講解視頻](https://x.com/akira_papa_IT/status/2096939041354658303) (作者 [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **配備攝影機運動、目標肌肉閃爍、人物、克隆配音和 BGM 的影片。**
 
@@ -127,8 +127,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### 案例 74: [Excalidraw 解譯器與合成旁白](https://x.com/wshuyi/status/2096393490439749875) (作者 [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### 案例 73: [Excalidraw 解譯器與合成旁白](https://x.com/wshuyi/status/2096393490439749875) (作者 [@wshuyi](https://x.com/wshuyi))
 
 **作者描述了一個涵蓋研究、Excalidraw 操作、錄音、語音合成和組裝的工作流程，然後將其打包為一項技能.**
 

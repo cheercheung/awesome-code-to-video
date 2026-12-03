@@ -8,20 +8,17 @@
 | --- | --- |
 | [A single-file Three.js test across three models](#case-43) | Evaluation |
 | [Two models on the BridgeBench lava lamp](#case-44) | Evaluation |
-| [Four models animate a pelican on a bicycle](#case-45) | Evaluation |
-| [Four models on a three-dimensional liquid motion test](#case-46) | Evaluation |
-| [Astra and Fable tested on a coded animation](#case-47) | Evaluation |
-| [Two explainer tools on one World War II brief](#case-227) | Evaluation |
-| [Comparison of New York rainy night and autumn scenes](#case-228) | Evaluation |
-| [Two SVG pelicans ride through five seasons](#case-229) | Evaluation |
-| [Two animation runs with different asset choices](#case-230) | Evaluation |
-| [Dual model test in Tokyo alley on rainy night](#case-231) | Evaluation |
-| [A shared prompt about prompts](#case-232) | Evaluation |
-| [Himeji Castle and the Five Missions Four Model Experiment](#case-233) | Evaluation |
-| [Dual model animation test of four code paintings](#case-234) | Evaluation |
-| [A product-film brief rendered twice in Remotion](#case-235) | Evaluation |
-| [Comparing Quad Model Cycling Pelican SVG with Inverse Kinematics](#case-236) | Evaluation |
-| [Fox SVG loop comparison](#case-237) | Evaluation |
+| [Four models on a three-dimensional liquid motion test](#case-45) | Evaluation |
+| [Astra and Fable tested on a coded animation](#case-46) | Evaluation |
+| [Two explainer tools on one World War II brief](#case-218) | Evaluation |
+| [Comparison of New York rainy night and autumn scenes](#case-219) | Evaluation |
+| [Two animation runs with different asset choices](#case-220) | Evaluation |
+| [Dual model test in Tokyo alley on rainy night](#case-221) | Evaluation |
+| [A shared prompt about prompts](#case-222) | Evaluation |
+| [Himeji Castle and the Five Missions Four Model Experiment](#case-223) | Evaluation |
+| [Dual model animation test of four code paintings](#case-224) | Evaluation |
+| [A product-film brief rendered twice in Remotion](#case-225) | Evaluation |
+| [Fox SVG loop comparison](#case-226) | Evaluation |
 
 <a id="case-43"></a>
 ### Case 43: [A single-file Three.js test across three models](https://x.com/AI_Screening/status/2113688082474221830) (by [@AI_Screening](https://x.com/AI_Screening))
@@ -55,21 +52,7 @@ Type: Evaluation | Date: 2026-09-04
 ---
 
 <a id="case-45"></a>
-### Case 45: [Four models animate a pelican on a bicycle](https://x.com/rubenssoto_ai/status/2110192618269221048) (by [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**The original post shows an SVG cycling test across Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol and GPT-6 Astra.**
-
-<a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="Preview · Four models animate a pelican on a bicycle" width="520"></a>
-
-- Reported models · Gemini 4
-- Source metrics snapshot (2026-10-15) · 637 likes, 111,880 views
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-46"></a>
-### Case 46: [Four models on a three-dimensional liquid motion test](https://x.com/ann_nnng/status/2110234900616126769) (by [@ann_nnng](https://x.com/ann_nnng))
+### Case 45: [Four models on a three-dimensional liquid motion test](https://x.com/ann_nnng/status/2110234900616126769) (by [@ann_nnng](https://x.com/ann_nnng))
 
 **The creator compares the same sloshing effect across four models using Three.js with WebGL.**
 
@@ -83,8 +66,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-47"></a>
-### Case 47: [Astra and Fable tested on a coded animation](https://x.com/leo114119/status/2117209849842761983) (by [@leo114119](https://x.com/leo114119))
+<a id="case-46"></a>
+### Case 46: [Astra and Fable tested on a coded animation](https://x.com/leo114119/status/2117209849842761983) (by [@leo114119](https://x.com/leo114119))
 
 **The creator shows two browser-code animations and gives a qualitative comparison of the scripts and visual detail.**
 
@@ -97,8 +80,8 @@ Type: Evaluation | Date: 2026-11-02
 
 ---
 
-<a id="case-227"></a>
-### Case 227: [Two explainer tools on one World War II brief](https://x.com/motion_so/status/2108614312684380287) (by [@motion_so](https://x.com/motion_so))
+<a id="case-218"></a>
+### Case 218: [Two explainer tools on one World War II brief](https://x.com/motion_so/status/2108614312684380287) (by [@motion_so](https://x.com/motion_so))
 
 **The same prompt is sent to Claude Motion and Motion.**
 
@@ -121,8 +104,8 @@ Type: Evaluation | Date: 2026-10-09
 
 ---
 
-<a id="case-228"></a>
-### Case 228: [Comparison of New York rainy night and autumn scenes](https://x.com/thehypedotnews/status/2110153216772202945) (by [@thehypedotnews](https://x.com/thehypedotnews))
+<a id="case-219"></a>
+### Case 219: [Comparison of New York rainy night and autumn scenes](https://x.com/thehypedotnews/status/2110153216772202945) (by [@thehypedotnews](https://x.com/thehypedotnews))
 
 **Video sampling observation of New York streets and autumn parks on a rainy night, two-model annotation and time-consuming/cost overlapping.**
 
@@ -138,30 +121,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-229"></a>
-### Case 229: [Two SVG pelicans ride through five seasons](https://x.com/marcthecreatorr/status/2120151349924938083) (by [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Fable 5.2 and Gemini 4 Hydrogen receive the same animated SVG brief, with the source reporting time and cost for each.**
-
-<a href="https://x.com/marcthecreatorr/status/2120151349924938083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp" alt="Preview · Two SVG pelicans ride through five seasons" width="520"></a>
-
-- Reported models · Fable 5.2, Gemini 4 Hydrogen
-- Stack · SVG
-
-**Prompt:**
-
-```
-create an svg of a pelican riding a bicycle across five animated seasons.
-```
-
-[Prompt](../prompts/ctv-0641.md)
-
-Type: Evaluation | Date: 2026-11-10
-
----
-
-<a id="case-230"></a>
-### Case 230: [Two animation runs with different asset choices](https://x.com/SahilPanhotra/status/2117591930100195752) (by [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-220"></a>
+### Case 220: [Two animation runs with different asset choices](https://x.com/SahilPanhotra/status/2117591930100195752) (by [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **Fable 5.5 and GPT 6.1 Sol received one brief.**
 
@@ -176,8 +137,8 @@ Type: Evaluation | Date: 2026-11-03
 
 ---
 
-<a id="case-231"></a>
-### Case 231: [Dual model test in Tokyo alley on rainy night](https://x.com/anxuanng/status/2110833108228706461) (by [@anxuanng](https://x.com/anxuanng))
+<a id="case-221"></a>
+### Case 221: [Dual model test in Tokyo alley on rainy night](https://x.com/anxuanng/status/2110833108228706461) (by [@anxuanng](https://x.com/anxuanng))
 
 **reports the difference between the same lens, focus and blur constraints for Opus Wet Streets and Argon Wooden Studios Ninety-six versus eighty-nine minutes recorded by the author.**
 
@@ -191,8 +152,8 @@ Type: Evaluation | Date: 2026-10-15
 
 ---
 
-<a id="case-232"></a>
-### Case 232: [A shared prompt about prompts](https://x.com/motion_so/status/2109412370175115294) (by [@motion_so](https://x.com/motion_so))
+<a id="case-222"></a>
+### Case 222: [A shared prompt about prompts](https://x.com/motion_so/status/2109412370175115294) (by [@motion_so](https://x.com/motion_so))
 
 **The original post compares Claude Motion and Motion on the same educational subject.**
 
@@ -213,8 +174,8 @@ Type: Evaluation | Date: 2026-10-11
 
 ---
 
-<a id="case-233"></a>
-### Case 233: [Himeji Castle and the Five Missions Four Model Experiment](https://x.com/petergyang/status/2110116795516661832) (by [@petergyang](https://x.com/petergyang))
+<a id="case-223"></a>
+### Case 223: [Himeji Castle and the Five Missions Four Model Experiment](https://x.com/petergyang/status/2110116795516661832) (by [@petergyang](https://x.com/petergyang))
 
 **Video sampling observation demonstrates the four models of Himeji Castle step by step and provides specific scenarios for the same test.**
 
@@ -229,8 +190,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-234"></a>
-### Case 234: [Dual model animation test of four code paintings](https://x.com/ThatSalariedGuy/status/2110340959338971611) (by [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
+<a id="case-224"></a>
+### Case 224: [Dual model animation test of four code paintings](https://x.com/ThatSalariedGuy/status/2110340959338971611) (by [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
 
 **The author gives the resolution, frame rate and comparison target.**
 
@@ -245,8 +206,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-235"></a>
-### Case 235: [A product-film brief rendered twice in Remotion](https://x.com/HelloVyom/status/2110991617423454328) (by [@HelloVyom](https://x.com/HelloVyom))
+<a id="case-225"></a>
+### Case 225: [A product-film brief rendered twice in Remotion](https://x.com/HelloVyom/status/2110991617423454328) (by [@HelloVyom](https://x.com/HelloVyom))
 
 **Gemini 4 Argon and Opus 5.5 received the same brief.**
 
@@ -262,25 +223,8 @@ Type: Evaluation | Date: 2026-10-16
 
 ---
 
-<a id="case-236"></a>
-### Case 236: [Comparing Quad Model Cycling Pelican SVG with Inverse Kinematics](https://x.com/Lonely__MH/status/2096786035623748083) (by [@Lonely__MH](https://x.com/Lonely__MH))
-
-**The pedal and leg linkage animation of the four models with the same prompt.**
-
-Run Astra, Opus5, Gemini3.7Flash, and GLM5.3Flash through ZenMux.
-
-<a href="https://x.com/Lonely__MH/status/2096786035623748083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp" alt="Preview · Comparing Quad Model Cycling Pelican SVG with Inverse Kinematics" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · SVG
-- Source metrics snapshot (2026-09-08) · 15 likes, 3,473 views
-
-Type: Evaluation | Date: 2026-09-07
-
----
-
-<a id="case-237"></a>
-### Case 237: [Fox SVG loop comparison](https://x.com/marcthecreatorr/status/2125254550416175477) (by [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-226"></a>
+### Case 226: [Fox SVG loop comparison](https://x.com/marcthecreatorr/status/2125254550416175477) (by [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **Opus 5.6 vs Opus 5.5 animated SVG short film. both models on the exact same prompt and everything you see was made with pure code, no video generation involved. look at how smoothly 5.6 handles the animation and looping.**
 

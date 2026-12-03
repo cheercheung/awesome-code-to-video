@@ -11,48 +11,48 @@
 | [A camera ride on a lightning bolt](#case-30) | Demo |
 | [Mobile Phone Control Argon Tennis](#case-31) | Demo |
 | [pure Python daylight library with homemade rendering pipeline](#case-32) | Demo |
-| [Fable 5.2 just built a Bugatti Tourbillon in Blender](#case-143) | Demo |
-| [A Summer Palace pavilion reconstructed in Blender](#case-144) | Demo |
-| [Blender Castle and Video](#case-145) | Demo |
-| [A rendered Changi Airport scene](#case-146) | Demo |
-| [A short built with Blender and Three.js](#case-147) | Demo |
-| [Use Bricklink Studio to design bricks and render 4K video](#case-148) | Demo |
-| [Rendering the Taj Mahal scene with Blender](#case-149) | Demo |
-| [Rebuilding Notre Dame with 22,874 building blocks](#case-150) | Demo |
-| [A 32-second rocket scene in Blender](#case-151) | Demo |
-| [Fusion Blender Enterprise spaceship](#case-152) | Demo |
-| [Reconstructs and animates OP-XY in Blender based on photos and videos](#case-153) | Demo |
-| [Reconstruct video into Three.js scene with GPT-6 Astra](#case-154) | Demo |
-| [Procedural aircraft assembly in Blender](#case-155) | Demo |
-| [Reconstructs video characters and environments into Blender animations](#case-156) | Demo |
-| [Use dynamic white models to control the five-shot storyboard of the suspense short film The Last Second](#case-157) | Demo |
-| [Use Blender MCP to create explosion view animation of flower house](#case-158) | Demo |
-| [An open-world city trailer without a game engine](#case-159) | Demo |
-| [Donut modeling and frosting falling display animation](#case-160) | Demo |
-| [Generate MacBook Pro model and create video in Blender](#case-161) | Demo |
-| [single Python black hole rendering](#case-162) | Demo |
-| [Reconstruction of St. Stephen's Cathedral in Vienna based on historical data](#case-163) | Demo |
-| [Blender Python animation with sound](#case-164) | Demo |
-| [Black hole model and cinematic flyby](#case-165) | Demo |
-| [T-rex model binding and animation](#case-166) | Demo |
-| [Blender animation of a ship stranded at sea](#case-167) | Demo |
-| [Centaur binding and animation failed](#case-168) | Demo |
-| [Build a 3D camera with 1025 disassembled parts](#case-169) | Demo |
-| [Tripo Blender Feilong process](#case-170) | Demo |
-| [Mixar Blender Space Station](#case-171) | Demo |
-| [Use Blender to create animation of elephant figures running in the school](#case-172) | Demo |
-| [coffee shop photo to Blender roaming](#case-173) | Demo |
-| [shows the Blender process from basic mesh to rigged bat](#case-174) | Demo |
-| [Make Taiga character illustrations into 3D videos and record the production process](#case-175) | Demo |
-| [Build a Strandbeest style mechanical walking structure in Blender](#case-176) | Demo |
-| [A 3D scene and soundtrack assembled with Renoise](#case-177) | Demo |
-| [Create danceable 3D characters from photos](#case-178) | Demo |
-| [From lot photos to house tour video](#case-179) | Demo |
-| [Phoenix above the clouds](#case-180) | Demo |
-| [Python observatory animation](#case-181) | Demo |
-| [Exploded mechanical watch animation](#case-182) | Demo |
-| [Icy mountain scene](#case-183) | Demo |
-| [A miniature world inside a watch](#case-184) | Demo |
+| [Fable 5.2 just built a Bugatti Tourbillon in Blender](#case-134) | Demo |
+| [A Summer Palace pavilion reconstructed in Blender](#case-135) | Demo |
+| [Blender Castle and Video](#case-136) | Demo |
+| [A rendered Changi Airport scene](#case-137) | Demo |
+| [A short built with Blender and Three.js](#case-138) | Demo |
+| [Use Bricklink Studio to design bricks and render 4K video](#case-139) | Demo |
+| [Rendering the Taj Mahal scene with Blender](#case-140) | Demo |
+| [Rebuilding Notre Dame with 22,874 building blocks](#case-141) | Demo |
+| [A 32-second rocket scene in Blender](#case-142) | Demo |
+| [Fusion Blender Enterprise spaceship](#case-143) | Demo |
+| [Reconstructs and animates OP-XY in Blender based on photos and videos](#case-144) | Demo |
+| [Reconstruct video into Three.js scene with GPT-6 Astra](#case-145) | Demo |
+| [Procedural aircraft assembly in Blender](#case-146) | Demo |
+| [Reconstructs video characters and environments into Blender animations](#case-147) | Demo |
+| [Use dynamic white models to control the five-shot storyboard of the suspense short film The Last Second](#case-148) | Demo |
+| [Use Blender MCP to create explosion view animation of flower house](#case-149) | Demo |
+| [An open-world city trailer without a game engine](#case-150) | Demo |
+| [Donut modeling and frosting falling display animation](#case-151) | Demo |
+| [Generate MacBook Pro model and create video in Blender](#case-152) | Demo |
+| [single Python black hole rendering](#case-153) | Demo |
+| [Reconstruction of St. Stephen's Cathedral in Vienna based on historical data](#case-154) | Demo |
+| [Blender Python animation with sound](#case-155) | Demo |
+| [Black hole model and cinematic flyby](#case-156) | Demo |
+| [T-rex model binding and animation](#case-157) | Demo |
+| [Blender animation of a ship stranded at sea](#case-158) | Demo |
+| [Centaur binding and animation failed](#case-159) | Demo |
+| [Build a 3D camera with 1025 disassembled parts](#case-160) | Demo |
+| [Tripo Blender Feilong process](#case-161) | Demo |
+| [Mixar Blender Space Station](#case-162) | Demo |
+| [Use Blender to create animation of elephant figures running in the school](#case-163) | Demo |
+| [coffee shop photo to Blender roaming](#case-164) | Demo |
+| [shows the Blender process from basic mesh to rigged bat](#case-165) | Demo |
+| [Make Taiga character illustrations into 3D videos and record the production process](#case-166) | Demo |
+| [Build a Strandbeest style mechanical walking structure in Blender](#case-167) | Demo |
+| [A 3D scene and soundtrack assembled with Renoise](#case-168) | Demo |
+| [Create danceable 3D characters from photos](#case-169) | Demo |
+| [From lot photos to house tour video](#case-170) | Demo |
+| [Phoenix above the clouds](#case-171) | Demo |
+| [Python observatory animation](#case-172) | Demo |
+| [Exploded mechanical watch animation](#case-173) | Demo |
+| [Icy mountain scene](#case-174) | Demo |
+| [A miniature world inside a watch](#case-175) | Demo |
 
 <a id="case-28"></a>
 ### Case 28: [Pixel CAD turned into an exploded-view film](https://x.com/sundarpichai/status/2110059840957768027) (by [@sundarpichai](https://x.com/sundarpichai))
@@ -133,8 +133,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-143"></a>
-### Case 143: [Fable 5.2 just built a Bugatti Tourbillon in Blender](https://x.com/xikhar/status/2119966147328299284) (by [@xikhar](https://x.com/xikhar))
+<a id="case-134"></a>
+### Case 134: [Fable 5.2 just built a Bugatti Tourbillon in Blender](https://x.com/xikhar/status/2119966147328299284) (by [@xikhar](https://x.com/xikhar))
 
 **Fable 5.2 just built a Bugatti Tourbillon in Blender.**
 
@@ -150,8 +150,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-144"></a>
-### Case 144: [A Summer Palace pavilion reconstructed in Blender](https://x.com/Saccc_c/status/2097225315089256814) (by [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-135"></a>
+### Case 135: [A Summer Palace pavilion reconstructed in Blender](https://x.com/Saccc_c/status/2097225315089256814) (by [@Saccc_c](https://x.com/Saccc_c))
 
 **The source posts a separate demonstration film after modeling the pavilion and credits Astra and Blender.**
 
@@ -165,8 +165,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-145"></a>
-### Case 145: [Blender Castle and Video](https://x.com/nemumusitocha/status/2095989696094720158) (by [@nemumusitocha](https://x.com/nemumusitocha))
+<a id="case-136"></a>
+### Case 136: [Blender Castle and Video](https://x.com/nemumusitocha/status/2095989696094720158) (by [@nemumusitocha](https://x.com/nemumusitocha))
 
 **Blender Castle and video.**
 
@@ -182,8 +182,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-146"></a>
-### Case 146: [A rendered Changi Airport scene](https://x.com/crystalsssup/status/2113698280991580577) (by [@crystalsssup](https://x.com/crystalsssup))
+<a id="case-137"></a>
+### Case 137: [A rendered Changi Airport scene](https://x.com/crystalsssup/status/2113698280991580577) (by [@crystalsssup](https://x.com/crystalsssup))
 
 **The author credits Kimi K3.1 Pro and Blender for building the assets and assembling, rendering and recording the airport scene.**
 
@@ -197,8 +197,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-147"></a>
-### Case 147: [A short built with Blender and Three.js](https://x.com/superalesha/status/2111411889217651196) (by [@superalesha](https://x.com/superalesha))
+<a id="case-138"></a>
+### Case 138: [A short built with Blender and Three.js](https://x.com/superalesha/status/2111411889217651196) (by [@superalesha](https://x.com/superalesha))
 
 **The creator demonstrates DeepSeek V4.1 Flash in a Blender and Three.js video workflow.**
 
@@ -214,8 +214,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-148"></a>
-### Case 148: [Use Bricklink Studio to design bricks and render 4K video](https://x.com/dkundel/status/2096297005924729240) (by [@dkundel](https://x.com/dkundel))
+<a id="case-139"></a>
+### Case 139: [Use Bricklink Studio to design bricks and render 4K video](https://x.com/dkundel/status/2096297005924729240) (by [@dkundel](https://x.com/dkundel))
 
 **Brick design, parts list and 4K demo.**
 
@@ -231,8 +231,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-149"></a>
-### Case 149: [Rendering the Taj Mahal scene with Blender](https://x.com/senthilnayagam/status/2096543077917986823) (by [@senthilnayagam](https://x.com/senthilnayagam))
+<a id="case-140"></a>
+### Case 140: [Rendering the Taj Mahal scene with Blender](https://x.com/senthilnayagam/status/2096543077917986823) (by [@senthilnayagam](https://x.com/senthilnayagam))
 
 **Taj Mahal Blender rendering video.**
 
@@ -246,8 +246,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-150"></a>
-### Case 150: [Rebuilding Notre Dame with 22,874 building blocks](https://x.com/higgsfield/status/2097116143022669928) (by [@higgsfield](https://x.com/higgsfield))
+<a id="case-141"></a>
+### Case 141: [Rebuilding Notre Dame with 22,874 building blocks](https://x.com/higgsfield/status/2097116143022669928) (by [@higgsfield](https://x.com/higgsfield))
 
 **Notre Dame de Paris model and animation.**
 
@@ -263,8 +263,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-151"></a>
-### Case 151: [A 32-second rocket scene in Blender](https://x.com/superalesha/status/2111807210976379052) (by [@superalesha](https://x.com/superalesha))
+<a id="case-142"></a>
+### Case 142: [A 32-second rocket scene in Blender](https://x.com/superalesha/status/2111807210976379052) (by [@superalesha](https://x.com/superalesha))
 
 **The source reports a day from prompt to clip, including 16 hours of rendering and additional preview work.**
 
@@ -278,8 +278,8 @@ Type: Demo | Date: 2026-10-18
 
 ---
 
-<a id="case-152"></a>
-### Case 152: [Fusion Blender Enterprise spaceship](https://x.com/DeryaTR_/status/2110166300622471434) (by [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-143"></a>
+### Case 143: [Fusion Blender Enterprise spaceship](https://x.com/DeryaTR_/status/2110166300622471434) (by [@DeryaTR_](https://x.com/DeryaTR_))
 
 **Video sampling observation Enterprise spacecraft model in the starry sky.**
 
@@ -296,8 +296,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-153"></a>
-### Case 153: [Reconstructs and animates OP-XY in Blender based on photos and videos](https://x.com/mrblackstudio/status/2097082023990960277) (by [@mrblackstudio](https://x.com/mrblackstudio))
+<a id="case-144"></a>
+### Case 144: [Reconstructs and animates OP-XY in Blender based on photos and videos](https://x.com/mrblackstudio/status/2097082023990960277) (by [@mrblackstudio](https://x.com/mrblackstudio))
 
 **Blender model and animated scene of OP-XY synthesizer.**
 
@@ -313,8 +313,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-154"></a>
-### Case 154: [Reconstruct video into Three.js scene with GPT-6 Astra](https://x.com/henry19840301/status/2097588270171660321) (by [@henry19840301](https://x.com/henry19840301))
+<a id="case-145"></a>
+### Case 145: [Reconstruct video into Three.js scene with GPT-6 Astra](https://x.com/henry19840301/status/2097588270171660321) (by [@henry19840301](https://x.com/henry19840301))
 
 **Three.js reconstruction results including geometry, materials, lights and motion.**
 
@@ -328,8 +328,8 @@ Type: Demo | Date: 2026-09-09
 
 ---
 
-<a id="case-155"></a>
-### Case 155: [Procedural aircraft assembly in Blender](https://x.com/higgsfield_ai/status/2119918248955392431) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-146"></a>
+### Case 146: [Procedural aircraft assembly in Blender](https://x.com/higgsfield_ai/status/2119918248955392431) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **The creator reports modeling the assembly in code and describes the relationship between the part inventory and the film brief.**
 
@@ -343,8 +343,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-156"></a>
-### Case 156: [Reconstructs video characters and environments into Blender animations](https://x.com/IsekaiBardGuild/status/2096526691674054700) (by [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+<a id="case-147"></a>
+### Case 147: [Reconstructs video characters and environments into Blender animations](https://x.com/IsekaiBardGuild/status/2096526691674054700) (by [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
 
 **Environment model, three views, binding characters and video reproduction.**
 
@@ -360,8 +360,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-157"></a>
-### Case 157: [Use dynamic white models to control the five-shot storyboard of the suspense short film The Last Second](https://x.com/YuanA41755085/status/2096632198539710721) (by [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-148"></a>
+### Case 148: [Use dynamic white models to control the five-shot storyboard of the suspense short film The Last Second](https://x.com/YuanA41755085/status/2096632198539710721) (by [@YuanA41755085](https://x.com/YuanA41755085))
 
 **is a 15-second five-shot suspense clip and dynamic white model around two people crossing the descending gate.**
 
@@ -377,8 +377,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-158"></a>
-### Case 158: [Use Blender MCP to create explosion view animation of flower house](https://x.com/KanaWorks_AI/status/2097153139795468365) (by [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-149"></a>
+### Case 149: [Use Blender MCP to create explosion view animation of flower house](https://x.com/KanaWorks_AI/status/2097153139795468365) (by [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **rendered flower shop exploded view animation and editable Blender 3D project file.**
 
@@ -392,8 +392,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-159"></a>
-### Case 159: [An open-world city trailer without a game engine](https://x.com/hanghuang_/status/2121361932456427644) (by [@hanghuang_](https://x.com/hanghuang_))
+<a id="case-150"></a>
+### Case 150: [An open-world city trailer without a game engine](https://x.com/hanghuang_/status/2121361932456427644) (by [@hanghuang_](https://x.com/hanghuang_))
 
 **The author reports coding the sets, character and car in Blender, then rendering a 4K trailer.**
 
@@ -407,8 +407,8 @@ Type: Demo | Date: 2026-11-13
 
 ---
 
-<a id="case-160"></a>
-### Case 160: [Donut modeling and frosting falling display animation](https://x.com/op7418/status/2096077414157922681) (by [@op7418](https://x.com/op7418))
+<a id="case-151"></a>
+### Case 151: [Donut modeling and frosting falling display animation](https://x.com/op7418/status/2096077414157922681) (by [@op7418](https://x.com/op7418))
 
 **The author first used Astra to render the donut model in Blender for about 10 minutes, and then asked to show the video to get the frosting falling animation and camera movement.**
 
@@ -424,8 +424,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-161"></a>
-### Case 161: [Generate MacBook Pro model and create video in Blender](https://x.com/blueemi99/status/2096206007193976876) (by [@blueemi99](https://x.com/blueemi99))
+<a id="case-152"></a>
+### Case 152: [Generate MacBook Pro model and create video in Blender](https://x.com/blueemi99/status/2096206007193976876) (by [@blueemi99](https://x.com/blueemi99))
 
 **MacBook Pro model and demonstration film.**
 
@@ -441,8 +441,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-162"></a>
-### Case 162: [single Python black hole rendering](https://x.com/abhinavflac/status/2110052226844791094) (by [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-153"></a>
+### Case 153: [single Python black hole rendering](https://x.com/abhinavflac/status/2110052226844791094) (by [@abhinavflac](https://x.com/abhinavflac))
 
 **Video sampling observation of black holes, accretion rings and close-up changes in the starry sky.**
 
@@ -458,8 +458,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-163"></a>
-### Case 163: [Reconstruction of St. Stephen's Cathedral in Vienna based on historical data](https://x.com/benedictk__/status/2097004822645837938) (by [@benedictk__](https://x.com/benedictk__))
+<a id="case-154"></a>
+### Case 154: [Reconstruction of St. Stephen's Cathedral in Vienna based on historical data](https://x.com/benedictk__/status/2097004822645837938) (by [@benedictk__](https://x.com/benedictk__))
 
 **A Blender scene of arranging the six spiers of the pulpit based on the document.**
 
@@ -475,8 +475,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-164"></a>
-### Case 164: [Blender Python animation with sound](https://x.com/aicreataro/status/2110148938636611865) (by [@aicreataro](https://x.com/aicreataro))
+<a id="case-155"></a>
+### Case 155: [Blender Python animation with sound](https://x.com/aicreataro/status/2110148938636611865) (by [@aicreataro](https://x.com/aicreataro))
 
 **Video sampling observation Abstract sphere and line animation Blender interface details are not shown in the sample.**
 
@@ -492,8 +492,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-165"></a>
-### Case 165: [Black hole model and cinematic flyby](https://x.com/higgsfield_ai/status/2097029957130272784) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-156"></a>
+### Case 156: [Black hole model and cinematic flyby](https://x.com/higgsfield_ai/status/2097029957130272784) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Black hole 3D scene and Higgsfield film.**
 
@@ -509,8 +509,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-166"></a>
-### Case 166: [T-rex model binding and animation](https://x.com/majidmanzarpour/status/2096133339329536249) (by [@majidmanzarpour](https://x.com/majidmanzarpour))
+<a id="case-157"></a>
+### Case 157: [T-rex model binding and animation](https://x.com/majidmanzarpour/status/2096133339329536249) (by [@majidmanzarpour](https://x.com/majidmanzarpour))
 
 **Tripo created T-Rex model rigged and animated by Astra and rendered using Three.js.**
 
@@ -526,8 +526,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-167"></a>
-### Case 167: [Blender animation of a ship stranded at sea](https://x.com/Ananth7e/status/2096159964247277835) (by [@Ananth7e](https://x.com/Ananth7e))
+<a id="case-158"></a>
+### Case 158: [Blender animation of a ship stranded at sea](https://x.com/Ananth7e/status/2096159964247277835) (by [@Ananth7e](https://x.com/Ananth7e))
 
 **The author requested in the Medium file to generate the Astra stranded ship in the sea through Blender MCP modeling and animation.**
 
@@ -543,8 +543,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-168"></a>
-### Case 168: [Centaur binding and animation failed](https://x.com/andrestaltz/status/2096552362802315747) (by [@andrestaltz](https://x.com/andrestaltz))
+<a id="case-159"></a>
+### Case 159: [Centaur binding and animation failed](https://x.com/andrestaltz/status/2096552362802315747) (by [@andrestaltz](https://x.com/andrestaltz))
 
 **Animation attempt that does not match target reference.**
 
@@ -560,8 +560,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-169"></a>
-### Case 169: [Build a 3D camera with 1025 disassembled parts](https://x.com/higgsfield_ai/status/2096441158465683634) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-160"></a>
+### Case 160: [Build a 3D camera with 1025 disassembled parts](https://x.com/higgsfield_ai/status/2096441158465683634) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **can be broken down into 1025 modeled objects for camera animation.**
 
@@ -577,8 +577,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-170"></a>
-### Case 170: [Tripo Blender Feilong process](https://x.com/ashen_one/status/2110192210964521388) (by [@ashen_one](https://x.com/ashen_one))
+<a id="case-161"></a>
+### Case 161: [Tripo Blender Feilong process](https://x.com/ashen_one/status/2110192210964521388) (by [@ashen_one](https://x.com/ashen_one))
 
 **Video sampling observation: Flying dragon model movement, wings and coast.**
 
@@ -594,8 +594,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-171"></a>
-### Case 171: [Mixar Blender Space Station](https://x.com/_satyam_ai/status/2110097633922662752) (by [@_satyam_ai](https://x.com/_satyam_ai))
+<a id="case-162"></a>
+### Case 162: [Mixar Blender Space Station](https://x.com/_satyam_ai/status/2110097633922662752) (by [@_satyam_ai](https://x.com/_satyam_ai))
 
 **Video sampling observation of the ring-shaped space station and cabin above the Earth.**
 
@@ -611,8 +611,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-172"></a>
-### Case 172: [Use Blender to create animation of elephant figures running in the school](https://x.com/Yuupapa_free/status/2096432585111216201) (by [@Yuupapa_free](https://x.com/Yuupapa_free))
+<a id="case-163"></a>
+### Case 163: [Use Blender to create animation of elephant figures running in the school](https://x.com/Yuupapa_free/status/2096432585111216201) (by [@Yuupapa_free](https://x.com/Yuupapa_free))
 
 **15 seconds school running animation.**
 
@@ -628,8 +628,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-173"></a>
-### Case 173: [coffee shop photo to Blender roaming](https://x.com/harrisonitsme/status/2096143359505269079) (by [@harrisonitsme](https://x.com/harrisonitsme))
+<a id="case-164"></a>
+### Case 164: [coffee shop photo to Blender roaming](https://x.com/harrisonitsme/status/2096143359505269079) (by [@harrisonitsme](https://x.com/harrisonitsme))
 
 **The author took photos of the Astra coffee shop.**
 
@@ -645,8 +645,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-174"></a>
-### Case 174: [shows the Blender process from basic mesh to rigged bat](https://x.com/Asteri_eth/status/2096667808494989579) (by [@Asteri_eth](https://x.com/Asteri_eth))
+<a id="case-165"></a>
+### Case 165: [shows the Blender process from basic mesh to rigged bat](https://x.com/Asteri_eth/status/2096667808494989579) (by [@Asteri_eth](https://x.com/Asteri_eth))
 
 **Sculpted, textured, rendered and animated bat.**
 
@@ -662,8 +662,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-175"></a>
-### Case 175: [Make Taiga character illustrations into 3D videos and record the production process](https://x.com/taiga_aii/status/2096856029657268545) (by [@taiga_aii](https://x.com/taiga_aii))
+<a id="case-166"></a>
+### Case 166: [Make Taiga character illustrations into 3D videos and record the production process](https://x.com/taiga_aii/status/2096856029657268545) (by [@taiga_aii](https://x.com/taiga_aii))
 
 **is a screen recording of the production process of Blender 3D video based on Taiga character and with edited subtitles.**
 
@@ -679,8 +679,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-176"></a>
-### Case 176: [Build a Strandbeest style mechanical walking structure in Blender](https://x.com/aiclass_g2/status/2096432472695418931) (by [@aiclass_g2](https://x.com/aiclass_g2))
+<a id="case-167"></a>
+### Case 167: [Build a Strandbeest style mechanical walking structure in Blender](https://x.com/aiclass_g2/status/2096432472695418931) (by [@aiclass_g2](https://x.com/aiclass_g2))
 
 **A 3D mechanical animation modeled after Theo Jansen Strandbeest.**
 
@@ -696,8 +696,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-177"></a>
-### Case 177: [A 3D scene and soundtrack assembled with Renoise](https://x.com/renoiseai/status/2097250512030892290) (by [@renoiseai](https://x.com/renoiseai))
+<a id="case-168"></a>
+### Case 168: [A 3D scene and soundtrack assembled with Renoise](https://x.com/renoiseai/status/2097250512030892290) (by [@renoiseai](https://x.com/renoiseai))
 
 **The source presents a clip made from a text brief using Astra, Blender and the Renoise command-line workflow.**
 
@@ -711,8 +711,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-178"></a>
-### Case 178: [Create danceable 3D characters from photos](https://x.com/SoyKokii/status/2097451599119749543) (by [@SoyKokii](https://x.com/SoyKokii))
+<a id="case-169"></a>
+### Case 169: [Create danceable 3D characters from photos](https://x.com/SoyKokii/status/2097451599119749543) (by [@SoyKokii](https://x.com/SoyKokii))
 
 **3D character model that can move, change expressions and dance.**
 
@@ -728,8 +728,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-179"></a>
-### Case 179: [From lot photos to house tour video](https://x.com/alexalbert__/status/2094860187743986169) (by [@alexalbert__](https://x.com/alexalbert__))
+<a id="case-170"></a>
+### Case 170: [From lot photos to house tour video](https://x.com/alexalbert__/status/2094860187743986169) (by [@alexalbert__](https://x.com/alexalbert__))
 
 **The team says Fable 5.1 starts from a photo of the land, designs and renders the house, and then generates a cinematic tour through code.**
 
@@ -743,8 +743,8 @@ Type: Demo | Date: 2026-09-01
 
 ---
 
-<a id="case-180"></a>
-### Case 180: [Phoenix above the clouds](https://x.com/chetaslua/status/2125226204764733481) (by [@chetaslua](https://x.com/chetaslua))
+<a id="case-171"></a>
+### Case 171: [Phoenix above the clouds](https://x.com/chetaslua/status/2125226204764733481) (by [@chetaslua](https://x.com/chetaslua))
 
 **Opus 5.6 made this in pure code.**
 
@@ -758,8 +758,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-181"></a>
-### Case 181: [Python observatory animation](https://x.com/LeeLinAI123/status/2125403314221142191) (by [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-172"></a>
+### Case 172: [Python observatory animation](https://x.com/LeeLinAI123/status/2125403314221142191) (by [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **Claude Opus 5.6 drew every frame of this in Python.**
 
@@ -774,8 +774,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-182"></a>
-### Case 182: [Exploded mechanical watch animation](https://x.com/lucian__03/status/2125364841858953393) (by [@lucian__03](https://x.com/lucian__03))
+<a id="case-173"></a>
+### Case 173: [Exploded mechanical watch animation](https://x.com/lucian__03/status/2125364841858953393) (by [@lucian__03](https://x.com/lucian__03))
 
 **The clip separates and reassembles a skeletal watch to show gears and springs.**
 
@@ -789,8 +789,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-183"></a>
-### Case 183: [Icy mountain scene](https://x.com/Mr_Salio/status/2125255537122046339) (by [@Mr_Salio](https://x.com/Mr_Salio))
+<a id="case-174"></a>
+### Case 174: [Icy mountain scene](https://x.com/Mr_Salio/status/2125255537122046339) (by [@Mr_Salio](https://x.com/Mr_Salio))
 
 **Opus 5.6 is killing video gen.**
 
@@ -804,8 +804,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-184"></a>
-### Case 184: [A miniature world inside a watch](https://x.com/RezAIT00/status/2125285225769164985) (by [@RezAIT00](https://x.com/RezAIT00))
+<a id="case-175"></a>
+### Case 175: [A miniature world inside a watch](https://x.com/RezAIT00/status/2125285225769164985) (by [@RezAIT00](https://x.com/RezAIT00))
 
 **The source presents a miniature watch scene animated with Opus 5.6 and reports a 50-minute run.**
 

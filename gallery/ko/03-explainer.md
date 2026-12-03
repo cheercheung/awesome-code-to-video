@@ -11,9 +11,9 @@
 | [캔버스의 역동적인 영상과 TTS 내레이션](#case-10) | Tutorial |
 | [After Effects 글꼴 애니메이션 튜토리얼 자동 생성](#case-11) | Tutorial |
 | [프롬프트에서 응답까지 7단계](#case-12) | Tutorial |
-| [클론 내레이션이 포함된 3D 용접 교육 비디오 만들기](#case-72) | Tutorial |
-| [5가지 근력운동 입체설명영상](#case-73) | Tutorial |
-| [Excalidraw 합성 내레이션 설명자](#case-74) | Tutorial |
+| [클론 내레이션이 포함된 3D 용접 교육 비디오 만들기](#case-71) | Tutorial |
+| [5가지 근력운동 입체설명영상](#case-72) | Tutorial |
+| [Excalidraw 합성 내레이션 설명자](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### 사례 8: [하나의 기사가 두 개의 애니메이션 설명자로 바뀌었습니다.](https://x.com/koumei_ai5566/status/2108319598735130977) (작성자 [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -89,8 +89,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### 사례 72: [클론 내레이션이 포함된 3D 용접 교육 비디오 만들기](https://x.com/akira_papa_IT/status/2096918149350457778) (작성자 [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### 사례 71: [클론 내레이션이 포함된 3D 용접 교육 비디오 만들기](https://x.com/akira_papa_IT/status/2096918149350457778) (작성자 [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **는 가열 위치와 납땜 와이어 및 납땜 인두 제거 순서를 보여주는 입체 교육 영상입니다.**
 
@@ -106,8 +106,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### 사례 73: [5가지 근력운동 입체설명영상](https://x.com/akira_papa_IT/status/2096939041354658303) (작성자 [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### 사례 72: [5가지 근력운동 입체설명영상](https://x.com/akira_papa_IT/status/2096939041354658303) (작성자 [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **카메라 움직임, 타겟 근육 플래싱, 인체 모습, 클론 더빙 및 BGM이 포함된 비디오입니다.**
 
@@ -123,8 +123,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### 사례 74: [Excalidraw 합성 내레이션 설명자](https://x.com/wshuyi/status/2096393490439749875) (작성자 [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### 사례 73: [Excalidraw 합성 내레이션 설명자](https://x.com/wshuyi/status/2096393490439749875) (작성자 [@wshuyi](https://x.com/wshuyi))
 
 **저자는 연구, Excalidraw 작업, 녹음, 음성 합성 및 조립을 포괄하는 워크플로우를 설명하고 이를 기술로 패키징합니다. 소나타에 동기화된.**
 

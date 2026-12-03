@@ -11,42 +11,42 @@
 | [Karakter konseptinden donanım ve animasyona kadar çok aletli üretim](#case-40) | Integration |
 | [CapCut'ta yol tabanlı tahminler sona erdi](#case-41) | Integration |
 | [Roadster ön ve üretken sonlandırma](#case-42) | Integration |
-| [Seedance çekimlerini 3 boyutlu kanyon arabası önizlemesiyle sınırlandırma](#case-191) | Integration |
-| [Antik Hint krallıklarının 3 boyutlu dünyasını videoya dönüştürün](#case-192) | Integration |
-| [Kodlanmış bir piramit Giza'nın son atışını yönlendiriyor](#case-193) | Integration |
-| [Blender geometrisinden Dreamina video işleme sürecine](#case-194) | Integration |
-| [Blender yönetmeni ve Seedance filmini WaveSpeed MCP aracılığıyla bağlayın](#case-195) | Integration |
-| [Geometrik modelleri bitmiş filmlere dönüştürmek için Astra ve Dreamina'yı kullanın](#case-196) | Integration |
-| [Kodlanmış grafiklere ve oluşturulmuş çekimlere sahip bir video içi promosyon](#case-197) | Integration |
-| [Tokyo sokak sahneleri ve havadan çarpışma sahneleri oluşturmak için GPT-6 Astra ve Blender'yi kullanın](#case-198) | Integration |
-| [Canlı yayın sırasında ayrıntılı model ve blok video ön izlemesinin karşılaştırılması](#case-199) | Integration |
-| [, kavisli beyaz bina modelini hindistan cevizi korusu binasına dönüştürüyor](#case-200) | Integration |
-| [İnsan vücudu kimyasının katmanlarında dolaşan otuz saniyelik bir video oluşturun](#case-201) | Integration |
-| [Fosil verilerinden bir pterozoru geri yükleyin ve canlandırın](#case-202) | Integration |
-| [Astra, yapay zekalı film yapımında alan planlamasını yönlendiriyor](#case-203) | Integration |
-| [Dreamina'nın kaba modelini tam video mücadelesine kadar test edin](#case-204) | Integration |
-| [GPT-6 Astra Dreamina ile Blender ile geometri yazın ve 3D video oluşturun](#case-205) | Integration |
-| [GPT-6 Astra, Seedance video işleme için Blender geometrisi oluşturmaya yönelik uzamsal iş akışı](#case-206) | Integration |
-| [Video oluşturmada kaba model eylemlerinin kısıtlamalarını test eder](#case-207) | Integration |
-| [DaVinci Resolve'de birleştirilmiş şeffaf hareketli grafikler](#case-208) | Integration |
-| [, Blender'nin kaba düzeninden sinema lensine doğru ilerliyor](#case-209) | Integration |
-| [Blender ve video oluşturma hattı aracılığıyla prosedürel 3D sahneler oluşturun](#case-210) | Integration |
-| [Çok sahneli ve çok tarzlı video klipleri Blender'de oluşturma](#case-211) | Integration |
-| [Batı sahnesi geometrisini bir film klibine dönüştürün Blender](#case-212) | Integration |
-| [Hikaye taslağından düzenlemeye kadar animasyonlu kılıç dövüşü](#case-213) | Integration |
-| [Astra geometriyi kodladı ve Blender aracılığıyla videoya dönüştürüldü](#case-214) | Integration |
-| [Astra geometriyi kodladı ve Blender ve Dreamina ile oluşturuldu](#case-215) | Integration |
-| [Blender beyaz modelini bitmiş bir filme dönüştürmek için Astra ve Dreamina'yı kullanın](#case-216) | Integration |
-| [Astra geometrik modelleme ve Seedance video işleme iş akışı](#case-217) | Integration |
-| [Blender Gri modelden film benzeri videoya](#case-218) | Integration |
-| [Astra kullanarak Blender'deki savaş sahnelerini önceden görselleştirme](#case-219) | Integration |
-| [Blender animasyonundan Muhteşem videoya](#case-220) | Integration |
-| [Dreamina Kaba Model İşleme Hattını Test Ediyor Dreamina aracılığıyla](#case-221) | Integration |
-| [Blender geometrisi](#case-222) | Integration |
-| [, Blender blokajını Five Cats Neon konser videosuna dönüştürüyor](#case-223) | Integration |
-| [Alanı ve merceği önceden ayarlamak ve video oluşturmak için Blender'yi kullanın](#case-224) | Integration |
-| [Şeftali Bahçesi'ni modelledi ve 30 saniyelik kısa filmi kurgu sırasında tamamladı](#case-225) | Integration |
-| [, Blender video lensi hareket tasarımına yardımcı olmak için Astra'yı kullanıyor](#case-226) | Integration |
+| [Seedance çekimlerini 3 boyutlu kanyon arabası önizlemesiyle sınırlandırma](#case-182) | Integration |
+| [Antik Hint krallıklarının 3 boyutlu dünyasını videoya dönüştürün](#case-183) | Integration |
+| [Kodlanmış bir piramit Giza'nın son atışını yönlendiriyor](#case-184) | Integration |
+| [Blender geometrisinden Dreamina video işleme sürecine](#case-185) | Integration |
+| [Blender yönetmeni ve Seedance filmini WaveSpeed MCP aracılığıyla bağlayın](#case-186) | Integration |
+| [Geometrik modelleri bitmiş filmlere dönüştürmek için Astra ve Dreamina'yı kullanın](#case-187) | Integration |
+| [Kodlanmış grafiklere ve oluşturulmuş çekimlere sahip bir video içi promosyon](#case-188) | Integration |
+| [Tokyo sokak sahneleri ve havadan çarpışma sahneleri oluşturmak için GPT-6 Astra ve Blender'yi kullanın](#case-189) | Integration |
+| [Canlı yayın sırasında ayrıntılı model ve blok video ön izlemesinin karşılaştırılması](#case-190) | Integration |
+| [, kavisli beyaz bina modelini hindistan cevizi korusu binasına dönüştürüyor](#case-191) | Integration |
+| [İnsan vücudu kimyasının katmanlarında dolaşan otuz saniyelik bir video oluşturun](#case-192) | Integration |
+| [Fosil verilerinden bir pterozoru geri yükleyin ve canlandırın](#case-193) | Integration |
+| [Astra, yapay zekalı film yapımında alan planlamasını yönlendiriyor](#case-194) | Integration |
+| [Dreamina'nın kaba modelini tam video mücadelesine kadar test edin](#case-195) | Integration |
+| [GPT-6 Astra Dreamina ile Blender ile geometri yazın ve 3D video oluşturun](#case-196) | Integration |
+| [GPT-6 Astra, Seedance video işleme için Blender geometrisi oluşturmaya yönelik uzamsal iş akışı](#case-197) | Integration |
+| [Video oluşturmada kaba model eylemlerinin kısıtlamalarını test eder](#case-198) | Integration |
+| [DaVinci Resolve'de birleştirilmiş şeffaf hareketli grafikler](#case-199) | Integration |
+| [, Blender'nin kaba düzeninden sinema lensine doğru ilerliyor](#case-200) | Integration |
+| [Blender ve video oluşturma hattı aracılığıyla prosedürel 3D sahneler oluşturun](#case-201) | Integration |
+| [Çok sahneli ve çok tarzlı video klipleri Blender'de oluşturma](#case-202) | Integration |
+| [Batı sahnesi geometrisini bir film klibine dönüştürün Blender](#case-203) | Integration |
+| [Hikaye taslağından düzenlemeye kadar animasyonlu kılıç dövüşü](#case-204) | Integration |
+| [Astra geometriyi kodladı ve Blender aracılığıyla videoya dönüştürüldü](#case-205) | Integration |
+| [Astra geometriyi kodladı ve Blender ve Dreamina ile oluşturuldu](#case-206) | Integration |
+| [Blender beyaz modelini bitmiş bir filme dönüştürmek için Astra ve Dreamina'yı kullanın](#case-207) | Integration |
+| [Astra geometrik modelleme ve Seedance video işleme iş akışı](#case-208) | Integration |
+| [Blender Gri modelden film benzeri videoya](#case-209) | Integration |
+| [Astra kullanarak Blender'deki savaş sahnelerini önceden görselleştirme](#case-210) | Integration |
+| [Blender animasyonundan Muhteşem videoya](#case-211) | Integration |
+| [Dreamina Kaba Model İşleme Hattını Test Ediyor Dreamina aracılığıyla](#case-212) | Integration |
+| [Blender geometrisi](#case-213) | Integration |
+| [, Blender blokajını Five Cats Neon konser videosuna dönüştürüyor](#case-214) | Integration |
+| [Alanı ve merceği önceden ayarlamak ve video oluşturmak için Blender'yi kullanın](#case-215) | Integration |
+| [Şeftali Bahçesi'ni modelledi ve 30 saniyelik kısa filmi kurgu sırasında tamamladı](#case-216) | Integration |
+| [, Blender video lensi hareket tasarımına yardımcı olmak için Astra'yı kullanıyor](#case-217) | Integration |
 
 <a id="case-38"></a>
 ### Örnek 38: [Uzun biçimli bir yapay zeka reklam videosu otomasyon süreci oluşturmak için GPT-6 Astra'yi kullanın](https://x.com/EXM7777/status/2097713112250253528) (yazan [@EXM7777](https://x.com/EXM7777))
@@ -129,8 +129,8 @@ Type: Integration | Date: 2026-10-26
 
 ---
 
-<a id="case-191"></a>
-### Örnek 191: [Seedance çekimlerini 3 boyutlu kanyon arabası önizlemesiyle sınırlandırma](https://x.com/JSFILMZ0412/status/2096577565695598727) (yazan [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-182"></a>
+### Örnek 182: [Seedance çekimlerini 3 boyutlu kanyon arabası önizlemesiyle sınırlandırma](https://x.com/JSFILMZ0412/status/2096577565695598727) (yazan [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **kanyon ve araba animasyonu oynatma patlaması ve Seedance video işlemi.**
 
@@ -147,8 +147,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-192"></a>
-### Örnek 192: [Antik Hint krallıklarının 3 boyutlu dünyasını videoya dönüştürün](https://x.com/karankendre/status/2097035475899064618) (yazan [@karankendre](https://x.com/karankendre))
+<a id="case-183"></a>
+### Örnek 183: [Antik Hint krallıklarının 3 boyutlu dünyasını videoya dönüştürün](https://x.com/karankendre/status/2097035475899064618) (yazan [@karankendre](https://x.com/karankendre))
 
 **Three.js eski Hint krallığı ve Seedance yeniden çizim karşılaştırması.**
 
@@ -165,8 +165,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-193"></a>
-### Örnek 193: [Kodlanmış bir piramit Giza'nın son atışını yönlendiriyor](https://x.com/higgsfield_ai/status/2096088339548115037) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-184"></a>
+### Örnek 184: [Kodlanmış bir piramit Giza'nın son atışını yönlendiriyor](https://x.com/higgsfield_ai/status/2096088339548115037) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **GPT-6 Astra, Büyük Piramit sahnesinin geometri sağlar ve Seedance 2.5 son görüntüleri sunar.**
 
@@ -180,8 +180,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-194"></a>
-### Örnek 194: [Blender geometrisinden Dreamina video işleme sürecine](https://x.com/nrqa__/status/2097365909858082950) (yazan [@nrqa__](https://x.com/nrqa__))
+<a id="case-185"></a>
+### Örnek 185: [Blender geometrisinden Dreamina video işleme sürecine](https://x.com/nrqa__/status/2097365909858082950) (yazan [@nrqa__](https://x.com/nrqa__))
 
 **Kilitli çekim ve düzen ile son olarak işlenmiş video.**
 
@@ -198,8 +198,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-195"></a>
-### Örnek 195: [Blender yönetmeni ve Seedance filmini WaveSpeed MCP aracılığıyla bağlayın](https://x.com/wavespeed_ai/status/2097000693194170429) (yazan [@wavespeed_ai](https://x.com/wavespeed_ai))
+<a id="case-186"></a>
+### Örnek 186: [Blender yönetmeni ve Seedance filmini WaveSpeed MCP aracılığıyla bağlayın](https://x.com/wavespeed_ai/status/2097000693194170429) (yazan [@wavespeed_ai](https://x.com/wavespeed_ai))
 
 **Astra, sahneyi oluşturup kamerayı kontrol ettikten sonra Sedance2.5'in video işlemini çağırır.**
 
@@ -214,8 +214,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-196"></a>
-### Örnek 196: [Geometrik modelleri bitmiş filmlere dönüştürmek için Astra ve Dreamina'yı kullanın](https://x.com/Parul_Gautam7/status/2097358081336410559) (yazan [@Parul_Gautam7](https://x.com/Parul_Gautam7))
+<a id="case-187"></a>
+### Örnek 187: [Geometrik modelleri bitmiş filmlere dönüştürmek için Astra ve Dreamina'yı kullanın](https://x.com/Parul_Gautam7/status/2097358081336410559) (yazan [@Parul_Gautam7](https://x.com/Parul_Gautam7))
 
 **Dreamina tarafından oluşturulan son video görüntüsü.**
 
@@ -232,8 +232,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-197"></a>
-### Örnek 197: [Kodlanmış grafiklere ve oluşturulmuş çekimlere sahip bir video içi promosyon](https://x.com/invideoOfficial/status/2108294359854489728) (yazan [@invideoOfficial](https://x.com/invideoOfficial))
+<a id="case-188"></a>
+### Örnek 188: [Kodlanmış grafiklere ve oluşturulmuş çekimlere sahip bir video içi promosyon](https://x.com/invideoOfficial/status/2108294359854489728) (yazan [@invideoOfficial](https://x.com/invideoOfficial))
 
 **Demoda grafikler için Claude Motion ve ek görsel öğeler için Invideo MCP kullanılıyor.**
 
@@ -246,8 +246,8 @@ Type: Integration | Date: 2026-10-08
 
 ---
 
-<a id="case-198"></a>
-### Örnek 198: [Tokyo sokak sahneleri ve havadan çarpışma sahneleri oluşturmak için GPT-6 Astra ve Blender'yi kullanın](https://x.com/KanaWorks_AI/status/2097308830627733974) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-189"></a>
+### Örnek 189: [Tokyo sokak sahneleri ve havadan çarpışma sahneleri oluşturmak için GPT-6 Astra ve Blender'yi kullanın](https://x.com/KanaWorks_AI/status/2097308830627733974) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **Tokyo şehrinin üç boyutlu sahnesi, uçak ve helikopter çarpışma sahnesi ve Seedance 2.5 videosunun sonuçları. 3D içerik üretmek için GPT-6 Astra'yi Blender ile birlikte kullanın ve ardından video için Seedance 2.5'e aktarın.**
 
@@ -263,8 +263,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-199"></a>
-### Örnek 199: [Canlı yayın sırasında ayrıntılı model ve blok video ön izlemesinin karşılaştırılması](https://x.com/RealDavidIsrael/status/2097028838249079149) (yazan [@RealDavidIsrael](https://x.com/RealDavidIsrael))
+<a id="case-190"></a>
+### Örnek 190: [Canlı yayın sırasında ayrıntılı model ve blok video ön izlemesinin karşılaştırılması](https://x.com/RealDavidIsrael/status/2097028838249079149) (yazan [@RealDavidIsrael](https://x.com/RealDavidIsrael))
 
 **Karakter önizlemesi ile blok alternatifi arasındaki Seedance efektinin karşılaştırması.**
 
@@ -281,8 +281,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-200"></a>
-### Örnek 200: [, kavisli beyaz bina modelini hindistan cevizi korusu binasına dönüştürüyor](https://x.com/atulkumarzz/status/2096631667188457630) (yazan [@atulkumarzz](https://x.com/atulkumarzz))
+<a id="case-191"></a>
+### Örnek 191: [, kavisli beyaz bina modelini hindistan cevizi korusu binasına dönüştürüyor](https://x.com/atulkumarzz/status/2096631667188457630) (yazan [@atulkumarzz](https://x.com/atulkumarzz))
 
 **Kavisli binanın beyaz formu, hindistan cevizi korusu ortamıyla tezat oluşturuyor.**
 
@@ -297,8 +297,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-201"></a>
-### Örnek 201: [İnsan vücudu kimyasının katmanlarında dolaşan otuz saniyelik bir video oluşturun](https://x.com/higgsfield/status/2097126175458181151) (yazan [@higgsfield](https://x.com/higgsfield))
+<a id="case-192"></a>
+### Örnek 192: [İnsan vücudu kimyasının katmanlarında dolaşan otuz saniyelik bir video oluşturun](https://x.com/higgsfield/status/2097126175458181151) (yazan [@higgsfield](https://x.com/higgsfield))
 
 **Atom altı parçacıklardan atomlara, moleküllere ve bileşiklere geçiş gösterimi.**
 
@@ -314,8 +314,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-202"></a>
-### Örnek 202: [Fosil verilerinden bir pterozoru geri yükleyin ve canlandırın](https://x.com/KanaWorks_AI/status/2097190860685500769) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-193"></a>
+### Örnek 193: [Fosil verilerinden bir pterozoru geri yükleyin ve canlandırın](https://x.com/KanaWorks_AI/status/2097190860685500769) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **Pterosaur kafatasının 3 boyutlu modeli, vücut şekli restorasyonu ve animasyon videosu.**
 
@@ -332,8 +332,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-203"></a>
-### Örnek 203: [Astra, yapay zekalı film yapımında alan planlamasını yönlendiriyor](https://x.com/Marco_Exito/status/2097379633255854482) (yazan [@Marco_Exito](https://x.com/Marco_Exito))
+<a id="case-194"></a>
+### Örnek 194: [Astra, yapay zekalı film yapımında alan planlamasını yönlendiriyor](https://x.com/Marco_Exito/status/2097379633255854482) (yazan [@Marco_Exito](https://x.com/Marco_Exito))
 
 **Seedance 2.5 ile oluşturulan ve CapCut PC tarafından işlenen video görüntüleri.**
 
@@ -349,8 +349,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-204"></a>
-### Örnek 204: [Dreamina'nın kaba modelini tam video mücadelesine kadar test edin](https://x.com/Nozelcode/status/2097006404582457627) (yazan [@Nozelcode](https://x.com/Nozelcode))
+<a id="case-195"></a>
+### Örnek 195: [Dreamina'nın kaba modelini tam video mücadelesine kadar test edin](https://x.com/Nozelcode/status/2097006404582457627) (yazan [@Nozelcode](https://x.com/Nozelcode))
 
 **Kaba modelin ve kamera düzenini koruyan Seedance filmin gösterimi.**
 
@@ -367,8 +367,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-205"></a>
-### Örnek 205: [GPT-6 Astra Dreamina ile Blender ile geometri yazın ve 3D video oluşturun](https://x.com/riyazmd774/status/2097347162636218630) (yazan [@riyazmd774](https://x.com/riyazmd774))
+<a id="case-196"></a>
+### Örnek 196: [GPT-6 Astra Dreamina ile Blender ile geometri yazın ve 3D video oluşturun](https://x.com/riyazmd774/status/2097347162636218630) (yazan [@riyazmd774](https://x.com/riyazmd774))
 
 **Seedance 2.5 ile oluşturulan video tamamlandı.**
 
@@ -385,8 +385,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-206"></a>
-### Örnek 206: [GPT-6 Astra, Seedance video işleme için Blender geometrisi oluşturmaya yönelik uzamsal iş akışı](https://x.com/Div_pradeep/status/2097355403172749353) (yazan [@Div_pradeep](https://x.com/Div_pradeep))
+<a id="case-197"></a>
+### Örnek 197: [GPT-6 Astra, Seedance video işleme için Blender geometrisi oluşturmaya yönelik uzamsal iş akışı](https://x.com/Div_pradeep/status/2097355403172749353) (yazan [@Div_pradeep](https://x.com/Div_pradeep))
 
 **Astra nesil kodlu geometriden, Blender sahne kurulumundan Seedance 2.5'teki son işlemeye kadar bir video prodüksiyon süreci.**
 
@@ -401,8 +401,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-207"></a>
-### Örnek 207: [Video oluşturmada kaba model eylemlerinin kısıtlamalarını test eder](https://x.com/YuanA41755085/status/2096828107512787243) (yazan [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-198"></a>
+### Örnek 198: [Video oluşturmada kaba model eylemlerinin kısıtlamalarını test eder](https://x.com/YuanA41755085/status/2096828107512787243) (yazan [@YuanA41755085](https://x.com/YuanA41755085))
 
 **Tripo3D modeli, Astra Blender modifikasyonu ve Seedance neslinden oluşan aksiyon video testi.**
 
@@ -418,8 +418,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-208"></a>
-### Örnek 208: [DaVinci Resolve'de birleştirilmiş şeffaf hareketli grafikler](https://x.com/AIWarper/status/2108742919607972053) (yazan [@AIWarper](https://x.com/AIWarper))
+<a id="case-199"></a>
+### Örnek 199: [DaVinci Resolve'de birleştirilmiş şeffaf hareketli grafikler](https://x.com/AIWarper/status/2108742919607972053) (yazan [@AIWarper](https://x.com/AIWarper))
 
 **Yazar, bir sahne engelleme ve Seedance kullanarak rapor veriyor, ardından şeffaf efekt katmanı için Claude Motion kullanıyor.**
 
@@ -432,8 +432,8 @@ Type: Integration | Date: 2026-10-10
 
 ---
 
-<a id="case-209"></a>
-### Örnek 209: [, Blender'nin kaba düzeninden sinema lensine doğru ilerliyor](https://x.com/TopviewAIhq/status/2096239357586010498) (yazan [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-200"></a>
+### Örnek 200: [, Blender'nin kaba düzeninden sinema lensine doğru ilerliyor](https://x.com/TopviewAIhq/status/2096239357586010498) (yazan [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **Kaba sahnelerden modellemeye, kamera hareketine ve son videoya kadar.**
 
@@ -449,8 +449,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-210"></a>
-### Örnek 210: [Blender ve video oluşturma hattı aracılığıyla prosedürel 3D sahneler oluşturun](https://x.com/rewind02/status/2097318867777224824) (yazan [@rewind02](https://x.com/rewind02))
+<a id="case-201"></a>
+### Örnek 201: [Blender ve video oluşturma hattı aracılığıyla prosedürel 3D sahneler oluşturun](https://x.com/rewind02/status/2097318867777224824) (yazan [@rewind02](https://x.com/rewind02))
 
 **Karakter donanımı, ışıklandırma ve prosedür ayrıntılarıyla 3 boyutlu sahne ve oynatma patlaması. İlk önce temel geometriyle sahne engellemeyi gerçekleştirin, ardından karakter donanımı ve ters kinematik ekleyin, çekimi kontrol etmek için playblast oluşturun ve son olarak ayrıntılı bir çekim açıklaması oluşturup bunu Seedance 2.5'e teslim edin.**
 
@@ -464,8 +464,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-211"></a>
-### Örnek 211: [Çok sahneli ve çok tarzlı video klipleri Blender'de oluşturma](https://x.com/gokayfem/status/2097388624178250123) (yazan [@gokayfem](https://x.com/gokayfem))
+<a id="case-202"></a>
+### Örnek 202: [Çok sahneli ve çok tarzlı video klipleri Blender'de oluşturma](https://x.com/gokayfem/status/2097388624178250123) (yazan [@gokayfem](https://x.com/gokayfem))
 
 **3 sahnede, 4 stilde 15 saniyelik 1080p video çekimi.**
 
@@ -482,8 +482,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-212"></a>
-### Örnek 212: [Batı sahnesi geometrisini bir film klibine dönüştürün Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (yazan [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-203"></a>
+### Örnek 203: [Batı sahnesi geometrisini bir film klibine dönüştürün Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (yazan [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **Western sahnelerini düzenleyebilir ve çekim sekanslarını tamamlayabilir.**
 
@@ -499,8 +499,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-213"></a>
-### Örnek 213: [Hikaye taslağından düzenlemeye kadar animasyonlu kılıç dövüşü](https://x.com/higgsfield_ai/status/2096352124754104618) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-204"></a>
+### Örnek 204: [Hikaye taslağından düzenlemeye kadar animasyonlu kılıç dövüşü](https://x.com/higgsfield_ai/status/2096352124754104618) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Karakterlerin ve sahnelerin devamlılığını koruyan bir anime kılıç dövüşü kısa filmi.**
 
@@ -517,8 +517,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-214"></a>
-### Örnek 214: [Astra geometriyi kodladı ve Blender aracılığıyla videoya dönüştürüldü](https://x.com/Itx_amelia1/status/2097368252951458030) (yazan [@Itx_amelia1](https://x.com/Itx_amelia1))
+<a id="case-205"></a>
+### Örnek 205: [Astra geometriyi kodladı ve Blender aracılığıyla videoya dönüştürüldü](https://x.com/Itx_amelia1/status/2097368252951458030) (yazan [@Itx_amelia1](https://x.com/Itx_amelia1))
 
 **Dreamina'da son video görüntüsü.**
 
@@ -535,8 +535,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-215"></a>
-### Örnek 215: [Astra geometriyi kodladı ve Blender ve Dreamina ile oluşturuldu](https://x.com/Jackson_00jk/status/2097368601972154755) (yazan [@Jackson_00jk](https://x.com/Jackson_00jk))
+<a id="case-206"></a>
+### Örnek 206: [Astra geometriyi kodladı ve Blender ve Dreamina ile oluşturuldu](https://x.com/Jackson_00jk/status/2097368601972154755) (yazan [@Jackson_00jk](https://x.com/Jackson_00jk))
 
 **Dreamina tarafından oluşturulan nihai işlenmiş resim veya video.**
 
@@ -551,8 +551,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-216"></a>
-### Örnek 216: [Blender beyaz modelini bitmiş bir filme dönüştürmek için Astra ve Dreamina'yı kullanın](https://x.com/socialwithaayan/status/2097357944149155908) (yazan [@socialwithaayan](https://x.com/socialwithaayan))
+<a id="case-207"></a>
+### Örnek 207: [Blender beyaz modelini bitmiş bir filme dönüştürmek için Astra ve Dreamina'yı kullanın](https://x.com/socialwithaayan/status/2097357944149155908) (yazan [@socialwithaayan](https://x.com/socialwithaayan))
 
 **Blender geometri modeline göre oluşturulan son video görüntüsü.**
 
@@ -569,8 +569,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-217"></a>
-### Örnek 217: [Astra geometrik modelleme ve Seedance video işleme iş akışı](https://x.com/Hacknaut/status/2097366918474924180) (yazan [@Hacknaut](https://x.com/Hacknaut))
+<a id="case-208"></a>
+### Örnek 208: [Astra geometrik modelleme ve Seedance video işleme iş akışı](https://x.com/Hacknaut/status/2097366918474924180) (yazan [@Hacknaut](https://x.com/Hacknaut))
 
 **Blender kil modeli ve Dreamina Seedance 2.5 son render videosu.**
 
@@ -587,8 +587,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-218"></a>
-### Örnek 218: [Blender Gri modelden film benzeri videoya](https://x.com/Deevid_AI/status/2095919830423498910) (yazan [@Deevid_AI](https://x.com/Deevid_AI))
+<a id="case-209"></a>
+### Örnek 209: [Blender Gri modelden film benzeri videoya](https://x.com/Deevid_AI/status/2095919830423498910) (yazan [@Deevid_AI](https://x.com/Deevid_AI))
 
 **Blender gri modelden film benzeri videoya.**
 
@@ -604,8 +604,8 @@ Type: Integration | Date: 2026-09-04
 
 ---
 
-<a id="case-219"></a>
-### Örnek 219: [Astra kullanarak Blender'deki savaş sahnelerini önceden görselleştirme](https://x.com/JSFILMZ0412/status/2097701958400323722) (yazan [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-210"></a>
+### Örnek 210: [Astra kullanarak Blender'deki savaş sahnelerini önceden görselleştirme](https://x.com/JSFILMZ0412/status/2097701958400323722) (yazan [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **Blender savaş sahnesi alanı önizlemesi ve Seedance gerçek hayat tarzı video.**
 
@@ -622,8 +622,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-220"></a>
-### Örnek 220: [Blender animasyonundan Muhteşem videoya](https://x.com/jerrod_lew/status/2096344802371703116) (yazan [@jerrod_lew](https://x.com/jerrod_lew))
+<a id="case-211"></a>
+### Örnek 211: [Blender animasyonundan Muhteşem videoya](https://x.com/jerrod_lew/status/2096344802371703116) (yazan [@jerrod_lew](https://x.com/jerrod_lew))
 
 **Blender 3D sahne ve ana kare MP4, Magnific tarafından sonradan işlenmiştir.**
 
@@ -640,8 +640,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-221"></a>
-### Örnek 221: [Dreamina Kaba Model İşleme Hattını Test Ediyor Dreamina aracılığıyla](https://x.com/heytafsirul/status/2096628093209510143) (yazan [@heytafsirul](https://x.com/heytafsirul))
+<a id="case-212"></a>
+### Örnek 212: [Dreamina Kaba Model İşleme Hattını Test Ediyor Dreamina aracılığıyla](https://x.com/heytafsirul/status/2096628093209510143) (yazan [@heytafsirul](https://x.com/heytafsirul))
 
 **Blender kaba model çıktı videosu.**
 
@@ -658,8 +658,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-222"></a>
-### Örnek 222: [Blender geometrisi](https://x.com/ayniikapoor/status/2097366179639927081) (yazan [@ayniikapoor](https://x.com/ayniikapoor))
+<a id="case-213"></a>
+### Örnek 213: [Blender geometrisi](https://x.com/ayniikapoor/status/2097366179639927081) (yazan [@ayniikapoor](https://x.com/ayniikapoor))
 
 **Görüntü ve düzen kilitli olarak video tamamlandı.**
 
@@ -676,8 +676,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-223"></a>
-### Örnek 223: [, Blender blokajını Five Cats Neon konser videosuna dönüştürüyor](https://x.com/PixVerse/status/2097716985077576159) (yazan [@PixVerse](https://x.com/PixVerse))
+<a id="case-214"></a>
+### Örnek 214: [, Blender blokajını Five Cats Neon konser videosuna dönüştürüyor](https://x.com/PixVerse/status/2097716985077576159) (yazan [@PixVerse](https://x.com/PixVerse))
 
 **Işıklar, ekran ve beş kedi sanatçısının yer aldığı Neon konser videosu.**
 
@@ -692,8 +692,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-224"></a>
-### Örnek 224: [Alanı ve merceği önceden ayarlamak ve video oluşturmak için Blender'yi kullanın](https://x.com/Chengzilhy/status/2097842854467117446) (yazan [@Chengzilhy](https://x.com/Chengzilhy))
+<a id="case-215"></a>
+### Örnek 215: [Alanı ve merceği önceden ayarlamak ve video oluşturmak için Blender'yi kullanın](https://x.com/Chengzilhy/status/2097842854467117446) (yazan [@Chengzilhy](https://x.com/Chengzilhy))
 
 **Blender tarafından oluşturulan 3 boyutlu modül ve Seedance 2.5 tarafından oluşturulan video. 3D sahneler oluşturmak ve önizlemeleri çekmek için GPT-6 Astra'nin Blender'yi aramasına izin verin ve ardından videoları oluşturmak için sonuçları Seedance 2.5'e verin.**
 
@@ -710,8 +710,8 @@ Type: Integration | Date: 2026-09-10
 
 ---
 
-<a id="case-225"></a>
-### Örnek 225: [Şeftali Bahçesi'ni modelledi ve 30 saniyelik kısa filmi kurgu sırasında tamamladı](https://x.com/nicekate8888/status/2096280438717448531) (yazan [@nicekate8888](https://x.com/nicekate8888))
+<a id="case-216"></a>
+### Örnek 216: [Şeftali Bahçesi'ni modelledi ve 30 saniyelik kısa filmi kurgu sırasında tamamladı](https://x.com/nicekate8888/status/2096280438717448531) (yazan [@nicekate8888](https://x.com/nicekate8888))
 
 **Blender sahne, 1 dakikalık lens hareketi ve 30 saniyelik ince düzenleme.**
 
@@ -727,8 +727,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-226"></a>
-### Örnek 226: [, Blender video lensi hareket tasarımına yardımcı olmak için Astra'yı kullanıyor](https://x.com/opener_ai/status/2097480803605418307) (yazan [@opener_ai](https://x.com/opener_ai))
+<a id="case-217"></a>
+### Örnek 217: [, Blender video lensi hareket tasarımına yardımcı olmak için Astra'yı kullanıyor](https://x.com/opener_ai/status/2097480803605418307) (yazan [@opener_ai](https://x.com/opener_ai))
 
 **Referans amaçlı kullanılan lens hareketi ve kamera yolları.**
 

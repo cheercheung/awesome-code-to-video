@@ -11,12 +11,12 @@
 | [Uma foto de dormitório se torna um vídeo de sala em loop](#case-35) | Demo |
 | [usa Remotion para replicar o estilo de vídeo de Devin Jatho](#case-36) | Demo |
 | [Adaptando uma edição salva em uma referência de movimento](#case-37) | Demo |
-| [usa Codex e Remotion para reproduzir a animação do tema DJ](#case-185) | Demo |
-| [Reconstrua a animação editável do vídeo publicado no Canvas](#case-186) | Demo |
-| [reconstruindo o Astra no vídeo de lançamento do HyperFrames](#case-187) | Demo |
-| [Reproduza anúncio do iPhone 17 Pro cena por cena e forneça uma linha do tempo editável](#case-188) | Demo |
-| [Uma referência de anime reconstruída como um curta Three.js](#case-189) | Demo |
-| [Reconstrução de código de animação de referência](#case-190) | Demo |
+| [usa Codex e Remotion para reproduzir a animação do tema DJ](#case-176) | Demo |
+| [Reconstrua a animação editável do vídeo publicado no Canvas](#case-177) | Demo |
+| [reconstruindo o Astra no vídeo de lançamento do HyperFrames](#case-178) | Demo |
+| [Reproduza anúncio do iPhone 17 Pro cena por cena e forneça uma linha do tempo editável](#case-179) | Demo |
+| [Uma referência de anime reconstruída como um curta Three.js](#case-180) | Demo |
+| [Reconstrução de código de animação de referência](#case-181) | Demo |
 
 <a id="case-33"></a>
 ### Caso 33: [Uma animação de tendências reconstruída com código](https://x.com/alexandr_wang/status/2109904717027627374) (por [@alexandr_wang](https://x.com/alexandr_wang))
@@ -97,8 +97,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-185"></a>
-### Caso 185: [usa Codex e Remotion para reproduzir a animação do tema DJ](https://x.com/369Serena/status/2096238284351447502) (por [@369Serena](https://x.com/369Serena))
+<a id="case-176"></a>
+### Caso 176: [usa Codex e Remotion para reproduzir a animação do tema DJ](https://x.com/369Serena/status/2096238284351447502) (por [@369Serena](https://x.com/369Serena))
 
 **Animação de vídeo com tema DJ.**
 
@@ -114,8 +114,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-186"></a>
-### Caso 186: [Reconstrua a animação editável do vídeo publicado no Canvas](https://x.com/higgsfield_ai/status/2096543590159880342) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-177"></a>
+### Caso 177: [Reconstrua a animação editável do vídeo publicado no Canvas](https://x.com/higgsfield_ai/status/2096543590159880342) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Animação editável e composição composta de materiais gerados por Higgsfield.**
 
@@ -129,8 +129,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-187"></a>
-### Caso 187: [reconstruindo o Astra no vídeo de lançamento do HyperFrames](https://x.com/WaterrrMiao/status/2096240164138004729) (por [@WaterrrMiao](https://x.com/WaterrrMiao))
+<a id="case-178"></a>
+### Caso 178: [reconstruindo o Astra no vídeo de lançamento do HyperFrames](https://x.com/WaterrrMiao/status/2096240164138004729) (por [@WaterrrMiao](https://x.com/WaterrrMiao))
 
 **HTML publicando vídeo que pode ser editado na visualização.**
 
@@ -146,8 +146,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-188"></a>
-### Caso 188: [Reproduza anúncio do iPhone 17 Pro cena por cena e forneça uma linha do tempo editável](https://x.com/chatcutapp/status/2096925943575330908) (por [@chatcutapp](https://x.com/chatcutapp))
+<a id="case-179"></a>
+### Caso 179: [Reproduza anúncio do iPhone 17 Pro cena por cena e forneça uma linha do tempo editável](https://x.com/chatcutapp/status/2096925943575330908) (por [@chatcutapp](https://x.com/chatcutapp))
 
 **Reconstrução de anúncio do iPhone 17 Pro, incluindo modelagem 3D, animação, efeitos de movimento e música.**
 
@@ -163,8 +163,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-189"></a>
-### Caso 189: [Uma referência de anime reconstruída como um curta Three.js](https://x.com/anstapnever/status/2119082173387137034) (por [@anstapnever](https://x.com/anstapnever))
+<a id="case-180"></a>
+### Caso 180: [Uma referência de anime reconstruída como um curta Three.js](https://x.com/anstapnever/status/2119082173387137034) (por [@anstapnever](https://x.com/anstapnever))
 
 **A fonte descreve uma reconstrução de código de 77 segundos e diz que a geração de imagem não foi usada.**
 
@@ -178,8 +178,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-190"></a>
-### Caso 190: [Reconstrução de código de animação de referência](https://x.com/Inmerson/status/2107090731630244285) (por [@Inmerson](https://x.com/Inmerson))
+<a id="case-181"></a>
+### Caso 181: [Reconstrução de código de animação de referência](https://x.com/Inmerson/status/2107090731630244285) (por [@Inmerson](https://x.com/Inmerson))
 
 **Amostragem de animação reconstruída visível de cogumelos e pequenas criaturas.**
 

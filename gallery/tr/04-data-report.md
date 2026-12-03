@@ -11,8 +11,8 @@
 | [Ölçü bazında koro uygulama puanı](#case-15) | Demo |
 | [Ekipman ve üst animasyonla bir yapay zeka veri merkezi konsept sahnesi oluşturun](#case-16) | Demo |
 | [Hareket halindeki film türlerinin yüzyılı](#case-17) | Demo |
-| [Fenerler bir konçerto notasından canlandırılmıştır](#case-75) | Demo |
-| [Direct3D 12 Render'da USD mutfak sahnesi](#case-76) | Demo |
+| [Fenerler bir konçerto notasından canlandırılmıştır](#case-74) | Demo |
+| [Direct3D 12 Render'da USD mutfak sahnesi](#case-75) | Demo |
 
 <a id="case-13"></a>
 ### Örnek 13: [LilyPond notasyonu sonata senkronize edildi](https://x.com/imjustnewatai/status/2119919644836347926) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
@@ -90,8 +90,8 @@ Type: Demo | Date: 2026-10-10
 
 ---
 
-<a id="case-75"></a>
-### Örnek 75: [Fenerler bir konçerto notasından canlandırılmıştır](https://x.com/mhmazur/status/2096563272665211268) (yazan [@mhmazur](https://x.com/mhmazur))
+<a id="case-74"></a>
+### Örnek 74: [Fenerler bir konçerto notasından canlandırılmıştır](https://x.com/mhmazur/status/2096563272665211268) (yazan [@mhmazur](https://x.com/mhmazur))
 
 **Python puan olaylarını fener ve su hareketiyle eşleştirir.**
 
@@ -115,8 +115,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-76"></a>
-### Örnek 76: [Direct3D 12 Render'da USD mutfak sahnesi](https://x.com/masafumi/status/2097662568265555973) (yazan [@masafumi](https://x.com/masafumi))
+<a id="case-75"></a>
+### Örnek 75: [Direct3D 12 Render'da USD mutfak sahnesi](https://x.com/masafumi/status/2097662568265555973) (yazan [@masafumi](https://x.com/masafumi))
 
 **Kaynak, kamu USD Kitchen Set'i bir Direct3D 12 performans akışı ile izleyen yol gösterir ve gerçek zamanlı sahneyi kaydeder.**
 

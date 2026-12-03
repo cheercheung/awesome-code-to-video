@@ -11,30 +11,30 @@
 | [Blender 中的 1990 年代玩具广告](#case-3) | Demo |
 | [HTML 重制机器时代风格发布视频](#case-4) | Demo |
 | [六行推出电影简短在HyperFrames](#case-5) | Demo |
-| [代码渲染的汽车商业广告](#case-48) | Demo |
-| [标题卡、信息图表和结束动画](#case-49) | Demo |
-| [一个HyperFrames推出与本地故事](#case-50) | Demo |
-| [以代码为主导的发布影片](#case-51) | Demo |
-| [驱动材料 HyperFrames 拖车](#case-52) | Demo |
-| [Kimi K3.1 在 Three.js 中发布视频](#case-53) | Demo |
-| [受 Netflix 启发的品牌视频](#case-54) | Demo |
-| [在单个工作区中制作启动视频](#case-55) | Demo |
-| [从拍摄到完成的启动工作流程](#case-56) | Demo |
-| [Blender 新闻节目开场动画](#case-57) | Demo |
-| [动画品牌吉祥物](#case-58) | Demo |
-| [个人介绍和滚动媒体工具包](#case-59) | Demo |
-| [3D 分解的产品界面](#case-60) | Demo |
-| [完全用代码构建的产品广告](#case-61) | Demo |
-| [HyperFrames 发布视频](#case-62) | Demo |
-| [Canvas智能手表广告及TTS流程](#case-63) | Demo |
-| [AntSeed 在 Three.js 中发布](#case-64) | Demo |
-| [用于促销的小故障排版](#case-65) | Demo |
-| [在 Remotion 中创建 Tender Scout 广告](#case-66) | Demo |
-| [动作设计师简介中的预告片](#case-67) | Demo |
-| [Three.js 中的管弦乐预发布混音](#case-68) | Demo |
-| [为 AdCar TV 创建 30 到 60 秒的介绍视频](#case-69) | Demo |
-| [为 J-POP 3.0 书籍制作 3D 电子书广告](#case-70) | Demo |
-| [24秒太空主题发布庆祝短片](#case-71) | Demo |
+| [代码渲染的汽车商业广告](#case-47) | Demo |
+| [标题卡、信息图表和结束动画](#case-48) | Demo |
+| [一个HyperFrames推出与本地故事](#case-49) | Demo |
+| [以代码为主导的发布影片](#case-50) | Demo |
+| [驱动材料 HyperFrames 拖车](#case-51) | Demo |
+| [Kimi K3.1 在 Three.js 中发布视频](#case-52) | Demo |
+| [受 Netflix 启发的品牌视频](#case-53) | Demo |
+| [在单个工作区中制作启动视频](#case-54) | Demo |
+| [从拍摄到完成的启动工作流程](#case-55) | Demo |
+| [Blender 新闻节目开场动画](#case-56) | Demo |
+| [动画品牌吉祥物](#case-57) | Demo |
+| [个人介绍和滚动媒体工具包](#case-58) | Demo |
+| [3D 分解的产品界面](#case-59) | Demo |
+| [完全用代码构建的产品广告](#case-60) | Demo |
+| [HyperFrames 发布视频](#case-61) | Demo |
+| [Canvas智能手表广告及TTS流程](#case-62) | Demo |
+| [AntSeed 在 Three.js 中发布](#case-63) | Demo |
+| [用于促销的小故障排版](#case-64) | Demo |
+| [在 Remotion 中创建 Tender Scout 广告](#case-65) | Demo |
+| [动作设计师简介中的预告片](#case-66) | Demo |
+| [Three.js 中的管弦乐预发布混音](#case-67) | Demo |
+| [为 AdCar TV 创建 30 到 60 秒的介绍视频](#case-68) | Demo |
+| [为 J-POP 3.0 书籍制作 3D 电子书广告](#case-69) | Demo |
+| [24秒太空主题发布庆祝短片](#case-70) | Demo |
 
 <a id="case-1"></a>
 ### 案例 1: [品牌 Remotion 营销视频](https://x.com/bridgemindai/status/2095963477542056143) (作者 [@bridgemindai](https://x.com/bridgemindai))
@@ -117,8 +117,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-48"></a>
-### 案例 48: [代码渲染的汽车商业广告](https://x.com/higgsfield_ai/status/2108312022429602298) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-47"></a>
+### 案例 47: [代码渲染的汽车商业广告](https://x.com/higgsfield_ai/status/2108312022429602298) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Higgsfield 将 Claude Motion 和 Katana 用于汽车广告，创作者将其图片场景归因于代码.**
 
@@ -131,8 +131,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-49"></a>
-### 案例 49: [标题卡、信息图表和结束动画](https://x.com/burkenstocks/status/2108297521114271997) (作者 [@burkenstocks](https://x.com/burkenstocks))
+<a id="case-48"></a>
+### 案例 48: [标题卡、信息图表和结束动画](https://x.com/burkenstocks/status/2108297521114271997) (作者 [@burkenstocks](https://x.com/burkenstocks))
 
 **该源演示了如何使用 Claude Motion 制作视频框架的小动画片段.**
 
@@ -145,8 +145,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-50"></a>
-### 案例 50: [一个HyperFrames推出与本地故事](https://x.com/SuguruKun_ai/status/2096133389107769703) (作者 [@SuguruKun_ai](https://x.com/SuguruKun_ai))
+<a id="case-49"></a>
+### 案例 49: [一个HyperFrames推出与本地故事](https://x.com/SuguruKun_ai/status/2096133389107769703) (作者 [@SuguruKun_ai](https://x.com/SuguruKun_ai))
 
 **源信用 HyperFrames 为图像和 Voicebox 为本地创建的讲话在作者自己的声音.**
 
@@ -160,8 +160,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-51"></a>
-### 案例 51: [以代码为主导的发布影片](https://x.com/higgsfield_ai/status/2108370085178138694) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-50"></a>
+### 案例 50: [以代码为主导的发布影片](https://x.com/higgsfield_ai/status/2108370085178138694) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作者发布了一条提示，要求 Claude 和 Katana 检查源视频的合成并将其转换为代码驱动的动作.**
 
@@ -174,8 +174,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-52"></a>
-### 案例 52: [驱动材料 HyperFrames 拖车](https://x.com/genevieve__h/status/2110133407351017847) (作者 [@genevieve__h](https://x.com/genevieve__h))
+<a id="case-51"></a>
+### 案例 51: [驱动材料 HyperFrames 拖车](https://x.com/genevieve__h/status/2110133407351017847) (作者 [@genevieve__h](https://x.com/genevieve__h))
 
 **视频采样观察 HyperFrames 预告片中的介绍以及提供的各种应用材料 Lyria Music 仅根据来源进行描述。**
 
@@ -192,8 +192,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-53"></a>
-### 案例 53: [Kimi K3.1 在 Three.js 中发布视频](https://x.com/Bhavani_00007/status/2113683399680700591) (作者 [@Bhavani_00007](https://x.com/Bhavani_00007))
+<a id="case-52"></a>
+### 案例 52: [Kimi K3.1 在 Three.js 中发布视频](https://x.com/Bhavani_00007/status/2113683399680700591) (作者 [@Bhavani_00007](https://x.com/Bhavani_00007))
 
 **消息人士报道了用 Kimi K3.1 和 Three.js 制作的自主题发布影片。**
 
@@ -209,8 +209,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-54"></a>
-### 案例 54: [受 Netflix 启发的品牌视频](https://x.com/zentalksai/status/2113710465797009464) (作者 [@zentalksai](https://x.com/zentalksai))
+<a id="case-53"></a>
+### 案例 53: [受 Netflix 启发的品牌视频](https://x.com/zentalksai/status/2113710465797009464) (作者 [@zentalksai](https://x.com/zentalksai))
 
 **该源代码展示了 Kimi K3.1 品牌实验，并描述了完全通过生成的代码为创意制作动画.**
 
@@ -224,8 +224,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-55"></a>
-### 案例 55: [在单个工作区中制作启动视频](https://x.com/axultan/status/2108339788701126724) (作者 [@axultan](https://x.com/axultan))
+<a id="case-54"></a>
+### 案例 54: [在单个工作区中制作启动视频](https://x.com/axultan/status/2108339788701126724) (作者 [@axultan](https://x.com/axultan))
 
 **作者报告使用 Claude Motion 和 Katana 从规划到后期制作，进行一小时的端到端运行.**
 
@@ -238,8 +238,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-56"></a>
-### 案例 56: [从拍摄到完成的启动工作流程](https://x.com/higgsfield_ai/status/2108362169163358365) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-55"></a>
+### 案例 55: [从拍摄到完成的启动工作流程](https://x.com/higgsfield_ai/status/2108362169163358365) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **创建者将传统的拍摄和设计工作流程与 Claude 和 Katana 的制作进行了比较，并报告了两个小时的运行时间.**
 
@@ -251,8 +251,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-57"></a>
-### 案例 57: [Blender 新闻节目开场动画](https://x.com/higgsfield_ai/status/2096320620862841139) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-56"></a>
+### 案例 56: [Blender 新闻节目开场动画](https://x.com/higgsfield_ai/status/2096320620862841139) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **新闻片头包含地球、轨道元素和动态标题.**
 
@@ -266,8 +266,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-58"></a>
-### 案例 58: [动画品牌吉祥物](https://x.com/higgsfield_ai/status/2108322424492339297) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-57"></a>
+### 案例 57: [动画品牌吉祥物](https://x.com/higgsfield_ai/status/2108322424492339297) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **创作者将 Claude Motion 和 Katana 结合起来，为品牌吉祥物制作动画.**
 
@@ -280,8 +280,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-59"></a>
-### 案例 59: [个人介绍和滚动媒体工具包](https://x.com/chasen_liao/status/2114194687959740679) (作者 [@chasen_liao](https://x.com/chasen_liao))
+<a id="case-58"></a>
+### 案例 58: [个人介绍和滚动媒体工具包](https://x.com/chasen_liao/status/2114194687959740679) (作者 [@chasen_liao](https://x.com/chasen_liao))
 
 **作者使用 Claude Code 和 DeepSeek V4.1 Flash 构建了两个 Remotion 视频，包括一个 52 秒的媒体工具包.**
 
@@ -295,8 +295,8 @@ Type: Demo | Date: 2026-10-25
 
 ---
 
-<a id="case-60"></a>
-### 案例 60: [3D 分解的产品界面](https://x.com/higgsfield_ai/status/2108324188100686223) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-59"></a>
+### 案例 59: [3D 分解的产品界面](https://x.com/higgsfield_ai/status/2108324188100686223) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **已发布的 Strata 简介要求 Claude Motion 和 Katana 将 UI 屏幕变成分层的三维启动影片.**
 
@@ -317,8 +317,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-61"></a>
-### 案例 61: [完全用代码构建的产品广告](https://x.com/higgsfield_ai/status/2108337982231228481) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-60"></a>
+### 案例 60: [完全用代码构建的产品广告](https://x.com/higgsfield_ai/status/2108337982231228481) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **该消息来源将基于代码的商业广告归功于 Claude Motion 和 Katana.**
 
@@ -331,8 +331,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-62"></a>
-### 案例 62: [HyperFrames 发布视频](https://x.com/hanifproduktif/status/2110182874913910978) (作者 [@hanifproduktif](https://x.com/hanifproduktif))
+<a id="case-61"></a>
+### 案例 61: [HyperFrames 发布视频](https://x.com/hanifproduktif/status/2110182874913910978) (作者 [@hanifproduktif](https://x.com/hanifproduktif))
 
 **明确工作和工具的分工。**
 
@@ -348,8 +348,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-63"></a>
-### 案例 63: [Canvas智能手表广告及TTS流程](https://x.com/Majin_AppSheet/status/2110267143912837215) (作者 [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+<a id="case-62"></a>
+### 案例 62: [Canvas智能手表广告及TTS流程](https://x.com/Majin_AppSheet/status/2110267143912837215) (作者 [@Majin_AppSheet](https://x.com/Majin_AppSheet))
 
 **原始说明 Canvas TTS、Nano Banana 图片和单独制作的音乐合成 自动编辑屏幕录制只是下一步.**
 
@@ -363,8 +363,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-64"></a>
-### 案例 64: [AntSeed 在 Three.js 中发布](https://x.com/AntSeed/status/2113717837168566696) (作者 [@AntSeed](https://x.com/AntSeed))
+<a id="case-63"></a>
+### 案例 63: [AntSeed 在 Three.js 中发布](https://x.com/AntSeed/status/2113717837168566696) (作者 [@AntSeed](https://x.com/AntSeed))
 
 **AntSeed 团队报告使用 Kimi K3.1 Pro 进行 Three.js 发布点，并报告运行结果为 US 0.1016.**
 
@@ -378,8 +378,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-65"></a>
-### 案例 65: [用于促销的小故障排版](https://x.com/higgsfield_ai/status/2108330828216565858) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-64"></a>
+### 案例 64: [用于促销的小故障排版](https://x.com/higgsfield_ai/status/2108330828216565858) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **创建者将动态文本、故障和场景转换识别为该 Katana 广告中的代码渲染层.**
 
@@ -392,8 +392,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-66"></a>
-### 案例 66: [在 Remotion 中创建 Tender Scout 广告](https://x.com/Abdullah_Ops1/status/2096249736349024682) (作者 [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
+<a id="case-65"></a>
+### 案例 65: [在 Remotion 中创建 Tender Scout 广告](https://x.com/Abdullah_Ops1/status/2096249736349024682) (作者 [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
 
 **完整的广告视频。**
 
@@ -409,8 +409,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-67"></a>
-### 案例 67: [动作设计师简介中的预告片](https://x.com/higgsfield_ai/status/2108400820198985759) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-66"></a>
+### 案例 66: [动作设计师简介中的预告片](https://x.com/higgsfield_ai/status/2108400820198985759) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作者将发布预告片的第一个渲染版本归功于 Claude Motion 和 Katana.**
 
@@ -423,8 +423,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-68"></a>
-### 案例 68: [Three.js 中的管弦乐预发布混音](https://x.com/marcthecreatorr/status/2113702615263359305) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-67"></a>
+### 案例 67: [Three.js 中的管弦乐预发布混音](https://x.com/marcthecreatorr/status/2113702615263359305) (作者 [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **创建者报告了预发行电影的多次迭代翻拍，每个可见帧都是用 Three.js 绘制的.**
 
@@ -437,8 +437,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-69"></a>
-### 案例 69: [为 AdCar TV 创建 30 到 60 秒的介绍视频](https://x.com/d4m1n/status/2096258259459964963) (作者 [@d4m1n](https://x.com/d4m1n))
+<a id="case-68"></a>
+### 案例 68: [为 AdCar TV 创建 30 到 60 秒的介绍视频](https://x.com/d4m1n/status/2096258259459964963) (作者 [@d4m1n](https://x.com/d4m1n))
 
 **品牌介绍视频、3D汽车动画和语音配乐。**
 
@@ -455,8 +455,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-70"></a>
-### 案例 70: [为 J-POP 3.0 书籍制作 3D 电子书广告](https://x.com/TeKe0824/status/2096563405041889687) (作者 [@TeKe0824](https://x.com/TeKe0824))
+<a id="case-69"></a>
+### 案例 69: [为 J-POP 3.0 书籍制作 3D 电子书广告](https://x.com/TeKe0824/status/2096563405041889687) (作者 [@TeKe0824](https://x.com/TeKe0824))
 
 **是一款可以通读整本书的三维电子书模型和广告片。**
 
@@ -472,8 +472,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-71"></a>
-### 案例 71: [24秒太空主题发布庆祝短片](https://x.com/takamasa045/status/2096068927415849406) (作者 [@takamasa045](https://x.com/takamasa045))
+<a id="case-70"></a>
+### 案例 70: [24秒太空主题发布庆祝短片](https://x.com/takamasa045/status/2096068927415849406) (作者 [@takamasa045](https://x.com/takamasa045))
 
 **作者使用Astra、HyperFrames和ElevenLabs作为制作工具，围绕Astra的上线和配额重置制作了一段24秒的宇宙庆祝视频。**
 

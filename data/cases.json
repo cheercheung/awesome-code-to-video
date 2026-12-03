@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "published_count": 237,
-  "featured_count": 47,
+  "published_count": 226,
+  "featured_count": 46,
   "categories": {
     "01-launch-promo": 29,
     "02-dev-product": 2,
     "03-explainer": 8,
     "04-data-report": 7,
-    "05-generative-motion": 48,
+    "05-generative-motion": 40,
     "06-code-film": 28,
     "07-3d-render": 47,
     "08-remake": 11,
     "09-code-plus-ai-assets": 41,
-    "10-model-arena": 16
+    "10-model-arena": 13
   },
   "items": [
     {
@@ -1675,42 +1675,6 @@
       ]
     },
     {
-      "id": "ctv-0313",
-      "category": "10-model-arena",
-      "title": "Four models animate a pelican on a bicycle",
-      "source_url": "https://x.com/rubenssoto_ai/status/2110192618269221048",
-      "author": "rubenssoto_ai",
-      "author_url": "https://x.com/rubenssoto_ai",
-      "date": "2026-10-14",
-      "reported_models": [
-        "Gemini 4"
-      ],
-      "stack": [],
-      "number": 45,
-      "featured": true,
-      "takeaway": "The original post shows an SVG cycling test across Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol and GPT-6 Astra.",
-      "body_notes": "",
-      "dedup_key": "x-status:2110192618269221048",
-      "source_post_id": "2110192618269221048",
-      "author_handle": "@rubenssoto_ai",
-      "type": "Evaluation",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 637,
-        "views": 111880,
-        "metrics_as_of": "2026-10-15T04:13:10Z"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp",
-          "play_at": "https://x.com/rubenssoto_ai/status/2110192618269221048"
-        }
-      ]
-    },
-    {
       "id": "ctv-0358",
       "category": "10-model-arena",
       "title": "Four models on a three-dimensional liquid motion test",
@@ -1727,7 +1691,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 46,
+      "number": 45,
       "featured": true,
       "takeaway": "The creator compares the same sloshing effect across four models using Three.js with WebGL.",
       "body_notes": "",
@@ -1764,7 +1728,7 @@
         "GPT-6 Astra"
       ],
       "stack": [],
-      "number": 47,
+      "number": 46,
       "featured": true,
       "takeaway": "The creator shows two browser-code animations and gives a qualitative comparison of the scripts and visual detail.",
       "body_notes": "",
@@ -1803,7 +1767,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 48,
+      "number": 47,
       "featured": false,
       "takeaway": "Higgsfield uses Claude Motion and Katana for an automotive ad whose pictured scenes the creator attributes to code.",
       "body_notes": "",
@@ -1840,7 +1804,7 @@
       "stack": [
         "Claude Motion"
       ],
-      "number": 49,
+      "number": 48,
       "featured": false,
       "takeaway": "The source demonstrates using Claude Motion for the small animated pieces that frame a video.",
       "body_notes": "",
@@ -1877,7 +1841,7 @@
       "stack": [
         "HyperFrames"
       ],
-      "number": 50,
+      "number": 49,
       "featured": false,
       "takeaway": "The source credits HyperFrames for the pictures and Voicebox for a locally generated narration in the author's own voice.",
       "body_notes": "",
@@ -1915,7 +1879,7 @@
       "stack": [
         "Higgsfield Katana"
       ],
-      "number": 51,
+      "number": 50,
       "featured": false,
       "takeaway": "The author publishes a prompt that asks Claude and Katana to inspect the source video's compositions and translate them into code-driven motion.",
       "body_notes": "",
@@ -1952,7 +1916,7 @@
       "stack": [
         "HyperFrames"
       ],
-      "number": 52,
+      "number": 51,
       "featured": false,
       "takeaway": "Video Sampling Observation The introduction in the HyperFrames trailer and the various provided application materials Lyria Music are only described according to the source.",
       "body_notes": "The specific parameters and complete steps of Google Drive, HyperFrames, and Lyria are subject to the original text. Unknown.",
@@ -1994,7 +1958,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 53,
+      "number": 52,
       "featured": false,
       "takeaway": "The source reports a self-themed launch film built with Kimi K3.1 and Three.js.",
       "body_notes": "The author reports a five-minute run and US 1.10.",
@@ -2033,7 +1997,7 @@
         "Python",
         "After Effects"
       ],
-      "number": 54,
+      "number": 53,
       "featured": false,
       "takeaway": "The source presents a Kimi K3.1 branding experiment and describes animating the creative entirely through generated code.",
       "body_notes": "",
@@ -2072,7 +2036,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 55,
+      "number": 54,
       "featured": false,
       "takeaway": "The author reports using Claude Motion and Katana from planning through post-production, with a one-hour end-to-end run.",
       "body_notes": "",
@@ -2108,7 +2072,7 @@
         "Higgsfield Katana",
         "After Effects"
       ],
-      "number": 56,
+      "number": 55,
       "featured": false,
       "takeaway": "The creator compares a conventional shoot-and-design workflow to a Claude and Katana production and reports a two-hour run.",
       "body_notes": "",
@@ -2145,7 +2109,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 57,
+      "number": 56,
       "featured": false,
       "takeaway": "News opening film with earth, orbital elements and dynamic titles.",
       "body_notes": "",
@@ -2184,7 +2148,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 58,
+      "number": 57,
       "featured": false,
       "takeaway": "The creator combines Claude Motion and Katana to animate a branded mascot.",
       "body_notes": "",
@@ -2221,7 +2185,7 @@
       "stack": [
         "Remotion"
       ],
-      "number": 59,
+      "number": 58,
       "featured": false,
       "takeaway": "The author built two Remotion videos with Claude Code and DeepSeek V4.1 Flash, including a 52-second media kit.",
       "body_notes": "",
@@ -2260,7 +2224,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 60,
+      "number": 59,
       "featured": false,
       "takeaway": "The published Strata brief asks Claude Motion and Katana to turn UI screens into a layered three-dimensional launch film.",
       "body_notes": "",
@@ -2298,7 +2262,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 61,
+      "number": 60,
       "featured": false,
       "takeaway": "The source credits Claude Motion and Katana with a first-pass code-based commercial.",
       "body_notes": "",
@@ -2335,7 +2299,7 @@
       "stack": [
         "HyperFrames"
       ],
-      "number": 62,
+      "number": 61,
       "featured": false,
       "takeaway": "Clarify the division of work and tools.",
       "body_notes": "The GeminiApp animation tasks of other authors have different uses. Keep the sources separately.",
@@ -2373,7 +2337,7 @@
       "stack": [
         "Canvas"
       ],
-      "number": 63,
+      "number": 62,
       "featured": false,
       "takeaway": "Original description Canvas TTS, Nano Banana pictures and separately produced music synthesis Automatic editing of screen recording is just the next step.",
       "body_notes": "",
@@ -2411,7 +2375,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 64,
+      "number": 63,
       "featured": false,
       "takeaway": "The AntSeed team reports using Kimi K3.1 Pro for a Three.js launch spot and reports US 0.1016 for the run.",
       "body_notes": "",
@@ -2450,7 +2414,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 65,
+      "number": 64,
       "featured": false,
       "takeaway": "The creator identifies kinetic text, glitches and scene transitions as the code-rendered layers in this Katana spot.",
       "body_notes": "",
@@ -2487,7 +2451,7 @@
       "stack": [
         "Remotion"
       ],
-      "number": 66,
+      "number": 65,
       "featured": false,
       "takeaway": "Complete advertising video.",
       "body_notes": "Astra divides scenes, creates motion, checks frames and corrects them before rendering.",
@@ -2526,7 +2490,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 67,
+      "number": 66,
       "featured": false,
       "takeaway": "The author credits Claude Motion and Katana with the first rendered version of a launch teaser.",
       "body_notes": "",
@@ -2561,7 +2525,7 @@
         "Kimi K3.1"
       ],
       "stack": [],
-      "number": 68,
+      "number": 67,
       "featured": false,
       "takeaway": "The creator reports a multi-iteration remake of a pre-launch film, with every visible frame drawn in Three.js.",
       "body_notes": "",
@@ -2600,7 +2564,7 @@
         "Remotion",
         "FFmpeg"
       ],
-      "number": 69,
+      "number": 68,
       "featured": false,
       "takeaway": "Brand introduction video, 3D car animation and voice soundtrack.",
       "body_notes": "Uses Astra, Remotion, ffmpeg and native Qwen3TTS in existing code/3D viewer repository.",
@@ -2642,7 +2606,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 70,
+      "number": 69,
       "featured": false,
       "takeaway": "is a three-dimensional e-book model and advertising film that can be read through the entire book.",
       "body_notes": "Astra, Blender, and Fish Audio are used to produce narration and sound effect data, and Final Cut Pro is used to add background music.",
@@ -2680,7 +2644,7 @@
       "stack": [
         "HyperFrames"
       ],
-      "number": 71,
+      "number": 70,
       "featured": false,
       "takeaway": "The author created a 24-second universe celebration video around Astra’s launch and quota reset, using Astra, HyperFrames and ElevenLabs as the production tools.",
       "body_notes": "The author created a 24-second universe celebration video around Astra’s launch and quota reset, using Astra, HyperFrames and ElevenLabs.",
@@ -2722,7 +2686,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 72,
+      "number": 71,
       "featured": false,
       "takeaway": "is a three-dimensional teaching video showing the heating position and the sequence of removing solder wire and soldering iron.",
       "body_notes": "Astra and Three.js compile operation demonstrations with the author's own cloned voice and provide reusable teaching prompts. The author shows visual explanations of.",
@@ -2761,7 +2725,7 @@
         "Blender",
         "Python"
       ],
-      "number": 73,
+      "number": 72,
       "featured": false,
       "takeaway": "Video with camera movement, target muscle flashing, human figure, clone dubbing and BGM.",
       "body_notes": "Blender MCP, Python and video synthesis. Multiple rounds of correction of shoes, arms, grip and molding.",
@@ -2797,7 +2761,7 @@
         "GPT-6 Astra"
       ],
       "stack": [],
-      "number": 74,
+      "number": 73,
       "featured": false,
       "takeaway": "The author describes a workflow spanning research, Excalidraw operations, recording, voice synthesis and assembly, then packages it as a skill.",
       "body_notes": "",
@@ -2836,7 +2800,7 @@
         "Python",
         "FFmpeg"
       ],
-      "number": 75,
+      "number": 74,
       "featured": false,
       "takeaway": "Python maps score events to lantern and water motion.",
       "body_notes": "Pillow and NumPy generate frames, and FFmpeg assembles them.",
@@ -2872,7 +2836,7 @@
         "GPT-6 Astra"
       ],
       "stack": [],
-      "number": 76,
+      "number": 75,
       "featured": false,
       "takeaway": "The source demonstrates path tracing the public USD Kitchen Set with a Direct3D 12 rendering workflow and records the real-time scene.",
       "body_notes": "",
@@ -2908,7 +2872,7 @@
       "stack": [
         "Higgsfield Katana"
       ],
-      "number": 77,
+      "number": 76,
       "featured": false,
       "takeaway": "The author attributes all frames to code and describes the resulting sequence as editable.",
       "body_notes": "",
@@ -2946,7 +2910,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 78,
+      "number": 77,
       "featured": false,
       "takeaway": "The source presents a fully code-based motion study created with Claude Motion and Katana.",
       "body_notes": "",
@@ -2981,7 +2945,7 @@
         "Gemini 4 Hydrogen"
       ],
       "stack": [],
-      "number": 79,
+      "number": 78,
       "featured": false,
       "takeaway": "The demo uses Gemini 4 Hydrogen in Google AI Studio to generate a landscape as animated code.",
       "body_notes": "",
@@ -3016,7 +2980,7 @@
         "Gemini 4"
       ],
       "stack": [],
-      "number": 80,
+      "number": 79,
       "featured": false,
       "takeaway": "Video sampling observation: New York skyline drawing and light and dark changes in the frame.",
       "body_notes": "The specific parameters and complete steps of JavaScript and HTML are subject to the original text. Unknown parts will not be filled in.",
@@ -3054,7 +3018,7 @@
       "stack": [
         "SVG"
       ],
-      "number": 81,
+      "number": 80,
       "featured": false,
       "takeaway": "Video sampling to observe the SVG portrait and partial movements of Frieren's character.",
       "body_notes": "Devin’s specific parameters and complete steps are subject to the original text. Unknown parts will not be filled in.",
@@ -3095,7 +3059,7 @@
         "Blender",
         "After Effects"
       ],
-      "number": 82,
+      "number": 81,
       "featured": false,
       "takeaway": "The source reports letting Claude Motion and Katana work on this motion study for three hours.",
       "body_notes": "",
@@ -3130,7 +3094,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 83,
+      "number": 82,
       "featured": false,
       "takeaway": "The source describes giving Fable an open-ended animation brief and reports roughly an hour for the result.",
       "body_notes": "",
@@ -3166,7 +3130,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 84,
+      "number": 83,
       "featured": false,
       "takeaway": "The source shows a tree life cycle animated with Fable 5.5.",
       "body_notes": "",
@@ -3191,44 +3155,6 @@
       ]
     },
     {
-      "id": "ctv-0009",
-      "category": "05-generative-motion",
-      "title": "Pelican SVG animation",
-      "source_url": "https://x.com/DeryaTR_/status/2096000334418038940",
-      "author": "DeryaTR_",
-      "author_url": "https://x.com/DeryaTR_",
-      "date": "2026-09-04",
-      "reported_models": [
-        "GPT-6 Astra"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 85,
-      "featured": false,
-      "takeaway": "Pelican SVG animation.",
-      "body_notes": "The author shows the SVG GIF screen recording generated by Astra with product description. Unverified SVG source code.",
-      "dedup_key": "x-status:2096000334418038940",
-      "source_post_id": "2096000334418038940",
-      "author_handle": "@DeryaTR_",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 313,
-        "views": 21518,
-        "metrics_as_of": "2026-09-06T06:41:06.165707Z"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp",
-          "play_at": "https://x.com/DeryaTR_/status/2096000334418038940"
-        }
-      ]
-    },
-    {
       "id": "ctv-0540",
       "category": "05-generative-motion",
       "title": "One-prompt motion-design study",
@@ -3243,7 +3169,7 @@
       "stack": [
         "Remotion"
       ],
-      "number": 86,
+      "number": 84,
       "featured": false,
       "takeaway": "The author presents a Fable 5.5 motion study generated from one instruction and links their testing context in the original post.",
       "body_notes": "",
@@ -3279,7 +3205,7 @@
         "Gemini 4"
       ],
       "stack": [],
-      "number": 87,
+      "number": 85,
       "featured": false,
       "takeaway": "The tasks and products described in the original text.",
       "body_notes": "Actual results, time and costs are the claims of the source.",
@@ -3315,7 +3241,7 @@
         "Fable 5.2"
       ],
       "stack": [],
-      "number": 88,
+      "number": 86,
       "featured": false,
       "takeaway": "The source reports drawing images in code with Fable 5.2 and adding subtle motion to the result.",
       "body_notes": "",
@@ -3353,7 +3279,7 @@
       "stack": [
         "SVG"
       ],
-      "number": 89,
+      "number": 87,
       "featured": false,
       "takeaway": "The author reports that the first run took about twenty minutes, with no follow-up prompts, and showed the original films side by side without verifying the similarity or success rate frame by frame.",
       "body_notes": "",
@@ -3389,7 +3315,7 @@
       "stack": [
         "Higgsfield Katana"
       ],
-      "number": 90,
+      "number": 88,
       "featured": false,
       "takeaway": "The author shows 3D graphics sequenced through code in Claude and Higgsfield Katana.",
       "body_notes": "",
@@ -3426,7 +3352,7 @@
       "stack": [
         "After Effects"
       ],
-      "number": 91,
+      "number": 89,
       "featured": false,
       "takeaway": "special effects/motion graphics video.",
       "body_notes": "The author directly asked Astra to operate After Effects to produce the video.",
@@ -3464,7 +3390,7 @@
       "stack": [
         "Canvas"
       ],
-      "number": 92,
+      "number": 90,
       "featured": false,
       "takeaway": "Video sampling observation, photo input prompts, and oil painting reconstruction interface that juxtaposes original images and renderings.",
       "body_notes": "",
@@ -3502,7 +3428,7 @@
       "stack": [
         "SVG"
       ],
-      "number": 93,
+      "number": 91,
       "featured": false,
       "takeaway": "Video sampling observation Cartoon characters and lines animation with GEMINI HATER/ME tag.",
       "body_notes": "",
@@ -3540,7 +3466,7 @@
         "Gemini 4 Argon"
       ],
       "stack": [],
-      "number": 94,
+      "number": 92,
       "featured": false,
       "takeaway": "The creator renders both picture and sound in code and links further matched-prompt model runs in the source thread.",
       "body_notes": "",
@@ -3576,7 +3502,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 95,
+      "number": 93,
       "featured": false,
       "takeaway": "The clip animates village activity, boats, waterfalls, lanterns and fireworks.",
       "body_notes": "The author attributes the scene and music to code.",
@@ -3614,7 +3540,7 @@
       "stack": [
         "WebGL/GLSL"
       ],
-      "number": 96,
+      "number": 94,
       "featured": false,
       "takeaway": "JavaScript and custom WebGL/GLSL shader driven animations.",
       "body_notes": "",
@@ -3653,7 +3579,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 97,
+      "number": 95,
       "featured": false,
       "takeaway": "The demo uses Claude Motion and Katana to adjust an existing sequence without regenerating it in full.",
       "body_notes": "",
@@ -3677,44 +3603,6 @@
       ]
     },
     {
-      "id": "ctv-0523",
-      "category": "05-generative-motion",
-      "title": "A cycling pelican drawn as SVG",
-      "source_url": "https://x.com/ItsmeAjayKV/status/2116461400931565791",
-      "author": "ItsmeAjayKV",
-      "author_url": "https://x.com/ItsmeAjayKV",
-      "date": "2026-10-31",
-      "reported_models": [
-        "Fable 5.5"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 98,
-      "featured": false,
-      "takeaway": "The author uses Fable 5.5 to generate the animated benchmark as SVG.",
-      "body_notes": "",
-      "dedup_key": "x-status:2116461400931565791",
-      "source_post_id": "2116461400931565791",
-      "author_handle": "@ItsmeAjayKV",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 82,
-        "views": 4203,
-        "metrics_as_of": "2026-11-02T14:44:30.914451+00:00"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp",
-          "play_at": "https://x.com/marmaduke091/status/2116301812907258341"
-        }
-      ]
-    },
-    {
       "id": "ctv-0617",
       "category": "05-generative-motion",
       "title": "Short animation made in Claude Motion",
@@ -3728,7 +3616,7 @@
       "stack": [
         "Claude Motion"
       ],
-      "number": 99,
+      "number": 96,
       "featured": false,
       "takeaway": "The author posts a finished motion example from Claude Motion with no production benchmark supplied.",
       "body_notes": "",
@@ -3765,7 +3653,7 @@
       "stack": [
         "SVG"
       ],
-      "number": 100,
+      "number": 97,
       "featured": false,
       "takeaway": "The author uses Fable 5.5 to build SVG visuals around a handheld console and shares the animated output.",
       "body_notes": "",
@@ -3804,7 +3692,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 101,
+      "number": 98,
       "featured": false,
       "takeaway": "The author reports a single run in Claude Motion and Katana and describes the generated visuals as editable.",
       "body_notes": "",
@@ -3842,7 +3730,7 @@
         "Claude Motion",
         "Higgsfield Katana"
       ],
-      "number": 102,
+      "number": 99,
       "featured": false,
       "takeaway": "The source demonstrates Claude Motion and Katana within the same code-based production flow.",
       "body_notes": "",
@@ -3866,42 +3754,6 @@
       ]
     },
     {
-      "id": "ctv-0469",
-      "category": "05-generative-motion",
-      "title": "Cycling pelican with an on-screen control panel",
-      "source_url": "https://x.com/leo114119/status/2113228446398877911",
-      "author": "leo114119",
-      "author_url": "https://x.com/leo114119",
-      "date": "2026-10-22",
-      "reported_models": [
-        "Kimi K3.1"
-      ],
-      "stack": [],
-      "number": 103,
-      "featured": false,
-      "takeaway": "The creator shares an animation recording from a Kimi K3.1 test and points out its layout, colors and controls.",
-      "body_notes": "",
-      "dedup_key": "x-status:2113228446398877911",
-      "source_post_id": "2113228446398877911",
-      "author_handle": "@leo114119",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 42,
-        "views": 11297,
-        "metrics_as_of": "2026-10-23T06:18:10Z"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp",
-          "play_at": "https://x.com/leo114119/status/2113228446398877911"
-        }
-      ]
-    },
-    {
       "id": "ctv-0266",
       "category": "05-generative-motion",
       "title": "SVG credit card machine performance test",
@@ -3915,7 +3767,7 @@
       "stack": [
         "SVG"
       ],
-      "number": 104,
+      "number": 100,
       "featured": false,
       "takeaway": "Own Video Showing Isometric Style Swipe Machine Reference is a historical mission reference of different models.",
       "body_notes": "",
@@ -3952,7 +3804,7 @@
         "Gemini 4 Carbon"
       ],
       "stack": [],
-      "number": 105,
+      "number": 101,
       "featured": false,
       "takeaway": "The source credits two Gemini 4 variants with writing the animation code.",
       "body_notes": "No prompt is included in the post.",
@@ -3977,120 +3829,6 @@
       ]
     },
     {
-      "id": "ctv-0281",
-      "category": "05-generative-motion",
-      "title": "Devin SVG Pelican Ride",
-      "source_url": "https://x.com/LiuweijiaVip/status/2110048380412199047",
-      "author": "LiuweijiaVip",
-      "author_url": "https://x.com/LiuweijiaVip",
-      "date": "2026-10-13",
-      "reported_models": [
-        "Gemini 4"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 106,
-      "featured": false,
-      "takeaway": "Video sampling observation Devin generated a pelican riding a green car and controlling buttons.",
-      "body_notes": "Devin’s specific parameters and complete steps are subject to the original text. Unknown parts will not be filled in.",
-      "dedup_key": "x-status:2110048380412199047",
-      "source_post_id": "2110048380412199047",
-      "author_handle": "@LiuweijiaVip",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 31,
-        "views": 16981,
-        "metrics_as_of": "2026-10-15T04:13:50Z"
-      },
-      "prompt_provenance": "original-public-post",
-      "prompt_path": "prompts/ctv-0281.md",
-      "prompt_text": "创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制",
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp",
-          "play_at": "https://x.com/LiuweijiaVip/status/2110048380412199047"
-        }
-      ]
-    },
-    {
-      "id": "ctv-0307",
-      "category": "05-generative-motion",
-      "title": "SVG Pelican Classic Test",
-      "source_url": "https://x.com/berryxia/status/2110153188192248026",
-      "author": "berryxia",
-      "author_url": "https://x.com/berryxia",
-      "date": "2026-10-13",
-      "reported_models": [
-        "Gemini 4"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 107,
-      "featured": false,
-      "takeaway": "Video Sample Observation Red bicycle, speedometer and SVG pelican on coast background.",
-      "body_notes": "",
-      "dedup_key": "x-status:2110153188192248026",
-      "source_post_id": "2110153188192248026",
-      "author_handle": "@berryxia",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 26,
-        "views": 8927,
-        "metrics_as_of": "2026-10-15T04:13:14Z"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp",
-          "play_at": "https://x.com/berryxia/status/2110153188192248026"
-        }
-      ]
-    },
-    {
-      "id": "ctv-0324",
-      "category": "05-generative-motion",
-      "title": "Pelican animation bypasses tool selection test for SVG",
-      "source_url": "https://x.com/GKev1n/status/2110346623847170289",
-      "author": "GKev1n",
-      "author_url": "https://x.com/GKev1n",
-      "date": "2026-10-14",
-      "reported_models": [
-        "Gemini 4"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 108,
-      "featured": false,
-      "takeaway": "The author reports that the model calls the image and graphics pipelines instead of the SVG code.",
-      "body_notes": "Preserve tool routing differences are not equivalent to SVG capability success.",
-      "dedup_key": "x-status:2110346623847170289",
-      "source_post_id": "2110346623847170289",
-      "author_handle": "@GKev1n",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 22,
-        "views": 17066,
-        "metrics_as_of": "2026-10-15T03:02:11Z"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp",
-          "play_at": "https://x.com/GKev1n/status/2110346623847170289"
-        }
-      ]
-    },
-    {
       "id": "ctv-0034",
       "category": "05-generative-motion",
       "title": "Four photos are coded to generate scene videos",
@@ -4102,7 +3840,7 @@
         "GPT-6 Astra"
       ],
       "stack": [],
-      "number": 109,
+      "number": 102,
       "featured": false,
       "takeaway": "The author used Astra to convert 4 photos into code-generated videos in Codex.",
       "body_notes": "He said there was no z-fighting in the previous Fable results. The author used Astra in Codex to convert 4 photos into code-generated videos. He said there was no z-fighting in the previous Fable results.",
@@ -4140,7 +3878,7 @@
       "stack": [
         "HyperFrames"
       ],
-      "number": 110,
+      "number": 103,
       "featured": false,
       "takeaway": "Reports an issue with large amounts of text surrounding the screen.",
       "body_notes": "Keep specific negative results and do not extend to all animation task conclusions.",
@@ -4176,7 +3914,7 @@
         "GPT-6 Astra"
       ],
       "stack": [],
-      "number": 111,
+      "number": 104,
       "featured": false,
       "takeaway": "Rive animation effects include static styles for model drawing and animation control implemented through state machines.",
       "body_notes": "Use Computer Use to operate Rive. It is first implemented by the model using a script. After the second correction, the model draws a static style and uses a state machine to.",
@@ -4201,44 +3939,6 @@
       ]
     },
     {
-      "id": "ctv-0288",
-      "category": "05-generative-motion",
-      "title": "SVG Pelican animation without JS",
-      "source_url": "https://x.com/procesor_x/status/2110056817728369054",
-      "author": "procesor_x",
-      "author_url": "https://x.com/procesor_x",
-      "date": "2026-10-13",
-      "reported_models": [
-        "Gemini 4"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 112,
-      "featured": false,
-      "takeaway": "Video sampling observation HTML/SVG animation of a pelican riding a green bicycle on the seaside.",
-      "body_notes": "",
-      "dedup_key": "x-status:2110056817728369054",
-      "source_post_id": "2110056817728369054",
-      "author_handle": "@procesor_x",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 18,
-        "views": 2000,
-        "metrics_as_of": "2026-10-15T04:13:45Z"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp",
-          "play_at": "https://x.com/procesor_x/status/2110056817728369054"
-        }
-      ]
-    },
-    {
       "id": "ctv-0272",
       "category": "05-generative-motion",
       "title": "Daisy Bell SVG Spectrum",
@@ -4252,7 +3952,7 @@
       "stack": [
         "SVG"
       ],
-      "number": 113,
+      "number": 105,
       "featured": false,
       "takeaway": "Video sampling observation Daisy Bell spectrum curve panel does not monitor the verification audio.",
       "body_notes": "",
@@ -4288,7 +3988,7 @@
         "GPT-6 Astra"
       ],
       "stack": [],
-      "number": 114,
+      "number": 106,
       "featured": false,
       "takeaway": "2891 frames of graphic animation, synthesized music and neural voice narration.",
       "body_notes": "Let Astra named Ember generate code self-portraits. Characters mathematically transform between spirals, tunnels, flowers, galaxies and other structures.",
@@ -4326,7 +4026,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 115,
+      "number": 107,
       "featured": false,
       "takeaway": "448 panels, 7 layers of continuously deforming Blender geometric art.",
       "body_notes": "",
@@ -4351,40 +4051,6 @@
       ]
     },
     {
-      "id": "ctv-0351",
-      "category": "05-generative-motion",
-      "title": "Pelican SVG generation and animation",
-      "source_url": "https://x.com/simonw/status/2094938927727804684",
-      "author": "simonw",
-      "author_url": "https://x.com/simonw",
-      "date": "2026-09-02",
-      "reported_models": [
-        "Fable 5.1"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 116,
-      "featured": false,
-      "takeaway": "Max file produces Pelican SVG and then animates it separately.",
-      "body_notes": "The cost and step-by-step process are disclosed. It is not a one-shot.",
-      "dedup_key": "x-status:2094938927727804684",
-      "source_post_id": "2094938927727804684",
-      "author_handle": "@simonw",
-      "type": "Demo",
-      "assets": {},
-      "metrics_snapshot": {},
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp",
-          "play_at": "https://x.com/simonw/status/2094938927727804684"
-        }
-      ]
-    },
-    {
       "id": "ctv-0647",
       "category": "05-generative-motion",
       "title": "A calligraphy machine in motion",
@@ -4396,7 +4062,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 117,
+      "number": 108,
       "featured": false,
       "takeaway": "The author asked Opus 5.6 to choose its own subject and then produce an animated video of the machine.",
       "body_notes": "",
@@ -4428,7 +4094,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 118,
+      "number": 109,
       "featured": false,
       "takeaway": "music animation made by opus 5.6. everything you see was made by opus routed model purely by code in single html file. model was given choice to pick any public domain song and recreate it from scratch using code, omg it cooked.",
       "body_notes": "",
@@ -4460,7 +4126,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 119,
+      "number": 110,
       "featured": false,
       "takeaway": "The creator shares the result of a single-prompt animation trial and notes shortcomings in the cow's movement.",
       "body_notes": "",
@@ -4492,7 +4158,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 120,
+      "number": 111,
       "featured": false,
       "takeaway": "The source shows a three-minute animated film with an original score, made from one brief according to its author.",
       "body_notes": "",
@@ -4528,7 +4194,7 @@
         "Sonnet 5.5"
       ],
       "stack": [],
-      "number": 121,
+      "number": 112,
       "featured": false,
       "takeaway": "The creator says Sonnet 5.5 drew the animated frames in JavaScript for this film under one minute.",
       "body_notes": "",
@@ -4565,7 +4231,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 122,
+      "number": 113,
       "featured": false,
       "takeaway": "The author reports parallel work by eight teams and roughly three hours to a code-rendered result.",
       "body_notes": "",
@@ -4603,7 +4269,7 @@
       "stack": [
         "Python"
       ],
-      "number": 123,
+      "number": 114,
       "featured": false,
       "takeaway": "The author credits Fable 5.5 with generating the pictures, score and effects in Python for a 66-second short.",
       "body_notes": "",
@@ -4645,7 +4311,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 124,
+      "number": 115,
       "featured": false,
       "takeaway": "The source identifies code and Blender as the visual pipeline, with ElevenLabs supplied for the spoken audio.",
       "body_notes": "",
@@ -4681,7 +4347,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 125,
+      "number": 116,
       "featured": false,
       "takeaway": "The creator reports a code-only short and describes splitting the production across six agent teams.",
       "body_notes": "",
@@ -4719,7 +4385,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 126,
+      "number": 117,
       "featured": false,
       "takeaway": "The Three.js short uses frames rendered in code and synthesized sound, according to its creator.",
       "body_notes": "",
@@ -4757,7 +4423,7 @@
       "stack": [
         "Python"
       ],
-      "number": 127,
+      "number": 118,
       "featured": false,
       "takeaway": "The creator reports code-generated frames and a 19-hour production across multiple agent teams.",
       "body_notes": "",
@@ -4795,7 +4461,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 128,
+      "number": 119,
       "featured": false,
       "takeaway": "The creator reports 16 shots and roughly 3,000 rendered frames, with the visuals made in Three.js.",
       "body_notes": "",
@@ -4831,7 +4497,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 129,
+      "number": 120,
       "featured": false,
       "takeaway": "The video takes one story brief from early civilization to the present.",
       "body_notes": "The author reports using code for every frame.",
@@ -4867,7 +4533,7 @@
         "Fable 5.2"
       ],
       "stack": [],
-      "number": 130,
+      "number": 121,
       "featured": false,
       "takeaway": "A 3D film follows scientific discovery from early history to a speculative future.",
       "body_notes": "",
@@ -4906,7 +4572,7 @@
         "Three.js",
         "After Effects"
       ],
-      "number": 131,
+      "number": 122,
       "featured": false,
       "takeaway": "The author describes a 78-second animated sequence built with Three.js without source image generation.",
       "body_notes": "",
@@ -4942,7 +4608,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 132,
+      "number": 123,
       "featured": false,
       "takeaway": "The author reports asking Claude Code for one 60-second short that combines scene art, animation and music.",
       "body_notes": "",
@@ -4978,7 +4644,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 133,
+      "number": 124,
       "featured": false,
       "takeaway": "The creator reports generating the models and animated scenes in code over roughly an hour.",
       "body_notes": "",
@@ -5016,7 +4682,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 134,
+      "number": 125,
       "featured": false,
       "takeaway": "The creator reports drawing the bazaar in Three.js and cutting the result into a 21.5-second film.",
       "body_notes": "",
@@ -5052,7 +4718,7 @@
         "Fable 5.5"
       ],
       "stack": [],
-      "number": 135,
+      "number": 126,
       "featured": false,
       "takeaway": "The motion study uses abrupt accent frames during a stylized duel.",
       "body_notes": "The source includes the initial animation brief.",
@@ -5092,7 +4758,7 @@
         "Blender",
         "Python"
       ],
-      "number": 136,
+      "number": 127,
       "featured": false,
       "takeaway": "The author used Fable 5.2 for the brief, Opus 5.5 for production, and Blender with Python for the visuals.",
       "body_notes": "",
@@ -5130,7 +4796,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 137,
+      "number": 128,
       "featured": false,
       "takeaway": "Maintenance train short film and Blender scene in rain, fog and Brutalist architecture.",
       "body_notes": "Providing the idea of a train traveling through an abandoned city, leaving the model to handle modeling, materials, lighting, environment and photography.",
@@ -5168,7 +4834,7 @@
       "stack": [
         "Remotion"
       ],
-      "number": 138,
+      "number": 129,
       "featured": false,
       "takeaway": "A travel video that includes maps, titles, illustrations, transitions and soundtracks.",
       "body_notes": "Astra screens photos, obtains supplementary videos and royalty-free music, plans narratives and writes copy, draws animated maps and characters, and then uses Remotion animation to edit and export according to.",
@@ -5206,7 +4872,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 139,
+      "number": 130,
       "featured": false,
       "takeaway": "Brittany street scene short film.",
       "body_notes": "Users give reference and feedback. Astra finds assets, builds Blender scenes, renders, and edits. There are user feedback and external assets. It cannot be said that there is zero material and zero labor.",
@@ -5238,7 +4904,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 140,
+      "number": 131,
       "featured": false,
       "takeaway": "The creator attributes the clip to Three.js and reports no external assets.",
       "body_notes": "",
@@ -5270,7 +4936,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 141,
+      "number": 132,
       "featured": false,
       "takeaway": "Pure code, no external assets used.",
       "body_notes": "Music, song, visuals: everything is code.",
@@ -5302,7 +4968,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 142,
+      "number": 133,
       "featured": false,
       "takeaway": "The creator reports using about 158,000 cubes in a 30-second code-rendered timeline.",
       "body_notes": "",
@@ -5336,7 +5002,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 143,
+      "number": 134,
       "featured": false,
       "takeaway": "Fable 5.2 just built a Bugatti Tourbillon in Blender.",
       "body_notes": "It modeled every part, including the interior, then rendered the cinematic.",
@@ -5374,7 +5040,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 144,
+      "number": 135,
       "featured": false,
       "takeaway": "The source posts a separate demonstration film after modeling the pavilion and credits Astra and Blender.",
       "body_notes": "",
@@ -5412,7 +5078,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 145,
+      "number": 136,
       "featured": false,
       "takeaway": "Blender Castle and video.",
       "body_notes": "The author uses Blender MCP and claims that it takes 1 hour including the video. The old castle cited is Opus and is not included in the Astra results.",
@@ -5450,7 +5116,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 146,
+      "number": 137,
       "featured": false,
       "takeaway": "The author credits Kimi K3.1 Pro and Blender for building the assets and assembling, rendering and recording the airport scene.",
       "body_notes": "",
@@ -5489,7 +5155,7 @@
         "Three.js",
         "Blender"
       ],
-      "number": 147,
+      "number": 138,
       "featured": false,
       "takeaway": "The creator demonstrates DeepSeek V4.1 Flash in a Blender and Three.js video workflow.",
       "body_notes": "The comparison comment is subjective.",
@@ -5527,7 +5193,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 148,
+      "number": 139,
       "featured": false,
       "takeaway": "Brick design, parts list and 4K demo.",
       "body_notes": "Designed in Astra using Bricklink Studio and rendered in Blender.",
@@ -5565,7 +5231,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 149,
+      "number": 140,
       "featured": false,
       "takeaway": "Taj Mahal Blender rendering video.",
       "body_notes": "",
@@ -5603,7 +5269,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 150,
+      "number": 141,
       "featured": false,
       "takeaway": "Notre Dame de Paris model and animation.",
       "body_notes": "Astra modeled and animated block by block with the help of Higgsfield plug-in. The platform reports using 22874 blocks.",
@@ -5641,7 +5307,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 151,
+      "number": 142,
       "featured": false,
       "takeaway": "The source reports a day from prompt to clip, including 16 hours of rendering and additional preview work.",
       "body_notes": "",
@@ -5680,7 +5346,7 @@
         "Blender",
         "Python"
       ],
-      "number": 152,
+      "number": 143,
       "featured": false,
       "takeaway": "Video sampling observation Enterprise spacecraft model in the starry sky.",
       "body_notes": "The modeling method and synthesized theme music are only according to the author's instructions. The specific parameters and complete steps of Autodesk Fusion, Blender, and Python are subject to the original text. Unknown.",
@@ -5723,7 +5389,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 153,
+      "number": 144,
       "featured": false,
       "takeaway": "Blender model and animated scene of OP-XY synthesizer.",
       "body_notes": "Provide 6 photos and 1 reference video to Astra controlled by MCP Blender. Author shows reconstructed model and animated scene.",
@@ -5761,7 +5427,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 154,
+      "number": 145,
       "featured": false,
       "takeaway": "Three.js reconstruction results including geometry, materials, lights and motion.",
       "body_notes": "",
@@ -5799,7 +5465,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 155,
+      "number": 146,
       "featured": false,
       "takeaway": "The creator reports modeling the assembly in code and describes the relationship between the part inventory and the film brief.",
       "body_notes": "",
@@ -5837,7 +5503,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 156,
+      "number": 147,
       "featured": false,
       "takeaway": "Environment model, three views, binding characters and video reproduction.",
       "body_notes": "Astra extracts three views and builds the environment. Tripo generates characters. Astra binds and reproduces the scene.",
@@ -5875,7 +5541,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 157,
+      "number": 148,
       "featured": false,
       "takeaway": "is a 15-second five-shot suspense clip and dynamic white model around two people crossing the descending gate.",
       "body_notes": "Astra operates Blender to form a dynamic white model. The video generation combines the male and female character makeup pictures and the scene style diagram to control the movements,.",
@@ -5913,7 +5579,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 158,
+      "number": 149,
       "featured": false,
       "takeaway": "rendered flower shop exploded view animation and editable Blender 3D project file.",
       "body_notes": "",
@@ -5951,7 +5617,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 159,
+      "number": 150,
       "featured": false,
       "takeaway": "The author reports coding the sets, character and car in Blender, then rendering a 4K trailer.",
       "body_notes": "",
@@ -5989,7 +5655,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 160,
+      "number": 151,
       "featured": false,
       "takeaway": "The author first used Astra to render the donut model in Blender for about 10 minutes, and then asked to show the video to get the frosting falling animation and camera movement.",
       "body_notes": "The author first used Astra to render the donut model in Blender for about 10 minutes, and then asked to show the video.",
@@ -6027,7 +5693,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 161,
+      "number": 152,
       "featured": false,
       "takeaway": "MacBook Pro model and demonstration film.",
       "body_notes": "The author asked Astra to model and generate the video.",
@@ -6065,7 +5731,7 @@
       "stack": [
         "Python"
       ],
-      "number": 162,
+      "number": 153,
       "featured": false,
       "takeaway": "Video sampling observation of black holes, accretion rings and close-up changes in the starry sky.",
       "body_notes": "The specific parameters and complete steps of Python are subject to the original text. Unknown parts will not be filled in.",
@@ -6103,7 +5769,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 163,
+      "number": 154,
       "featured": false,
       "takeaway": "A Blender scene of arranging the six spiers of the pulpit based on the document.",
       "body_notes": "Astra started from the picture and video to find the 1946 document. The description of the six spires on page 98 was quoted in the modeling code.",
@@ -6142,7 +5808,7 @@
         "Blender",
         "Python"
       ],
-      "number": 164,
+      "number": 155,
       "featured": false,
       "takeaway": "Video sampling observation Abstract sphere and line animation Blender interface details are not shown in the sample.",
       "body_notes": "The specific parameters and complete steps of Blender and Python are subject to the original text. Unknown parts will not be filled in.",
@@ -6180,7 +5846,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 165,
+      "number": 156,
       "featured": false,
       "takeaway": "Black hole 3D scene and Higgsfield film.",
       "body_notes": "Astra built the Blender model and Higgsfield completed the film processing.",
@@ -6218,7 +5884,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 166,
+      "number": 157,
       "featured": false,
       "takeaway": "Tripo created T-Rex model rigged and animated by Astra and rendered using Three.js.",
       "body_notes": "The T-Rex model created by Tripo was rigged and animated by Astra and rendered using Three.js.",
@@ -6256,7 +5922,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 167,
+      "number": 158,
       "featured": false,
       "takeaway": "The author requested in the Medium file to generate the Astra stranded ship in the sea through Blender MCP modeling and animation.",
       "body_notes": "It took about 40 minutes. The author requested in the Medium file to generate Astra, a stranded ship in the sea, modeled and animated through Blender MCP, which took.",
@@ -6294,7 +5960,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 168,
+      "number": 159,
       "featured": false,
       "takeaway": "Animation attempt that does not match target reference.",
       "body_notes": "Use Astra High to juxtapose Blender output with reference video.",
@@ -6332,7 +5998,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 169,
+      "number": 160,
       "featured": false,
       "takeaway": "can be broken down into 1025 modeled objects for camera animation.",
       "body_notes": "Astra modeled and animated in Blender by Higgsfield.",
@@ -6370,7 +6036,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 170,
+      "number": 161,
       "featured": false,
       "takeaway": "Video sampling observation: Flying dragon model movement, wings and coast.",
       "body_notes": "Tripo mesh and Blender action chain according to the author's instructions. Tripo 3D browser control, Blender MCP. The specific parameters and complete steps are subject to the original text. Unknown parts will not be filled.",
@@ -6408,7 +6074,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 171,
+      "number": 162,
       "featured": false,
       "takeaway": "Video sampling observation of the ring-shaped space station and cabin above the Earth.",
       "body_notes": "The specific parameters and complete steps of Mixar and Blender are subject to the original text. Unknown parts will not be filled in.",
@@ -6446,7 +6112,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 172,
+      "number": 163,
       "featured": false,
       "takeaway": "15 seconds school running animation.",
       "body_notes": "Give Astra a command to use Blender to create a running pictogram in the school. The author thinks the graphics are better than 5.6.",
@@ -6484,7 +6150,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 173,
+      "number": 164,
       "featured": false,
       "takeaway": "The author took photos of the Astra coffee shop.",
       "body_notes": "Rebuilt the wooden ceiling, light strips, roasters, shelves and plants. Generated a 15-second vertical screen tour and editable Blender project. Acknowledging that the degree of restoration still needs to be improved. The author's photo of the Astra.",
@@ -6522,7 +6188,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 174,
+      "number": 165,
       "featured": false,
       "takeaway": "Sculpted, textured, rendered and animated bat.",
       "body_notes": "Source says Astra was done in 60 consecutive seconds from the base mesh.",
@@ -6560,7 +6226,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 175,
+      "number": 166,
       "featured": false,
       "takeaway": "is a screen recording of the production process of Blender 3D video based on Taiga character and with edited subtitles.",
       "body_notes": "Let Astra operate Blender through Computer Use to provide character illustrations, which requires simultaneous screen recording, editing and subtitles. The author said that the.",
@@ -6598,7 +6264,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 176,
+      "number": 167,
       "featured": false,
       "takeaway": "A 3D mechanical animation modeled after Theo Jansen Strandbeest.",
       "body_notes": "Ask Astra if you can make this structure in Blender and get a demonstration.",
@@ -6636,7 +6302,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 177,
+      "number": 168,
       "featured": false,
       "takeaway": "The source presents a clip made from a text brief using Astra, Blender and the Renoise command-line workflow.",
       "body_notes": "",
@@ -6674,7 +6340,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 178,
+      "number": 169,
       "featured": false,
       "takeaway": "3D character model that can move, change expressions and dance.",
       "body_notes": "Build the character and rig and animate it in Blender.",
@@ -6710,7 +6376,7 @@
         "Fable 5.1"
       ],
       "stack": [],
-      "number": 179,
+      "number": 170,
       "featured": false,
       "takeaway": "The team says Fable 5.1 starts from a photo of the land, designs and renders the house, and then generates a cinematic tour through code.",
       "body_notes": "Specific tooling and dimensional accuracy were not disclosed.",
@@ -6742,7 +6408,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 180,
+      "number": 171,
       "featured": false,
       "takeaway": "Opus 5.6 made this in pure code.",
       "body_notes": "Now tell me is this not anime worthy or video gen worthy.",
@@ -6776,7 +6442,7 @@
       "stack": [
         "Python"
       ],
-      "number": 181,
+      "number": 172,
       "featured": false,
       "takeaway": "Claude Opus 5.6 drew every frame of this in Python.",
       "body_notes": "No image or video model.",
@@ -6808,7 +6474,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 182,
+      "number": 173,
       "featured": false,
       "takeaway": "The clip separates and reassembles a skeletal watch to show gears and springs.",
       "body_notes": "Rendering details are limited to the source account.",
@@ -6840,7 +6506,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 183,
+      "number": 174,
       "featured": false,
       "takeaway": "Opus 5.6 is killing video gen.",
       "body_notes": "Everything is pure code, built entirely from scratch by Opus 5.6 / Claude next model. At this rate, in the coming months, we might not even need video gen models Everything will be from code.",
@@ -6872,7 +6538,7 @@
         "Opus 5.6"
       ],
       "stack": [],
-      "number": 184,
+      "number": 175,
       "featured": false,
       "takeaway": "The source presents a miniature watch scene animated with Opus 5.6 and reports a 50-minute run.",
       "body_notes": "",
@@ -6906,7 +6572,7 @@
       "stack": [
         "Remotion"
       ],
-      "number": 185,
+      "number": 176,
       "featured": false,
       "takeaway": "DJ theme video animation.",
       "body_notes": "Astra combines Codex and Remotion to cite other authors' Apple product animations as a method reference. The author reports for 5 minutes.",
@@ -6945,7 +6611,7 @@
         "Canvas",
         "After Effects"
       ],
-      "number": 186,
+      "number": 177,
       "featured": false,
       "takeaway": "Editable animation and compositing composed of Higgsfield generated materials.",
       "body_notes": "",
@@ -6983,7 +6649,7 @@
       "stack": [
         "HyperFrames"
       ],
-      "number": 187,
+      "number": 178,
       "featured": false,
       "takeaway": "HTML publishing video that can be edited in preview.",
       "body_notes": "Astra combined with HyperFrames to redo the official publishing video inspired by vedu boi.",
@@ -7021,7 +6687,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 188,
+      "number": 179,
       "featured": false,
       "takeaway": "iPhone 17 Pro ad reconstruction including 3D modeling, animation, motion effects and music.",
       "body_notes": "Astra creates the Blender 3D scene with code from the ad reference and then enters ChatCut to complete editing, motion effects and music. The platform demonstrates the ad reconstruction process without.",
@@ -7059,7 +6725,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 189,
+      "number": 180,
       "featured": false,
       "takeaway": "The source describes a 77-second code rebuild and says that image generation was not used.",
       "body_notes": "",
@@ -7095,7 +6761,7 @@
         "Gemini 4"
       ],
       "stack": [],
-      "number": 190,
+      "number": 181,
       "featured": false,
       "takeaway": "Sampling visible reconstructed animation of mushrooms and small creatures.",
       "body_notes": "The second paragraph is the original reference animation.",
@@ -7133,7 +6799,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 191,
+      "number": 182,
       "featured": false,
       "takeaway": "canyon and car animation playblast and Seedance video process.",
       "body_notes": "Astra generates the canyon car animation in Blender, exports the lens motion reference, and then sends it to Seedance2.5 together with the image reference.",
@@ -7175,7 +6841,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 192,
+      "number": 183,
       "featured": false,
       "takeaway": "Three.js ancient Indian kingdom and Seedance redraw comparison.",
       "body_notes": "The author uses Astra to build the Three.js world and then submits the screen recording to Seedance2.5.",
@@ -7215,7 +6881,7 @@
         "GPT-6 Astra"
       ],
       "stack": [],
-      "number": 193,
+      "number": 184,
       "featured": false,
       "takeaway": "GPT-6 Astra provides the geometry for the Great Pyramid scene, and Seedance 2.5 renders the final images.",
       "body_notes": "",
@@ -7257,7 +6923,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 194,
+      "number": 185,
       "featured": false,
       "takeaway": "Final rendered video with locked shot and layout.",
       "body_notes": "Astra encoded geometry passed into Dreamina via Blender and Clay Renderer Plugin and rendered by Seedance 2.5.",
@@ -7300,7 +6966,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 195,
+      "number": 186,
       "featured": false,
       "takeaway": "Astra calls the video process of Seedance2.5 after creating the scene and controlling the camera.",
       "body_notes": "",
@@ -7342,7 +7008,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 196,
+      "number": 187,
       "featured": false,
       "takeaway": "Final video footage generated by Dreamina.",
       "body_notes": "Complex geometry encoding handled by Astra. Model fed into Dreamina via Blender and Clay Renderer Plugin. Rendered by Seedance.",
@@ -7385,7 +7051,7 @@
       "stack": [
         "Claude Motion"
       ],
-      "number": 197,
+      "number": 188,
       "featured": false,
       "takeaway": "The demo uses Claude Motion for the graphics and Invideo MCP for additional visual assets.",
       "body_notes": "",
@@ -7422,7 +7088,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 198,
+      "number": 189,
       "featured": false,
       "takeaway": "Tokyo city three-dimensional scene, plane and helicopter collision scene and the results of Seedance 2.5 video.",
       "body_notes": "Use GPT-6 Astra combined with Blender to produce 3D content, and then hand it over to Seedance 2.5 for video. The original post stated that the 3D production took about 2 hours and the.",
@@ -7460,7 +7126,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 199,
+      "number": 190,
       "featured": false,
       "takeaway": "Comparison of the Seedance effect between the character preview and the block alternative.",
       "body_notes": "Astra previewed in Blender. The thin characters lead to stiff movements. Use blocks instead to match the image appearance reference.",
@@ -7502,7 +7168,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 200,
+      "number": 191,
       "featured": false,
       "takeaway": "The white form of the curved building contrasts with the coconut grove environment.",
       "body_notes": "",
@@ -7545,7 +7211,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 201,
+      "number": 192,
       "featured": false,
       "takeaway": "Fly-through demonstration of subatomic particles to atoms, molecules and compounds.",
       "body_notes": "Astra produced Blender preview and Higgsfield completed the final rendering and side-by-side comparison.",
@@ -7583,7 +7249,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 202,
+      "number": 193,
       "featured": false,
       "takeaway": "3D model of pterosaur skull, ಜ ವ body shape restoration and animation video.",
       "body_notes": "Research papers, museum materials and fossil specimens. After analyzing the shape and proportion of the skull, use Blender MCP for 3D restoration, regenerate the biological form and video.",
@@ -7625,7 +7291,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 203,
+      "number": 194,
       "featured": false,
       "takeaway": "Video footage rendered with Seedance 2.5 and processed by CapCut PC.",
       "body_notes": "Astra encodes scene geometry and maintains composition. Import into Blender and transfer to Dreamina with one click via the Clay Renderer plug-in. Seedance 2.5 or 2.0 is responsible for the final visual rendering.",
@@ -7663,7 +7329,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 204,
+      "number": 195,
       "featured": false,
       "takeaway": "A demonstration of the rough model and Seedance film that maintains the camera layout.",
       "body_notes": "The author describes the challenges. Astra code geometry, Blender modeling, and ClayRenderer are handed over to DreaminaSeedance2.5.",
@@ -7706,7 +7372,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 205,
+      "number": 196,
       "featured": false,
       "takeaway": "Finished video rendered by Seedance 2.5.",
       "body_notes": "Astra wrote the geometry Blender generated the scene Clay Renderer Plugin transferred the model Seedance 2.5 added the final visual style. Forming a workflow from code to 3D scene to finished video.",
@@ -7749,7 +7415,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 206,
+      "number": 197,
       "featured": false,
       "takeaway": "A video production process from Astra generation of coded geometry, Blender scene setup to final rendering in Seedance 2.5.",
       "body_notes": "",
@@ -7792,7 +7458,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 207,
+      "number": 198,
       "featured": false,
       "takeaway": "Action video test consisting of Tripo3D model, Astra Blender modification and Seedance generation.",
       "body_notes": "The model is first generated with Tripo3D, then modified by Astra in Blender, and finally the video is generated with Seedance. The author feels that the finished film is an improvement compared to.",
@@ -7831,7 +7497,7 @@
       "stack": [
         "Claude Motion"
       ],
-      "number": 208,
+      "number": 199,
       "featured": false,
       "takeaway": "The author reports using a scene blockout and Seedance, then uses Claude Motion for a transparent effects layer.",
       "body_notes": "",
@@ -7868,7 +7534,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 209,
+      "number": 200,
       "featured": false,
       "takeaway": "From rough scenes to modeling, camera movement and final video.",
       "body_notes": "The Topview platform calls Astra the entire process.",
@@ -7906,7 +7572,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 210,
+      "number": 201,
       "featured": false,
       "takeaway": "3D scene and playblast with character rigging, lighting and procedural details.",
       "body_notes": "First perform scene blockout with basic geometry, then add character rigging and inverse kinematics, render playblast to check the shot, and finally generate a detailed shot description and hand it over to Seedance 2.5.",
@@ -7944,7 +7610,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 211,
+      "number": 202,
       "featured": false,
       "takeaway": "15 seconds of 1080p video footage in 3 scenes, 4 styles.",
       "body_notes": "Rendered in less than a minute.",
@@ -7986,7 +7652,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 212,
+      "number": 203,
       "featured": false,
       "takeaway": "can edit Western scenes and complete shot sequences.",
       "body_notes": "Let Astra reconstruct classic Western scenes in Topview.",
@@ -8024,7 +7690,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 213,
+      "number": 204,
       "featured": false,
       "takeaway": "An anime sword fighting short film that maintains the continuity of characters and scenes.",
       "body_notes": "Brief description transferred to Blender preview, regenerated into footage and edited.",
@@ -8066,7 +7732,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 214,
+      "number": 205,
       "featured": false,
       "takeaway": "Final video render in Dreamina.",
       "body_notes": "Astra encoded geometry Blender built clay model Rendered via Clay Renderer Plugin to Dreamina Seedance 2.5. The author says the render cost less than a lunch.",
@@ -8109,7 +7775,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 215,
+      "number": 206,
       "featured": false,
       "takeaway": "Final rendered image or video generated by Dreamina.",
       "body_notes": "",
@@ -8153,7 +7819,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 216,
+      "number": 207,
       "featured": false,
       "takeaway": "Final video footage generated based on Blender geometry model.",
       "body_notes": "Geometry written by Astra Imported into Blender Sent to Dreamina via Clay Renderer Plugin Rendered by Seedance 2.5. Lens and layout remain locked Seedance 2.5 is responsible for adding visual effects.",
@@ -8196,7 +7862,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 217,
+      "number": 208,
       "featured": false,
       "takeaway": "Blender clay model and Dreamina Seedance 2.5 final render video.",
       "body_notes": "Astra encoded geometry Blender built scene handed over to Dreamina via Clay Renderer Plugin Rendered by Seedance 2.5. The author claims the rendering cost is less than a lunch.",
@@ -8239,7 +7905,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 218,
+      "number": 209,
       "featured": false,
       "takeaway": "Blender gray model to movie-like video.",
       "body_notes": "Deevid clarified the process of Astra generating prompt Blender white model AI final video. The root post only clarified Astra's prompt role and did not prove that it completed all stages independently.",
@@ -8277,7 +7943,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 219,
+      "number": 210,
       "featured": false,
       "takeaway": "Blender battle scene space preview and Seedance real-life style video.",
       "body_notes": "Use Astra to complete the space layout and lens preview in Blender, and then hand it over to Seedance to generate the video.",
@@ -8319,7 +7985,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 220,
+      "number": 211,
       "featured": false,
       "takeaway": "Blender 3D scene and keyframe MP4 post-processed by Magnific.",
       "body_notes": "Astra modeling and keyframe export and then handed over to video tools.",
@@ -8361,7 +8027,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 221,
+      "number": 212,
       "featured": false,
       "takeaway": "Blender rough model output video through Dreamina.",
       "body_notes": "Astra written geometry Blender was handed over to Dreamina Seedance2.5 for rendering through Clay Renderer plug-in.",
@@ -8404,7 +8070,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 222,
+      "number": 213,
       "featured": false,
       "takeaway": "Finished video with footage and layout locked.",
       "body_notes": "Astra encoded geometry sent to Dreamina via Blender and Clay Renderer Plugin Visual effects rendered by Seedance.",
@@ -8447,7 +8113,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 223,
+      "number": 214,
       "featured": false,
       "takeaway": "Neon concert video with lights, screen and five cat performers.",
       "body_notes": "",
@@ -8489,7 +8155,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 224,
+      "number": 215,
       "featured": false,
       "takeaway": "The 3D module generated by Blender and the video generated by Seedance 2.5.",
       "body_notes": "Let GPT-6 Astra call Blender to create 3D scenes and shot previews, and then hand the results to Seedance 2.5 to generate videos. The author claims that a stable film can be obtained in one generation, and the repeated.",
@@ -8531,7 +8197,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 225,
+      "number": 216,
       "featured": false,
       "takeaway": "Blender scene, 1 minute of lens movement and 30 seconds of fine editing.",
       "body_notes": "Astra medium fast did 6 rounds of modeling, called MiniMax soundtrack, and operated the editing to rearrange the shots, change speed, and add subtitle covers. The whole process takes about 110 minutes including communication.",
@@ -8569,7 +8235,7 @@
       "stack": [
         "Blender"
       ],
-      "number": 226,
+      "number": 217,
       "featured": false,
       "takeaway": "Lens motion and camera paths used for reference.",
       "body_notes": "Imported assets into Hedra and rendered using Seedance 2.5. The resulting lens motion is rough but useful and finely tuned and the author feels it is well suited for video motion design.",
@@ -8607,7 +8273,7 @@
       "stack": [
         "Claude Motion"
       ],
-      "number": 227,
+      "number": 218,
       "featured": false,
       "takeaway": "The same prompt is sent to Claude Motion and Motion.",
       "body_notes": "The original post places the outputs side by side.",
@@ -8644,7 +8310,7 @@
       "stack": [
         "Three.js"
       ],
-      "number": 228,
+      "number": 219,
       "featured": false,
       "takeaway": "Video sampling observation of New York streets and autumn parks on a rainy night, two-model annotation and time-consuming/cost overlapping.",
       "body_notes": "The specific parameters and complete steps of Three.js are subject to the original text. Unknown parts will not be filled in.",
@@ -8669,44 +8335,6 @@
       ]
     },
     {
-      "id": "ctv-0641",
-      "category": "10-model-arena",
-      "title": "Two SVG pelicans ride through five seasons",
-      "source_url": "https://x.com/marcthecreatorr/status/2120151349924938083",
-      "author": "marcthecreatorr",
-      "author_url": "https://x.com/marcthecreatorr",
-      "date": "2026-11-10",
-      "reported_models": [
-        "Fable 5.2",
-        "Gemini 4 Hydrogen"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 229,
-      "featured": false,
-      "takeaway": "Fable 5.2 and Gemini 4 Hydrogen receive the same animated SVG brief, with the source reporting time and cost for each.",
-      "body_notes": "",
-      "dedup_key": "x-status:2120151349924938083",
-      "source_post_id": "2120151349924938083",
-      "author_handle": "@marcthecreatorr",
-      "type": "Evaluation",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 116,
-        "views": 11834
-      },
-      "prompt_provenance": "original-public-post",
-      "prompt_path": "prompts/ctv-0641.md",
-      "prompt_text": "create an svg of a pelican riding a bicycle across five animated seasons.",
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp",
-          "play_at": "https://x.com/marcthecreatorr/status/2120151349924938083"
-        }
-      ]
-    },
-    {
       "id": "ctv-0498",
       "category": "10-model-arena",
       "title": "Two animation runs with different asset choices",
@@ -8719,7 +8347,7 @@
         "GPT-6.1 Sol"
       ],
       "stack": [],
-      "number": 230,
+      "number": 220,
       "featured": false,
       "takeaway": "Fable 5.5 and GPT 6.1 Sol received one brief.",
       "body_notes": "The author reports that one run used generated spritesheets.",
@@ -8758,7 +8386,7 @@
         "Three.js",
         "Blender"
       ],
-      "number": 231,
+      "number": 221,
       "featured": false,
       "takeaway": "reports the difference between the same lens, focus and blur constraints for Opus Wet Streets and Argon Wooden Studios Ninety-six versus eighty-nine minutes recorded by the author.",
       "body_notes": "",
@@ -8796,7 +8424,7 @@
       "stack": [
         "Claude Motion"
       ],
-      "number": 232,
+      "number": 222,
       "featured": false,
       "takeaway": "The original post compares Claude Motion and Motion on the same educational subject.",
       "body_notes": "",
@@ -8831,7 +8459,7 @@
         "Gemini 4"
       ],
       "stack": [],
-      "number": 233,
+      "number": 223,
       "featured": false,
       "takeaway": "Video sampling observation demonstrates the four models of Himeji Castle step by step and provides specific scenarios for the same test.",
       "body_notes": "The specific parameters and complete steps of code generation are subject to the original text. Unknown parts will not be filled in.",
@@ -8867,7 +8495,7 @@
         "Gemini 4"
       ],
       "stack": [],
-      "number": 234,
+      "number": 224,
       "featured": false,
       "takeaway": "The author gives the resolution, frame rate and comparison target.",
       "body_notes": "These are task specifications and source descriptions, not the actual measurement results of this round.",
@@ -8905,7 +8533,7 @@
       "stack": [
         "Remotion"
       ],
-      "number": 235,
+      "number": 225,
       "featured": false,
       "takeaway": "Gemini 4 Argon and Opus 5.5 received the same brief.",
       "body_notes": "The post presents both code-produced films in a side-by-side video.",
@@ -8930,44 +8558,6 @@
       ]
     },
     {
-      "id": "ctv-0135",
-      "category": "10-model-arena",
-      "title": "Comparing Quad Model Cycling Pelican SVG with Inverse Kinematics",
-      "source_url": "https://x.com/Lonely__MH/status/2096786035623748083",
-      "author": "Lonely__MH",
-      "author_url": "https://x.com/Lonely__MH",
-      "date": "2026-09-07",
-      "reported_models": [
-        "GPT-6 Astra"
-      ],
-      "stack": [
-        "SVG"
-      ],
-      "number": 236,
-      "featured": false,
-      "takeaway": "The pedal and leg linkage animation of the four models with the same prompt.",
-      "body_notes": "Run Astra, Opus5, Gemini3.7Flash, and GLM5.3Flash through ZenMux.",
-      "dedup_key": "x-status:2096786035623748083",
-      "source_post_id": "2096786035623748083",
-      "author_handle": "@Lonely__MH",
-      "type": "Evaluation",
-      "assets": {},
-      "metrics_snapshot": {
-        "likes": 15,
-        "views": 3473,
-        "metrics_as_of": "2026-09-08T01:07:04.716914Z"
-      },
-      "prompt_provenance": null,
-      "prompt_path": null,
-      "prompt_text": null,
-      "media": [
-        {
-          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp",
-          "play_at": "https://x.com/Lonely__MH/status/2096786035623748083"
-        }
-      ]
-    },
-    {
       "id": "ctv-0644",
       "category": "10-model-arena",
       "title": "Fox SVG loop comparison",
@@ -8981,7 +8571,7 @@
       "stack": [
         "SVG"
       ],
-      "number": 237,
+      "number": 226,
       "featured": false,
       "takeaway": "Opus 5.6 vs Opus 5.5 animated SVG short film. both models on the exact same prompt and everything you see was made with pure code, no video generation involved. look at how smoothly 5.6 handles the animation and looping.",
       "body_notes": "",

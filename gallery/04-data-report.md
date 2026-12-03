@@ -11,8 +11,8 @@
 | [Measure-by-measure choir practice score](#case-15) | Demo |
 | [Build an AI data center concept scene with equipment and topping animation](#case-16) | Demo |
 | [A century of film genres in motion](#case-17) | Demo |
-| [Lanterns animated from a concerto score](#case-75) | Demo |
-| [A USD kitchen scene in a Direct3D 12 render](#case-76) | Demo |
+| [Lanterns animated from a concerto score](#case-74) | Demo |
+| [A USD kitchen scene in a Direct3D 12 render](#case-75) | Demo |
 
 <a id="case-13"></a>
 ### Case 13: [LilyPond notation synchronized to a sonata](https://x.com/imjustnewatai/status/2119919644836347926) (by [@imjustnewatai](https://x.com/imjustnewatai))
@@ -90,8 +90,8 @@ Type: Demo | Date: 2026-10-10
 
 ---
 
-<a id="case-75"></a>
-### Case 75: [Lanterns animated from a concerto score](https://x.com/mhmazur/status/2096563272665211268) (by [@mhmazur](https://x.com/mhmazur))
+<a id="case-74"></a>
+### Case 74: [Lanterns animated from a concerto score](https://x.com/mhmazur/status/2096563272665211268) (by [@mhmazur](https://x.com/mhmazur))
 
 **Python maps score events to lantern and water motion.**
 
@@ -115,8 +115,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-76"></a>
-### Case 76: [A USD kitchen scene in a Direct3D 12 render](https://x.com/masafumi/status/2097662568265555973) (by [@masafumi](https://x.com/masafumi))
+<a id="case-75"></a>
+### Case 75: [A USD kitchen scene in a Direct3D 12 render](https://x.com/masafumi/status/2097662568265555973) (by [@masafumi](https://x.com/masafumi))
 
 **The source demonstrates path tracing the public USD Kitchen Set with a Direct3D 12 rendering workflow and records the real-time scene.**
 

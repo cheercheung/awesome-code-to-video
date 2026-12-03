@@ -11,29 +11,29 @@
 | [Blender 密室短片](#case-25) | Demo |
 | [完全用程式碼呈現的敘事短片](#case-26) | Demo |
 | [彈鋼琴的生物與黑貓](#case-27) | Demo |
-| [人類進步與未來30年](#case-120) | Demo |
-| [蠟筆恐龍史](#case-121) | Demo |
-| [由特務團隊製作的 83 秒動畫短片](#case-122) | Demo |
-| [狐狸、紙鳥和用 Python 寫的聲音](#case-123) | Demo |
-| [想像中的抱臉事件](#case-124) | Demo |
-| [巨機器人捕捉流星](#case-125) | Demo |
-| [一個 HTML 渲染器中的 42 秒動畫 據其創作者稱，](#case-126) | Demo |
-| [與 JavaScript 和 Python 組裝而成的短型](#case-127) | Demo |
-| [兩分鐘的八個世界 Three.js 短片](#case-128) | Demo |
-| [程式碼渲染的文明史](#case-129) | Demo |
-| [電影科學史](#case-130) | Demo |
-| [在 Three.js 中渲染的動漫風格動作](#case-131) | Demo |
-| [一隻發條鳥復活了](#case-132) | Demo |
-| [程式場景中的人類歷史](#case-133) | Demo |
-| [孟買市集的六張照片](#case-134) | Demo |
-| [簡筆畫短褲中的衝擊框架](#case-135) | Demo |
-| [Clawd 短褲，單獨規劃和執行](#case-136) | Demo |
-| [使用Blender製作廢棄城市末班車短片](#case-137) | Demo |
-| [將日本旅遊照片整理成Remotion視頻](#case-138) | Demo |
-| [布列塔尼街景短片](#case-139) | Demo |
-| [Three.js 的茶道之旅](#case-140) | Demo |
-| [程式碼渲染動畫短片](#case-141) | Demo |
-| [體素中的紐約四個世紀](#case-142) | Demo |
+| [人類進步與未來30年](#case-111) | Demo |
+| [蠟筆恐龍史](#case-112) | Demo |
+| [由特務團隊製作的 83 秒動畫短片](#case-113) | Demo |
+| [狐狸、紙鳥和用 Python 寫的聲音](#case-114) | Demo |
+| [想像中的抱臉事件](#case-115) | Demo |
+| [巨機器人捕捉流星](#case-116) | Demo |
+| [一個 HTML 渲染器中的 42 秒動畫 據其創作者稱，](#case-117) | Demo |
+| [與 JavaScript 和 Python 組裝而成的短型](#case-118) | Demo |
+| [兩分鐘的八個世界 Three.js 短片](#case-119) | Demo |
+| [程式碼渲染的文明史](#case-120) | Demo |
+| [電影科學史](#case-121) | Demo |
+| [在 Three.js 中渲染的動漫風格動作](#case-122) | Demo |
+| [一隻發條鳥復活了](#case-123) | Demo |
+| [程式場景中的人類歷史](#case-124) | Demo |
+| [孟買市集的六張照片](#case-125) | Demo |
+| [簡筆畫短褲中的衝擊框架](#case-126) | Demo |
+| [Clawd 短褲，單獨規劃和執行](#case-127) | Demo |
+| [使用Blender製作廢棄城市末班車短片](#case-128) | Demo |
+| [將日本旅遊照片整理成Remotion視頻](#case-129) | Demo |
+| [布列塔尼街景短片](#case-130) | Demo |
+| [Three.js 的茶道之旅](#case-131) | Demo |
+| [程式碼渲染動畫短片](#case-132) | Demo |
+| [體素中的紐約四個世紀](#case-133) | Demo |
 
 <a id="case-23"></a>
 ### 案例 23: [JavaScript 中果蠅的生活](https://x.com/kevin_t_ngo/status/2099858454043349342) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -114,8 +114,8 @@ Type: Demo | Date: 2026-09-25
 
 ---
 
-<a id="case-120"></a>
-### 案例 120: [人類進步與未來30年](https://x.com/imjustnewatai/status/2106081142143168580) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
+<a id="case-111"></a>
+### 案例 111: [人類進步與未來30年](https://x.com/imjustnewatai/status/2106081142143168580) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
 
 **該來源展示了一部三分鐘的動畫電影，帶有原創配樂，據其作者介紹，該電影是根據簡短的內容製作的.**
 
@@ -136,8 +136,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-121"></a>
-### 案例 121: [蠟筆恐龍史](https://x.com/kevin_t_ngo/status/2104638743634391408) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+<a id="case-112"></a>
+### 案例 112: [蠟筆恐龍史](https://x.com/kevin_t_ngo/status/2104638743634391408) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
 **創作者稱 Sonnet 5.5 在 JavaScript 中為這部電影繪製了不到一分鐘的動畫幀.**
 
@@ -150,8 +150,8 @@ Type: Demo | Date: 2026-09-28
 
 ---
 
-<a id="case-122"></a>
-### 案例 122: [由特務團隊製作的 83 秒動畫短片](https://x.com/0xMovez/status/2117987052419428576) (作者 [@0xMovez](https://x.com/0xMovez))
+<a id="case-113"></a>
+### 案例 113: [由特務團隊製作的 83 秒動畫短片](https://x.com/0xMovez/status/2117987052419428576) (作者 [@0xMovez](https://x.com/0xMovez))
 
 **作者報告了八個團隊在大約三個小時內並行工作的程式碼渲染結果.**
 
@@ -165,8 +165,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-123"></a>
-### 案例 123: [狐狸、紙鳥和用 Python 寫的聲音](https://x.com/chetaslua/status/2117224839010459987) (作者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-114"></a>
+### 案例 114: [狐狸、紙鳥和用 Python 寫的聲音](https://x.com/chetaslua/status/2117224839010459987) (作者 [@chetaslua](https://x.com/chetaslua))
 
 **作者將 Python 中的 66 秒短片的圖片、樂譜和效果歸功於 Fable 5.5.**
 
@@ -181,8 +181,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-124"></a>
-### 案例 124: [想像中的抱臉事件](https://x.com/chetaslua/status/2105884276864782557) (作者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-115"></a>
+### 案例 115: [想像中的抱臉事件](https://x.com/chetaslua/status/2105884276864782557) (作者 [@chetaslua](https://x.com/chetaslua))
 
 **原始碼將程式碼和 Blender 識別為視覺管道，並為口語音訊提供了 ElevenLabs.**
 
@@ -196,8 +196,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-125"></a>
-### 案例 125: [巨機器人捕捉流星](https://x.com/seeconvm/status/2119052317227987018) (作者 [@seeconvm](https://x.com/seeconvm))
+<a id="case-116"></a>
+### 案例 116: [巨機器人捕捉流星](https://x.com/seeconvm/status/2119052317227987018) (作者 [@seeconvm](https://x.com/seeconvm))
 
 **創作者報告了一個純代碼短片，並描述了將製作分給六個代理團隊的情況.**
 
@@ -210,8 +210,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-126"></a>
-### 案例 126: [一個 HTML 渲染器中的 42 秒動畫 據其創作者稱，](https://x.com/0xMovez/status/2117700681867903169) (作者 [@0xMovez](https://x.com/0xMovez))
+<a id="case-117"></a>
+### 案例 117: [一個 HTML 渲染器中的 42 秒動畫 據其創作者稱，](https://x.com/0xMovez/status/2117700681867903169) (作者 [@0xMovez](https://x.com/0xMovez))
 
 **Three.js 短片使用了以程式碼和合成聲音渲染的幀.**
 
@@ -225,8 +225,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-127"></a>
-### 案例 127: [與 JavaScript 和 Python 組裝而成的短型](https://x.com/devteamdrew/status/2118008142403649662) (作者 [@devteamdrew](https://x.com/devteamdrew))
+<a id="case-118"></a>
+### 案例 118: [與 JavaScript 和 Python 組裝而成的短型](https://x.com/devteamdrew/status/2118008142403649662) (作者 [@devteamdrew](https://x.com/devteamdrew))
 
 **創建者報告了程式碼產生的幀和跨多個代理團隊的 19 小時製作.**
 
@@ -240,8 +240,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-128"></a>
-### 案例 128: [兩分鐘的八個世界 Three.js 短片](https://x.com/0xMovez/status/2121001440470577157) (作者 [@0xMovez](https://x.com/0xMovez))
+<a id="case-119"></a>
+### 案例 119: [兩分鐘的八個世界 Three.js 短片](https://x.com/0xMovez/status/2121001440470577157) (作者 [@0xMovez](https://x.com/0xMovez))
 
 **創作者報告了 16 個鏡頭和大約 3,000 個渲染幀，視覺效果是在 Three.js 中製作的.**
 
@@ -255,8 +255,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-129"></a>
-### 案例 129: [程式碼渲染的文明史](https://x.com/ziwenxu_/status/2105983571848741045) (作者 [@ziwenxu_](https://x.com/ziwenxu_))
+<a id="case-120"></a>
+### 案例 120: [程式碼渲染的文明史](https://x.com/ziwenxu_/status/2105983571848741045) (作者 [@ziwenxu_](https://x.com/ziwenxu_))
 
 **這部影片講述了從早期文明到現在的一個故事。**
 
@@ -279,8 +279,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-130"></a>
-### 案例 130: [電影科學史](https://x.com/DeryaTR_/status/2119974354260013293) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-121"></a>
+### 案例 121: [電影科學史](https://x.com/DeryaTR_/status/2119974354260013293) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
 
 **一部 3D 電影追蹤科學發現，從早期歷史到推測的未來.**
 
@@ -293,8 +293,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-131"></a>
-### 案例 131: [在 Three.js 中渲染的動漫風格動作](https://x.com/anstapnever/status/2119772039037014524) (作者 [@anstapnever](https://x.com/anstapnever))
+<a id="case-122"></a>
+### 案例 122: [在 Three.js 中渲染的動漫風格動作](https://x.com/anstapnever/status/2119772039037014524) (作者 [@anstapnever](https://x.com/anstapnever))
 
 **作者描述了使用 Three.js 建立的 78 秒動畫序列，無需產生來源影像.**
 
@@ -308,8 +308,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-132"></a>
-### 案例 132: [一隻發條鳥復活了](https://x.com/camperaigg/status/2117666378174050352) (作者 [@camperaigg](https://x.com/camperaigg))
+<a id="case-123"></a>
+### 案例 123: [一隻發條鳥復活了](https://x.com/camperaigg/status/2117666378174050352) (作者 [@camperaigg](https://x.com/camperaigg))
 
 **作者報告要求 Claude Code 製作一部結合了場景藝術、動畫和音樂的 60 秒短片.**
 
@@ -322,8 +322,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-133"></a>
-### 案例 133: [程式場景中的人類歷史](https://x.com/blueemi99/status/2106041578204655748) (作者 [@blueemi99](https://x.com/blueemi99))
+<a id="case-124"></a>
+### 案例 124: [程式場景中的人類歷史](https://x.com/blueemi99/status/2106041578204655748) (作者 [@blueemi99](https://x.com/blueemi99))
 
 **創作者報告在大約一個小時內用程式碼產生了模型和動畫場景.**
 
@@ -336,8 +336,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-134"></a>
-### 案例 134: [孟買市集的六張照片](https://x.com/higgsfield_ai/status/2119918834841010320) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-125"></a>
+### 案例 125: [孟買市集的六張照片](https://x.com/higgsfield_ai/status/2119918834841010320) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **創作者報告在 Three.js 中繪製集市並將結果剪輯成 21.5 秒的影片.**
 
@@ -351,8 +351,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-135"></a>
-### 案例 135: [簡筆畫短褲中的衝擊框架](https://x.com/camperaigg/status/2117717189059026969) (作者 [@camperaigg](https://x.com/camperaigg))
+<a id="case-126"></a>
+### 案例 126: [簡筆畫短褲中的衝擊框架](https://x.com/camperaigg/status/2117717189059026969) (作者 [@camperaigg](https://x.com/camperaigg))
 
 **動作研究在風格化決鬥期間使用突然的重音畫面。**
 
@@ -375,8 +375,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-136"></a>
-### 案例 136: [Clawd 短褲，單獨規劃和執行](https://x.com/kloss_xyz/status/2119910613828980846) (作者 [@kloss_xyz](https://x.com/kloss_xyz))
+<a id="case-127"></a>
+### 案例 127: [Clawd 短褲，單獨規劃和執行](https://x.com/kloss_xyz/status/2119910613828980846) (作者 [@kloss_xyz](https://x.com/kloss_xyz))
 
 **作者使用 Fable 5.2 進行簡介，使用 Opus 5.5 進行製作，使用 Blender 和 Python 進行視覺效果.**
 
@@ -390,8 +390,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-137"></a>
-### 案例 137: [使用Blender製作廢棄城市末班車短片](https://x.com/pankajkumar_dev/status/2096523790884987199) (作者 [@pankajkumar_dev](https://x.com/pankajkumar_dev))
+<a id="case-128"></a>
+### 案例 128: [使用Blender製作廢棄城市末班車短片](https://x.com/pankajkumar_dev/status/2096523790884987199) (作者 [@pankajkumar_dev](https://x.com/pankajkumar_dev))
 
 **維修列車短片和 Blender 雨、霧和野獸派建築場景。**
 
@@ -407,8 +407,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-138"></a>
-### 案例 138: [將日本旅遊照片整理成Remotion視頻](https://x.com/Firisis_/status/2096389164279214456) (作者 [@Firisis_](https://x.com/Firisis_))
+<a id="case-129"></a>
+### 案例 129: [將日本旅遊照片整理成Remotion視頻](https://x.com/Firisis_/status/2096389164279214456) (作者 [@Firisis_](https://x.com/Firisis_))
 
 **旅遊視頻，包括地圖、標題、插圖、過渡和配樂。**
 
@@ -424,8 +424,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-139"></a>
-### 案例 139: [布列塔尼街景短片](https://x.com/thomas_guilcher/status/2095845691373351276) (作者 [@thomas_guilcher](https://x.com/thomas_guilcher))
+<a id="case-130"></a>
+### 案例 130: [布列塔尼街景短片](https://x.com/thomas_guilcher/status/2095845691373351276) (作者 [@thomas_guilcher](https://x.com/thomas_guilcher))
 
 **布列塔尼街景短片。**
 
@@ -440,8 +440,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-140"></a>
-### 案例 140: [Three.js 的茶道之旅](https://x.com/chetaslua/status/2125253343480275008) (作者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-131"></a>
+### 案例 131: [Three.js 的茶道之旅](https://x.com/chetaslua/status/2125253343480275008) (作者 [@chetaslua](https://x.com/chetaslua))
 
 **創作者將此剪輯歸因於 Three.js 並報告沒有外部資產.**
 
@@ -453,8 +453,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-141"></a>
-### 案例 141: [程式碼渲染動畫短片](https://x.com/chetaslua/status/2125331978891461023) (作者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-132"></a>
+### 案例 132: [程式碼渲染動畫短片](https://x.com/chetaslua/status/2125331978891461023) (作者 [@chetaslua](https://x.com/chetaslua))
 
 **純程式碼，未使用外部資產。**
 
@@ -468,8 +468,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-142"></a>
-### 案例 142: [體素中的紐約四個世紀](https://x.com/LeeLinAI123/status/2125362983278682164) (作者 [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-133"></a>
+### 案例 133: [體素中的紐約四個世紀](https://x.com/LeeLinAI123/status/2125362983278682164) (作者 [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **創作者報告使用約158,000個圓形在30秒的程式碼轉換時間線.**
 

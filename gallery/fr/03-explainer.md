@@ -11,9 +11,9 @@
 | [Visuels dynamiques Canvas et narration TTS](#case-10) | Tutorial |
 | [Créer automatiquement un didacticiel d'animation de polices After Effects](#case-11) | Tutorial |
 | [Sept étapes entre l'invite et la réponse](#case-12) | Tutorial |
-| [Créer une vidéo pédagogique sur le soudage 3D avec narration de clone](#case-72) | Tutorial |
-| [Vidéo d'explication tridimensionnelle de cinq exercices de musculation](#case-73) | Tutorial |
-| [Explicatif Excalidraw avec narration synthétisée](#case-74) | Tutorial |
+| [Créer une vidéo pédagogique sur le soudage 3D avec narration de clone](#case-71) | Tutorial |
+| [Vidéo d'explication tridimensionnelle de cinq exercices de musculation](#case-72) | Tutorial |
+| [Explicatif Excalidraw avec narration synthétisée](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### Cas 8: [Un article transformé en deux explicatifs animés](https://x.com/koumei_ai5566/status/2108319598735130977) (par [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -93,8 +93,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### Cas 72: [Créer une vidéo pédagogique sur le soudage 3D avec narration de clone](https://x.com/akira_papa_IT/status/2096918149350457778) (par [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### Cas 71: [Créer une vidéo pédagogique sur le soudage 3D avec narration de clone](https://x.com/akira_papa_IT/status/2096918149350457778) (par [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **est une vidéo pédagogique en trois dimensions montrant la position de chauffage et la séquence de retrait du fil à souder et du fer à souder.**
 
@@ -110,8 +110,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### Cas 73: [Vidéo d'explication tridimensionnelle de cinq exercices de musculation](https://x.com/akira_papa_IT/status/2096939041354658303) (par [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### Cas 72: [Vidéo d'explication tridimensionnelle de cinq exercices de musculation](https://x.com/akira_papa_IT/status/2096939041354658303) (par [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **Vidéo avec mouvement de caméra, clignotement des muscles cibles, figure humaine, doublage de clone et BGM.**
 
@@ -127,8 +127,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### Cas 74: [Explicatif Excalidraw avec narration synthétisée](https://x.com/wshuyi/status/2096393490439749875) (par [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### Cas 73: [Explicatif Excalidraw avec narration synthétisée](https://x.com/wshuyi/status/2096393490439749875) (par [@wshuyi](https://x.com/wshuyi))
 
 **L'auteur décrit un flux de travail couvrant la recherche, les opérations Excalidraw, l'enregistrement, la synthèse vocale et l'assemblage, puis le présente comme une compétence.**
 

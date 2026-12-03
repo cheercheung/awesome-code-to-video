@@ -11,29 +11,29 @@
 | [Blender 백룸 단편영화](#case-25) | Demo |
 | [전체가 코드로 렌더링된 내러티브 단편](#case-26) | Demo |
 | [피아노를 치는 생물과 검은 고양이](#case-27) | Demo |
-| [인간의 진보와 향후 30년](#case-120) | Demo |
-| [공룡의 크레용 역사](#case-121) | Demo |
-| [에이전트 팀이 제작한 83초 단편 애니메이션](#case-122) | Demo |
-| [여우, 종이새, Python로 쓴 소리](#case-123) | Demo |
-| [가상의 포옹얼굴 사건](#case-124) | Demo |
-| [거대 로봇이 운석을 잡는다](#case-125) | Demo |
-| [하나의 HTML 렌더러에 포함된 42초 애니메이션](#case-126) | Demo |
-| [JavaScript와 Python를 조합한 쇼트](#case-127) | Demo |
-| [2분짜리 단편 Three.js에 담긴 8개의 세계](#case-128) | Demo |
-| [코드로 표현된 문명의 역사](#case-129) | Demo |
-| [과학의 영화사](#case-130) | Demo |
-| [Three.js에서 렌더링된 애니메이션 스타일 액션](#case-131) | Demo |
-| [시계태엽새가 살아난다](#case-132) | Demo |
-| [절차적 장면의 인간 역사](#case-133) | Demo |
-| [봄베이 바자회에서 6번의 샷](#case-134) | Demo |
-| [막대형 쇼트의 임팩트 프레임](#case-135) | Demo |
-| [클로드 쇼트(별도의 기획 및 실행 포함)](#case-136) | Demo |
-| [Blender를 사용하여 버려진 도시의 막차 단편 영화를 만드세요.](#case-137) | Demo |
-| [일본 여행 사진을 Remotion 동영상으로 정리해보세요](#case-138) | Demo |
-| [브리트니 거리 장면 단편영화](#case-139) | Demo |
-| [Three.js의 티 라이드](#case-140) | Demo |
-| [코드 렌더링 애니메이션 단편](#case-141) | Demo |
-| [복셀로 본 뉴욕의 4세기](#case-142) | Demo |
+| [인간의 진보와 향후 30년](#case-111) | Demo |
+| [공룡의 크레용 역사](#case-112) | Demo |
+| [에이전트 팀이 제작한 83초 단편 애니메이션](#case-113) | Demo |
+| [여우, 종이새, Python로 쓴 소리](#case-114) | Demo |
+| [가상의 포옹얼굴 사건](#case-115) | Demo |
+| [거대 로봇이 운석을 잡는다](#case-116) | Demo |
+| [하나의 HTML 렌더러에 포함된 42초 애니메이션](#case-117) | Demo |
+| [JavaScript와 Python를 조합한 쇼트](#case-118) | Demo |
+| [2분짜리 단편 Three.js에 담긴 8개의 세계](#case-119) | Demo |
+| [코드로 표현된 문명의 역사](#case-120) | Demo |
+| [과학의 영화사](#case-121) | Demo |
+| [Three.js에서 렌더링된 애니메이션 스타일 액션](#case-122) | Demo |
+| [시계태엽새가 살아난다](#case-123) | Demo |
+| [절차적 장면의 인간 역사](#case-124) | Demo |
+| [봄베이 바자회에서 6번의 샷](#case-125) | Demo |
+| [막대형 쇼트의 임팩트 프레임](#case-126) | Demo |
+| [클로드 쇼트(별도의 기획 및 실행 포함)](#case-127) | Demo |
+| [Blender를 사용하여 버려진 도시의 막차 단편 영화를 만드세요.](#case-128) | Demo |
+| [일본 여행 사진을 Remotion 동영상으로 정리해보세요](#case-129) | Demo |
+| [브리트니 거리 장면 단편영화](#case-130) | Demo |
+| [Three.js의 티 라이드](#case-131) | Demo |
+| [코드 렌더링 애니메이션 단편](#case-132) | Demo |
+| [복셀로 본 뉴욕의 4세기](#case-133) | Demo |
 
 <a id="case-23"></a>
 ### 사례 23: [JavaScript에 담긴 초파리의 삶](https://x.com/kevin_t_ngo/status/2099858454043349342) (작성자 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -106,8 +106,8 @@ Type: Demo | Date: 2026-09-25
 
 ---
 
-<a id="case-120"></a>
-### 사례 120: [인간의 진보와 향후 30년](https://x.com/imjustnewatai/status/2106081142143168580) (작성자 [@imjustnewatai](https://x.com/imjustnewatai))
+<a id="case-111"></a>
+### 사례 111: [인간의 진보와 향후 30년](https://x.com/imjustnewatai/status/2106081142143168580) (작성자 [@imjustnewatai](https://x.com/imjustnewatai))
 
 **출처는 작성자에 따르면 한 단편에서 만들어진 원본 악보가 포함된 3분짜리 애니메이션 영화를 보여줍니다.**
 
@@ -128,8 +128,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-121"></a>
-### 사례 121: [공룡의 크레용 역사](https://x.com/kevin_t_ngo/status/2104638743634391408) (작성자 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+<a id="case-112"></a>
+### 사례 112: [공룡의 크레용 역사](https://x.com/kevin_t_ngo/status/2104638743634391408) (작성자 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
 **제작자는 Sonnet 5.5가 이 영화의 JavaScript에서 애니메이션 프레임을 1분 안에 그렸다고 말합니다.**
 
@@ -142,8 +142,8 @@ Type: Demo | Date: 2026-09-28
 
 ---
 
-<a id="case-122"></a>
-### 사례 122: [에이전트 팀이 제작한 83초 단편 애니메이션](https://x.com/0xMovez/status/2117987052419428576) (작성자 [@0xMovez](https://x.com/0xMovez))
+<a id="case-113"></a>
+### 사례 113: [에이전트 팀이 제작한 83초 단편 애니메이션](https://x.com/0xMovez/status/2117987052419428576) (작성자 [@0xMovez](https://x.com/0xMovez))
 
 **저자는 8개 팀의 병렬 작업과 약 3시간의 코드 렌더링 결과를 보고합니다.**
 
@@ -157,8 +157,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-123"></a>
-### 사례 123: [여우, 종이새, Python로 쓴 소리](https://x.com/chetaslua/status/2117224839010459987) (작성자 [@chetaslua](https://x.com/chetaslua))
+<a id="case-114"></a>
+### 사례 114: [여우, 종이새, Python로 쓴 소리](https://x.com/chetaslua/status/2117224839010459987) (작성자 [@chetaslua](https://x.com/chetaslua))
 
 **저자는 66초 분량의 단편을 위해 Python에서 그림, 악보 및 효과를 생성한 Fable 5.5를 인정합니다.**
 
@@ -173,8 +173,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-124"></a>
-### 사례 124: [가상의 포옹얼굴 사건](https://x.com/chetaslua/status/2105884276864782557) (작성자 [@chetaslua](https://x.com/chetaslua))
+<a id="case-115"></a>
+### 사례 115: [가상의 포옹얼굴 사건](https://x.com/chetaslua/status/2105884276864782557) (작성자 [@chetaslua](https://x.com/chetaslua))
 
 **소스는 코드와 Blender를 시각적 파이프라인으로 식별하며 ElevenLabs는 음성 오디오용으로 제공됩니다.**
 
@@ -188,8 +188,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-125"></a>
-### 사례 125: [거대 로봇이 운석을 잡는다](https://x.com/seeconvm/status/2119052317227987018) (작성자 [@seeconvm](https://x.com/seeconvm))
+<a id="case-116"></a>
+### 사례 116: [거대 로봇이 운석을 잡는다](https://x.com/seeconvm/status/2119052317227987018) (작성자 [@seeconvm](https://x.com/seeconvm))
 
 **제작자는 코드 전용 단편을 보고하고 6개 에이전트 팀에 걸쳐 제작을 분할하는 방법을 설명합니다.**
 
@@ -202,8 +202,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-126"></a>
-### 사례 126: [하나의 HTML 렌더러에 포함된 42초 애니메이션](https://x.com/0xMovez/status/2117700681867903169) (작성자 [@0xMovez](https://x.com/0xMovez))
+<a id="case-117"></a>
+### 사례 117: [하나의 HTML 렌더러에 포함된 42초 애니메이션](https://x.com/0xMovez/status/2117700681867903169) (작성자 [@0xMovez](https://x.com/0xMovez))
 
 **Three.js 단편은 코드로 렌더링된 프레임과 합성 사운드를 사용한다고 제작자에 따르면.**
 
@@ -217,8 +217,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-127"></a>
-### 사례 127: [JavaScript와 Python를 조합한 쇼트](https://x.com/devteamdrew/status/2118008142403649662) (작성자 [@devteamdrew](https://x.com/devteamdrew))
+<a id="case-118"></a>
+### 사례 118: [JavaScript와 Python를 조합한 쇼트](https://x.com/devteamdrew/status/2118008142403649662) (작성자 [@devteamdrew](https://x.com/devteamdrew))
 
 **제작자는 여러 에이전트 팀에 걸쳐 코드 생성 프레임과 19시간 제작을 보고합니다.**
 
@@ -232,8 +232,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-128"></a>
-### 사례 128: [2분짜리 단편 Three.js에 담긴 8개의 세계](https://x.com/0xMovez/status/2121001440470577157) (작성자 [@0xMovez](https://x.com/0xMovez))
+<a id="case-119"></a>
+### 사례 119: [2분짜리 단편 Three.js에 담긴 8개의 세계](https://x.com/0xMovez/status/2121001440470577157) (작성자 [@0xMovez](https://x.com/0xMovez))
 
 **제작자는 Three.js에서 제작한 비주얼을 사용하여 16장의 샷과 약 3,000개의 렌더링된 프레임을 보고합니다.**
 
@@ -247,8 +247,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-129"></a>
-### 사례 129: [코드로 표현된 문명의 역사](https://x.com/ziwenxu_/status/2105983571848741045) (작성자 [@ziwenxu_](https://x.com/ziwenxu_))
+<a id="case-120"></a>
+### 사례 120: [코드로 표현된 문명의 역사](https://x.com/ziwenxu_/status/2105983571848741045) (작성자 [@ziwenxu_](https://x.com/ziwenxu_))
 
 **영상은 초기 문명부터 현재까지 한 가지 이야기를 간략하게 담고 있습니다. 작성자는 모든 프레임에 대해 코드를 사용하여 보고합니다.**
 
@@ -269,8 +269,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-130"></a>
-### 사례 130: [과학의 영화사](https://x.com/DeryaTR_/status/2119974354260013293) (작성자 [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-121"></a>
+### 사례 121: [과학의 영화사](https://x.com/DeryaTR_/status/2119974354260013293) (작성자 [@DeryaTR_](https://x.com/DeryaTR_))
 
 **3D 영화는 초기 역사부터 추측되는 미래까지 과학적 발견을 따릅니다.**
 
@@ -283,8 +283,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-131"></a>
-### 사례 131: [Three.js에서 렌더링된 애니메이션 스타일 액션](https://x.com/anstapnever/status/2119772039037014524) (작성자 [@anstapnever](https://x.com/anstapnever))
+<a id="case-122"></a>
+### 사례 122: [Three.js에서 렌더링된 애니메이션 스타일 액션](https://x.com/anstapnever/status/2119772039037014524) (작성자 [@anstapnever](https://x.com/anstapnever))
 
 **저자는 소스 이미지 생성 없이 Three.js로 구축된 78초 애니메이션 시퀀스를 설명합니다.**
 
@@ -298,8 +298,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-132"></a>
-### 사례 132: [시계태엽새가 살아난다](https://x.com/camperaigg/status/2117666378174050352) (작성자 [@camperaigg](https://x.com/camperaigg))
+<a id="case-123"></a>
+### 사례 123: [시계태엽새가 살아난다](https://x.com/camperaigg/status/2117666378174050352) (작성자 [@camperaigg](https://x.com/camperaigg))
 
 **저자는 Claude Code에게 장면 아트, 애니메이션, 음악을 결합한 60초 단편 하나를 요청했다고 보고합니다.**
 
@@ -312,8 +312,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-133"></a>
-### 사례 133: [절차적 장면의 인간 역사](https://x.com/blueemi99/status/2106041578204655748) (작성자 [@blueemi99](https://x.com/blueemi99))
+<a id="case-124"></a>
+### 사례 124: [절차적 장면의 인간 역사](https://x.com/blueemi99/status/2106041578204655748) (작성자 [@blueemi99](https://x.com/blueemi99))
 
 **제작자는 대략 한 시간에 걸쳐 코드로 모델과 애니메이션 장면을 생성했다고 보고합니다.**
 
@@ -326,8 +326,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-134"></a>
-### 사례 134: [봄베이 바자회에서 6번의 샷](https://x.com/higgsfield_ai/status/2119918834841010320) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-125"></a>
+### 사례 125: [봄베이 바자회에서 6번의 샷](https://x.com/higgsfield_ai/status/2119918834841010320) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **제작자는 Three.js에서 바자회를 그리고 그 결과를 21.5초짜리 영화로 잘라냈다고 보고합니다.**
 
@@ -341,8 +341,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-135"></a>
-### 사례 135: [막대형 쇼트의 임팩트 프레임](https://x.com/camperaigg/status/2117717189059026969) (작성자 [@camperaigg](https://x.com/camperaigg))
+<a id="case-126"></a>
+### 사례 126: [막대형 쇼트의 임팩트 프레임](https://x.com/camperaigg/status/2117717189059026969) (작성자 [@camperaigg](https://x.com/camperaigg))
 
 **모션 스터디는 양식화된 결투 중에 갑작스러운 액센트 프레임을 사용합니다. 소스에는 초기 애니메이션 개요가 포함되어 있습니다.**
 
@@ -363,8 +363,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-136"></a>
-### 사례 136: [클로드 쇼트(별도의 기획 및 실행 포함)](https://x.com/kloss_xyz/status/2119910613828980846) (작성자 [@kloss_xyz](https://x.com/kloss_xyz))
+<a id="case-127"></a>
+### 사례 127: [클로드 쇼트(별도의 기획 및 실행 포함)](https://x.com/kloss_xyz/status/2119910613828980846) (작성자 [@kloss_xyz](https://x.com/kloss_xyz))
 
 **작성자는 브리프에는 Fable 5.2, 프로덕션에는 Opus 5.5, 비주얼에는 Python와 함께 Blender를 사용했습니다.**
 
@@ -378,8 +378,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-137"></a>
-### 사례 137: [Blender를 사용하여 버려진 도시의 막차 단편 영화를 만드세요.](https://x.com/pankajkumar_dev/status/2096523790884987199) (작성자 [@pankajkumar_dev](https://x.com/pankajkumar_dev))
+<a id="case-128"></a>
+### 사례 128: [Blender를 사용하여 버려진 도시의 막차 단편 영화를 만드세요.](https://x.com/pankajkumar_dev/status/2096523790884987199) (작성자 [@pankajkumar_dev](https://x.com/pankajkumar_dev))
 
 **비, 안개, 잔혹한 건축물의 유지 보수 열차 단편 영화와 Blender 장면. 버려진 도시를 여행하는 기차의 아이디어를 제공하고 모델이 모델링, 재료, 조명, 환경 및 사진을 처리하도록 둡니다.**
 
@@ -393,8 +393,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-138"></a>
-### 사례 138: [일본 여행 사진을 Remotion 동영상으로 정리해보세요](https://x.com/Firisis_/status/2096389164279214456) (작성자 [@Firisis_](https://x.com/Firisis_))
+<a id="case-129"></a>
+### 사례 129: [일본 여행 사진을 Remotion 동영상으로 정리해보세요](https://x.com/Firisis_/status/2096389164279214456) (작성자 [@Firisis_](https://x.com/Firisis_))
 
 **지도, 제목, 일러스트레이션, 전환 및 사운드트랙이 포함된 여행 비디오입니다.**
 
@@ -410,8 +410,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-139"></a>
-### 사례 139: [브리트니 거리 장면 단편영화](https://x.com/thomas_guilcher/status/2095845691373351276) (작성자 [@thomas_guilcher](https://x.com/thomas_guilcher))
+<a id="case-130"></a>
+### 사례 130: [브리트니 거리 장면 단편영화](https://x.com/thomas_guilcher/status/2095845691373351276) (작성자 [@thomas_guilcher](https://x.com/thomas_guilcher))
 
 **브리트니 거리 장면 단편영화. 사용자는 참조와 피드백을 제공합니다.**
 
@@ -426,8 +426,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-140"></a>
-### 사례 140: [Three.js의 티 라이드](https://x.com/chetaslua/status/2125253343480275008) (작성자 [@chetaslua](https://x.com/chetaslua))
+<a id="case-131"></a>
+### 사례 131: [Three.js의 티 라이드](https://x.com/chetaslua/status/2125253343480275008) (작성자 [@chetaslua](https://x.com/chetaslua))
 
 **제작자는 클립의 출처를 Three.js로 간주하고 외부 자산이 없다고 보고합니다.**
 
@@ -439,8 +439,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-141"></a>
-### 사례 141: [코드 렌더링 애니메이션 단편](https://x.com/chetaslua/status/2125331978891461023) (작성자 [@chetaslua](https://x.com/chetaslua))
+<a id="case-132"></a>
+### 사례 132: [코드 렌더링 애니메이션 단편](https://x.com/chetaslua/status/2125331978891461023) (작성자 [@chetaslua](https://x.com/chetaslua))
 
 **순수 코드, 외부 자산이 사용되지 않습니다. 음악, 노래, 비주얼: 모든 것이 코드입니다.**
 
@@ -452,8 +452,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-142"></a>
-### 사례 142: [복셀로 본 뉴욕의 4세기](https://x.com/LeeLinAI123/status/2125362983278682164) (작성자 [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-133"></a>
+### 사례 133: [복셀로 본 뉴욕의 4세기](https://x.com/LeeLinAI123/status/2125362983278682164) (작성자 [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **창조자는 30 초 코드 렌더 타임 라인에서 약 158,000 큐브를 사용한다고보고합니다.**
 

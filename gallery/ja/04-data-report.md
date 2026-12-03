@@ -11,8 +11,8 @@
 | [小節ごとの合唱練習スコア](#case-15) | Demo |
 | [機器とトッピングアニメーションを備えた AI データセンターのコンセプト シーンを構築する](#case-16) | Demo |
 | [映画ジャンルの動きの世紀](#case-17) | Demo |
-| [協奏曲のスコアからアニメーション化されたランタン](#case-75) | Demo |
-| [ディレクト3D12のキッチンシーン](#case-76) | Demo |
+| [協奏曲のスコアからアニメーション化されたランタン](#case-74) | Demo |
+| [ディレクト3D12のキッチンシーン](#case-75) | Demo |
 
 <a id="case-13"></a>
 ### ケース 13: [LilyPond ソナタに同期した記譜法](https://x.com/imjustnewatai/status/2119919644836347926) (投稿者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -90,8 +90,8 @@ Type: Demo | Date: 2026-10-10
 
 ---
 
-<a id="case-75"></a>
-### ケース 75: [協奏曲のスコアからアニメーション化されたランタン](https://x.com/mhmazur/status/2096563272665211268) (投稿者 [@mhmazur](https://x.com/mhmazur))
+<a id="case-74"></a>
+### ケース 74: [協奏曲のスコアからアニメーション化されたランタン](https://x.com/mhmazur/status/2096563272665211268) (投稿者 [@mhmazur](https://x.com/mhmazur))
 
 **Python は、スコア イベントをランタンと水の動きにマッピングします。**
 
@@ -115,8 +115,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-76"></a>
-### ケース 76: [ディレクト3D12のキッチンシーン](https://x.com/masafumi/status/2097662568265555973) (投稿者 [@masafumi](https://x.com/masafumi))
+<a id="case-75"></a>
+### ケース 75: [ディレクト3D12のキッチンシーン](https://x.com/masafumi/status/2097662568265555973) (投稿者 [@masafumi](https://x.com/masafumi))
 
 **ソースは、公開USDキッチンセットをDirect3D12のワークフローで追跡し、リアルタイムのシーンを記録する道を示しています.**
 

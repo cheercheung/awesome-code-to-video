@@ -11,9 +11,9 @@
 | [Imágenes dinámicas de Canvas y narración TTS](#case-10) | Tutorial |
 | [Tutorial de animación de fuentes para crear automáticamente After Effects](#case-11) | Tutorial |
 | [Siete pasos desde el mensaje hasta la respuesta](#case-12) | Tutorial |
-| [Cree un vídeo instructivo de soldadura en 3D con narración clonada](#case-72) | Tutorial |
-| [Vídeo explicativo tridimensional del entrenamiento de cinco fuerzas](#case-73) | Tutorial |
-| [Explicador Excalidraw con narración sintetizada](#case-74) | Tutorial |
+| [Cree un vídeo instructivo de soldadura en 3D con narración clonada](#case-71) | Tutorial |
+| [Vídeo explicativo tridimensional del entrenamiento de cinco fuerzas](#case-72) | Tutorial |
+| [Explicador Excalidraw con narración sintetizada](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### Caso 8: [Un artículo convertido en dos explicaciones animadas](https://x.com/koumei_ai5566/status/2108319598735130977) (por [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -96,8 +96,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### Caso 72: [Cree un vídeo instructivo de soldadura en 3D con narración clonada](https://x.com/akira_papa_IT/status/2096918149350457778) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### Caso 71: [Cree un vídeo instructivo de soldadura en 3D con narración clonada](https://x.com/akira_papa_IT/status/2096918149350457778) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **es un vídeo didáctico tridimensional que muestra la posición de calentamiento y la secuencia de extracción del alambre de soldadura y el soldador.**
 
@@ -114,8 +114,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### Caso 73: [Vídeo explicativo tridimensional del entrenamiento de cinco fuerzas](https://x.com/akira_papa_IT/status/2096939041354658303) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### Caso 72: [Vídeo explicativo tridimensional del entrenamiento de cinco fuerzas](https://x.com/akira_papa_IT/status/2096939041354658303) (por [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **Vídeo con movimiento de cámara, flasheo de músculos objetivo, figura humana, doblaje de clones y música de fondo.**
 
@@ -132,8 +132,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### Caso 74: [Explicador Excalidraw con narración sintetizada](https://x.com/wshuyi/status/2096393490439749875) (por [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### Caso 73: [Explicador Excalidraw con narración sintetizada](https://x.com/wshuyi/status/2096393490439749875) (por [@wshuyi](https://x.com/wshuyi))
 
 **El autor describe un flujo de trabajo que abarca investigación, operaciones de Excalidraw, grabación, síntesis de voz y ensamblaje, y luego lo presenta como una habilidad.**
 

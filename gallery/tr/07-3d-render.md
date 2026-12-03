@@ -11,48 +11,48 @@
 | [Bir ışık bolt üzerinde bir kamera sürüş](#case-30) | Demo |
 | [Cep Telefonu Kontrolü Argon Tenisi](#case-31) | Demo |
 | [saf Python gün ışığı kitaplığı](#case-32) | Demo |
-| [Fable 5.2, Blender'de bir Bugatti Tourbillon üretti](#case-143) | Demo |
-| [Blender'da yeniden inşa edilen bir yaz saray bayrağı](#case-144) | Demo |
-| [Blender Kale ve Video](#case-145) | Demo |
-| [Changi Havaalanı Sahnesi](#case-146) | Demo |
-| [Blender ve Three.js ile oluşturulmuş kısa bir ürün](#case-147) | Demo |
-| [Tuğlalar tasarlamak ve 4K videoyu işlemek için Bricklink Studio'yu kullanın](#case-148) | Demo |
-| [Tac Mahal sahnesinin Blender ile işlenmesi](#case-149) | Demo |
-| [Notre Dame'ı 22.874 yapı taşıyla yeniden inşa etmek](#case-150) | Demo |
-| [Blender'de 32 saniyelik roket sahnesi](#case-151) | Demo |
-| [Fusion Blender Kurumsal uzay gemisi](#case-152) | Demo |
-| [Fotoğraf ve videolara dayalı olarak Blender'deki OP-XY'yi yeniden yapılandırır ve canlandırır](#case-153) | Demo |
-| [GPT-6 Astra ile videoyu Three.js sahnesinde yeniden oluşturun](#case-154) | Demo |
-| [Blender'de prosedürel uçak montajı](#case-155) | Demo |
-| [Video karakterlerini ve ortamlarını Blender animasyonlarına yeniden yapılandırır](#case-156) | Demo |
-| [Gerilim dolu kısa film The Last Second'ın beş çekimlik storyboard'unu kontrol etmek için dinamik beyaz modelleri kullanın](#case-157) | Demo |
-| [Çiçek evinin patlama görünümü animasyonunu oluşturmak için Blender MCP'yi kullanın](#case-158) | Demo |
-| [Oyun motoru olmayan açık dünya şehir fragmanı](#case-159) | Demo |
-| [Donut modelleme ve donma düşen gösterim animasyonu](#case-160) | Demo |
-| [MacBook Pro modelini oluşturun ve Blender'de video oluşturun](#case-161) | Demo |
-| [tek Python kara delik oluşturma](#case-162) | Demo |
-| [Viyana'daki Aziz Stephen Katedrali'nin tarihsel verilere dayanarak yeniden inşası](#case-163) | Demo |
-| [Blender Python sesli animasyon](#case-164) | Demo |
-| [Kara delik modeli ve sinematik uçuş](#case-165) | Demo |
-| [T-rex modeli ciltleme ve animasyonu](#case-166) | Demo |
-| [Blender Denizde mahsur kalan bir geminin animasyonu](#case-167) | Demo |
-| [Centaur bağlama ve animasyonu başarısız oldu](#case-168) | Demo |
-| [1025 demonte parçadan oluşan bir 3D kamera oluşturun](#case-169) | Demo |
-| [Tripo Blender Feilong süreci](#case-170) | Demo |
-| [Mixar Blender Uzay İstasyonu](#case-171) | Demo |
-| [Okulda koşan fil figürlerinin animasyonunu oluşturmak için Blender'yi kullanın](#case-172) | Demo |
-| [kahve dükkanı fotoğrafını Blender dolaşımına aktarın](#case-173) | Demo |
-| [, temel ağdan hileli sopaya kadar Blender sürecini gösteriyor](#case-174) | Demo |
-| [Taiga karakter çizimlerini 3D videolara dönüştürün ve üretim sürecini kaydedin](#case-175) | Demo |
-| [Blender'de Strandbeest tarzı bir mekanik yürüme yapısı oluşturun](#case-176) | Demo |
-| [Renoise ile birleştirilen 3D sahne ve soundtrack](#case-177) | Demo |
-| [Fotoğraflardan dans edilebilir 3D karakterler yaratın](#case-178) | Demo |
-| [Parti fotoğraflarından ev turu videosuna](#case-179) | Demo |
-| [Phoenix bulutların üstünde](#case-180) | Demo |
-| [Python gözlemevi animasyonu](#case-181) | Demo |
-| [Patlatılmış mekanik saat animasyonu](#case-182) | Demo |
-| [Buzlu dağ manzarası](#case-183) | Demo |
-| [Saatin içindeki minyatür dünya](#case-184) | Demo |
+| [Fable 5.2, Blender'de bir Bugatti Tourbillon üretti](#case-134) | Demo |
+| [Blender'da yeniden inşa edilen bir yaz saray bayrağı](#case-135) | Demo |
+| [Blender Kale ve Video](#case-136) | Demo |
+| [Changi Havaalanı Sahnesi](#case-137) | Demo |
+| [Blender ve Three.js ile oluşturulmuş kısa bir ürün](#case-138) | Demo |
+| [Tuğlalar tasarlamak ve 4K videoyu işlemek için Bricklink Studio'yu kullanın](#case-139) | Demo |
+| [Tac Mahal sahnesinin Blender ile işlenmesi](#case-140) | Demo |
+| [Notre Dame'ı 22.874 yapı taşıyla yeniden inşa etmek](#case-141) | Demo |
+| [Blender'de 32 saniyelik roket sahnesi](#case-142) | Demo |
+| [Fusion Blender Kurumsal uzay gemisi](#case-143) | Demo |
+| [Fotoğraf ve videolara dayalı olarak Blender'deki OP-XY'yi yeniden yapılandırır ve canlandırır](#case-144) | Demo |
+| [GPT-6 Astra ile videoyu Three.js sahnesinde yeniden oluşturun](#case-145) | Demo |
+| [Blender'de prosedürel uçak montajı](#case-146) | Demo |
+| [Video karakterlerini ve ortamlarını Blender animasyonlarına yeniden yapılandırır](#case-147) | Demo |
+| [Gerilim dolu kısa film The Last Second'ın beş çekimlik storyboard'unu kontrol etmek için dinamik beyaz modelleri kullanın](#case-148) | Demo |
+| [Çiçek evinin patlama görünümü animasyonunu oluşturmak için Blender MCP'yi kullanın](#case-149) | Demo |
+| [Oyun motoru olmayan açık dünya şehir fragmanı](#case-150) | Demo |
+| [Donut modelleme ve donma düşen gösterim animasyonu](#case-151) | Demo |
+| [MacBook Pro modelini oluşturun ve Blender'de video oluşturun](#case-152) | Demo |
+| [tek Python kara delik oluşturma](#case-153) | Demo |
+| [Viyana'daki Aziz Stephen Katedrali'nin tarihsel verilere dayanarak yeniden inşası](#case-154) | Demo |
+| [Blender Python sesli animasyon](#case-155) | Demo |
+| [Kara delik modeli ve sinematik uçuş](#case-156) | Demo |
+| [T-rex modeli ciltleme ve animasyonu](#case-157) | Demo |
+| [Blender Denizde mahsur kalan bir geminin animasyonu](#case-158) | Demo |
+| [Centaur bağlama ve animasyonu başarısız oldu](#case-159) | Demo |
+| [1025 demonte parçadan oluşan bir 3D kamera oluşturun](#case-160) | Demo |
+| [Tripo Blender Feilong süreci](#case-161) | Demo |
+| [Mixar Blender Uzay İstasyonu](#case-162) | Demo |
+| [Okulda koşan fil figürlerinin animasyonunu oluşturmak için Blender'yi kullanın](#case-163) | Demo |
+| [kahve dükkanı fotoğrafını Blender dolaşımına aktarın](#case-164) | Demo |
+| [, temel ağdan hileli sopaya kadar Blender sürecini gösteriyor](#case-165) | Demo |
+| [Taiga karakter çizimlerini 3D videolara dönüştürün ve üretim sürecini kaydedin](#case-166) | Demo |
+| [Blender'de Strandbeest tarzı bir mekanik yürüme yapısı oluşturun](#case-167) | Demo |
+| [Renoise ile birleştirilen 3D sahne ve soundtrack](#case-168) | Demo |
+| [Fotoğraflardan dans edilebilir 3D karakterler yaratın](#case-169) | Demo |
+| [Parti fotoğraflarından ev turu videosuna](#case-170) | Demo |
+| [Phoenix bulutların üstünde](#case-171) | Demo |
+| [Python gözlemevi animasyonu](#case-172) | Demo |
+| [Patlatılmış mekanik saat animasyonu](#case-173) | Demo |
+| [Buzlu dağ manzarası](#case-174) | Demo |
+| [Saatin içindeki minyatür dünya](#case-175) | Demo |
 
 <a id="case-28"></a>
 ### Örnek 28: [Pixel CAD, patlamış bir film haline geldi](https://x.com/sundarpichai/status/2110059840957768027) (yazan [@sundarpichai](https://x.com/sundarpichai))
@@ -133,8 +133,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-143"></a>
-### Örnek 143: [Fable 5.2, Blender'de bir Bugatti Tourbillon üretti](https://x.com/xikhar/status/2119966147328299284) (yazan [@xikhar](https://x.com/xikhar))
+<a id="case-134"></a>
+### Örnek 134: [Fable 5.2, Blender'de bir Bugatti Tourbillon üretti](https://x.com/xikhar/status/2119966147328299284) (yazan [@xikhar](https://x.com/xikhar))
 
 **Fable 5.2, Blender'de bir Bugatti Tourbillon üretti. İç mekan dahil her parçayı modelledi, ardından sinematik hale getirdi.**
 
@@ -148,8 +148,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-144"></a>
-### Örnek 144: [Blender'da yeniden inşa edilen bir yaz saray bayrağı](https://x.com/Saccc_c/status/2097225315089256814) (yazan [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-135"></a>
+### Örnek 135: [Blender'da yeniden inşa edilen bir yaz saray bayrağı](https://x.com/Saccc_c/status/2097225315089256814) (yazan [@Saccc_c](https://x.com/Saccc_c))
 
 **Kaynak, Pavilyonu modelledikten sonra ayrı bir gösterim filmi yayınladı ve Astra ve Blender'ı ele aldı.**
 
@@ -163,8 +163,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-145"></a>
-### Örnek 145: [Blender Kale ve Video](https://x.com/nemumusitocha/status/2095989696094720158) (yazan [@nemumusitocha](https://x.com/nemumusitocha))
+<a id="case-136"></a>
+### Örnek 136: [Blender Kale ve Video](https://x.com/nemumusitocha/status/2095989696094720158) (yazan [@nemumusitocha](https://x.com/nemumusitocha))
 
 **Blender Kale ve video.**
 
@@ -180,8 +180,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-146"></a>
-### Örnek 146: [Changi Havaalanı Sahnesi](https://x.com/crystalsssup/status/2113698280991580577) (yazan [@crystalsssup](https://x.com/crystalsssup))
+<a id="case-137"></a>
+### Örnek 137: [Changi Havaalanı Sahnesi](https://x.com/crystalsssup/status/2113698280991580577) (yazan [@crystalsssup](https://x.com/crystalsssup))
 
 **Yazar, Kimi K3.1 Pro ve Blender'ı varlıkların inşa edilmesi ve havaalanı sahnesinin toplanması, sunulması ve kaydedilmesi için ödüllendiriyor.**
 
@@ -195,8 +195,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-147"></a>
-### Örnek 147: [Blender ve Three.js ile oluşturulmuş kısa bir ürün](https://x.com/superalesha/status/2111411889217651196) (yazan [@superalesha](https://x.com/superalesha))
+<a id="case-138"></a>
+### Örnek 138: [Blender ve Three.js ile oluşturulmuş kısa bir ürün](https://x.com/superalesha/status/2111411889217651196) (yazan [@superalesha](https://x.com/superalesha))
 
 **Yaratıcı, DeepSeek V4.1 Flash'ı Blender ve Three.js video iş akışında gösteriyor.**
 
@@ -212,8 +212,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-148"></a>
-### Örnek 148: [Tuğlalar tasarlamak ve 4K videoyu işlemek için Bricklink Studio'yu kullanın](https://x.com/dkundel/status/2096297005924729240) (yazan [@dkundel](https://x.com/dkundel))
+<a id="case-139"></a>
+### Örnek 139: [Tuğlalar tasarlamak ve 4K videoyu işlemek için Bricklink Studio'yu kullanın](https://x.com/dkundel/status/2096297005924729240) (yazan [@dkundel](https://x.com/dkundel))
 
 **Tuğla tasarımı, parça listesi ve 4K demo.**
 
@@ -229,8 +229,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-149"></a>
-### Örnek 149: [Tac Mahal sahnesinin Blender ile işlenmesi](https://x.com/senthilnayagam/status/2096543077917986823) (yazan [@senthilnayagam](https://x.com/senthilnayagam))
+<a id="case-140"></a>
+### Örnek 140: [Tac Mahal sahnesinin Blender ile işlenmesi](https://x.com/senthilnayagam/status/2096543077917986823) (yazan [@senthilnayagam](https://x.com/senthilnayagam))
 
 **Tac Mahal Blender görüntü oluşturma videosu.**
 
@@ -244,8 +244,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-150"></a>
-### Örnek 150: [Notre Dame'ı 22.874 yapı taşıyla yeniden inşa etmek](https://x.com/higgsfield/status/2097116143022669928) (yazan [@higgsfield](https://x.com/higgsfield))
+<a id="case-141"></a>
+### Örnek 141: [Notre Dame'ı 22.874 yapı taşıyla yeniden inşa etmek](https://x.com/higgsfield/status/2097116143022669928) (yazan [@higgsfield](https://x.com/higgsfield))
 
 **Notre Dame de Paris modeli ve animasyonu.**
 
@@ -261,8 +261,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-151"></a>
-### Örnek 151: [Blender'de 32 saniyelik roket sahnesi](https://x.com/superalesha/status/2111807210976379052) (yazan [@superalesha](https://x.com/superalesha))
+<a id="case-142"></a>
+### Örnek 142: [Blender'de 32 saniyelik roket sahnesi](https://x.com/superalesha/status/2111807210976379052) (yazan [@superalesha](https://x.com/superalesha))
 
 **Kaynak, istemden klibe kadar 16 saatlik işleme ve ek önizleme çalışması dahil olmak üzere bir günü rapor ediyor.**
 
@@ -276,8 +276,8 @@ Type: Demo | Date: 2026-10-18
 
 ---
 
-<a id="case-152"></a>
-### Örnek 152: [Fusion Blender Kurumsal uzay gemisi](https://x.com/DeryaTR_/status/2110166300622471434) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-143"></a>
+### Örnek 143: [Fusion Blender Kurumsal uzay gemisi](https://x.com/DeryaTR_/status/2110166300622471434) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
 
 **Yıldızlı gökyüzünde video örnekleme gözlemi Kurumsal uzay aracı modeli.**
 
@@ -294,8 +294,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-153"></a>
-### Örnek 153: [Fotoğraf ve videolara dayalı olarak Blender'deki OP-XY'yi yeniden yapılandırır ve canlandırır](https://x.com/mrblackstudio/status/2097082023990960277) (yazan [@mrblackstudio](https://x.com/mrblackstudio))
+<a id="case-144"></a>
+### Örnek 144: [Fotoğraf ve videolara dayalı olarak Blender'deki OP-XY'yi yeniden yapılandırır ve canlandırır](https://x.com/mrblackstudio/status/2097082023990960277) (yazan [@mrblackstudio](https://x.com/mrblackstudio))
 
 **Blender modeli ve OP-XY sentezleyicinin animasyonlu sahnesi.**
 
@@ -311,8 +311,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-154"></a>
-### Örnek 154: [GPT-6 Astra ile videoyu Three.js sahnesinde yeniden oluşturun](https://x.com/henry19840301/status/2097588270171660321) (yazan [@henry19840301](https://x.com/henry19840301))
+<a id="case-145"></a>
+### Örnek 145: [GPT-6 Astra ile videoyu Three.js sahnesinde yeniden oluşturun](https://x.com/henry19840301/status/2097588270171660321) (yazan [@henry19840301](https://x.com/henry19840301))
 
 **Three.js geometri, malzeme, ışık ve hareket dahil yeniden yapılandırma sonuçları.**
 
@@ -326,8 +326,8 @@ Type: Demo | Date: 2026-09-09
 
 ---
 
-<a id="case-155"></a>
-### Örnek 155: [Blender'de prosedürel uçak montajı](https://x.com/higgsfield_ai/status/2119918248955392431) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-146"></a>
+### Örnek 146: [Blender'de prosedürel uçak montajı](https://x.com/higgsfield_ai/status/2119918248955392431) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yaratıcı, montajın kodla modellendiğini rapor ediyor ve parça envanteri ile film özeti arasındaki ilişkiyi açıklıyor.**
 
@@ -341,8 +341,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-156"></a>
-### Örnek 156: [Video karakterlerini ve ortamlarını Blender animasyonlarına yeniden yapılandırır](https://x.com/IsekaiBardGuild/status/2096526691674054700) (yazan [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+<a id="case-147"></a>
+### Örnek 147: [Video karakterlerini ve ortamlarını Blender animasyonlarına yeniden yapılandırır](https://x.com/IsekaiBardGuild/status/2096526691674054700) (yazan [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
 
 **Ortam modeli, üç görünüm, bağlama karakterleri ve video çoğaltımı.**
 
@@ -358,8 +358,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-157"></a>
-### Örnek 157: [Gerilim dolu kısa film The Last Second'ın beş çekimlik storyboard'unu kontrol etmek için dinamik beyaz modelleri kullanın](https://x.com/YuanA41755085/status/2096632198539710721) (yazan [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-148"></a>
+### Örnek 148: [Gerilim dolu kısa film The Last Second'ın beş çekimlik storyboard'unu kontrol etmek için dinamik beyaz modelleri kullanın](https://x.com/YuanA41755085/status/2096632198539710721) (yazan [@YuanA41755085](https://x.com/YuanA41755085))
 
 **, inen kapıyı geçen iki kişinin etrafında dönen 15 saniyelik, beş çekimlik bir gerilim klibi ve dinamik beyaz modeldir.**
 
@@ -375,8 +375,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-158"></a>
-### Örnek 158: [Çiçek evinin patlama görünümü animasyonunu oluşturmak için Blender MCP'yi kullanın](https://x.com/KanaWorks_AI/status/2097153139795468365) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-149"></a>
+### Örnek 149: [Çiçek evinin patlama görünümü animasyonunu oluşturmak için Blender MCP'yi kullanın](https://x.com/KanaWorks_AI/status/2097153139795468365) (yazan [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **işlenmiş çiçekçi dükkanı patlatılmış görünüm animasyonu ve düzenlenebilir Blender 3D proje dosyası.**
 
@@ -390,8 +390,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-159"></a>
-### Örnek 159: [Oyun motoru olmayan açık dünya şehir fragmanı](https://x.com/hanghuang_/status/2121361932456427644) (yazan [@hanghuang_](https://x.com/hanghuang_))
+<a id="case-150"></a>
+### Örnek 150: [Oyun motoru olmayan açık dünya şehir fragmanı](https://x.com/hanghuang_/status/2121361932456427644) (yazan [@hanghuang_](https://x.com/hanghuang_))
 
 **Yazar, Blender'de setleri, karakteri ve arabayı kodladığını ve ardından bir 4K fragman oluşturduğunu bildiriyor.**
 
@@ -405,8 +405,8 @@ Type: Demo | Date: 2026-11-13
 
 ---
 
-<a id="case-160"></a>
-### Örnek 160: [Donut modelleme ve donma düşen gösterim animasyonu](https://x.com/op7418/status/2096077414157922681) (yazan [@op7418](https://x.com/op7418))
+<a id="case-151"></a>
+### Örnek 151: [Donut modelleme ve donma düşen gösterim animasyonu](https://x.com/op7418/status/2096077414157922681) (yazan [@op7418](https://x.com/op7418))
 
 **Yazar, çörek modelini Blender'de yaklaşık 10 dakika boyunca oluşturmak için ilk olarak Astra'yı kullandı ve ardından donma düşme animasyonunu ve kamera hareketini elde etmek için videoyu göstermesini istedi.**
 
@@ -422,8 +422,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-161"></a>
-### Örnek 161: [MacBook Pro modelini oluşturun ve Blender'de video oluşturun](https://x.com/blueemi99/status/2096206007193976876) (yazan [@blueemi99](https://x.com/blueemi99))
+<a id="case-152"></a>
+### Örnek 152: [MacBook Pro modelini oluşturun ve Blender'de video oluşturun](https://x.com/blueemi99/status/2096206007193976876) (yazan [@blueemi99](https://x.com/blueemi99))
 
 **MacBook Pro modeli ve tanıtım filmi.**
 
@@ -439,8 +439,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-162"></a>
-### Örnek 162: [tek Python kara delik oluşturma](https://x.com/abhinavflac/status/2110052226844791094) (yazan [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-153"></a>
+### Örnek 153: [tek Python kara delik oluşturma](https://x.com/abhinavflac/status/2110052226844791094) (yazan [@abhinavflac](https://x.com/abhinavflac))
 
 **Kara deliklerin, birikim halkalarının ve yıldızlı gökyüzündeki yakın plan değişikliklerin video örnekleme gözlemi.**
 
@@ -456,8 +456,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-163"></a>
-### Örnek 163: [Viyana'daki Aziz Stephen Katedrali'nin tarihsel verilere dayanarak yeniden inşası](https://x.com/benedictk__/status/2097004822645837938) (yazan [@benedictk__](https://x.com/benedictk__))
+<a id="case-154"></a>
+### Örnek 154: [Viyana'daki Aziz Stephen Katedrali'nin tarihsel verilere dayanarak yeniden inşası](https://x.com/benedictk__/status/2097004822645837938) (yazan [@benedictk__](https://x.com/benedictk__))
 
 **Belgeye göre minberin altı kulesinin düzenlenmesini gösteren bir Blender sahnesi.**
 
@@ -473,8 +473,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-164"></a>
-### Örnek 164: [Blender Python sesli animasyon](https://x.com/aicreataro/status/2110148938636611865) (yazan [@aicreataro](https://x.com/aicreataro))
+<a id="case-155"></a>
+### Örnek 155: [Blender Python sesli animasyon](https://x.com/aicreataro/status/2110148938636611865) (yazan [@aicreataro](https://x.com/aicreataro))
 
 **Video örnekleme gözlemi Soyut küre ve çizgi animasyonu Blender arayüz ayrıntıları örnekte gösterilmemiştir.**
 
@@ -490,8 +490,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-165"></a>
-### Örnek 165: [Kara delik modeli ve sinematik uçuş](https://x.com/higgsfield_ai/status/2097029957130272784) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-156"></a>
+### Örnek 156: [Kara delik modeli ve sinematik uçuş](https://x.com/higgsfield_ai/status/2097029957130272784) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Kara delik 3D sahnesi ve Higgsfield filmi.**
 
@@ -507,8 +507,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-166"></a>
-### Örnek 166: [T-rex modeli ciltleme ve animasyonu](https://x.com/majidmanzarpour/status/2096133339329536249) (yazan [@majidmanzarpour](https://x.com/majidmanzarpour))
+<a id="case-157"></a>
+### Örnek 157: [T-rex modeli ciltleme ve animasyonu](https://x.com/majidmanzarpour/status/2096133339329536249) (yazan [@majidmanzarpour](https://x.com/majidmanzarpour))
 
 **Tripo, Astra tarafından donatılan ve canlandırılan T-Rex modelini oluşturdu ve Three.js kullanılarak işlendi.**
 
@@ -524,8 +524,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-167"></a>
-### Örnek 167: [Blender Denizde mahsur kalan bir geminin animasyonu](https://x.com/Ananth7e/status/2096159964247277835) (yazan [@Ananth7e](https://x.com/Ananth7e))
+<a id="case-158"></a>
+### Örnek 158: [Blender Denizde mahsur kalan bir geminin animasyonu](https://x.com/Ananth7e/status/2096159964247277835) (yazan [@Ananth7e](https://x.com/Ananth7e))
 
 **Yazar, Medium dosyasında denizde mahsur kalan Astra gemisinin Blender MCP modelleme ve animasyon yoluyla oluşturulmasını talep etti.**
 
@@ -541,8 +541,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-168"></a>
-### Örnek 168: [Centaur bağlama ve animasyonu başarısız oldu](https://x.com/andrestaltz/status/2096552362802315747) (yazan [@andrestaltz](https://x.com/andrestaltz))
+<a id="case-159"></a>
+### Örnek 159: [Centaur bağlama ve animasyonu başarısız oldu](https://x.com/andrestaltz/status/2096552362802315747) (yazan [@andrestaltz](https://x.com/andrestaltz))
 
 **Hedef referansla eşleşmeyen animasyon denemesi.**
 
@@ -558,8 +558,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-169"></a>
-### Örnek 169: [1025 demonte parçadan oluşan bir 3D kamera oluşturun](https://x.com/higgsfield_ai/status/2096441158465683634) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-160"></a>
+### Örnek 160: [1025 demonte parçadan oluşan bir 3D kamera oluşturun](https://x.com/higgsfield_ai/status/2096441158465683634) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **, kamera animasyonu için 1025 modellenmiş nesneye bölünebilir.**
 
@@ -575,8 +575,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-170"></a>
-### Örnek 170: [Tripo Blender Feilong süreci](https://x.com/ashen_one/status/2110192210964521388) (yazan [@ashen_one](https://x.com/ashen_one))
+<a id="case-161"></a>
+### Örnek 161: [Tripo Blender Feilong süreci](https://x.com/ashen_one/status/2110192210964521388) (yazan [@ashen_one](https://x.com/ashen_one))
 
 **Video örnekleme gözlemi: Uçan ejderha modelinin hareketi, kanatları ve sahili.**
 
@@ -592,8 +592,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-171"></a>
-### Örnek 171: [Mixar Blender Uzay İstasyonu](https://x.com/_satyam_ai/status/2110097633922662752) (yazan [@_satyam_ai](https://x.com/_satyam_ai))
+<a id="case-162"></a>
+### Örnek 162: [Mixar Blender Uzay İstasyonu](https://x.com/_satyam_ai/status/2110097633922662752) (yazan [@_satyam_ai](https://x.com/_satyam_ai))
 
 **Dünya üzerindeki halka şeklindeki uzay istasyonu ve kabinin video örnekleme gözlemi.**
 
@@ -609,8 +609,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-172"></a>
-### Örnek 172: [Okulda koşan fil figürlerinin animasyonunu oluşturmak için Blender'yi kullanın](https://x.com/Yuupapa_free/status/2096432585111216201) (yazan [@Yuupapa_free](https://x.com/Yuupapa_free))
+<a id="case-163"></a>
+### Örnek 163: [Okulda koşan fil figürlerinin animasyonunu oluşturmak için Blender'yi kullanın](https://x.com/Yuupapa_free/status/2096432585111216201) (yazan [@Yuupapa_free](https://x.com/Yuupapa_free))
 
 **15 saniyelik okul koşu animasyonu.**
 
@@ -626,8 +626,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-173"></a>
-### Örnek 173: [kahve dükkanı fotoğrafını Blender dolaşımına aktarın](https://x.com/harrisonitsme/status/2096143359505269079) (yazan [@harrisonitsme](https://x.com/harrisonitsme))
+<a id="case-164"></a>
+### Örnek 164: [kahve dükkanı fotoğrafını Blender dolaşımına aktarın](https://x.com/harrisonitsme/status/2096143359505269079) (yazan [@harrisonitsme](https://x.com/harrisonitsme))
 
 **Yazar Astra kahvehanesinin fotoğraflarını çekti.**
 
@@ -643,8 +643,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-174"></a>
-### Örnek 174: [, temel ağdan hileli sopaya kadar Blender sürecini gösteriyor](https://x.com/Asteri_eth/status/2096667808494989579) (yazan [@Asteri_eth](https://x.com/Asteri_eth))
+<a id="case-165"></a>
+### Örnek 165: [, temel ağdan hileli sopaya kadar Blender sürecini gösteriyor](https://x.com/Asteri_eth/status/2096667808494989579) (yazan [@Asteri_eth](https://x.com/Asteri_eth))
 
 **Şekillendirilmiş, dokulu, işlenmiş ve animasyonlu yarasa.**
 
@@ -660,8 +660,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-175"></a>
-### Örnek 175: [Taiga karakter çizimlerini 3D videolara dönüştürün ve üretim sürecini kaydedin](https://x.com/taiga_aii/status/2096856029657268545) (yazan [@taiga_aii](https://x.com/taiga_aii))
+<a id="case-166"></a>
+### Örnek 166: [Taiga karakter çizimlerini 3D videolara dönüştürün ve üretim sürecini kaydedin](https://x.com/taiga_aii/status/2096856029657268545) (yazan [@taiga_aii](https://x.com/taiga_aii))
 
 **, Blender 3D videonun Taiga karakterini temel alan ve düzenlenmiş altyazılı üretim sürecinin ekran kaydıdır.**
 
@@ -677,8 +677,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-176"></a>
-### Örnek 176: [Blender'de Strandbeest tarzı bir mekanik yürüme yapısı oluşturun](https://x.com/aiclass_g2/status/2096432472695418931) (yazan [@aiclass_g2](https://x.com/aiclass_g2))
+<a id="case-167"></a>
+### Örnek 167: [Blender'de Strandbeest tarzı bir mekanik yürüme yapısı oluşturun](https://x.com/aiclass_g2/status/2096432472695418931) (yazan [@aiclass_g2](https://x.com/aiclass_g2))
 
 **Theo Jansen Strandbeest örnek alınarak modellenen 3 boyutlu mekanik animasyon.**
 
@@ -694,8 +694,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-177"></a>
-### Örnek 177: [Renoise ile birleştirilen 3D sahne ve soundtrack](https://x.com/renoiseai/status/2097250512030892290) (yazan [@renoiseai](https://x.com/renoiseai))
+<a id="case-168"></a>
+### Örnek 168: [Renoise ile birleştirilen 3D sahne ve soundtrack](https://x.com/renoiseai/status/2097250512030892290) (yazan [@renoiseai](https://x.com/renoiseai))
 
 **Kaynak, Astra, Blender ve Renoise komut hattı çalışma akışını kullanarak kısa bir metinden yapılmış bir klip sunar.**
 
@@ -709,8 +709,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-178"></a>
-### Örnek 178: [Fotoğraflardan dans edilebilir 3D karakterler yaratın](https://x.com/SoyKokii/status/2097451599119749543) (yazan [@SoyKokii](https://x.com/SoyKokii))
+<a id="case-169"></a>
+### Örnek 169: [Fotoğraflardan dans edilebilir 3D karakterler yaratın](https://x.com/SoyKokii/status/2097451599119749543) (yazan [@SoyKokii](https://x.com/SoyKokii))
 
 **Hareket edebilen, ifadeleri değiştirebilen ve dans edebilen 3 boyutlu karakter modeli.**
 
@@ -726,8 +726,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-179"></a>
-### Örnek 179: [Parti fotoğraflarından ev turu videosuna](https://x.com/alexalbert__/status/2094860187743986169) (yazan [@alexalbert__](https://x.com/alexalbert__))
+<a id="case-170"></a>
+### Örnek 170: [Parti fotoğraflarından ev turu videosuna](https://x.com/alexalbert__/status/2094860187743986169) (yazan [@alexalbert__](https://x.com/alexalbert__))
 
 **Ekip, Fable 5.1'nin bir arazi fotoğrafından yola çıktığını, evi tasarlayıp işlediğini ve ardından kod aracılığıyla sinematik bir tur oluşturduğunu söylüyor.**
 
@@ -741,8 +741,8 @@ Type: Demo | Date: 2026-09-01
 
 ---
 
-<a id="case-180"></a>
-### Örnek 180: [Phoenix bulutların üstünde](https://x.com/chetaslua/status/2125226204764733481) (yazan [@chetaslua](https://x.com/chetaslua))
+<a id="case-171"></a>
+### Örnek 171: [Phoenix bulutların üstünde](https://x.com/chetaslua/status/2125226204764733481) (yazan [@chetaslua](https://x.com/chetaslua))
 
 **Opus 5.6 bunu saf kodla yaptı. Şimdi söyle bana bu animeye ya da videoya layık değil mi?**
 
@@ -754,8 +754,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-181"></a>
-### Örnek 181: [Python gözlemevi animasyonu](https://x.com/LeeLinAI123/status/2125403314221142191) (yazan [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-172"></a>
+### Örnek 172: [Python gözlemevi animasyonu](https://x.com/LeeLinAI123/status/2125403314221142191) (yazan [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **Claude Opus 5.6 bunun her karesini Python'de çizdi.**
 
@@ -770,8 +770,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-182"></a>
-### Örnek 182: [Patlatılmış mekanik saat animasyonu](https://x.com/lucian__03/status/2125364841858953393) (yazan [@lucian__03](https://x.com/lucian__03))
+<a id="case-173"></a>
+### Örnek 173: [Patlatılmış mekanik saat animasyonu](https://x.com/lucian__03/status/2125364841858953393) (yazan [@lucian__03](https://x.com/lucian__03))
 
 **Klips, dişlileri ve yayları göstermek için iskelet saati ayırır ve yeniden birleştirir.**
 
@@ -785,8 +785,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-183"></a>
-### Örnek 183: [Buzlu dağ manzarası](https://x.com/Mr_Salio/status/2125255537122046339) (yazan [@Mr_Salio](https://x.com/Mr_Salio))
+<a id="case-174"></a>
+### Örnek 174: [Buzlu dağ manzarası](https://x.com/Mr_Salio/status/2125255537122046339) (yazan [@Mr_Salio](https://x.com/Mr_Salio))
 
 **Opus 5.6 video genini öldürüyor.**
 
@@ -800,8 +800,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-184"></a>
-### Örnek 184: [Saatin içindeki minyatür dünya](https://x.com/RezAIT00/status/2125285225769164985) (yazan [@RezAIT00](https://x.com/RezAIT00))
+<a id="case-175"></a>
+### Örnek 175: [Saatin içindeki minyatür dünya](https://x.com/RezAIT00/status/2125285225769164985) (yazan [@RezAIT00](https://x.com/RezAIT00))
 
 **Kaynak, Opus 5.6 ile canlandırılan minyatür bir izleme sahnesi sunuyor ve 50 dakikalık bir çalışma bildiriyor.**
 

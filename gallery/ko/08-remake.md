@@ -11,12 +11,12 @@
 | [기숙사 사진이 루핑룸 영상이 됩니다](#case-35) | Demo |
 | [는 Remotion를 사용하여 Devin Jatho의 비디오 스타일을 복제합니다.](#case-36) | Demo |
 | [저장된 편집 내용을 모션 참조에 적용](#case-37) | Demo |
-| [는 Codex와 Remotion를 사용하여 DJ 테마 애니메이션을 재현합니다.](#case-185) | Demo |
-| [Canvas 게시 비디오의 편집 가능한 애니메이션 재구성](#case-186) | Demo |
-| [HyperFrames 릴리스 비디오에서 Astra 재구축](#case-187) | Demo |
-| [iPhone 17 Pro 광고를 장면별로 재현하고 편집 가능한 타임라인 제공](#case-188) | Demo |
-| [Three.js 단편으로 재구성된 애니메이션 레퍼런스](#case-189) | Demo |
-| [참조 애니메이션의 코드 재구성](#case-190) | Demo |
+| [는 Codex와 Remotion를 사용하여 DJ 테마 애니메이션을 재현합니다.](#case-176) | Demo |
+| [Canvas 게시 비디오의 편집 가능한 애니메이션 재구성](#case-177) | Demo |
+| [HyperFrames 릴리스 비디오에서 Astra 재구축](#case-178) | Demo |
+| [iPhone 17 Pro 광고를 장면별로 재현하고 편집 가능한 타임라인 제공](#case-179) | Demo |
+| [Three.js 단편으로 재구성된 애니메이션 레퍼런스](#case-180) | Demo |
+| [참조 애니메이션의 코드 재구성](#case-181) | Demo |
 
 <a id="case-33"></a>
 ### 사례 33: [코드로 재구성된 인기 애니메이션](https://x.com/alexandr_wang/status/2109904717027627374) (작성자 [@alexandr_wang](https://x.com/alexandr_wang))
@@ -91,8 +91,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-185"></a>
-### 사례 185: [는 Codex와 Remotion를 사용하여 DJ 테마 애니메이션을 재현합니다.](https://x.com/369Serena/status/2096238284351447502) (작성자 [@369Serena](https://x.com/369Serena))
+<a id="case-176"></a>
+### 사례 176: [는 Codex와 Remotion를 사용하여 DJ 테마 애니메이션을 재현합니다.](https://x.com/369Serena/status/2096238284351447502) (작성자 [@369Serena](https://x.com/369Serena))
 
 **DJ 테마 비디오 애니메이션.**
 
@@ -108,8 +108,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-186"></a>
-### 사례 186: [Canvas 게시 비디오의 편집 가능한 애니메이션 재구성](https://x.com/higgsfield_ai/status/2096543590159880342) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-177"></a>
+### 사례 177: [Canvas 게시 비디오의 편집 가능한 애니메이션 재구성](https://x.com/higgsfield_ai/status/2096543590159880342) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Higgsfield 생성 자료로 구성된 편집 가능한 애니메이션 및 합성.**
 
@@ -123,8 +123,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-187"></a>
-### 사례 187: [HyperFrames 릴리스 비디오에서 Astra 재구축](https://x.com/WaterrrMiao/status/2096240164138004729) (작성자 [@WaterrrMiao](https://x.com/WaterrrMiao))
+<a id="case-178"></a>
+### 사례 178: [HyperFrames 릴리스 비디오에서 Astra 재구축](https://x.com/WaterrrMiao/status/2096240164138004729) (작성자 [@WaterrrMiao](https://x.com/WaterrrMiao))
 
 **HTML 미리보기에서 편집 가능한 영상을 공개합니다.**
 
@@ -140,8 +140,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-188"></a>
-### 사례 188: [iPhone 17 Pro 광고를 장면별로 재현하고 편집 가능한 타임라인 제공](https://x.com/chatcutapp/status/2096925943575330908) (작성자 [@chatcutapp](https://x.com/chatcutapp))
+<a id="case-179"></a>
+### 사례 179: [iPhone 17 Pro 광고를 장면별로 재현하고 편집 가능한 타임라인 제공](https://x.com/chatcutapp/status/2096925943575330908) (작성자 [@chatcutapp](https://x.com/chatcutapp))
 
 **iPhone 17 Pro 광고 재구성에는 3D 모델링, 애니메이션, 모션 효과 및 음악이 포함됩니다.**
 
@@ -157,8 +157,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-189"></a>
-### 사례 189: [Three.js 단편으로 재구성된 애니메이션 레퍼런스](https://x.com/anstapnever/status/2119082173387137034) (작성자 [@anstapnever](https://x.com/anstapnever))
+<a id="case-180"></a>
+### 사례 180: [Three.js 단편으로 재구성된 애니메이션 레퍼런스](https://x.com/anstapnever/status/2119082173387137034) (작성자 [@anstapnever](https://x.com/anstapnever))
 
 **소스는 77초 코드 재구축을 설명하고 이미지 생성이 사용되지 않았다고 말합니다.**
 
@@ -172,8 +172,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-190"></a>
-### 사례 190: [참조 애니메이션의 코드 재구성](https://x.com/Inmerson/status/2107090731630244285) (작성자 [@Inmerson](https://x.com/Inmerson))
+<a id="case-181"></a>
+### 사례 181: [참조 애니메이션의 코드 재구성](https://x.com/Inmerson/status/2107090731630244285) (작성자 [@Inmerson](https://x.com/Inmerson))
 
 **버섯과 작은 생물의 시각적 재구성 애니메이션을 샘플링합니다. 두 번째 단락은 원본 참조 애니메이션입니다.**
 

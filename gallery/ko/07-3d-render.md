@@ -11,48 +11,48 @@
 | [카메라 타고 빛나는 볼트](#case-30) | Demo |
 | [휴대폰 제어 아르곤 테니스](#case-31) | Demo |
 | [순수 Python 일광 라이브러리](#case-32) | Demo |
-| [Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다.](#case-143) | Demo |
-| [블렌더에서 새롭게 재건된 여름 궁전 파빌리오](#case-144) | Demo |
-| [Blender 성 및 비디오](#case-145) | Demo |
-| [Changi 공항의 렌더링 장면](#case-146) | Demo |
-| [Blender 및 Three.js로 제작된 Short](#case-147) | Demo |
-| [Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링](#case-148) | Demo |
-| [Blender로 타지마할 장면 렌더링](#case-149) | Demo |
-| [22,874개의 빌딩 블록으로 노트르담 재건](#case-150) | Demo |
-| [Blender의 32초 로켓 장면](#case-151) | Demo |
-| [Fusion Blender 기업용 우주선](#case-152) | Demo |
-| [사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다.](#case-153) | Demo |
-| [GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한](#case-154) | Demo |
-| [Blender의 절차적 항공기 조립](#case-155) | Demo |
-| [비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다.](#case-156) | Demo |
-| [역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어](#case-157) | Demo |
-| [Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다.](#case-158) | Demo |
-| [게임 엔진이 없는 오픈 월드 도시 트레일러](#case-159) | Demo |
-| [도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션](#case-160) | Demo |
-| [MacBook Pro 모델 생성 및 Blender에서 비디오 생성](#case-161) | Demo |
-| [단일 Python 블랙홀 렌더링](#case-162) | Demo |
-| [역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건](#case-163) | Demo |
-| [Blender Python 사운드가 포함된 애니메이션](#case-164) | Demo |
-| [블랙홀 모델 및 영화적 저공비행](#case-165) | Demo |
-| [T-rex 모델 바인딩 및 애니메이션](#case-166) | Demo |
-| [Blender 바다에 좌초된 선박의 애니메이션](#case-167) | Demo |
-| [Centaur 바인딩 및 애니메이션이 실패했습니다.](#case-168) | Demo |
-| [1025개의 분해된 부품으로 3D 카메라 만들기](#case-169) | Demo |
-| [트리포 Blender 페이롱 프로세스](#case-170) | Demo |
-| [Mixar Blender 우주정거장](#case-171) | Demo |
-| [Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다.](#case-172) | Demo |
-| [커피숍 사진에서 Blender 로밍으로](#case-173) | Demo |
-| [는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다.](#case-174) | Demo |
-| [타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다](#case-175) | Demo |
-| [Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축](#case-176) | Demo |
-| [Renoise와 함께 모인 3D 장면과 사운드 트랙](#case-177) | Demo |
-| [사진에서 춤추는 3D 캐릭터 만들기](#case-178) | Demo |
-| [부지 사진부터 하우스 투어 영상까지](#case-179) | Demo |
-| [구름 위의 피닉스](#case-180) | Demo |
-| [Python 전망대 애니메이션](#case-181) | Demo |
-| [폭발된 기계식 시계 애니메이션](#case-182) | Demo |
-| [얼음 산 현장](#case-183) | Demo |
-| [시계 속 미니어처 세계](#case-184) | Demo |
+| [Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다.](#case-134) | Demo |
+| [블렌더에서 새롭게 재건된 여름 궁전 파빌리오](#case-135) | Demo |
+| [Blender 성 및 비디오](#case-136) | Demo |
+| [Changi 공항의 렌더링 장면](#case-137) | Demo |
+| [Blender 및 Three.js로 제작된 Short](#case-138) | Demo |
+| [Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링](#case-139) | Demo |
+| [Blender로 타지마할 장면 렌더링](#case-140) | Demo |
+| [22,874개의 빌딩 블록으로 노트르담 재건](#case-141) | Demo |
+| [Blender의 32초 로켓 장면](#case-142) | Demo |
+| [Fusion Blender 기업용 우주선](#case-143) | Demo |
+| [사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다.](#case-144) | Demo |
+| [GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한](#case-145) | Demo |
+| [Blender의 절차적 항공기 조립](#case-146) | Demo |
+| [비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다.](#case-147) | Demo |
+| [역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어](#case-148) | Demo |
+| [Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다.](#case-149) | Demo |
+| [게임 엔진이 없는 오픈 월드 도시 트레일러](#case-150) | Demo |
+| [도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션](#case-151) | Demo |
+| [MacBook Pro 모델 생성 및 Blender에서 비디오 생성](#case-152) | Demo |
+| [단일 Python 블랙홀 렌더링](#case-153) | Demo |
+| [역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건](#case-154) | Demo |
+| [Blender Python 사운드가 포함된 애니메이션](#case-155) | Demo |
+| [블랙홀 모델 및 영화적 저공비행](#case-156) | Demo |
+| [T-rex 모델 바인딩 및 애니메이션](#case-157) | Demo |
+| [Blender 바다에 좌초된 선박의 애니메이션](#case-158) | Demo |
+| [Centaur 바인딩 및 애니메이션이 실패했습니다.](#case-159) | Demo |
+| [1025개의 분해된 부품으로 3D 카메라 만들기](#case-160) | Demo |
+| [트리포 Blender 페이롱 프로세스](#case-161) | Demo |
+| [Mixar Blender 우주정거장](#case-162) | Demo |
+| [Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다.](#case-163) | Demo |
+| [커피숍 사진에서 Blender 로밍으로](#case-164) | Demo |
+| [는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다.](#case-165) | Demo |
+| [타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다](#case-166) | Demo |
+| [Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축](#case-167) | Demo |
+| [Renoise와 함께 모인 3D 장면과 사운드 트랙](#case-168) | Demo |
+| [사진에서 춤추는 3D 캐릭터 만들기](#case-169) | Demo |
+| [부지 사진부터 하우스 투어 영상까지](#case-170) | Demo |
+| [구름 위의 피닉스](#case-171) | Demo |
+| [Python 전망대 애니메이션](#case-172) | Demo |
+| [폭발된 기계식 시계 애니메이션](#case-173) | Demo |
+| [얼음 산 현장](#case-174) | Demo |
+| [시계 속 미니어처 세계](#case-175) | Demo |
 
 <a id="case-28"></a>
 ### 사례 28: [Pixel CAD가 폭발한 비디오 영화로 변했습니다.](https://x.com/sundarpichai/status/2110059840957768027) (작성자 [@sundarpichai](https://x.com/sundarpichai))
@@ -131,8 +131,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-143"></a>
-### 사례 143: [Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다.](https://x.com/xikhar/status/2119966147328299284) (작성자 [@xikhar](https://x.com/xikhar))
+<a id="case-134"></a>
+### 사례 134: [Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다.](https://x.com/xikhar/status/2119966147328299284) (작성자 [@xikhar](https://x.com/xikhar))
 
 **Fable 5.2는 Blender에 부가티 뚜르비옹을 제작했습니다. 내부를 포함한 모든 부분을 모델링한 후 영화처럼 렌더링했습니다.**
 
@@ -146,8 +146,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-144"></a>
-### 사례 144: [블렌더에서 새롭게 재건된 여름 궁전 파빌리오](https://x.com/Saccc_c/status/2097225315089256814) (작성자 [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-135"></a>
+### 사례 135: [블렌더에서 새롭게 재건된 여름 궁전 파빌리오](https://x.com/Saccc_c/status/2097225315089256814) (작성자 [@Saccc_c](https://x.com/Saccc_c))
 
 **출처는 깃발을 모델링 한 후 별도의 시연 영화를 게시하고 Astra와 Blender를 인증합니다.**
 
@@ -161,8 +161,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-145"></a>
-### 사례 145: [Blender 성 및 비디오](https://x.com/nemumusitocha/status/2095989696094720158) (작성자 [@nemumusitocha](https://x.com/nemumusitocha))
+<a id="case-136"></a>
+### 사례 136: [Blender 성 및 비디오](https://x.com/nemumusitocha/status/2095989696094720158) (작성자 [@nemumusitocha](https://x.com/nemumusitocha))
 
 **Blender 성 및 영상입니다. 작성자는 Blender MCP를 사용하고 있으며 영상 포함 1시간 정도 소요된다고 합니다. 인용된 오래된 성은 Opus이며 Astra 결과에 포함되지 않습니다.**
 
@@ -176,8 +176,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-146"></a>
-### 사례 146: [Changi 공항의 렌더링 장면](https://x.com/crystalsssup/status/2113698280991580577) (작성자 [@crystalsssup](https://x.com/crystalsssup))
+<a id="case-137"></a>
+### 사례 137: [Changi 공항의 렌더링 장면](https://x.com/crystalsssup/status/2113698280991580577) (작성자 [@crystalsssup](https://x.com/crystalsssup))
 
 **저자는 Kimi K3.1 Pro와 Blender를 공항 장면을 구축하고 수집하고 녹음하고 녹음하기 위해 자산을 구축합니다.**
 
@@ -191,8 +191,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-147"></a>
-### 사례 147: [Blender 및 Three.js로 제작된 Short](https://x.com/superalesha/status/2111411889217651196) (작성자 [@superalesha](https://x.com/superalesha))
+<a id="case-138"></a>
+### 사례 138: [Blender 및 Three.js로 제작된 Short](https://x.com/superalesha/status/2111411889217651196) (작성자 [@superalesha](https://x.com/superalesha))
 
 **제작자는 Blender 및 Three.js 비디오 워크플로에서 DeepSeek V4.1 플래시를 시연합니다. 비교댓글은 주관적입니다.**
 
@@ -206,8 +206,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-148"></a>
-### 사례 148: [Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링](https://x.com/dkundel/status/2096297005924729240) (작성자 [@dkundel](https://x.com/dkundel))
+<a id="case-139"></a>
+### 사례 139: [Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링](https://x.com/dkundel/status/2096297005924729240) (작성자 [@dkundel](https://x.com/dkundel))
 
 **브릭 디자인, 부품 목록 및 4K 데모.**
 
@@ -223,8 +223,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-149"></a>
-### 사례 149: [Blender로 타지마할 장면 렌더링](https://x.com/senthilnayagam/status/2096543077917986823) (작성자 [@senthilnayagam](https://x.com/senthilnayagam))
+<a id="case-140"></a>
+### 사례 140: [Blender로 타지마할 장면 렌더링](https://x.com/senthilnayagam/status/2096543077917986823) (작성자 [@senthilnayagam](https://x.com/senthilnayagam))
 
 **타지마할 Blender 렌더링 영상.**
 
@@ -238,8 +238,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-150"></a>
-### 사례 150: [22,874개의 빌딩 블록으로 노트르담 재건](https://x.com/higgsfield/status/2097116143022669928) (작성자 [@higgsfield](https://x.com/higgsfield))
+<a id="case-141"></a>
+### 사례 141: [22,874개의 빌딩 블록으로 노트르담 재건](https://x.com/higgsfield/status/2097116143022669928) (작성자 [@higgsfield](https://x.com/higgsfield))
 
 **노트르담 드 파리 모델 및 애니메이션.**
 
@@ -255,8 +255,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-151"></a>
-### 사례 151: [Blender의 32초 로켓 장면](https://x.com/superalesha/status/2111807210976379052) (작성자 [@superalesha](https://x.com/superalesha))
+<a id="case-142"></a>
+### 사례 142: [Blender의 32초 로켓 장면](https://x.com/superalesha/status/2111807210976379052) (작성자 [@superalesha](https://x.com/superalesha))
 
 **소스는 16시간의 렌더링 및 추가 미리보기 작업을 포함하여 프롬프트부터 클립까지 하루를 보고합니다.**
 
@@ -270,8 +270,8 @@ Type: Demo | Date: 2026-10-18
 
 ---
 
-<a id="case-152"></a>
-### 사례 152: [Fusion Blender 기업용 우주선](https://x.com/DeryaTR_/status/2110166300622471434) (작성자 [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-143"></a>
+### 사례 143: [Fusion Blender 기업용 우주선](https://x.com/DeryaTR_/status/2110166300622471434) (작성자 [@DeryaTR_](https://x.com/DeryaTR_))
 
 **비디오 샘플링 관찰 별이 빛나는 하늘에 있는 엔터프라이즈 우주선 모델입니다. 모델링 방식과 합성된 테마음악은 작가의 지시에 따를 뿐입니다.**
 
@@ -288,8 +288,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-153"></a>
-### 사례 153: [사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다.](https://x.com/mrblackstudio/status/2097082023990960277) (작성자 [@mrblackstudio](https://x.com/mrblackstudio))
+<a id="case-144"></a>
+### 사례 144: [사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다.](https://x.com/mrblackstudio/status/2097082023990960277) (작성자 [@mrblackstudio](https://x.com/mrblackstudio))
 
 **Blender 모델 및 OP-XY 신디사이저의 애니메이션 장면.**
 
@@ -305,8 +305,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-154"></a>
-### 사례 154: [GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한](https://x.com/henry19840301/status/2097588270171660321) (작성자 [@henry19840301](https://x.com/henry19840301))
+<a id="case-145"></a>
+### 사례 145: [GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한](https://x.com/henry19840301/status/2097588270171660321) (작성자 [@henry19840301](https://x.com/henry19840301))
 
 **Three.js 재구성 결과.**
 
@@ -320,8 +320,8 @@ Type: Demo | Date: 2026-09-09
 
 ---
 
-<a id="case-155"></a>
-### 사례 155: [Blender의 절차적 항공기 조립](https://x.com/higgsfield_ai/status/2119918248955392431) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-146"></a>
+### 사례 146: [Blender의 절차적 항공기 조립](https://x.com/higgsfield_ai/status/2119918248955392431) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **제작자는 코드로 어셈블리 모델링을 보고하고 부품 재고와 영화 개요 간의 관계를 설명합니다.**
 
@@ -335,8 +335,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-156"></a>
-### 사례 156: [비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다.](https://x.com/IsekaiBardGuild/status/2096526691674054700) (작성자 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+<a id="case-147"></a>
+### 사례 147: [비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다.](https://x.com/IsekaiBardGuild/status/2096526691674054700) (작성자 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
 
 **환경 모델, 세 가지 보기, 바인딩 문자 및 비디오 재생.**
 
@@ -352,8 +352,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-157"></a>
-### 사례 157: [역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어](https://x.com/YuanA41755085/status/2096632198539710721) (작성자 [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-148"></a>
+### 사례 148: [역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어](https://x.com/YuanA41755085/status/2096632198539710721) (작성자 [@YuanA41755085](https://x.com/YuanA41755085))
 
 **는 하강 게이트를 건너는 두 사람의 모습을 담은 15초짜리 5샷 서스펜스 클립과 역동적인 흰색 모델입니다.**
 
@@ -369,8 +369,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-158"></a>
-### 사례 158: [Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다.](https://x.com/KanaWorks_AI/status/2097153139795468365) (작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-149"></a>
+### 사례 149: [Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다.](https://x.com/KanaWorks_AI/status/2097153139795468365) (작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **렌더링된 꽃집 분해도 애니메이션 및 편집 가능한 Blender 3D 프로젝트 파일.**
 
@@ -384,8 +384,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-159"></a>
-### 사례 159: [게임 엔진이 없는 오픈 월드 도시 트레일러](https://x.com/hanghuang_/status/2121361932456427644) (작성자 [@hanghuang_](https://x.com/hanghuang_))
+<a id="case-150"></a>
+### 사례 150: [게임 엔진이 없는 오픈 월드 도시 트레일러](https://x.com/hanghuang_/status/2121361932456427644) (작성자 [@hanghuang_](https://x.com/hanghuang_))
 
 **저자는 Blender에서 세트, 캐릭터 및 자동차를 코딩한 후 4K 예고편을 렌더링했다고 보고합니다.**
 
@@ -399,8 +399,8 @@ Type: Demo | Date: 2026-11-13
 
 ---
 
-<a id="case-160"></a>
-### 사례 160: [도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션](https://x.com/op7418/status/2096077414157922681) (작성자 [@op7418](https://x.com/op7418))
+<a id="case-151"></a>
+### 사례 151: [도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션](https://x.com/op7418/status/2096077414157922681) (작성자 [@op7418](https://x.com/op7418))
 
 **저자는 먼저 Astra를 사용하여 Blender에서 도넛 모델을 약 10분 동안 렌더링한 다음, 프로스팅 떨어지는 애니메이션과 카메라 움직임을 얻기 위해 비디오를 보여달라고 요청했습니다. 저자는 먼저 Astra를 사용하여 Blender에서 도넛 모델을 약 10분간 렌더링한 후 영상을 보여달라고 요청했습니다.**
 
@@ -414,8 +414,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-161"></a>
-### 사례 161: [MacBook Pro 모델 생성 및 Blender에서 비디오 생성](https://x.com/blueemi99/status/2096206007193976876) (작성자 [@blueemi99](https://x.com/blueemi99))
+<a id="case-152"></a>
+### 사례 152: [MacBook Pro 모델 생성 및 Blender에서 비디오 생성](https://x.com/blueemi99/status/2096206007193976876) (작성자 [@blueemi99](https://x.com/blueemi99))
 
 **MacBook Pro 모델 및 시연 영상. 저자는 Astra에게 비디오 모델링 및 생성을 요청했습니다.**
 
@@ -429,8 +429,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-162"></a>
-### 사례 162: [단일 Python 블랙홀 렌더링](https://x.com/abhinavflac/status/2110052226844791094) (작성자 [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-153"></a>
+### 사례 153: [단일 Python 블랙홀 렌더링](https://x.com/abhinavflac/status/2110052226844791094) (작성자 [@abhinavflac](https://x.com/abhinavflac))
 
 **블랙홀, 강착 고리 및 별이 빛나는 하늘의 클로즈업 변화에 대한 비디오 샘플링 관찰입니다.**
 
@@ -446,8 +446,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-163"></a>
-### 사례 163: [역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건](https://x.com/benedictk__/status/2097004822645837938) (작성자 [@benedictk__](https://x.com/benedictk__))
+<a id="case-154"></a>
+### 사례 154: [역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건](https://x.com/benedictk__/status/2097004822645837938) (작성자 [@benedictk__](https://x.com/benedictk__))
 
 **문서를 바탕으로 강단의 첨탑 6개를 배치한 Blender 장면입니다. 아스트라는 1946년 문서를 찾기 위해 사진과 영상부터 시작했다. 98페이지의 6개 첨탑에 대한 설명이 모델링 코드에 인용되었습니다.**
 
@@ -461,8 +461,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-164"></a>
-### 사례 164: [Blender Python 사운드가 포함된 애니메이션](https://x.com/aicreataro/status/2110148938636611865) (작성자 [@aicreataro](https://x.com/aicreataro))
+<a id="case-155"></a>
+### 사례 155: [Blender Python 사운드가 포함된 애니메이션](https://x.com/aicreataro/status/2110148938636611865) (작성자 [@aicreataro](https://x.com/aicreataro))
 
 **비디오 샘플링 관찰 추상 구 및 선 애니메이션 Blender 인터페이스 세부 정보는 샘플에 표시되지 않습니다.**
 
@@ -478,8 +478,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-165"></a>
-### 사례 165: [블랙홀 모델 및 영화적 저공비행](https://x.com/higgsfield_ai/status/2097029957130272784) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-156"></a>
+### 사례 156: [블랙홀 모델 및 영화적 저공비행](https://x.com/higgsfield_ai/status/2097029957130272784) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **블랙홀 3D 장면 및 힉스필드 필름.**
 
@@ -495,8 +495,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-166"></a>
-### 사례 166: [T-rex 모델 바인딩 및 애니메이션](https://x.com/majidmanzarpour/status/2096133339329536249) (작성자 [@majidmanzarpour](https://x.com/majidmanzarpour))
+<a id="case-157"></a>
+### 사례 157: [T-rex 모델 바인딩 및 애니메이션](https://x.com/majidmanzarpour/status/2096133339329536249) (작성자 [@majidmanzarpour](https://x.com/majidmanzarpour))
 
 **Tripo는 Astra로 조작 및 애니메이션을 적용하고 Three.js를 사용하여 렌더링한 T-Rex 모델을 만들었습니다.**
 
@@ -512,8 +512,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-167"></a>
-### 사례 167: [Blender 바다에 좌초된 선박의 애니메이션](https://x.com/Ananth7e/status/2096159964247277835) (작성자 [@Ananth7e](https://x.com/Ananth7e))
+<a id="case-158"></a>
+### 사례 158: [Blender 바다에 좌초된 선박의 애니메이션](https://x.com/Ananth7e/status/2096159964247277835) (작성자 [@Ananth7e](https://x.com/Ananth7e))
 
 **작성자는 미디엄 파일에서 Blender MCP 모델링과 애니메이션을 통해 바다에 좌초된 아스트라 선박을 생성해 달라고 요청했습니다. 약 40분 정도 걸렸습니다. 저자는 Medium 파일에서 Blender MCP를 통해 모델링하고 애니메이션화한 바다에 좌초된 선박인 Astra를 생성해 달라고 요청했습니다.**
 
@@ -527,8 +527,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-168"></a>
-### 사례 168: [Centaur 바인딩 및 애니메이션이 실패했습니다.](https://x.com/andrestaltz/status/2096552362802315747) (작성자 [@andrestaltz](https://x.com/andrestaltz))
+<a id="case-159"></a>
+### 사례 159: [Centaur 바인딩 및 애니메이션이 실패했습니다.](https://x.com/andrestaltz/status/2096552362802315747) (작성자 [@andrestaltz](https://x.com/andrestaltz))
 
 **대상 참조와 일치하지 않는 애니메이션 시도입니다.**
 
@@ -544,8 +544,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-169"></a>
-### 사례 169: [1025개의 분해된 부품으로 3D 카메라 만들기](https://x.com/higgsfield_ai/status/2096441158465683634) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-160"></a>
+### 사례 160: [1025개의 분해된 부품으로 3D 카메라 만들기](https://x.com/higgsfield_ai/status/2096441158465683634) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **는 카메라 애니메이션을 위해 1025개의 모델링된 개체로 분류될 수 있습니다.**
 
@@ -561,8 +561,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-170"></a>
-### 사례 170: [트리포 Blender 페이롱 프로세스](https://x.com/ashen_one/status/2110192210964521388) (작성자 [@ashen_one](https://x.com/ashen_one))
+<a id="case-161"></a>
+### 사례 161: [트리포 Blender 페이롱 프로세스](https://x.com/ashen_one/status/2110192210964521388) (작성자 [@ashen_one](https://x.com/ashen_one))
 
 **비디오 샘플링 관찰: 플라잉 드래곤 모델의 움직임, 날개 및 해안. 저자의 지시에 따른 트리포 메시와 Blender 액션 체인.**
 
@@ -578,8 +578,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-171"></a>
-### 사례 171: [Mixar Blender 우주정거장](https://x.com/_satyam_ai/status/2110097633922662752) (작성자 [@_satyam_ai](https://x.com/_satyam_ai))
+<a id="case-162"></a>
+### 사례 162: [Mixar Blender 우주정거장](https://x.com/_satyam_ai/status/2110097633922662752) (작성자 [@_satyam_ai](https://x.com/_satyam_ai))
 
 **지구 위의 고리 모양 우주 정거장과 객실의 비디오 샘플링 관찰.**
 
@@ -595,8 +595,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-172"></a>
-### 사례 172: [Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다.](https://x.com/Yuupapa_free/status/2096432585111216201) (작성자 [@Yuupapa_free](https://x.com/Yuupapa_free))
+<a id="case-163"></a>
+### 사례 163: [Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다.](https://x.com/Yuupapa_free/status/2096432585111216201) (작성자 [@Yuupapa_free](https://x.com/Yuupapa_free))
 
 **15초 학교 달리기 애니메이션.**
 
@@ -612,8 +612,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-173"></a>
-### 사례 173: [커피숍 사진에서 Blender 로밍으로](https://x.com/harrisonitsme/status/2096143359505269079) (작성자 [@harrisonitsme](https://x.com/harrisonitsme))
+<a id="case-164"></a>
+### 사례 164: [커피숍 사진에서 Blender 로밍으로](https://x.com/harrisonitsme/status/2096143359505269079) (작성자 [@harrisonitsme](https://x.com/harrisonitsme))
 
 **글쓴이가 아스트라 커피숍 사진을 찍었습니다. 목재 천장, 조명 스트립, 로스터, 선반 및 식물을 재건축했습니다. 15초 길이의 수직 스크린 투어와 편집 가능한 Blender 프로젝트를 생성했습니다. 복원 정도는 여전히 개선될 필요가 있음을 인정합니다. 작가의 Astra 사진.**
 
@@ -627,8 +627,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-174"></a>
-### 사례 174: [는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다.](https://x.com/Asteri_eth/status/2096667808494989579) (작성자 [@Asteri_eth](https://x.com/Asteri_eth))
+<a id="case-165"></a>
+### 사례 165: [는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다.](https://x.com/Asteri_eth/status/2096667808494989579) (작성자 [@Asteri_eth](https://x.com/Asteri_eth))
 
 **조각, 질감, 렌더링 및 애니메이션 박쥐. 소스에 따르면 Astra는 기본 메시에서 60초 연속으로 완료되었습니다.**
 
@@ -642,8 +642,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-175"></a>
-### 사례 175: [타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다](https://x.com/taiga_aii/status/2096856029657268545) (작성자 [@taiga_aii](https://x.com/taiga_aii))
+<a id="case-166"></a>
+### 사례 166: [타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다](https://x.com/taiga_aii/status/2096856029657268545) (작성자 [@taiga_aii](https://x.com/taiga_aii))
 
 **는 타이가 캐릭터를 기반으로 한 Blender 3D 영상 제작 과정과 자막을 편집한 화면 녹화입니다.**
 
@@ -659,8 +659,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-176"></a>
-### 사례 176: [Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축](https://x.com/aiclass_g2/status/2096432472695418931) (작성자 [@aiclass_g2](https://x.com/aiclass_g2))
+<a id="case-167"></a>
+### 사례 167: [Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축](https://x.com/aiclass_g2/status/2096432472695418931) (작성자 [@aiclass_g2](https://x.com/aiclass_g2))
 
 **Theo Jansen Strandbeest를 모델로 한 3D 기계 애니메이션입니다.**
 
@@ -676,8 +676,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-177"></a>
-### 사례 177: [Renoise와 함께 모인 3D 장면과 사운드 트랙](https://x.com/renoiseai/status/2097250512030892290) (작성자 [@renoiseai](https://x.com/renoiseai))
+<a id="case-168"></a>
+### 사례 168: [Renoise와 함께 모인 3D 장면과 사운드 트랙](https://x.com/renoiseai/status/2097250512030892290) (작성자 [@renoiseai](https://x.com/renoiseai))
 
 **출처는 Astra, Blender 및 Renoise 명령 라인 작업 흐름을 사용하여 텍스트 짧은에서 만든 클립을 소개합니다.**
 
@@ -691,8 +691,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-178"></a>
-### 사례 178: [사진에서 춤추는 3D 캐릭터 만들기](https://x.com/SoyKokii/status/2097451599119749543) (작성자 [@SoyKokii](https://x.com/SoyKokii))
+<a id="case-169"></a>
+### 사례 169: [사진에서 춤추는 3D 캐릭터 만들기](https://x.com/SoyKokii/status/2097451599119749543) (작성자 [@SoyKokii](https://x.com/SoyKokii))
 
 **움직이고, 표정을 바꾸고, 춤을 출 수 있는 3D 캐릭터 모델입니다.**
 
@@ -708,8 +708,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-179"></a>
-### 사례 179: [부지 사진부터 하우스 투어 영상까지](https://x.com/alexalbert__/status/2094860187743986169) (작성자 [@alexalbert__](https://x.com/alexalbert__))
+<a id="case-170"></a>
+### 사례 170: [부지 사진부터 하우스 투어 영상까지](https://x.com/alexalbert__/status/2094860187743986169) (작성자 [@alexalbert__](https://x.com/alexalbert__))
 
 **팀은 Fable 5.1가 토지 사진에서 시작하여 집을 디자인하고 렌더링한 다음 코드를 통해 영화 투어를 생성한다고 말합니다. 특정 툴링 및 치수 정확도는 공개되지 않았습니다.**
 
@@ -721,8 +721,8 @@ Type: Demo | Date: 2026-09-01
 
 ---
 
-<a id="case-180"></a>
-### 사례 180: [구름 위의 피닉스](https://x.com/chetaslua/status/2125226204764733481) (작성자 [@chetaslua](https://x.com/chetaslua))
+<a id="case-171"></a>
+### 사례 171: [구름 위의 피닉스](https://x.com/chetaslua/status/2125226204764733481) (작성자 [@chetaslua](https://x.com/chetaslua))
 
 **Opus 5.6는 이것을 순수코드로 만들었습니다. 이제 이것이 애니메이션에 적합하지 않거나 비디오 생성에 적합하지 않은지 말해 보세요.**
 
@@ -734,8 +734,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-181"></a>
-### 사례 181: [Python 전망대 애니메이션](https://x.com/LeeLinAI123/status/2125403314221142191) (작성자 [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-172"></a>
+### 사례 172: [Python 전망대 애니메이션](https://x.com/LeeLinAI123/status/2125403314221142191) (작성자 [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **Claude Opus 5.6는 이 모든 프레임을 Python에서 그렸습니다. 이미지 또는 동영상 모델 없음.**
 
@@ -748,8 +748,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-182"></a>
-### 사례 182: [폭발된 기계식 시계 애니메이션](https://x.com/lucian__03/status/2125364841858953393) (작성자 [@lucian__03](https://x.com/lucian__03))
+<a id="case-173"></a>
+### 사례 173: [폭발된 기계식 시계 애니메이션](https://x.com/lucian__03/status/2125364841858953393) (작성자 [@lucian__03](https://x.com/lucian__03))
 
 **클립은 골격 시계를 분리하고 재조립하여 기어와 스프링을 보여줍니다. 렌더링 세부정보는 원본 계정으로 제한됩니다.**
 
@@ -761,8 +761,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-183"></a>
-### 사례 183: [얼음 산 현장](https://x.com/Mr_Salio/status/2125255537122046339) (작성자 [@Mr_Salio](https://x.com/Mr_Salio))
+<a id="case-174"></a>
+### 사례 174: [얼음 산 현장](https://x.com/Mr_Salio/status/2125255537122046339) (작성자 [@Mr_Salio](https://x.com/Mr_Salio))
 
 **Opus 5.6가 비디오 세대를 죽이고 있습니다. 모든 것은 Opus 5.6 / Claude 차기 모델에 의해 완전히 처음부터 구축된 순수 코드입니다. 이대로라면 앞으로 몇 달 안에 비디오 생성 모델이 필요하지 않을 수도 있습니다. 모든 것이 코드에서 나올 것입니다.**
 
@@ -774,8 +774,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-184"></a>
-### 사례 184: [시계 속 미니어처 세계](https://x.com/RezAIT00/status/2125285225769164985) (작성자 [@RezAIT00](https://x.com/RezAIT00))
+<a id="case-175"></a>
+### 사례 175: [시계 속 미니어처 세계](https://x.com/RezAIT00/status/2125285225769164985) (작성자 [@RezAIT00](https://x.com/RezAIT00))
 
 **소스는 Opus 5.6로 애니메이션된 미니어처 시계 장면을 제시하고 50분 실행을 보고합니다.**
 

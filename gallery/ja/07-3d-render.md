@@ -11,48 +11,48 @@
 | [ライトバルトでカメラを走る](#case-30) | Demo |
 | [携帯電話制御アルゴンテニス](#case-31) | Demo |
 | [自家製レンダリング パイプラインを備えた純粋な Python デイライト ライブラリ](#case-32) | Demo |
-| [Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました](#case-143) | Demo |
-| [ブレンダーで再建された夏宮殿パビリオ](#case-144) | Demo |
-| [Blender 城とビデオ](#case-145) | Demo |
-| [ランダムなチャンジ空港シーン](#case-146) | Demo |
-| [Blender および Three.js で構築されたショート](#case-147) | Demo |
-| [Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする](#case-148) | Demo |
-| [Blender を使用したタージ マハル シーンのレンダリング](#case-149) | Demo |
-| [22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建](#case-150) | Demo |
-| [Blender の 32 秒のロケット シーン](#case-151) | Demo |
-| [フュージョン Blender エンタープライズ宇宙船](#case-152) | Demo |
-| [写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します](#case-153) | Demo |
-| [GPT-6 Astra を使用してビデオを Three.js シーンに再構築します](#case-154) | Demo |
-| [Blender でのプロシージャル航空機アセンブリ](#case-155) | Demo |
-| [ビデオのキャラクターと環境を Blender アニメーションに再構築します](#case-156) | Demo |
-| [ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します](#case-157) | Demo |
-| [Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します](#case-158) | Demo |
-| [ゲーム エンジンを使用しないオープンワールド シティ トレーラー](#case-159) | Demo |
-| [ドーナツモデリングとフロスティング落下表示アニメーション](#case-160) | Demo |
-| [MacBook Pro モデルを生成し、Blender でビデオを作成する](#case-161) | Demo |
-| [シングル Python ブラック ホール レンダリング](#case-162) | Demo |
-| [歴史的データに基づくウィーンのシュテファン大聖堂の再建](#case-163) | Demo |
-| [Blender Python 音声付きアニメーション](#case-164) | Demo |
-| [ブラック ホール モデルと映画のようなフライバイ](#case-165) | Demo |
-| [T-rex モデルのバインドとアニメーション](#case-166) | Demo |
-| [Blender 海で座礁した船のアニメーション](#case-167) | Demo |
-| [Centaur バインディングとアニメーションが失敗しました](#case-168) | Demo |
-| [1025 個の分解部品で 3D カメラを構築する](#case-169) | Demo |
-| [トライポ Blender 飛龍プロセス](#case-170) | Demo |
-| [ミキサー Blender 宇宙ステーション](#case-171) | Demo |
-| [Blender を使用して学校内を走る象のアニメーションを作成します](#case-172) | Demo |
-| [コーヒー ショップの写真から Blender ローミングへ](#case-173) | Demo |
-| [は、基本メッシュからリグバットまでの Blender プロセスを示しています](#case-174) | Demo |
-| [大河キャラクターイラストを3D動画化し、制作過程を記録](#case-175) | Demo |
-| [Blender で Strandbeest スタイルの機械式歩行構造を構築する](#case-176) | Demo |
-| [レノイズと組み合わせた3Dシーンとサウンドトラック](#case-177) | Demo |
-| [写真から踊れる3Dキャラクターを作成](#case-178) | Demo |
-| [敷地写真からハウスツアービデオまで](#case-179) | Demo |
-| [雲上のフェニックス](#case-180) | Demo |
-| [Python 天文台アニメーション](#case-181) | Demo |
-| [機械式時計の分解アニメーション](#case-182) | Demo |
-| [氷山のシーン](#case-183) | Demo |
-| [時計の中の小さな世界](#case-184) | Demo |
+| [Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました](#case-134) | Demo |
+| [ブレンダーで再建された夏宮殿パビリオ](#case-135) | Demo |
+| [Blender 城とビデオ](#case-136) | Demo |
+| [ランダムなチャンジ空港シーン](#case-137) | Demo |
+| [Blender および Three.js で構築されたショート](#case-138) | Demo |
+| [Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする](#case-139) | Demo |
+| [Blender を使用したタージ マハル シーンのレンダリング](#case-140) | Demo |
+| [22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建](#case-141) | Demo |
+| [Blender の 32 秒のロケット シーン](#case-142) | Demo |
+| [フュージョン Blender エンタープライズ宇宙船](#case-143) | Demo |
+| [写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します](#case-144) | Demo |
+| [GPT-6 Astra を使用してビデオを Three.js シーンに再構築します](#case-145) | Demo |
+| [Blender でのプロシージャル航空機アセンブリ](#case-146) | Demo |
+| [ビデオのキャラクターと環境を Blender アニメーションに再構築します](#case-147) | Demo |
+| [ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します](#case-148) | Demo |
+| [Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します](#case-149) | Demo |
+| [ゲーム エンジンを使用しないオープンワールド シティ トレーラー](#case-150) | Demo |
+| [ドーナツモデリングとフロスティング落下表示アニメーション](#case-151) | Demo |
+| [MacBook Pro モデルを生成し、Blender でビデオを作成する](#case-152) | Demo |
+| [シングル Python ブラック ホール レンダリング](#case-153) | Demo |
+| [歴史的データに基づくウィーンのシュテファン大聖堂の再建](#case-154) | Demo |
+| [Blender Python 音声付きアニメーション](#case-155) | Demo |
+| [ブラック ホール モデルと映画のようなフライバイ](#case-156) | Demo |
+| [T-rex モデルのバインドとアニメーション](#case-157) | Demo |
+| [Blender 海で座礁した船のアニメーション](#case-158) | Demo |
+| [Centaur バインディングとアニメーションが失敗しました](#case-159) | Demo |
+| [1025 個の分解部品で 3D カメラを構築する](#case-160) | Demo |
+| [トライポ Blender 飛龍プロセス](#case-161) | Demo |
+| [ミキサー Blender 宇宙ステーション](#case-162) | Demo |
+| [Blender を使用して学校内を走る象のアニメーションを作成します](#case-163) | Demo |
+| [コーヒー ショップの写真から Blender ローミングへ](#case-164) | Demo |
+| [は、基本メッシュからリグバットまでの Blender プロセスを示しています](#case-165) | Demo |
+| [大河キャラクターイラストを3D動画化し、制作過程を記録](#case-166) | Demo |
+| [Blender で Strandbeest スタイルの機械式歩行構造を構築する](#case-167) | Demo |
+| [レノイズと組み合わせた3Dシーンとサウンドトラック](#case-168) | Demo |
+| [写真から踊れる3Dキャラクターを作成](#case-169) | Demo |
+| [敷地写真からハウスツアービデオまで](#case-170) | Demo |
+| [雲上のフェニックス](#case-171) | Demo |
+| [Python 天文台アニメーション](#case-172) | Demo |
+| [機械式時計の分解アニメーション](#case-173) | Demo |
+| [氷山のシーン](#case-174) | Demo |
+| [時計の中の小さな世界](#case-175) | Demo |
 
 <a id="case-28"></a>
 ### ケース 28: [ピクセルCADが爆発したビデオ映画に変身](https://x.com/sundarpichai/status/2110059840957768027) (投稿者 [@sundarpichai](https://x.com/sundarpichai))
@@ -133,8 +133,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-143"></a>
-### ケース 143: [Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました](https://x.com/xikhar/status/2119966147328299284) (投稿者 [@xikhar](https://x.com/xikhar))
+<a id="case-134"></a>
+### ケース 134: [Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました](https://x.com/xikhar/status/2119966147328299284) (投稿者 [@xikhar](https://x.com/xikhar))
 
 **Fable 5.2 は、Blender にブガッティ トゥールビヨンを構築しました。**
 
@@ -150,8 +150,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-144"></a>
-### ケース 144: [ブレンダーで再建された夏宮殿パビリオ](https://x.com/Saccc_c/status/2097225315089256814) (投稿者 [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-135"></a>
+### ケース 135: [ブレンダーで再建された夏宮殿パビリオ](https://x.com/Saccc_c/status/2097225315089256814) (投稿者 [@Saccc_c](https://x.com/Saccc_c))
 
 **ソースはパビリオンをモデル化した後、別々のデモ映画を投稿し、アストラとブレンダーを信用する.**
 
@@ -165,8 +165,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-145"></a>
-### ケース 145: [Blender 城とビデオ](https://x.com/nemumusitocha/status/2095989696094720158) (投稿者 [@nemumusitocha](https://x.com/nemumusitocha))
+<a id="case-136"></a>
+### ケース 136: [Blender 城とビデオ](https://x.com/nemumusitocha/status/2095989696094720158) (投稿者 [@nemumusitocha](https://x.com/nemumusitocha))
 
 **Blender 城とビデオ。**
 
@@ -182,8 +182,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-146"></a>
-### ケース 146: [ランダムなチャンジ空港シーン](https://x.com/crystalsssup/status/2113698280991580577) (投稿者 [@crystalsssup](https://x.com/crystalsssup))
+<a id="case-137"></a>
+### ケース 137: [ランダムなチャンジ空港シーン](https://x.com/crystalsssup/status/2113698280991580577) (投稿者 [@crystalsssup](https://x.com/crystalsssup))
 
 **著者は、Kimi K3.1 ProとBlenderを資産を構築し、空港のシーンを収集し、撮影し、録音するためにクレジットします.**
 
@@ -197,8 +197,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-147"></a>
-### ケース 147: [Blender および Three.js で構築されたショート](https://x.com/superalesha/status/2111411889217651196) (投稿者 [@superalesha](https://x.com/superalesha))
+<a id="case-138"></a>
+### ケース 138: [Blender および Three.js で構築されたショート](https://x.com/superalesha/status/2111411889217651196) (投稿者 [@superalesha](https://x.com/superalesha))
 
 **作成者は、Blender および Three.js ビデオ ワークフローで DeepSeek V4.1 Flash をデモンストレーションします。**
 
@@ -214,8 +214,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-148"></a>
-### ケース 148: [Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする](https://x.com/dkundel/status/2096297005924729240) (投稿者 [@dkundel](https://x.com/dkundel))
+<a id="case-139"></a>
+### ケース 139: [Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする](https://x.com/dkundel/status/2096297005924729240) (投稿者 [@dkundel](https://x.com/dkundel))
 
 **レンガのデザイン、部品リスト、および 4K デモ。**
 
@@ -231,8 +231,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-149"></a>
-### ケース 149: [Blender を使用したタージ マハル シーンのレンダリング](https://x.com/senthilnayagam/status/2096543077917986823) (投稿者 [@senthilnayagam](https://x.com/senthilnayagam))
+<a id="case-140"></a>
+### ケース 140: [Blender を使用したタージ マハル シーンのレンダリング](https://x.com/senthilnayagam/status/2096543077917986823) (投稿者 [@senthilnayagam](https://x.com/senthilnayagam))
 
 **タージマハル Blender レンダリング ビデオ.**
 
@@ -246,8 +246,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-150"></a>
-### ケース 150: [22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建](https://x.com/higgsfield/status/2097116143022669928) (投稿者 [@higgsfield](https://x.com/higgsfield))
+<a id="case-141"></a>
+### ケース 141: [22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建](https://x.com/higgsfield/status/2097116143022669928) (投稿者 [@higgsfield](https://x.com/higgsfield))
 
 **ノートルダム大聖堂のモデルとアニメーション。**
 
@@ -263,8 +263,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-151"></a>
-### ケース 151: [Blender の 32 秒のロケット シーン](https://x.com/superalesha/status/2111807210976379052) (投稿者 [@superalesha](https://x.com/superalesha))
+<a id="case-142"></a>
+### ケース 142: [Blender の 32 秒のロケット シーン](https://x.com/superalesha/status/2111807210976379052) (投稿者 [@superalesha](https://x.com/superalesha))
 
 **ソースは、16 時間のレンダリングと追加のプレビュー作業を含む、プロンプトからクリップまで 1 日あたりのレポートを作成します.**
 
@@ -278,8 +278,8 @@ Type: Demo | Date: 2026-10-18
 
 ---
 
-<a id="case-152"></a>
-### ケース 152: [フュージョン Blender エンタープライズ宇宙船](https://x.com/DeryaTR_/status/2110166300622471434) (投稿者 [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-143"></a>
+### ケース 143: [フュージョン Blender エンタープライズ宇宙船](https://x.com/DeryaTR_/status/2110166300622471434) (投稿者 [@DeryaTR_](https://x.com/DeryaTR_))
 
 **ビデオサンプリング観測 星空のエンタープライズ宇宙船模型。**
 
@@ -296,8 +296,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-153"></a>
-### ケース 153: [写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します](https://x.com/mrblackstudio/status/2097082023990960277) (投稿者 [@mrblackstudio](https://x.com/mrblackstudio))
+<a id="case-144"></a>
+### ケース 144: [写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します](https://x.com/mrblackstudio/status/2097082023990960277) (投稿者 [@mrblackstudio](https://x.com/mrblackstudio))
 
 **Blender モデルと OP-XY シンセサイザーのアニメーション シーン。**
 
@@ -313,8 +313,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-154"></a>
-### ケース 154: [GPT-6 Astra を使用してビデオを Three.js シーンに再構築します](https://x.com/henry19840301/status/2097588270171660321) (投稿者 [@henry19840301](https://x.com/henry19840301))
+<a id="case-145"></a>
+### ケース 145: [GPT-6 Astra を使用してビデオを Three.js シーンに再構築します](https://x.com/henry19840301/status/2097588270171660321) (投稿者 [@henry19840301](https://x.com/henry19840301))
 
 **Three.js の再構築結果 (ジオメトリ、マテリアル、ライト、モーションを含む).**
 
@@ -328,8 +328,8 @@ Type: Demo | Date: 2026-09-09
 
 ---
 
-<a id="case-155"></a>
-### ケース 155: [Blender でのプロシージャル航空機アセンブリ](https://x.com/higgsfield_ai/status/2119918248955392431) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-146"></a>
+### ケース 146: [Blender でのプロシージャル航空機アセンブリ](https://x.com/higgsfield_ai/status/2119918248955392431) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **作成者はコードでアセンブリをモデリングすることを報告し、部品在庫とフィルム概要の関係を説明します.**
 
@@ -343,8 +343,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-156"></a>
-### ケース 156: [ビデオのキャラクターと環境を Blender アニメーションに再構築します](https://x.com/IsekaiBardGuild/status/2096526691674054700) (投稿者 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+<a id="case-147"></a>
+### ケース 147: [ビデオのキャラクターと環境を Blender アニメーションに再構築します](https://x.com/IsekaiBardGuild/status/2096526691674054700) (投稿者 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
 
 **環境モデル、3 つのビュー、バインディング文字とビデオ再生。**
 
@@ -360,8 +360,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-157"></a>
-### ケース 157: [ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します](https://x.com/YuanA41755085/status/2096632198539710721) (投稿者 [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-148"></a>
+### ケース 148: [ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します](https://x.com/YuanA41755085/status/2096632198539710721) (投稿者 [@YuanA41755085](https://x.com/YuanA41755085))
 
 **は、15 秒間の 5 ショットのサスペンス クリップで、下降門を渡る 2 人の人物を中心としたダイナミックな白いモデルです。**
 
@@ -377,8 +377,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-158"></a>
-### ケース 158: [Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します](https://x.com/KanaWorks_AI/status/2097153139795468365) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-149"></a>
+### ケース 149: [Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します](https://x.com/KanaWorks_AI/status/2097153139795468365) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **レンダリングされたフラワー ショップの分解図アニメーションと編集可能な Blender 3D プロジェクト ファイル.**
 
@@ -392,8 +392,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-159"></a>
-### ケース 159: [ゲーム エンジンを使用しないオープンワールド シティ トレーラー](https://x.com/hanghuang_/status/2121361932456427644) (投稿者 [@hanghuang_](https://x.com/hanghuang_))
+<a id="case-150"></a>
+### ケース 150: [ゲーム エンジンを使用しないオープンワールド シティ トレーラー](https://x.com/hanghuang_/status/2121361932456427644) (投稿者 [@hanghuang_](https://x.com/hanghuang_))
 
 **著者は、Blender でセット、キャラクター、車をコーディングし、4K トレーラーをレンダリングしたと報告しています.**
 
@@ -407,8 +407,8 @@ Type: Demo | Date: 2026-11-13
 
 ---
 
-<a id="case-160"></a>
-### ケース 160: [ドーナツモデリングとフロスティング落下表示アニメーション](https://x.com/op7418/status/2096077414157922681) (投稿者 [@op7418](https://x.com/op7418))
+<a id="case-151"></a>
+### ケース 151: [ドーナツモデリングとフロスティング落下表示アニメーション](https://x.com/op7418/status/2096077414157922681) (投稿者 [@op7418](https://x.com/op7418))
 
 **著者は、まず Astra を使用して Blender でドーナツ モデルを約 10 分間レンダリングし、次にビデオを見せて、霜が降りるアニメーションとカメラの動きを確認するように依頼しました。**
 
@@ -424,8 +424,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-161"></a>
-### ケース 161: [MacBook Pro モデルを生成し、Blender でビデオを作成する](https://x.com/blueemi99/status/2096206007193976876) (投稿者 [@blueemi99](https://x.com/blueemi99))
+<a id="case-152"></a>
+### ケース 152: [MacBook Pro モデルを生成し、Blender でビデオを作成する](https://x.com/blueemi99/status/2096206007193976876) (投稿者 [@blueemi99](https://x.com/blueemi99))
 
 **MacBook Pro モデルとデモ フィルム。**
 
@@ -441,8 +441,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-162"></a>
-### ケース 162: [シングル Python ブラック ホール レンダリング](https://x.com/abhinavflac/status/2110052226844791094) (投稿者 [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-153"></a>
+### ケース 153: [シングル Python ブラック ホール レンダリング](https://x.com/abhinavflac/status/2110052226844791094) (投稿者 [@abhinavflac](https://x.com/abhinavflac))
 
 **ブラックホールや降着輪、星空の変化をクローズアップして観察するビデオ。**
 
@@ -458,8 +458,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-163"></a>
-### ケース 163: [歴史的データに基づくウィーンのシュテファン大聖堂の再建](https://x.com/benedictk__/status/2097004822645837938) (投稿者 [@benedictk__](https://x.com/benedictk__))
+<a id="case-154"></a>
+### ケース 154: [歴史的データに基づくウィーンのシュテファン大聖堂の再建](https://x.com/benedictk__/status/2097004822645837938) (投稿者 [@benedictk__](https://x.com/benedictk__))
 
 **Blender の資料に基づいて説教壇の 6 つの尖塔を配置したシーン。**
 
@@ -475,8 +475,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-164"></a>
-### ケース 164: [Blender Python 音声付きアニメーション](https://x.com/aicreataro/status/2110148938636611865) (投稿者 [@aicreataro](https://x.com/aicreataro))
+<a id="case-155"></a>
+### ケース 155: [Blender Python 音声付きアニメーション](https://x.com/aicreataro/status/2110148938636611865) (投稿者 [@aicreataro](https://x.com/aicreataro))
 
 **ビデオサンプリング観察 抽象的な球と線のアニメーション Blender インターフェースの詳細はサンプルには表示されていません。**
 
@@ -492,8 +492,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-165"></a>
-### ケース 165: [ブラック ホール モデルと映画のようなフライバイ](https://x.com/higgsfield_ai/status/2097029957130272784) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-156"></a>
+### ケース 156: [ブラック ホール モデルと映画のようなフライバイ](https://x.com/higgsfield_ai/status/2097029957130272784) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **ブラック ホール 3D シーンとヒッグスフィールド フィルム。**
 
@@ -509,8 +509,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-166"></a>
-### ケース 166: [T-rex モデルのバインドとアニメーション](https://x.com/majidmanzarpour/status/2096133339329536249) (投稿者 [@majidmanzarpour](https://x.com/majidmanzarpour))
+<a id="case-157"></a>
+### ケース 157: [T-rex モデルのバインドとアニメーション](https://x.com/majidmanzarpour/status/2096133339329536249) (投稿者 [@majidmanzarpour](https://x.com/majidmanzarpour))
 
 **Tripo は、Astra によってリグおよびアニメーション化された T-Rex モデルを作成し、 Three.js を使用してレンダリングしました。**
 
@@ -526,8 +526,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-167"></a>
-### ケース 167: [Blender 海で座礁した船のアニメーション](https://x.com/Ananth7e/status/2096159964247277835) (投稿者 [@Ananth7e](https://x.com/Ananth7e))
+<a id="case-158"></a>
+### ケース 158: [Blender 海で座礁した船のアニメーション](https://x.com/Ananth7e/status/2096159964247277835) (投稿者 [@Ananth7e](https://x.com/Ananth7e))
 
 **作者は、Medium ファイルで、Blender MCP モデリングとアニメーションを通じて海に座礁したアストラ船を生成するよう要求しました。**
 
@@ -543,8 +543,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-168"></a>
-### ケース 168: [Centaur バインディングとアニメーションが失敗しました](https://x.com/andrestaltz/status/2096552362802315747) (投稿者 [@andrestaltz](https://x.com/andrestaltz))
+<a id="case-159"></a>
+### ケース 159: [Centaur バインディングとアニメーションが失敗しました](https://x.com/andrestaltz/status/2096552362802315747) (投稿者 [@andrestaltz](https://x.com/andrestaltz))
 
 **アニメーションの試行がターゲット参照と一致しません。**
 
@@ -560,8 +560,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-169"></a>
-### ケース 169: [1025 個の分解部品で 3D カメラを構築する](https://x.com/higgsfield_ai/status/2096441158465683634) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-160"></a>
+### ケース 160: [1025 個の分解部品で 3D カメラを構築する](https://x.com/higgsfield_ai/status/2096441158465683634) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **は、カメラ アニメーション用に 1025 個のモデル化されたオブジェクトに分類できます。**
 
@@ -577,8 +577,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-170"></a>
-### ケース 170: [トライポ Blender 飛龍プロセス](https://x.com/ashen_one/status/2110192210964521388) (投稿者 [@ashen_one](https://x.com/ashen_one))
+<a id="case-161"></a>
+### ケース 161: [トライポ Blender 飛龍プロセス](https://x.com/ashen_one/status/2110192210964521388) (投稿者 [@ashen_one](https://x.com/ashen_one))
 
 **ビデオサンプリング観察: 飛竜モデルの動き、翼、海岸。**
 
@@ -594,8 +594,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-171"></a>
-### ケース 171: [ミキサー Blender 宇宙ステーション](https://x.com/_satyam_ai/status/2110097633922662752) (投稿者 [@_satyam_ai](https://x.com/_satyam_ai))
+<a id="case-162"></a>
+### ケース 162: [ミキサー Blender 宇宙ステーション](https://x.com/_satyam_ai/status/2110097633922662752) (投稿者 [@_satyam_ai](https://x.com/_satyam_ai))
 
 **地球上のリング状の宇宙ステーションとキャビンのビデオサンプリング観察。**
 
@@ -611,8 +611,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-172"></a>
-### ケース 172: [Blender を使用して学校内を走る象のアニメーションを作成します](https://x.com/Yuupapa_free/status/2096432585111216201) (投稿者 [@Yuupapa_free](https://x.com/Yuupapa_free))
+<a id="case-163"></a>
+### ケース 163: [Blender を使用して学校内を走る象のアニメーションを作成します](https://x.com/Yuupapa_free/status/2096432585111216201) (投稿者 [@Yuupapa_free](https://x.com/Yuupapa_free))
 
 **15 秒の学校ランニング アニメーション。**
 
@@ -628,8 +628,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-173"></a>
-### ケース 173: [コーヒー ショップの写真から Blender ローミングへ](https://x.com/harrisonitsme/status/2096143359505269079) (投稿者 [@harrisonitsme](https://x.com/harrisonitsme))
+<a id="case-164"></a>
+### ケース 164: [コーヒー ショップの写真から Blender ローミングへ](https://x.com/harrisonitsme/status/2096143359505269079) (投稿者 [@harrisonitsme](https://x.com/harrisonitsme))
 
 **著者はアストラコーヒーショップの写真を撮りました。**
 
@@ -645,8 +645,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-174"></a>
-### ケース 174: [は、基本メッシュからリグバットまでの Blender プロセスを示しています](https://x.com/Asteri_eth/status/2096667808494989579) (投稿者 [@Asteri_eth](https://x.com/Asteri_eth))
+<a id="case-165"></a>
+### ケース 165: [は、基本メッシュからリグバットまでの Blender プロセスを示しています](https://x.com/Asteri_eth/status/2096667808494989579) (投稿者 [@Asteri_eth](https://x.com/Asteri_eth))
 
 **スカルプト、テクスチャリング、レンダリング、アニメーション化されたコウモリ。**
 
@@ -662,8 +662,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-175"></a>
-### ケース 175: [大河キャラクターイラストを3D動画化し、制作過程を記録](https://x.com/taiga_aii/status/2096856029657268545) (投稿者 [@taiga_aii](https://x.com/taiga_aii))
+<a id="case-166"></a>
+### ケース 166: [大河キャラクターイラストを3D動画化し、制作過程を記録](https://x.com/taiga_aii/status/2096856029657268545) (投稿者 [@taiga_aii](https://x.com/taiga_aii))
 
 **は、大河キャラクターをベースにした Blender 3D ビデオの制作過程を録画し、字幕を編集したものです。**
 
@@ -679,8 +679,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-176"></a>
-### ケース 176: [Blender で Strandbeest スタイルの機械式歩行構造を構築する](https://x.com/aiclass_g2/status/2096432472695418931) (投稿者 [@aiclass_g2](https://x.com/aiclass_g2))
+<a id="case-167"></a>
+### ケース 167: [Blender で Strandbeest スタイルの機械式歩行構造を構築する](https://x.com/aiclass_g2/status/2096432472695418931) (投稿者 [@aiclass_g2](https://x.com/aiclass_g2))
 
 **テオ・ヤンセン・ストランドビーストをモデルにした3Dメカニカルアニメーション。**
 
@@ -696,8 +696,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-177"></a>
-### ケース 177: [レノイズと組み合わせた3Dシーンとサウンドトラック](https://x.com/renoiseai/status/2097250512030892290) (投稿者 [@renoiseai](https://x.com/renoiseai))
+<a id="case-168"></a>
+### ケース 168: [レノイズと組み合わせた3Dシーンとサウンドトラック](https://x.com/renoiseai/status/2097250512030892290) (投稿者 [@renoiseai](https://x.com/renoiseai))
 
 **ソースは、Astra、Blender、およびRenoiseコマンドラインワークフローを使用した短いテキストから作られたクリップを紹介しています.**
 
@@ -711,8 +711,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-178"></a>
-### ケース 178: [写真から踊れる3Dキャラクターを作成](https://x.com/SoyKokii/status/2097451599119749543) (投稿者 [@SoyKokii](https://x.com/SoyKokii))
+<a id="case-169"></a>
+### ケース 169: [写真から踊れる3Dキャラクターを作成](https://x.com/SoyKokii/status/2097451599119749543) (投稿者 [@SoyKokii](https://x.com/SoyKokii))
 
 **動いたり、表情を変えたり、踊ったりできる3Dキャラクターモデル。**
 
@@ -728,8 +728,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-179"></a>
-### ケース 179: [敷地写真からハウスツアービデオまで](https://x.com/alexalbert__/status/2094860187743986169) (投稿者 [@alexalbert__](https://x.com/alexalbert__))
+<a id="case-170"></a>
+### ケース 170: [敷地写真からハウスツアービデオまで](https://x.com/alexalbert__/status/2094860187743986169) (投稿者 [@alexalbert__](https://x.com/alexalbert__))
 
 **チームによると、Fable 5.1 は土地の写真から始まり、家のデザインとレンダリングを行った後、コードを通じて映画のようなツアーを生成します。**
 
@@ -743,8 +743,8 @@ Type: Demo | Date: 2026-09-01
 
 ---
 
-<a id="case-180"></a>
-### ケース 180: [雲上のフェニックス](https://x.com/chetaslua/status/2125226204764733481) (投稿者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-171"></a>
+### ケース 171: [雲上のフェニックス](https://x.com/chetaslua/status/2125226204764733481) (投稿者 [@chetaslua](https://x.com/chetaslua))
 
 **Opus 5.6 はこれを純粋なコードで作成しました。**
 
@@ -758,8 +758,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-181"></a>
-### ケース 181: [Python 天文台アニメーション](https://x.com/LeeLinAI123/status/2125403314221142191) (投稿者 [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-172"></a>
+### ケース 172: [Python 天文台アニメーション](https://x.com/LeeLinAI123/status/2125403314221142191) (投稿者 [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **Claude Opus 5.6 は、これのすべてのフレームを Python で描画しました。**
 
@@ -774,8 +774,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-182"></a>
-### ケース 182: [機械式時計の分解アニメーション](https://x.com/lucian__03/status/2125364841858953393) (投稿者 [@lucian__03](https://x.com/lucian__03))
+<a id="case-173"></a>
+### ケース 173: [機械式時計の分解アニメーション](https://x.com/lucian__03/status/2125364841858953393) (投稿者 [@lucian__03](https://x.com/lucian__03))
 
 **クリップは、スケルトン時計を分離して再組み立てし、ギアとスプリングを表示します。**
 
@@ -789,8 +789,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-183"></a>
-### ケース 183: [氷山のシーン](https://x.com/Mr_Salio/status/2125255537122046339) (投稿者 [@Mr_Salio](https://x.com/Mr_Salio))
+<a id="case-174"></a>
+### ケース 174: [氷山のシーン](https://x.com/Mr_Salio/status/2125255537122046339) (投稿者 [@Mr_Salio](https://x.com/Mr_Salio))
 
 **Opus 5.6 はビデオ世代を殺しています。**
 
@@ -804,8 +804,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-184"></a>
-### ケース 184: [時計の中の小さな世界](https://x.com/RezAIT00/status/2125285225769164985) (投稿者 [@RezAIT00](https://x.com/RezAIT00))
+<a id="case-175"></a>
+### ケース 175: [時計の中の小さな世界](https://x.com/RezAIT00/status/2125285225769164985) (投稿者 [@RezAIT00](https://x.com/RezAIT00))
 
 **ソースは、Opus 5.6 でアニメーション化されたミニチュア時計のシーンを表示し、50 分間の実行をレポートします.**
 

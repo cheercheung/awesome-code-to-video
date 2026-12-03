@@ -11,9 +11,9 @@
 | [Canvas dinamik görselleri ve TTS anlatımı](#case-10) | Tutorial |
 | [Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi](#case-11) | Tutorial |
 | [İstemden yanıta yedi adım](#case-12) | Tutorial |
-| [Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun](#case-72) | Tutorial |
-| [Beş kuvvet antrenmanı üç boyutlu açıklama videosu](#case-73) | Tutorial |
-| [Sentezlenmiş anlatımla Excalidraw açıklayıcı](#case-74) | Tutorial |
+| [Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun](#case-71) | Tutorial |
+| [Beş kuvvet antrenmanı üç boyutlu açıklama videosu](#case-72) | Tutorial |
+| [Sentezlenmiş anlatımla Excalidraw açıklayıcı](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### Örnek 8: [Bir makale iki animasyonlu açıklayıcıya dönüştü](https://x.com/koumei_ai5566/status/2108319598735130977) (yazan [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -93,8 +93,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### Örnek 72: [Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun](https://x.com/akira_papa_IT/status/2096918149350457778) (yazan [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### Örnek 71: [Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun](https://x.com/akira_papa_IT/status/2096918149350457778) (yazan [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **, ısıtma konumunu ve lehim teli ile havyanın çıkarılma sırasını gösteren üç boyutlu bir eğitim videosudur.**
 
@@ -110,8 +110,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### Örnek 73: [Beş kuvvet antrenmanı üç boyutlu açıklama videosu](https://x.com/akira_papa_IT/status/2096939041354658303) (yazan [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### Örnek 72: [Beş kuvvet antrenmanı üç boyutlu açıklama videosu](https://x.com/akira_papa_IT/status/2096939041354658303) (yazan [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **Kamera hareketi, hedef kas yanıp sönmesi, insan figürü, klon dublaj ve BGM içeren video.**
 
@@ -127,8 +127,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### Örnek 74: [Sentezlenmiş anlatımla Excalidraw açıklayıcı](https://x.com/wshuyi/status/2096393490439749875) (yazan [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### Örnek 73: [Sentezlenmiş anlatımla Excalidraw açıklayıcı](https://x.com/wshuyi/status/2096393490439749875) (yazan [@wshuyi](https://x.com/wshuyi))
 
 **Yazar, araştırma, Excalidraw işlemleri, kayıt, ses sentezi ve birleştirmeyi kapsayan bir iş akışını anlatıyor ve ardından bunu bir beceri olarak paketliyor.**
 

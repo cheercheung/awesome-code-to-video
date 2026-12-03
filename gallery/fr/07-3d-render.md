@@ -11,48 +11,48 @@
 | [Une caméra sur une boule lumineuse](#case-30) | Demo |
 | [Contrôle de téléphone portable Argon Tennis](#case-31) | Demo |
 | [pure Python avec pipeline de rendu fait maison](#case-32) | Demo |
-| [Fable 5.2 vient de construire une Bugatti Tourbillon en Blender](#case-143) | Demo |
-| [Un palais d'été reconstruit à Blender](#case-144) | Demo |
-| [Blender Château et vidéo](#case-145) | Demo |
-| [Une scène rendue de l'aéroport de Changi](#case-146) | Demo |
-| [Un court-circuit construit avec Blender et Three.js](#case-147) | Demo |
-| [Utilisez Bricklink Studio pour concevoir des briques et restituer des vidéos 4K](#case-148) | Demo |
-| [Rendu de la scène du Taj Mahal avec Blender Vidéo de rendu](#case-149) | Demo |
-| [Reconstruire Notre-Dame avec 22 874 blocs de construction](#case-150) | Demo |
-| [Une scène de fusée de 32 secondes dans Blender](#case-151) | Demo |
-| [Fusion Blender Vaisseau spatial d'entreprise](#case-152) | Demo |
-| [Reconstruit et anime OP-XY dans Blender à partir de photos et de vidéos Modèle](#case-153) | Demo |
-| [Reconstruisez la vidéo dans la scène Three.js avec GPT-6 Astra Résultats de reconstruction](#case-154) | Demo |
-| [Assemblage procédural de l'avion dans Blender](#case-155) | Demo |
-| [Reconstruit les personnages et environnements vidéo en animations Blender](#case-156) | Demo |
-| [Utilisez des modèles blancs dynamiques pour contrôler le storyboard en cinq plans du court métrage à suspense The Last Second](#case-157) | Demo |
-| [Utilisez Blender MCP pour créer une animation de vue éclatée de la maison de fleurs Animation de vue éclatée du magasin de fleurs](#case-158) | Demo |
-| [Une bande-annonce de ville en monde ouvert sans moteur de jeu](#case-159) | Demo |
-| [Modélisation de beignets et animation d'affichage en chute de glaçage](#case-160) | Demo |
-| [Générer un modèle de MacBook Pro et créer une vidéo dans Blender Modèle](#case-161) | Demo |
-| [rendu de trou noir unique Python](#case-162) | Demo |
-| [Reconstruction de la cathédrale Saint-Étienne de Vienne sur la base de données historiques](#case-163) | Demo |
-| [Blender Python animation avec son](#case-164) | Demo |
-| [Modèle de trou noir et survol cinématique](#case-165) | Demo |
-| [Reliure et animation du modèle T-rex](#case-166) | Demo |
-| [Blender animation d'un navire échoué en mer](#case-167) | Demo |
-| [La liaison et l'animation du Centaure ont échoué](#case-168) | Demo |
-| [Construisez une caméra 3D avec 1025 pièces démontées](#case-169) | Demo |
-| [Tripo Blender Processus Feilong](#case-170) | Demo |
-| [Mixar Blender](#case-171) | Demo |
-| [Utilisez Blender pour créer une animation de figures d'éléphants courant dans l'école](#case-172) | Demo |
-| [photo de café vers Blender itinérance](#case-173) | Demo |
-| [montre le processus Blender, du maillage de base à la chauve-souris gréée](#case-174) | Demo |
-| [Transformez des illustrations de personnages de Taiga en vidéos 3D et enregistrez le processus de production](#case-175) | Demo |
-| [Construisez une structure de marche mécanique de style Strandbeest dans Blender](#case-176) | Demo |
-| [Une scène 3D et un soundtrack assemblés avec Renoise](#case-177) | Demo |
-| [Créez des personnages 3D dansants à partir de photos](#case-178) | Demo |
-| [Des photos du terrain à la vidéo de visite de la maison](#case-179) | Demo |
-| [Phoenix au-dessus des nuages](#case-180) | Demo |
-| [Python](#case-181) | Demo |
-| [Animation éclatée d'une montre mécanique](#case-182) | Demo |
-| [Scène de montagne glacée](#case-183) | Demo |
-| [Un monde miniature dans une montre](#case-184) | Demo |
+| [Fable 5.2 vient de construire une Bugatti Tourbillon en Blender](#case-134) | Demo |
+| [Un palais d'été reconstruit à Blender](#case-135) | Demo |
+| [Blender Château et vidéo](#case-136) | Demo |
+| [Une scène rendue de l'aéroport de Changi](#case-137) | Demo |
+| [Un court-circuit construit avec Blender et Three.js](#case-138) | Demo |
+| [Utilisez Bricklink Studio pour concevoir des briques et restituer des vidéos 4K](#case-139) | Demo |
+| [Rendu de la scène du Taj Mahal avec Blender Vidéo de rendu](#case-140) | Demo |
+| [Reconstruire Notre-Dame avec 22 874 blocs de construction](#case-141) | Demo |
+| [Une scène de fusée de 32 secondes dans Blender](#case-142) | Demo |
+| [Fusion Blender Vaisseau spatial d'entreprise](#case-143) | Demo |
+| [Reconstruit et anime OP-XY dans Blender à partir de photos et de vidéos Modèle](#case-144) | Demo |
+| [Reconstruisez la vidéo dans la scène Three.js avec GPT-6 Astra Résultats de reconstruction](#case-145) | Demo |
+| [Assemblage procédural de l'avion dans Blender](#case-146) | Demo |
+| [Reconstruit les personnages et environnements vidéo en animations Blender](#case-147) | Demo |
+| [Utilisez des modèles blancs dynamiques pour contrôler le storyboard en cinq plans du court métrage à suspense The Last Second](#case-148) | Demo |
+| [Utilisez Blender MCP pour créer une animation de vue éclatée de la maison de fleurs Animation de vue éclatée du magasin de fleurs](#case-149) | Demo |
+| [Une bande-annonce de ville en monde ouvert sans moteur de jeu](#case-150) | Demo |
+| [Modélisation de beignets et animation d'affichage en chute de glaçage](#case-151) | Demo |
+| [Générer un modèle de MacBook Pro et créer une vidéo dans Blender Modèle](#case-152) | Demo |
+| [rendu de trou noir unique Python](#case-153) | Demo |
+| [Reconstruction de la cathédrale Saint-Étienne de Vienne sur la base de données historiques](#case-154) | Demo |
+| [Blender Python animation avec son](#case-155) | Demo |
+| [Modèle de trou noir et survol cinématique](#case-156) | Demo |
+| [Reliure et animation du modèle T-rex](#case-157) | Demo |
+| [Blender animation d'un navire échoué en mer](#case-158) | Demo |
+| [La liaison et l'animation du Centaure ont échoué](#case-159) | Demo |
+| [Construisez une caméra 3D avec 1025 pièces démontées](#case-160) | Demo |
+| [Tripo Blender Processus Feilong](#case-161) | Demo |
+| [Mixar Blender](#case-162) | Demo |
+| [Utilisez Blender pour créer une animation de figures d'éléphants courant dans l'école](#case-163) | Demo |
+| [photo de café vers Blender itinérance](#case-164) | Demo |
+| [montre le processus Blender, du maillage de base à la chauve-souris gréée](#case-165) | Demo |
+| [Transformez des illustrations de personnages de Taiga en vidéos 3D et enregistrez le processus de production](#case-166) | Demo |
+| [Construisez une structure de marche mécanique de style Strandbeest dans Blender](#case-167) | Demo |
+| [Une scène 3D et un soundtrack assemblés avec Renoise](#case-168) | Demo |
+| [Créez des personnages 3D dansants à partir de photos](#case-169) | Demo |
+| [Des photos du terrain à la vidéo de visite de la maison](#case-170) | Demo |
+| [Phoenix au-dessus des nuages](#case-171) | Demo |
+| [Python](#case-172) | Demo |
+| [Animation éclatée d'une montre mécanique](#case-173) | Demo |
+| [Scène de montagne glacée](#case-174) | Demo |
+| [Un monde miniature dans une montre](#case-175) | Demo |
 
 <a id="case-28"></a>
 ### Cas 28: [Le Pixel CAD est devenu un film explosif](https://x.com/sundarpichai/status/2110059840957768027) (par [@sundarpichai](https://x.com/sundarpichai))
@@ -133,8 +133,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-143"></a>
-### Cas 143: [Fable 5.2 vient de construire une Bugatti Tourbillon en Blender](https://x.com/xikhar/status/2119966147328299284) (par [@xikhar](https://x.com/xikhar))
+<a id="case-134"></a>
+### Cas 134: [Fable 5.2 vient de construire une Bugatti Tourbillon en Blender](https://x.com/xikhar/status/2119966147328299284) (par [@xikhar](https://x.com/xikhar))
 
 **Fable 5.2 vient de construire une Bugatti Tourbillon en Blender.**
 
@@ -150,8 +150,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-144"></a>
-### Cas 144: [Un palais d'été reconstruit à Blender](https://x.com/Saccc_c/status/2097225315089256814) (par [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-135"></a>
+### Cas 135: [Un palais d'été reconstruit à Blender](https://x.com/Saccc_c/status/2097225315089256814) (par [@Saccc_c](https://x.com/Saccc_c))
 
 **La source publie un film de démonstration séparé après la modélisation du pavillon et les crédits Astra et Blender.**
 
@@ -165,8 +165,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-145"></a>
-### Cas 145: [Blender Château et vidéo](https://x.com/nemumusitocha/status/2095989696094720158) (par [@nemumusitocha](https://x.com/nemumusitocha))
+<a id="case-136"></a>
+### Cas 136: [Blender Château et vidéo](https://x.com/nemumusitocha/status/2095989696094720158) (par [@nemumusitocha](https://x.com/nemumusitocha))
 
 **Blender Château et vidéo.**
 
@@ -182,8 +182,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-146"></a>
-### Cas 146: [Une scène rendue de l'aéroport de Changi](https://x.com/crystalsssup/status/2113698280991580577) (par [@crystalsssup](https://x.com/crystalsssup))
+<a id="case-137"></a>
+### Cas 137: [Une scène rendue de l'aéroport de Changi](https://x.com/crystalsssup/status/2113698280991580577) (par [@crystalsssup](https://x.com/crystalsssup))
 
 **L'auteur crédite Kimi K3.1 Pro et Blender pour la construction des actifs et l'assemblage, le rendu et l'enregistrement de la scène de l'aéroport.**
 
@@ -197,8 +197,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-147"></a>
-### Cas 147: [Un court-circuit construit avec Blender et Three.js](https://x.com/superalesha/status/2111411889217651196) (par [@superalesha](https://x.com/superalesha))
+<a id="case-138"></a>
+### Cas 138: [Un court-circuit construit avec Blender et Three.js](https://x.com/superalesha/status/2111411889217651196) (par [@superalesha](https://x.com/superalesha))
 
 **Le créateur présente DeepSeek V4.1 Flash dans un flux de travail vidéo Blender et Three.js.**
 
@@ -214,8 +214,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-148"></a>
-### Cas 148: [Utilisez Bricklink Studio pour concevoir des briques et restituer des vidéos 4K](https://x.com/dkundel/status/2096297005924729240) (par [@dkundel](https://x.com/dkundel))
+<a id="case-139"></a>
+### Cas 139: [Utilisez Bricklink Studio pour concevoir des briques et restituer des vidéos 4K](https://x.com/dkundel/status/2096297005924729240) (par [@dkundel](https://x.com/dkundel))
 
 **Conception de briques, liste de pièces et démo 4K.**
 
@@ -231,8 +231,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-149"></a>
-### Cas 149: [Rendu de la scène du Taj Mahal avec Blender Vidéo de rendu](https://x.com/senthilnayagam/status/2096543077917986823) (par [@senthilnayagam](https://x.com/senthilnayagam))
+<a id="case-140"></a>
+### Cas 140: [Rendu de la scène du Taj Mahal avec Blender Vidéo de rendu](https://x.com/senthilnayagam/status/2096543077917986823) (par [@senthilnayagam](https://x.com/senthilnayagam))
 
 **Taj Mahal Blender.**
 
@@ -246,8 +246,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-150"></a>
-### Cas 150: [Reconstruire Notre-Dame avec 22 874 blocs de construction](https://x.com/higgsfield/status/2097116143022669928) (par [@higgsfield](https://x.com/higgsfield))
+<a id="case-141"></a>
+### Cas 141: [Reconstruire Notre-Dame avec 22 874 blocs de construction](https://x.com/higgsfield/status/2097116143022669928) (par [@higgsfield](https://x.com/higgsfield))
 
 **Maquette et animation de Notre Dame de Paris.**
 
@@ -263,8 +263,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-151"></a>
-### Cas 151: [Une scène de fusée de 32 secondes dans Blender](https://x.com/superalesha/status/2111807210976379052) (par [@superalesha](https://x.com/superalesha))
+<a id="case-142"></a>
+### Cas 142: [Une scène de fusée de 32 secondes dans Blender](https://x.com/superalesha/status/2111807210976379052) (par [@superalesha](https://x.com/superalesha))
 
 **La source rapporte une journée entre l'invite et le clip, y compris 16 heures de rendu et un travail de prévisualisation supplémentaire.**
 
@@ -278,8 +278,8 @@ Type: Demo | Date: 2026-10-18
 
 ---
 
-<a id="case-152"></a>
-### Cas 152: [Fusion Blender Vaisseau spatial d'entreprise](https://x.com/DeryaTR_/status/2110166300622471434) (par [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-143"></a>
+### Cas 143: [Fusion Blender Vaisseau spatial d'entreprise](https://x.com/DeryaTR_/status/2110166300622471434) (par [@DeryaTR_](https://x.com/DeryaTR_))
 
 **Observation par échantillonnage vidéo Modèle de vaisseau spatial d'entreprise dans le ciel étoilé.**
 
@@ -296,8 +296,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-153"></a>
-### Cas 153: [Reconstruit et anime OP-XY dans Blender à partir de photos et de vidéos Modèle](https://x.com/mrblackstudio/status/2097082023990960277) (par [@mrblackstudio](https://x.com/mrblackstudio))
+<a id="case-144"></a>
+### Cas 144: [Reconstruit et anime OP-XY dans Blender à partir de photos et de vidéos Modèle](https://x.com/mrblackstudio/status/2097082023990960277) (par [@mrblackstudio](https://x.com/mrblackstudio))
 
 **Blender et scène animée du synthétiseur OP-XY.**
 
@@ -313,8 +313,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-154"></a>
-### Cas 154: [Reconstruisez la vidéo dans la scène Three.js avec GPT-6 Astra Résultats de reconstruction](https://x.com/henry19840301/status/2097588270171660321) (par [@henry19840301](https://x.com/henry19840301))
+<a id="case-145"></a>
+### Cas 145: [Reconstruisez la vidéo dans la scène Three.js avec GPT-6 Astra Résultats de reconstruction](https://x.com/henry19840301/status/2097588270171660321) (par [@henry19840301](https://x.com/henry19840301))
 
 **Three.js, y compris la géométrie, les matériaux, les lumières et le mouvement.**
 
@@ -328,8 +328,8 @@ Type: Demo | Date: 2026-09-09
 
 ---
 
-<a id="case-155"></a>
-### Cas 155: [Assemblage procédural de l'avion dans Blender](https://x.com/higgsfield_ai/status/2119918248955392431) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-146"></a>
+### Cas 146: [Assemblage procédural de l'avion dans Blender](https://x.com/higgsfield_ai/status/2119918248955392431) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Le créateur rapporte avoir modélisé l'assemblage en code et décrit la relation entre l'inventaire des pièces et le résumé du film.**
 
@@ -343,8 +343,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-156"></a>
-### Cas 156: [Reconstruit les personnages et environnements vidéo en animations Blender](https://x.com/IsekaiBardGuild/status/2096526691674054700) (par [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+<a id="case-147"></a>
+### Cas 147: [Reconstruit les personnages et environnements vidéo en animations Blender](https://x.com/IsekaiBardGuild/status/2096526691674054700) (par [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
 
 **Modèle d'environnement, trois vues, caractères de liaison et reproduction vidéo.**
 
@@ -360,8 +360,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-157"></a>
-### Cas 157: [Utilisez des modèles blancs dynamiques pour contrôler le storyboard en cinq plans du court métrage à suspense The Last Second](https://x.com/YuanA41755085/status/2096632198539710721) (par [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-148"></a>
+### Cas 148: [Utilisez des modèles blancs dynamiques pour contrôler le storyboard en cinq plans du court métrage à suspense The Last Second](https://x.com/YuanA41755085/status/2096632198539710721) (par [@YuanA41755085](https://x.com/YuanA41755085))
 
 **est un clip à suspense de cinq plans de 15 secondes et un modèle blanc dynamique autour de deux personnes traversant la porte descendante.**
 
@@ -377,8 +377,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-158"></a>
-### Cas 158: [Utilisez Blender MCP pour créer une animation de vue éclatée de la maison de fleurs Animation de vue éclatée du magasin de fleurs](https://x.com/KanaWorks_AI/status/2097153139795468365) (par [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-149"></a>
+### Cas 149: [Utilisez Blender MCP pour créer une animation de vue éclatée de la maison de fleurs Animation de vue éclatée du magasin de fleurs](https://x.com/KanaWorks_AI/status/2097153139795468365) (par [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **et fichier de projet 3D Blender modifiable.**
 
@@ -392,8 +392,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-159"></a>
-### Cas 159: [Une bande-annonce de ville en monde ouvert sans moteur de jeu](https://x.com/hanghuang_/status/2121361932456427644) (par [@hanghuang_](https://x.com/hanghuang_))
+<a id="case-150"></a>
+### Cas 150: [Une bande-annonce de ville en monde ouvert sans moteur de jeu](https://x.com/hanghuang_/status/2121361932456427644) (par [@hanghuang_](https://x.com/hanghuang_))
 
 **L'auteur rapporte avoir codé les décors, le personnage et la voiture dans Blender , puis rendu une bande-annonce 4K.**
 
@@ -407,8 +407,8 @@ Type: Demo | Date: 2026-11-13
 
 ---
 
-<a id="case-160"></a>
-### Cas 160: [Modélisation de beignets et animation d'affichage en chute de glaçage](https://x.com/op7418/status/2096077414157922681) (par [@op7418](https://x.com/op7418))
+<a id="case-151"></a>
+### Cas 151: [Modélisation de beignets et animation d'affichage en chute de glaçage](https://x.com/op7418/status/2096077414157922681) (par [@op7418](https://x.com/op7418))
 
 **L'auteur a d'abord utilisé Astra pour restituer le modèle de beignet dans Blender pendant environ 10 minutes, puis a demandé à montrer la vidéo pour obtenir l'animation de chute de glaçage et le mouvement de la caméra.**
 
@@ -424,8 +424,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-161"></a>
-### Cas 161: [Générer un modèle de MacBook Pro et créer une vidéo dans Blender Modèle](https://x.com/blueemi99/status/2096206007193976876) (par [@blueemi99](https://x.com/blueemi99))
+<a id="case-152"></a>
+### Cas 152: [Générer un modèle de MacBook Pro et créer une vidéo dans Blender Modèle](https://x.com/blueemi99/status/2096206007193976876) (par [@blueemi99](https://x.com/blueemi99))
 
 **MacBook Pro et film de démonstration.**
 
@@ -441,8 +441,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-162"></a>
-### Cas 162: [rendu de trou noir unique Python](https://x.com/abhinavflac/status/2110052226844791094) (par [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-153"></a>
+### Cas 153: [rendu de trou noir unique Python](https://x.com/abhinavflac/status/2110052226844791094) (par [@abhinavflac](https://x.com/abhinavflac))
 
 **Observation par échantillonnage vidéo de trous noirs, d'anneaux d'accrétion et de changements en gros plan dans le ciel étoilé.**
 
@@ -458,8 +458,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-163"></a>
-### Cas 163: [Reconstruction de la cathédrale Saint-Étienne de Vienne sur la base de données historiques](https://x.com/benedictk__/status/2097004822645837938) (par [@benedictk__](https://x.com/benedictk__))
+<a id="case-154"></a>
+### Cas 154: [Reconstruction de la cathédrale Saint-Étienne de Vienne sur la base de données historiques](https://x.com/benedictk__/status/2097004822645837938) (par [@benedictk__](https://x.com/benedictk__))
 
 **Une scène Blender montrant l'agencement des six flèches de la chaire basée sur le document.**
 
@@ -475,8 +475,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-164"></a>
-### Cas 164: [Blender Python animation avec son](https://x.com/aicreataro/status/2110148938636611865) (par [@aicreataro](https://x.com/aicreataro))
+<a id="case-155"></a>
+### Cas 155: [Blender Python animation avec son](https://x.com/aicreataro/status/2110148938636611865) (par [@aicreataro](https://x.com/aicreataro))
 
 **Observation par échantillonnage vidéo Animation abstraite de sphère et de ligne Les détails de l'interface Blender ne sont pas présentés dans l'échantillon.**
 
@@ -492,8 +492,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-165"></a>
-### Cas 165: [Modèle de trou noir et survol cinématique](https://x.com/higgsfield_ai/status/2097029957130272784) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-156"></a>
+### Cas 156: [Modèle de trou noir et survol cinématique](https://x.com/higgsfield_ai/status/2097029957130272784) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Scène 3D de trou noir et film de Higgsfield.**
 
@@ -509,8 +509,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-166"></a>
-### Cas 166: [Reliure et animation du modèle T-rex](https://x.com/majidmanzarpour/status/2096133339329536249) (par [@majidmanzarpour](https://x.com/majidmanzarpour))
+<a id="case-157"></a>
+### Cas 157: [Reliure et animation du modèle T-rex](https://x.com/majidmanzarpour/status/2096133339329536249) (par [@majidmanzarpour](https://x.com/majidmanzarpour))
 
 **Tripo a créé un modèle T-Rex truqué et animé par Astra et rendu à l'aide de Three.js.**
 
@@ -526,8 +526,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-167"></a>
-### Cas 167: [Blender animation d'un navire échoué en mer](https://x.com/Ananth7e/status/2096159964247277835) (par [@Ananth7e](https://x.com/Ananth7e))
+<a id="case-158"></a>
+### Cas 158: [Blender animation d'un navire échoué en mer](https://x.com/Ananth7e/status/2096159964247277835) (par [@Ananth7e](https://x.com/Ananth7e))
 
 **L'auteur a demandé dans le fichier Medium de générer le navire échoué Astra dans la mer grâce à la modélisation et à l'animation Blender MCP.**
 
@@ -543,8 +543,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-168"></a>
-### Cas 168: [La liaison et l'animation du Centaure ont échoué](https://x.com/andrestaltz/status/2096552362802315747) (par [@andrestaltz](https://x.com/andrestaltz))
+<a id="case-159"></a>
+### Cas 159: [La liaison et l'animation du Centaure ont échoué](https://x.com/andrestaltz/status/2096552362802315747) (par [@andrestaltz](https://x.com/andrestaltz))
 
 **Tentative d'animation qui ne correspond pas à la référence cible.**
 
@@ -560,8 +560,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-169"></a>
-### Cas 169: [Construisez une caméra 3D avec 1025 pièces démontées](https://x.com/higgsfield_ai/status/2096441158465683634) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-160"></a>
+### Cas 160: [Construisez une caméra 3D avec 1025 pièces démontées](https://x.com/higgsfield_ai/status/2096441158465683634) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **peut être décomposé en 1025 objets modélisés pour l'animation de la caméra.**
 
@@ -577,8 +577,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-170"></a>
-### Cas 170: [Tripo Blender Processus Feilong](https://x.com/ashen_one/status/2110192210964521388) (par [@ashen_one](https://x.com/ashen_one))
+<a id="case-161"></a>
+### Cas 161: [Tripo Blender Processus Feilong](https://x.com/ashen_one/status/2110192210964521388) (par [@ashen_one](https://x.com/ashen_one))
 
 **Observation par échantillonnage vidéo : mouvement, ailes et côte du modèle de dragon volant.**
 
@@ -594,8 +594,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-171"></a>
-### Cas 171: [Mixar Blender](https://x.com/_satyam_ai/status/2110097633922662752) (par [@_satyam_ai](https://x.com/_satyam_ai))
+<a id="case-162"></a>
+### Cas 162: [Mixar Blender](https://x.com/_satyam_ai/status/2110097633922662752) (par [@_satyam_ai](https://x.com/_satyam_ai))
 
 **Observation par échantillonnage vidéo de la station spatiale en forme d'anneau et de sa cabine au-dessus de la Terre.**
 
@@ -611,8 +611,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-172"></a>
-### Cas 172: [Utilisez Blender pour créer une animation de figures d'éléphants courant dans l'école](https://x.com/Yuupapa_free/status/2096432585111216201) (par [@Yuupapa_free](https://x.com/Yuupapa_free))
+<a id="case-163"></a>
+### Cas 163: [Utilisez Blender pour créer une animation de figures d'éléphants courant dans l'école](https://x.com/Yuupapa_free/status/2096432585111216201) (par [@Yuupapa_free](https://x.com/Yuupapa_free))
 
 **Animation de course scolaire de 15 secondes.**
 
@@ -628,8 +628,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-173"></a>
-### Cas 173: [photo de café vers Blender itinérance](https://x.com/harrisonitsme/status/2096143359505269079) (par [@harrisonitsme](https://x.com/harrisonitsme))
+<a id="case-164"></a>
+### Cas 164: [photo de café vers Blender itinérance](https://x.com/harrisonitsme/status/2096143359505269079) (par [@harrisonitsme](https://x.com/harrisonitsme))
 
 **L'auteur a pris des photos du café Astra.**
 
@@ -645,8 +645,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-174"></a>
-### Cas 174: [montre le processus Blender, du maillage de base à la chauve-souris gréée](https://x.com/Asteri_eth/status/2096667808494989579) (par [@Asteri_eth](https://x.com/Asteri_eth))
+<a id="case-165"></a>
+### Cas 165: [montre le processus Blender, du maillage de base à la chauve-souris gréée](https://x.com/Asteri_eth/status/2096667808494989579) (par [@Asteri_eth](https://x.com/Asteri_eth))
 
 **Chauve-souris sculptée, texturée, rendue et animée.**
 
@@ -662,8 +662,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-175"></a>
-### Cas 175: [Transformez des illustrations de personnages de Taiga en vidéos 3D et enregistrez le processus de production](https://x.com/taiga_aii/status/2096856029657268545) (par [@taiga_aii](https://x.com/taiga_aii))
+<a id="case-166"></a>
+### Cas 166: [Transformez des illustrations de personnages de Taiga en vidéos 3D et enregistrez le processus de production](https://x.com/taiga_aii/status/2096856029657268545) (par [@taiga_aii](https://x.com/taiga_aii))
 
 **est un enregistrement d'écran du processus de production de la vidéo 3D Blender basée sur le personnage de Taiga et avec des sous-titres édités.**
 
@@ -679,8 +679,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-176"></a>
-### Cas 176: [Construisez une structure de marche mécanique de style Strandbeest dans Blender](https://x.com/aiclass_g2/status/2096432472695418931) (par [@aiclass_g2](https://x.com/aiclass_g2))
+<a id="case-167"></a>
+### Cas 167: [Construisez une structure de marche mécanique de style Strandbeest dans Blender](https://x.com/aiclass_g2/status/2096432472695418931) (par [@aiclass_g2](https://x.com/aiclass_g2))
 
 **Une animation mécanique 3D calquée sur Theo Jansen Strandbeest.**
 
@@ -696,8 +696,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-177"></a>
-### Cas 177: [Une scène 3D et un soundtrack assemblés avec Renoise](https://x.com/renoiseai/status/2097250512030892290) (par [@renoiseai](https://x.com/renoiseai))
+<a id="case-168"></a>
+### Cas 168: [Une scène 3D et un soundtrack assemblés avec Renoise](https://x.com/renoiseai/status/2097250512030892290) (par [@renoiseai](https://x.com/renoiseai))
 
 **La source présente un clip réalisé à partir d'un bref texte en utilisant le flux de travail Astra, Blender et la ligne de commande Renoise.**
 
@@ -711,8 +711,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-178"></a>
-### Cas 178: [Créez des personnages 3D dansants à partir de photos](https://x.com/SoyKokii/status/2097451599119749543) (par [@SoyKokii](https://x.com/SoyKokii))
+<a id="case-169"></a>
+### Cas 169: [Créez des personnages 3D dansants à partir de photos](https://x.com/SoyKokii/status/2097451599119749543) (par [@SoyKokii](https://x.com/SoyKokii))
 
 **Modèle de personnage 3D capable de bouger, de changer d'expression et de danser.**
 
@@ -728,8 +728,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-179"></a>
-### Cas 179: [Des photos du terrain à la vidéo de visite de la maison](https://x.com/alexalbert__/status/2094860187743986169) (par [@alexalbert__](https://x.com/alexalbert__))
+<a id="case-170"></a>
+### Cas 170: [Des photos du terrain à la vidéo de visite de la maison](https://x.com/alexalbert__/status/2094860187743986169) (par [@alexalbert__](https://x.com/alexalbert__))
 
 **L'équipe affirme que Fable 5.1 part d'une photo du terrain, conçoit et réalise le rendu de la maison, puis génère une visite cinématographique via le code.**
 
@@ -743,8 +743,8 @@ Type: Demo | Date: 2026-09-01
 
 ---
 
-<a id="case-180"></a>
-### Cas 180: [Phoenix au-dessus des nuages](https://x.com/chetaslua/status/2125226204764733481) (par [@chetaslua](https://x.com/chetaslua))
+<a id="case-171"></a>
+### Cas 171: [Phoenix au-dessus des nuages](https://x.com/chetaslua/status/2125226204764733481) (par [@chetaslua](https://x.com/chetaslua))
 
 **Opus 5.6 a réalisé cela en code pur.**
 
@@ -758,8 +758,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-181"></a>
-### Cas 181: [Python](https://x.com/LeeLinAI123/status/2125403314221142191) (par [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-172"></a>
+### Cas 172: [Python](https://x.com/LeeLinAI123/status/2125403314221142191) (par [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **Claude Opus 5.6 en a dessiné chaque image dans Python .**
 
@@ -774,8 +774,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-182"></a>
-### Cas 182: [Animation éclatée d'une montre mécanique](https://x.com/lucian__03/status/2125364841858953393) (par [@lucian__03](https://x.com/lucian__03))
+<a id="case-173"></a>
+### Cas 173: [Animation éclatée d'une montre mécanique](https://x.com/lucian__03/status/2125364841858953393) (par [@lucian__03](https://x.com/lucian__03))
 
 **Le clip sépare et réassemble une montre squelettique pour montrer les engrenages et les ressorts.**
 
@@ -789,8 +789,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-183"></a>
-### Cas 183: [Scène de montagne glacée](https://x.com/Mr_Salio/status/2125255537122046339) (par [@Mr_Salio](https://x.com/Mr_Salio))
+<a id="case-174"></a>
+### Cas 174: [Scène de montagne glacée](https://x.com/Mr_Salio/status/2125255537122046339) (par [@Mr_Salio](https://x.com/Mr_Salio))
 
 **Opus 5.6 tue la génération vidéo.**
 
@@ -804,8 +804,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-184"></a>
-### Cas 184: [Un monde miniature dans une montre](https://x.com/RezAIT00/status/2125285225769164985) (par [@RezAIT00](https://x.com/RezAIT00))
+<a id="case-175"></a>
+### Cas 175: [Un monde miniature dans une montre](https://x.com/RezAIT00/status/2125285225769164985) (par [@RezAIT00](https://x.com/RezAIT00))
 
 **La source présente une scène de montre miniature animée avec Opus 5.6 et rapporte une exécution de 50 minutes.**
 

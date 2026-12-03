@@ -11,8 +11,8 @@
 | [소절별 합창단 연습 악보](#case-15) | Demo |
 | [장비 및 토핑 애니메이션으로 AI 데이터 센터 컨셉 장면 구축](#case-16) | Demo |
 | [한 세기의 영화 장르가 움직이고 있습니다.](#case-17) | Demo |
-| [협주곡 악보에서 애니메이션으로 제작된 랜턴](#case-75) | Demo |
-| [Direct3D 12 렌더에서 USD 부엌 장면](#case-76) | Demo |
+| [협주곡 악보에서 애니메이션으로 제작된 랜턴](#case-74) | Demo |
+| [Direct3D 12 렌더에서 USD 부엌 장면](#case-75) | Demo |
 
 <a id="case-13"></a>
 ### 사례 13: [LilyPond 표기법](https://x.com/imjustnewatai/status/2119919644836347926) (작성자 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -90,8 +90,8 @@ Type: Demo | Date: 2026-10-10
 
 ---
 
-<a id="case-75"></a>
-### 사례 75: [협주곡 악보에서 애니메이션으로 제작된 랜턴](https://x.com/mhmazur/status/2096563272665211268) (작성자 [@mhmazur](https://x.com/mhmazur))
+<a id="case-74"></a>
+### 사례 74: [협주곡 악보에서 애니메이션으로 제작된 랜턴](https://x.com/mhmazur/status/2096563272665211268) (작성자 [@mhmazur](https://x.com/mhmazur))
 
 **Python는 점수 이벤트를 랜턴과 물의 움직임에 매핑합니다.**
 
@@ -115,8 +115,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-76"></a>
-### 사례 76: [Direct3D 12 렌더에서 USD 부엌 장면](https://x.com/masafumi/status/2097662568265555973) (작성자 [@masafumi](https://x.com/masafumi))
+<a id="case-75"></a>
+### 사례 75: [Direct3D 12 렌더에서 USD 부엌 장면](https://x.com/masafumi/status/2097662568265555973) (작성자 [@masafumi](https://x.com/masafumi))
 
 **출처는 Direct3D 12를 통해 공공 USD Kitchen 세트를 추적하는 경로를 보여주고 실시간 장면을 기록합니다.**
 

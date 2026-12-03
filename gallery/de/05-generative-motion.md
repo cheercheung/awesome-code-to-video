@@ -11,49 +11,41 @@
 | [Eine Katze, die durch zwölf Kunststile animiert wurde](#case-20) | Demo |
 | [Partikelschild mit sichtbaren Animationskontrolle](#case-21) | Demo |
 | [Schritt für Schritt von der Strichzeichnung zum Ölgemälde einer Meereslandschaft](#case-22) | Demo |
-| [Bearbeitbare Bewegungsgrafiken, die Pixel für Pixel gerendert werden](#case-77) | Demo |
-| [Eine im Code verfasste Katana-Sequenz](#case-78) | Demo |
-| [Eine bewegende Landschaft, gemalt von Gemini](#case-79) | Demo |
-| [JavaScript Skyline-Zeichnung von New York](#case-80) | Demo |
-| [Devin-Referenzbild an Frieren SVG übertragen](#case-81) | Demo |
-| [Eine Katana-Bewegungsstudie nach langer Laufzeit](#case-82) | Demo |
-| [Abstrakte Bewegungsstudie aus einem offenen Auftrag](#case-83) | Demo |
-| [Ein Lebenszyklus, dargestellt als Baumanimation](#case-84) | Demo |
-| [Pelikan SVG Animation](#case-85) | Demo |
-| [One-Prompt-Motion-Design-Studie](#case-86) | Demo |
-| [45 Sekunden dynamische Grafiken und öffentliche Aufforderungswörter](#case-87) | Demo |
-| [Mit Code bemalte Bilder mit kleinen animierten Akzenten](#case-88) | Demo |
-| [Antigravity CLI-Referenzvideo zu SVG](#case-89) | Demo |
-| [Dreidimensionale Bewegungsgrafiken in Katana](#case-90) | Demo |
-| [Generieren Sie Spezialeffekte und Bewegungsgrafiken in After Effects](#case-91) | Demo |
-| [Manhattan-Foto zum Code-Ölgemälde](#case-92) | Demo |
-| [SVG Modellpräferenz-Satire-Animation](#case-93) | Demo |
-| [Animierte Malerei und synthetisiertes Audio](#case-94) | Demo |
-| [Pixel-Art-Insel mit Feuerwerk](#case-95) | Demo |
-| [Animierte Szene „Reise in ein Schwarzes Loch“.](#case-96) | Demo |
-| [Tuning einer codebasierten Bewegungssequenz](#case-97) | Demo |
-| [Ein radfahrender Pelikan, gezeichnet als SVG](#case-98) | Demo |
-| [Kurze Animation erstellt in Claude Motion](#case-99) | Demo |
-| [Nintendo Switch-Bewegung in SVG](#case-100) | Demo |
-| [Eine Bewegungsgrafik mit bearbeitbaren Bildern](#case-101) | Demo |
-| [Generierung und Bearbeitung auf einer Timeline](#case-102) | Demo |
-| [Radfahrender Pelikan mit einem Bildschirm-Bedienfeld](#case-103) | Demo |
-| [SVG Leistungstest des Kreditkartengeräts](#case-104) | Demo |
-| [Animation programmiert mit Gemini Carbon und Flash](#case-105) | Demo |
-| [Devin SVG Pelikan-Fahrt](#case-106) | Demo |
-| [Klassischer Pelikan-Test mit SVG](#case-107) | Demo |
-| [umgeht den Werkzeugauswahltest für SVG](#case-108) | Demo |
-| [Vier Fotos werden codiert, um Szenenvideos zu generieren](#case-109) | Demo |
-| [HyperFrames Fünfzehn Sekunden langes Text-Stacking-Feedback mit dynamischem Effekt](#case-110) | Demo |
-| [Astra erstellt Rive-Zustandsmaschinenanimationen durch Computernutzung](#case-111) | Demo |
-| [SVG Pelikan-Animation ohne JS](#case-112) | Demo |
-| [Daisy Bell SVG Spektrum](#case-113) | Demo |
-| [Verwenden Sie Code, um ASCII- und binäre dynamische Selbstporträts zu generieren](#case-114) | Demo |
-| [Siebenschichtige dynamische geometrische Kompositionsanimation](#case-115) | Demo |
-| [Pelican SVG Generierung und Animation Die](#case-116) | Demo |
-| [Eine Kalligraphiemaschine in Bewegung](#case-117) | Demo |
-| [Einzeldatei-Musikanimation](#case-118) | Demo |
-| [Ein laufender Kuhanimationstest](#case-119) | Demo |
+| [Bearbeitbare Bewegungsgrafiken, die Pixel für Pixel gerendert werden](#case-76) | Demo |
+| [Eine im Code verfasste Katana-Sequenz](#case-77) | Demo |
+| [Eine bewegende Landschaft, gemalt von Gemini](#case-78) | Demo |
+| [JavaScript Skyline-Zeichnung von New York](#case-79) | Demo |
+| [Devin-Referenzbild an Frieren SVG übertragen](#case-80) | Demo |
+| [Eine Katana-Bewegungsstudie nach langer Laufzeit](#case-81) | Demo |
+| [Abstrakte Bewegungsstudie aus einem offenen Auftrag](#case-82) | Demo |
+| [Ein Lebenszyklus, dargestellt als Baumanimation](#case-83) | Demo |
+| [One-Prompt-Motion-Design-Studie](#case-84) | Demo |
+| [45 Sekunden dynamische Grafiken und öffentliche Aufforderungswörter](#case-85) | Demo |
+| [Mit Code bemalte Bilder mit kleinen animierten Akzenten](#case-86) | Demo |
+| [Antigravity CLI-Referenzvideo zu SVG](#case-87) | Demo |
+| [Dreidimensionale Bewegungsgrafiken in Katana](#case-88) | Demo |
+| [Generieren Sie Spezialeffekte und Bewegungsgrafiken in After Effects](#case-89) | Demo |
+| [Manhattan-Foto zum Code-Ölgemälde](#case-90) | Demo |
+| [SVG Modellpräferenz-Satire-Animation](#case-91) | Demo |
+| [Animierte Malerei und synthetisiertes Audio](#case-92) | Demo |
+| [Pixel-Art-Insel mit Feuerwerk](#case-93) | Demo |
+| [Animierte Szene „Reise in ein Schwarzes Loch“.](#case-94) | Demo |
+| [Tuning einer codebasierten Bewegungssequenz](#case-95) | Demo |
+| [Kurze Animation erstellt in Claude Motion](#case-96) | Demo |
+| [Nintendo Switch-Bewegung in SVG](#case-97) | Demo |
+| [Eine Bewegungsgrafik mit bearbeitbaren Bildern](#case-98) | Demo |
+| [Generierung und Bearbeitung auf einer Timeline](#case-99) | Demo |
+| [SVG Leistungstest des Kreditkartengeräts](#case-100) | Demo |
+| [Animation programmiert mit Gemini Carbon und Flash](#case-101) | Demo |
+| [Vier Fotos werden codiert, um Szenenvideos zu generieren](#case-102) | Demo |
+| [HyperFrames Fünfzehn Sekunden langes Text-Stacking-Feedback mit dynamischem Effekt](#case-103) | Demo |
+| [Astra erstellt Rive-Zustandsmaschinenanimationen durch Computernutzung](#case-104) | Demo |
+| [Daisy Bell SVG Spektrum](#case-105) | Demo |
+| [Verwenden Sie Code, um ASCII- und binäre dynamische Selbstporträts zu generieren](#case-106) | Demo |
+| [Siebenschichtige dynamische geometrische Kompositionsanimation](#case-107) | Demo |
+| [Eine Kalligraphiemaschine in Bewegung](#case-108) | Demo |
+| [Einzeldatei-Musikanimation](#case-109) | Demo |
+| [Ein laufender Kuhanimationstest](#case-110) | Demo |
 
 <a id="case-18"></a>
 ### Fall 18: [Punktdruck-Stil: Qualle, Leuchtturm, Ring](https://x.com/kevin_t_ngo/status/2099477219877978289) (von [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -127,8 +119,8 @@ Type: Demo | Date: 2026-09-22
 
 ---
 
-<a id="case-77"></a>
-### Fall 77: [Bearbeitbare Bewegungsgrafiken, die Pixel für Pixel gerendert werden](https://x.com/higgsfield_ai/status/2108378429737628038) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-76"></a>
+### Fall 76: [Bearbeitbare Bewegungsgrafiken, die Pixel für Pixel gerendert werden](https://x.com/higgsfield_ai/status/2108378429737628038) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Der Autor schreibt alle Frames dem Code zu und beschreibt die resultierende Sequenz als bearbeitbar.**
 
@@ -140,8 +132,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-78"></a>
-### Fall 78: [Eine im Code verfasste Katana-Sequenz](https://x.com/adilinthewild/status/2108311819660177652) (von [@adilinthewild](https://x.com/adilinthewild))
+<a id="case-77"></a>
+### Fall 77: [Eine im Code verfasste Katana-Sequenz](https://x.com/adilinthewild/status/2108311819660177652) (von [@adilinthewild](https://x.com/adilinthewild))
 
 **Die Quelle präsentiert eine vollständig codebasierte Bewegungsstudie, die mit Claude Motion und Katana erstellt wurde.**
 
@@ -154,8 +146,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-79"></a>
-### Fall 79: [Eine bewegende Landschaft, gemalt von Gemini](https://x.com/Google/status/2121004369617485896) (von [@Google](https://x.com/Google))
+<a id="case-78"></a>
+### Fall 78: [Eine bewegende Landschaft, gemalt von Gemini](https://x.com/Google/status/2121004369617485896) (von [@Google](https://x.com/Google))
 
 **Die Demo verwendet Gemini 4 Hydrogen in Google AI Studio, um eine Landschaft als animierten Code zu generieren.**
 
@@ -167,8 +159,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-80"></a>
-### Fall 80: [JavaScript Skyline-Zeichnung von New York](https://x.com/chetaslua/status/2109896242704912818) (von [@chetaslua](https://x.com/chetaslua))
+<a id="case-79"></a>
+### Fall 79: [JavaScript Skyline-Zeichnung von New York](https://x.com/chetaslua/status/2109896242704912818) (von [@chetaslua](https://x.com/chetaslua))
 
 **Video-Sampling-Beobachtung: Zeichnung der New Yorker Skyline und Hell-Dunkel-Veränderungen im Bild.**
 
@@ -191,8 +183,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-81"></a>
-### Fall 81: [Devin-Referenzbild an Frieren SVG übertragen](https://x.com/notjazii/status/2110104441760403923) (von [@notjazii](https://x.com/notjazii))
+<a id="case-80"></a>
+### Fall 80: [Devin-Referenzbild an Frieren SVG übertragen](https://x.com/notjazii/status/2110104441760403923) (von [@notjazii](https://x.com/notjazii))
 
 **Video-Sampling, um das SVG-Porträt und Teilbewegungen von Frierens Charakter zu beobachten.**
 
@@ -208,8 +200,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-82"></a>
-### Fall 82: [Eine Katana-Bewegungsstudie nach langer Laufzeit](https://x.com/higgsfield_ai/status/2108372803464692139) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-81"></a>
+### Fall 81: [Eine Katana-Bewegungsstudie nach langer Laufzeit](https://x.com/higgsfield_ai/status/2108372803464692139) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Die Quelle berichtet, dass Claude Motion und Katana drei Stunden lang an dieser Bewegungsstudie arbeiten durften.**
 
@@ -222,8 +214,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-83"></a>
-### Fall 83: [Abstrakte Bewegungsstudie aus einem offenen Auftrag](https://x.com/notjazii/status/2117221957104239010) (von [@notjazii](https://x.com/notjazii))
+<a id="case-82"></a>
+### Fall 82: [Abstrakte Bewegungsstudie aus einem offenen Auftrag](https://x.com/notjazii/status/2117221957104239010) (von [@notjazii](https://x.com/notjazii))
 
 **Die Quelle beschreibt, wie man Fable einen Animationsauftrag mit offenem Ende gibt und berichtet, dass das Ergebnis ungefähr eine Stunde dauerte.**
 
@@ -236,8 +228,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-84"></a>
-### Fall 84: [Ein Lebenszyklus, dargestellt als Baumanimation](https://x.com/notjazii/status/2117972258090357164) (von [@notjazii](https://x.com/notjazii))
+<a id="case-83"></a>
+### Fall 83: [Ein Lebenszyklus, dargestellt als Baumanimation](https://x.com/notjazii/status/2117972258090357164) (von [@notjazii](https://x.com/notjazii))
 
 **Die Quelle zeigt einen Baumlebenszyklus animiert mit Fable 5.5.**
 
@@ -250,25 +242,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-85"></a>
-### Fall 85: [Pelikan SVG Animation](https://x.com/DeryaTR_/status/2096000334418038940) (von [@DeryaTR_](https://x.com/DeryaTR_))
-
-**Pelikan SVG Animation.**
-
-Der Autor zeigt die von Astra generierte GIF-Bildschirmaufnahme SVG mit Produktbeschreibung. Nicht verifizierter SVG-Quellcode.
-
-<a href="https://x.com/DeryaTR_/status/2096000334418038940"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="Vorschau · Pelikan SVG Animation" width="520"></a>
-
-- Gemeldete Modelle · GPT-6 Astra
-- Werkzeuge · SVG
-- Quellmetrik-Snapshot (2026-09-06) · 313 gefällt, 21,518 -Ansichten
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-86"></a>
-### Fall 86: [One-Prompt-Motion-Design-Studie](https://x.com/Saccc_c/status/2105985484472377531) (von [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-84"></a>
+### Fall 84: [One-Prompt-Motion-Design-Studie](https://x.com/Saccc_c/status/2105985484472377531) (von [@Saccc_c](https://x.com/Saccc_c))
 
 **Der Autor präsentiert eine Fable 5.5-Bewegungsstudie, die aus einer Anweisung generiert wurde, und verknüpft deren Testkontext im Originalbeitrag.**
 
@@ -282,8 +257,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-87"></a>
-### Fall 87: [45 Sekunden dynamische Grafiken und öffentliche Aufforderungswörter](https://x.com/IamEmily2050/status/2111381391246320012) (von [@IamEmily2050](https://x.com/IamEmily2050))
+<a id="case-85"></a>
+### Fall 85: [45 Sekunden dynamische Grafiken und öffentliche Aufforderungswörter](https://x.com/IamEmily2050/status/2111381391246320012) (von [@IamEmily2050](https://x.com/IamEmily2050))
 
 **Die im Originaltext beschriebenen Aufgaben und Produkte.**
 
@@ -306,8 +281,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-88"></a>
-### Fall 88: [Mit Code bemalte Bilder mit kleinen animierten Akzenten](https://x.com/chetaslua/status/2119981510199808368) (von [@chetaslua](https://x.com/chetaslua))
+<a id="case-86"></a>
+### Fall 86: [Mit Code bemalte Bilder mit kleinen animierten Akzenten](https://x.com/chetaslua/status/2119981510199808368) (von [@chetaslua](https://x.com/chetaslua))
 
 **Die Quelle berichtet, dass mit Fable 5.2 Bilder im Code gezeichnet und dem Ergebnis subtile Bewegung hinzugefügt wurden.**
 
@@ -320,8 +295,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-89"></a>
-### Fall 89: [Antigravity CLI-Referenzvideo zu SVG](https://x.com/HarshithLucky3/status/2110250886706712728) (von [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-87"></a>
+### Fall 87: [Antigravity CLI-Referenzvideo zu SVG](https://x.com/HarshithLucky3/status/2110250886706712728) (von [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **Der Autor berichtet, dass der erste Durchlauf ohne weitere Aufforderungen etwa zwanzig Minuten dauerte und die Originalfilme nebeneinander zeigte, ohne Bild für Bild die Ähnlichkeit oder Erfolgsquote zu überprüfen.**
 
@@ -335,8 +310,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-90"></a>
-### Fall 90: [Dreidimensionale Bewegungsgrafiken in Katana](https://x.com/higgsfield_ai/status/2108423513480876234) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-88"></a>
+### Fall 88: [Dreidimensionale Bewegungsgrafiken in Katana](https://x.com/higgsfield_ai/status/2108423513480876234) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Der Autor zeigt 3D-Grafiken, die durch Code in Claude und Higgsfield Katana sequenziert wurden.**
 
@@ -348,8 +323,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-91"></a>
-### Fall 91: [Generieren Sie Spezialeffekte und Bewegungsgrafiken in After Effects](https://x.com/icreatelife/status/2096261585249370516) (von [@icreatelife](https://x.com/icreatelife))
+<a id="case-89"></a>
+### Fall 89: [Generieren Sie Spezialeffekte und Bewegungsgrafiken in After Effects](https://x.com/icreatelife/status/2096261585249370516) (von [@icreatelife](https://x.com/icreatelife))
 
 **Spezialeffekte/Motion-Graphics-Video.**
 
@@ -365,8 +340,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-92"></a>
-### Fall 92: [Manhattan-Foto zum Code-Ölgemälde](https://x.com/_philschmid/status/2110064538569560107) (von [@_philschmid](https://x.com/_philschmid))
+<a id="case-90"></a>
+### Fall 90: [Manhattan-Foto zum Code-Ölgemälde](https://x.com/_philschmid/status/2110064538569560107) (von [@_philschmid](https://x.com/_philschmid))
 
 **Video-Sampling-Beobachtung, Fotoeingabeaufforderungen und Ölgemälde-Rekonstruktionsschnittstelle, die Originalbilder und Renderings gegenüberstellt.**
 
@@ -380,8 +355,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-93"></a>
-### Fall 93: [SVG Modellpräferenz-Satire-Animation](https://x.com/HarshithLucky3/status/2110050746700116479) (von [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-91"></a>
+### Fall 91: [SVG Modellpräferenz-Satire-Animation](https://x.com/HarshithLucky3/status/2110050746700116479) (von [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **Video-Sampling-Beobachtung Zeichentrickfiguren und Linienanimation mit GEMINI HATER/ME-Tag.**
 
@@ -395,8 +370,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-94"></a>
-### Fall 94: [Animierte Malerei und synthetisiertes Audio](https://x.com/kickingkeys/status/2119945841997672698) (von [@kickingkeys](https://x.com/kickingkeys))
+<a id="case-92"></a>
+### Fall 92: [Animierte Malerei und synthetisiertes Audio](https://x.com/kickingkeys/status/2119945841997672698) (von [@kickingkeys](https://x.com/kickingkeys))
 
 **Der Ersteller rendert sowohl Bild als auch Ton im Code und verknüpft weitere Matched-Prompt-Modellläufe im Quellthread.**
 
@@ -409,8 +384,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-95"></a>
-### Fall 95: [Pixel-Art-Insel mit Feuerwerk](https://x.com/abhinavflac/status/2117693193429139965) (von [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-93"></a>
+### Fall 93: [Pixel-Art-Insel mit Feuerwerk](https://x.com/abhinavflac/status/2117693193429139965) (von [@abhinavflac](https://x.com/abhinavflac))
 
 **Der Clip animiert Dorfaktivitäten, Boote, Wasserfälle, Laternen und Feuerwerk.**
 
@@ -425,8 +400,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-96"></a>
-### Fall 96: [Animierte Szene „Reise in ein Schwarzes Loch“.](https://x.com/omarsar0/status/2096692234196283511) (von [@omarsar0](https://x.com/omarsar0))
+<a id="case-94"></a>
+### Fall 94: [Animierte Szene „Reise in ein Schwarzes Loch“.](https://x.com/omarsar0/status/2096692234196283511) (von [@omarsar0](https://x.com/omarsar0))
 
 **JavaScript und benutzerdefinierte WebGL /GLSL-Shader-gesteuerte Animationen.**
 
@@ -440,8 +415,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-97"></a>
-### Fall 97: [Tuning einer codebasierten Bewegungssequenz](https://x.com/higgsfield_ai/status/2108318576470089979) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-95"></a>
+### Fall 95: [Tuning einer codebasierten Bewegungssequenz](https://x.com/higgsfield_ai/status/2108318576470089979) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Die Demo verwendet Claude Motion und Katana, um eine vorhandene Sequenz anzupassen, ohne sie vollständig neu zu generieren.**
 
@@ -454,23 +429,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-98"></a>
-### Fall 98: [Ein radfahrender Pelikan, gezeichnet als SVG](https://x.com/ItsmeAjayKV/status/2116461400931565791) (von [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
-
-**Der Autor verwendet Fable 5.5, um den animierten Benchmark als SVG zu generieren.**
-
-<a href="https://x.com/marmaduke091/status/2116301812907258341"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="Vorschau · Ein radfahrender Pelikan, gezeichnet als SVG" width="520"></a>
-
-- Gemeldete Modelle · Fable 5.5
-- Werkzeuge · SVG
-- Quellmetrik-Snapshot (2026-11-02) · 82 gefällt, 4,203 -Ansichten
-
-Type: Demo | Date: 2026-10-31
-
----
-
-<a id="case-99"></a>
-### Fall 99: [Kurze Animation erstellt in Claude Motion](https://x.com/drewfallon12/status/2108335303102537835) (von [@drewfallon12](https://x.com/drewfallon12))
+<a id="case-96"></a>
+### Fall 96: [Kurze Animation erstellt in Claude Motion](https://x.com/drewfallon12/status/2108335303102537835) (von [@drewfallon12](https://x.com/drewfallon12))
 
 **Der Autor veröffentlicht ein fertiges Bewegungsbeispiel von Claude Motion ohne bereitgestellten Produktions-Benchmark.**
 
@@ -483,8 +443,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-100"></a>
-### Fall 100: [Nintendo Switch-Bewegung in SVG](https://x.com/ishuagra02/status/2105779174921359470) (von [@ishuagra02](https://x.com/ishuagra02))
+<a id="case-97"></a>
+### Fall 97: [Nintendo Switch-Bewegung in SVG](https://x.com/ishuagra02/status/2105779174921359470) (von [@ishuagra02](https://x.com/ishuagra02))
 
 **Der Autor verwendet Fable 5.5, um SVG-Visualisierungen rund um eine Handheld-Konsole zu erstellen und teilt die animierte Ausgabe.**
 
@@ -506,8 +466,8 @@ Type: Demo | Date: 2026-10-01
 
 ---
 
-<a id="case-101"></a>
-### Fall 101: [Eine Bewegungsgrafik mit bearbeitbaren Bildern](https://x.com/higgsfield_ai/status/2108318230574227524) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-98"></a>
+### Fall 98: [Eine Bewegungsgrafik mit bearbeitbaren Bildern](https://x.com/higgsfield_ai/status/2108318230574227524) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Der Autor meldet einen einzelnen Lauf in Claude Motion und Katana und beschreibt die generierten Visuals als bearbeitbar.**
 
@@ -520,8 +480,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-102"></a>
-### Fall 102: [Generierung und Bearbeitung auf einer Timeline](https://x.com/higgsfield_ai/status/2108346535499227448) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-99"></a>
+### Fall 99: [Generierung und Bearbeitung auf einer Timeline](https://x.com/higgsfield_ai/status/2108346535499227448) (von [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Die Quelle demonstriert Claude Motion und Katana innerhalb desselben codebasierten Produktionsflusses.**
 
@@ -534,22 +494,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-103"></a>
-### Fall 103: [Radfahrender Pelikan mit einem Bildschirm-Bedienfeld](https://x.com/leo114119/status/2113228446398877911) (von [@leo114119](https://x.com/leo114119))
-
-**Der Ersteller teilt eine Animationsaufzeichnung eines Kimi K3.1-Tests und weist auf deren Layout, Farben und Steuerelemente hin.**
-
-<a href="https://x.com/leo114119/status/2113228446398877911"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="Vorschau · Radfahrender Pelikan mit einem Bildschirm-Bedienfeld" width="520"></a>
-
-- Gemeldete Modelle · Kimi K3.1
-- Quellmetrik-Snapshot (2026-10-23) · 42 gefällt, 11,297 -Ansichten
-
-Type: Demo | Date: 2026-10-22
-
----
-
-<a id="case-104"></a>
-### Fall 104: [SVG Leistungstest des Kreditkartengeräts](https://x.com/mirochill/status/2106431107516514517) (von [@mirochill](https://x.com/mirochill))
+<a id="case-100"></a>
+### Fall 100: [SVG Leistungstest des Kreditkartengeräts](https://x.com/mirochill/status/2106431107516514517) (von [@mirochill](https://x.com/mirochill))
 
 **Eigenes Video, das die isometrische Swipe-Maschinenreferenz zeigt, ist eine historische Missionsreferenz verschiedener Modelle.**
 
@@ -563,8 +509,8 @@ Type: Demo | Date: 2026-10-03
 
 ---
 
-<a id="case-105"></a>
-### Fall 105: [Animation programmiert mit Gemini Carbon und Flash](https://x.com/AnikaCodes/status/2116055328005685507) (von [@AnikaCodes](https://x.com/AnikaCodes))
+<a id="case-101"></a>
+### Fall 101: [Animation programmiert mit Gemini Carbon und Flash](https://x.com/AnikaCodes/status/2116055328005685507) (von [@AnikaCodes](https://x.com/AnikaCodes))
 
 **Die Quelle schreibt zwei Gemini 4-Varianten das Schreiben des Animationscodes zu.**
 
@@ -579,65 +525,8 @@ Type: Demo | Date: 2026-10-30
 
 ---
 
-<a id="case-106"></a>
-### Fall 106: [Devin SVG Pelikan-Fahrt](https://x.com/LiuweijiaVip/status/2110048380412199047) (von [@LiuweijiaVip](https://x.com/LiuweijiaVip))
-
-**Video-Sampling-Beobachtung Devin erzeugte einen Pelikan, der auf einem grünen Auto fuhr und Knöpfe steuerte.**
-
-Die spezifischen Parameter und vollständigen Schritte von Devin unterliegen dem Originaltext. Unbekannte Teile werden nicht ausgefüllt.
-
-<a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="Vorschau · Devin SVG Pelikan-Fahrt" width="520"></a>
-
-- Gemeldete Modelle · Gemini 4
-- Werkzeuge · SVG
-- Quellmetrik-Snapshot (2026-10-15) · 31 gefällt, 16,981 -Ansichten
-
-**Prompt:**
-
-```
-创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制
-```
-
-[Prompt](../../prompts/ctv-0281.md)
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-107"></a>
-### Fall 107: [Klassischer Pelikan-Test mit SVG](https://x.com/berryxia/status/2110153188192248026) (von [@berryxia](https://x.com/berryxia))
-
-**Video-Beispielbeobachtung Rotes Fahrrad, Tachometer und SVG-Pelikan auf Küstenhintergrund Die Pelikan-Animation.**
-
-<a href="https://x.com/berryxia/status/2110153188192248026"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="Vorschau · Klassischer Pelikan-Test mit SVG" width="520"></a>
-
-- Gemeldete Modelle · Gemini 4
-- Werkzeuge · SVG
-- Quellmetrik-Snapshot (2026-10-15) · 26 gefällt, 8,927 -Ansichten
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-108"></a>
-### Fall 108: [umgeht den Werkzeugauswahltest für SVG](https://x.com/GKev1n/status/2110346623847170289) (von [@GKev1n](https://x.com/GKev1n))
-
-**Der Autor berichtet, dass das Modell die Bild- und Grafikpipelines anstelle des SVG-Codes aufruft.**
-
-Die Beibehaltung von Werkzeugführungsunterschieden ist nicht gleichbedeutend mit dem Erfolg der SVG-Fähigkeit.
-
-<a href="https://x.com/GKev1n/status/2110346623847170289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="Vorschau · umgeht den Werkzeugauswahltest für SVG" width="520"></a>
-
-- Gemeldete Modelle · Gemini 4
-- Werkzeuge · SVG
-- Quellmetrik-Snapshot (2026-10-15) · 22 gefällt, 17,066 -Ansichten
-
-Type: Demo | Date: 2026-10-14
-
----
-
-<a id="case-109"></a>
-### Fall 109: [Vier Fotos werden codiert, um Szenenvideos zu generieren](https://x.com/ai_ai_ailover/status/2096175723614703738) (von [@ai_ai_ailover](https://x.com/ai_ai_ailover))
+<a id="case-102"></a>
+### Fall 102: [Vier Fotos werden codiert, um Szenenvideos zu generieren](https://x.com/ai_ai_ailover/status/2096175723614703738) (von [@ai_ai_ailover](https://x.com/ai_ai_ailover))
 
 **Der Autor verwendete Astra, um 4 Fotos in codegenerierte Videos in Codex zu konvertieren.**
 
@@ -652,8 +541,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-110"></a>
-### Fall 110: [HyperFrames Fünfzehn Sekunden langes Text-Stacking-Feedback mit dynamischem Effekt](https://x.com/SahilPanhotra/status/2110703103679115541) (von [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-103"></a>
+### Fall 103: [HyperFrames Fünfzehn Sekunden langes Text-Stacking-Feedback mit dynamischem Effekt](https://x.com/SahilPanhotra/status/2110703103679115541) (von [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **Meldet ein Problem mit großen Textmengen rund um den Bildschirm.**
 
@@ -669,8 +558,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-111"></a>
-### Fall 111: [Astra erstellt Rive-Zustandsmaschinenanimationen durch Computernutzung](https://x.com/dashiAIxz/status/2097152855526576253) (von [@dashiAIxz](https://x.com/dashiAIxz))
+<a id="case-104"></a>
+### Fall 104: [Astra erstellt Rive-Zustandsmaschinenanimationen durch Computernutzung](https://x.com/dashiAIxz/status/2097152855526576253) (von [@dashiAIxz](https://x.com/dashiAIxz))
 
 **Rive-Animationseffekte umfassen statische Stile für die Modellzeichnung und Animationssteuerung, die durch Zustandsmaschinen implementiert werden.**
 
@@ -685,23 +574,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-112"></a>
-### Fall 112: [SVG Pelikan-Animation ohne JS](https://x.com/procesor_x/status/2110056817728369054) (von [@procesor_x](https://x.com/procesor_x))
-
-**Video-Sampling-Beobachtung HTML / SVG Animation eines Pelikans, der auf einem grünen Fahrrad am Meer fährt.**
-
-<a href="https://x.com/procesor_x/status/2110056817728369054"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="Vorschau · SVG Pelikan-Animation ohne JS" width="520"></a>
-
-- Gemeldete Modelle · Gemini 4
-- Werkzeuge · SVG
-- Quellmetrik-Snapshot (2026-10-15) · 18 gefällt, 2,000 -Ansichten
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-113"></a>
-### Fall 113: [Daisy Bell SVG Spektrum](https://x.com/AdamHoltererer/status/2110039082764280146) (von [@AdamHoltererer](https://x.com/AdamHoltererer))
+<a id="case-105"></a>
+### Fall 105: [Daisy Bell SVG Spektrum](https://x.com/AdamHoltererer/status/2110039082764280146) (von [@AdamHoltererer](https://x.com/AdamHoltererer))
 
 **Video-Sampling-Beobachtung Das Daisy-Bell-Spektrumkurvenpanel überwacht das Verifizierungsaudio nicht.**
 
@@ -715,8 +589,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-114"></a>
-### Fall 114: [Verwenden Sie Code, um ASCII- und binäre dynamische Selbstporträts zu generieren](https://x.com/Skoorbkaz/status/2096390330597736853) (von [@Skoorbkaz](https://x.com/Skoorbkaz))
+<a id="case-106"></a>
+### Fall 106: [Verwenden Sie Code, um ASCII- und binäre dynamische Selbstporträts zu generieren](https://x.com/Skoorbkaz/status/2096390330597736853) (von [@Skoorbkaz](https://x.com/Skoorbkaz))
 
 **2891 Frames mit grafischer Animation, synthetisierter Musik und neuronaler Spracherzählung.**
 
@@ -731,8 +605,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-115"></a>
-### Fall 115: [Siebenschichtige dynamische geometrische Kompositionsanimation](https://x.com/0xArtix/status/2096359972724527171) (von [@0xArtix](https://x.com/0xArtix))
+<a id="case-107"></a>
+### Fall 107: [Siebenschichtige dynamische geometrische Kompositionsanimation](https://x.com/0xArtix/status/2096359972724527171) (von [@0xArtix](https://x.com/0xArtix))
 
 **448 Paneele, 7 Schichten kontinuierlich verformbarer Blender geometrischer Kunst.**
 
@@ -746,24 +620,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-116"></a>
-### Fall 116: [Pelican SVG Generierung und Animation Die](https://x.com/simonw/status/2094938927727804684) (von [@simonw](https://x.com/simonw))
-
-**-Max-Datei erzeugt den Pelikan SVG und animiert ihn dann separat.**
-
-Die Kosten und der schrittweise Ablauf werden offengelegt. Es ist kein One-Shot.
-
-<a href="https://x.com/simonw/status/2094938927727804684"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="Vorschau · Pelican SVG Generierung und Animation Die" width="520"></a>
-
-- Gemeldete Modelle · Fable 5.1
-- Werkzeuge · SVG
-
-Type: Demo | Date: 2026-09-02
-
----
-
-<a id="case-117"></a>
-### Fall 117: [Eine Kalligraphiemaschine in Bewegung](https://x.com/lemomo_ai/status/2125250592243155013) (von [@lemomo_ai](https://x.com/lemomo_ai))
+<a id="case-108"></a>
+### Fall 108: [Eine Kalligraphiemaschine in Bewegung](https://x.com/lemomo_ai/status/2125250592243155013) (von [@lemomo_ai](https://x.com/lemomo_ai))
 
 **Der Autor bat Opus 5.6, ein eigenes Thema auszuwählen und dann ein animiertes Video der Maschine zu produzieren.**
 
@@ -775,8 +633,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-118"></a>
-### Fall 118: [Einzeldatei-Musikanimation](https://x.com/notjazii/status/2125517704031621562) (von [@notjazii](https://x.com/notjazii))
+<a id="case-109"></a>
+### Fall 109: [Einzeldatei-Musikanimation](https://x.com/notjazii/status/2125517704031621562) (von [@notjazii](https://x.com/notjazii))
 
 **Musikanimation von opus 5.6.**
 
@@ -790,8 +648,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-119"></a>
-### Fall 119: [Ein laufender Kuhanimationstest](https://x.com/GKev1n/status/2125159991808061883) (von [@GKev1n](https://x.com/GKev1n))
+<a id="case-110"></a>
+### Fall 110: [Ein laufender Kuhanimationstest](https://x.com/GKev1n/status/2125159991808061883) (von [@GKev1n](https://x.com/GKev1n))
 
 **Der Ersteller teilt das Ergebnis eines Einzelprompt-Animationsversuchs und stellt Mängel in der Bewegung der Kuh fest.**
 

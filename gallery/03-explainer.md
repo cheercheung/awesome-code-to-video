@@ -11,9 +11,9 @@
 | [Canvas dynamic visuals and TTS narration](#case-10) | Tutorial |
 | [Automatically create After Effects font animation tutorial](#case-11) | Tutorial |
 | [Seven steps from prompt to answer](#case-12) | Tutorial |
-| [Create a 3D welding instructional video with clone narration](#case-72) | Tutorial |
-| [Five strength training three-dimensional explanation video](#case-73) | Tutorial |
-| [Excalidraw explainer with synthesized narration](#case-74) | Tutorial |
+| [Create a 3D welding instructional video with clone narration](#case-71) | Tutorial |
+| [Five strength training three-dimensional explanation video](#case-72) | Tutorial |
+| [Excalidraw explainer with synthesized narration](#case-73) | Tutorial |
 
 <a id="case-8"></a>
 ### Case 8: [One article turned into two animated explainers](https://x.com/koumei_ai5566/status/2108319598735130977) (by [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -93,8 +93,8 @@ Type: Tutorial | Date: 2026-10-09
 
 ---
 
-<a id="case-72"></a>
-### Case 72: [Create a 3D welding instructional video with clone narration](https://x.com/akira_papa_IT/status/2096918149350457778) (by [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-71"></a>
+### Case 71: [Create a 3D welding instructional video with clone narration](https://x.com/akira_papa_IT/status/2096918149350457778) (by [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **is a three-dimensional teaching video showing the heating position and the sequence of removing solder wire and soldering iron.**
 
@@ -110,8 +110,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-73"></a>
-### Case 73: [Five strength training three-dimensional explanation video](https://x.com/akira_papa_IT/status/2096939041354658303) (by [@akira_papa_IT](https://x.com/akira_papa_IT))
+<a id="case-72"></a>
+### Case 72: [Five strength training three-dimensional explanation video](https://x.com/akira_papa_IT/status/2096939041354658303) (by [@akira_papa_IT](https://x.com/akira_papa_IT))
 
 **Video with camera movement, target muscle flashing, human figure, clone dubbing and BGM.**
 
@@ -127,8 +127,8 @@ Type: Tutorial | Date: 2026-09-07
 
 ---
 
-<a id="case-74"></a>
-### Case 74: [Excalidraw explainer with synthesized narration](https://x.com/wshuyi/status/2096393490439749875) (by [@wshuyi](https://x.com/wshuyi))
+<a id="case-73"></a>
+### Case 73: [Excalidraw explainer with synthesized narration](https://x.com/wshuyi/status/2096393490439749875) (by [@wshuyi](https://x.com/wshuyi))
 
 **The author describes a workflow spanning research, Excalidraw operations, recording, voice synthesis and assembly, then packages it as a skill.**
 

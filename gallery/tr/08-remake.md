@@ -11,12 +11,12 @@
 | [Yatakhane fotoğrafı, döngüsel bir oda videosuna dönüşüyor](#case-35) | Demo |
 | [, Devin Jatho'nun video stilini kopyalamak için Remotion'yi kullanıyor](#case-36) | Demo |
 | [Kaydedilmiş bir düzenlemeyi hareket referansına uyarlama](#case-37) | Demo |
-| [, DJ tema animasyonunu yeniden oluşturmak için Codex ve Remotion'yi kullanıyor](#case-185) | Demo |
-| [Canvas'ta yayınlanan videonun düzenlenebilir animasyonunu yeniden oluşturun](#case-186) | Demo |
-| [, HyperFrames Yayın Videosunda Astra'yı Yeniden Oluşturuyor](#case-187) | Demo |
-| [iPhone 17 Pro reklamını kare kare yeniden üretin ve düzenlenebilir zaman çizelgesi sunun](#case-188) | Demo |
-| [Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı](#case-189) | Demo |
-| [Referans animasyonunun kod yeniden yapılandırması](#case-190) | Demo |
+| [, DJ tema animasyonunu yeniden oluşturmak için Codex ve Remotion'yi kullanıyor](#case-176) | Demo |
+| [Canvas'ta yayınlanan videonun düzenlenebilir animasyonunu yeniden oluşturun](#case-177) | Demo |
+| [, HyperFrames Yayın Videosunda Astra'yı Yeniden Oluşturuyor](#case-178) | Demo |
+| [iPhone 17 Pro reklamını kare kare yeniden üretin ve düzenlenebilir zaman çizelgesi sunun](#case-179) | Demo |
+| [Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı](#case-180) | Demo |
+| [Referans animasyonunun kod yeniden yapılandırması](#case-181) | Demo |
 
 <a id="case-33"></a>
 ### Örnek 33: [Kodla yeniden oluşturulmuş, trend olan bir animasyon](https://x.com/alexandr_wang/status/2109904717027627374) (yazan [@alexandr_wang](https://x.com/alexandr_wang))
@@ -97,8 +97,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-185"></a>
-### Örnek 185: [, DJ tema animasyonunu yeniden oluşturmak için Codex ve Remotion'yi kullanıyor](https://x.com/369Serena/status/2096238284351447502) (yazan [@369Serena](https://x.com/369Serena))
+<a id="case-176"></a>
+### Örnek 176: [, DJ tema animasyonunu yeniden oluşturmak için Codex ve Remotion'yi kullanıyor](https://x.com/369Serena/status/2096238284351447502) (yazan [@369Serena](https://x.com/369Serena))
 
 **DJ temalı video animasyonu.**
 
@@ -114,8 +114,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-186"></a>
-### Örnek 186: [Canvas'ta yayınlanan videonun düzenlenebilir animasyonunu yeniden oluşturun](https://x.com/higgsfield_ai/status/2096543590159880342) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-177"></a>
+### Örnek 177: [Canvas'ta yayınlanan videonun düzenlenebilir animasyonunu yeniden oluşturun](https://x.com/higgsfield_ai/status/2096543590159880342) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Higgsfield tarafından oluşturulan malzemelerden oluşan düzenlenebilir animasyon ve birleştirme.**
 
@@ -129,8 +129,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-187"></a>
-### Örnek 187: [, HyperFrames Yayın Videosunda Astra'yı Yeniden Oluşturuyor](https://x.com/WaterrrMiao/status/2096240164138004729) (yazan [@WaterrrMiao](https://x.com/WaterrrMiao))
+<a id="case-178"></a>
+### Örnek 178: [, HyperFrames Yayın Videosunda Astra'yı Yeniden Oluşturuyor](https://x.com/WaterrrMiao/status/2096240164138004729) (yazan [@WaterrrMiao](https://x.com/WaterrrMiao))
 
 **HTML önizlemede düzenlenebilen video yayınlama.**
 
@@ -146,8 +146,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-188"></a>
-### Örnek 188: [iPhone 17 Pro reklamını kare kare yeniden üretin ve düzenlenebilir zaman çizelgesi sunun](https://x.com/chatcutapp/status/2096925943575330908) (yazan [@chatcutapp](https://x.com/chatcutapp))
+<a id="case-179"></a>
+### Örnek 179: [iPhone 17 Pro reklamını kare kare yeniden üretin ve düzenlenebilir zaman çizelgesi sunun](https://x.com/chatcutapp/status/2096925943575330908) (yazan [@chatcutapp](https://x.com/chatcutapp))
 
 **iPhone 17 Pro reklam rekonstrüksiyonu, 3D modelleme, animasyon, hareket efektleri ve müzik dahil.**
 
@@ -163,8 +163,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-189"></a>
-### Örnek 189: [Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı](https://x.com/anstapnever/status/2119082173387137034) (yazan [@anstapnever](https://x.com/anstapnever))
+<a id="case-180"></a>
+### Örnek 180: [Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı](https://x.com/anstapnever/status/2119082173387137034) (yazan [@anstapnever](https://x.com/anstapnever))
 
 **Kaynak, 77 saniyelik kod yeniden oluşturma işlemini anlatıyor ve görüntü oluşturmanın kullanılmadığını söylüyor.**
 
@@ -178,8 +178,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-190"></a>
-### Örnek 190: [Referans animasyonunun kod yeniden yapılandırması](https://x.com/Inmerson/status/2107090731630244285) (yazan [@Inmerson](https://x.com/Inmerson))
+<a id="case-181"></a>
+### Örnek 181: [Referans animasyonunun kod yeniden yapılandırması](https://x.com/Inmerson/status/2107090731630244285) (yazan [@Inmerson](https://x.com/Inmerson))
 
 **Mantarların ve küçük yaratıkların görünür şekilde yeniden oluşturulmuş animasyonunu örnekleme. İkinci paragraf orijinal referans animasyonudur.**
 

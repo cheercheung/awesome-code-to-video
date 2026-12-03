@@ -11,42 +11,42 @@
 | [キャラクターコンセプトからリギング、アニメーションまでマルチツール制作](#case-40) | Integration |
 | [パスベースの予測がCAPCUTで終了](#case-41) | Integration |
 | [ロードスターのプリビズとジェネレーティブ フィニッシング](#case-42) | Integration |
-| [3D キャニオン車プレビューを使用した Seedance フッテージの制約](#case-191) | Integration |
-| [古代インド王国の 3D 世界をビデオに変換](#case-192) | Integration |
-| [コード化されたピラミッドがギザの最後のショットを導く](#case-193) | Integration |
-| [Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ](#case-194) | Integration |
-| [WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します](#case-195) | Integration |
-| [Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします](#case-196) | Integration |
-| [コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション](#case-197) | Integration |
-| [GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します](#case-198) | Integration |
-| [ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較](#case-199) | Integration |
-| [は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。](#case-200) | Integration |
-| [人体の化学の層を通過する 30 秒のビデオを作成します](#case-201) | Integration |
-| [化石データから翼竜を復元してアニメーション化する](#case-202) | Integration |
-| [Astra が AI 映画制作における宇宙計画を推進](#case-203) | Integration |
-| [ドリーミナのラフモデルをフルビデオチャレンジでテストする](#case-204) | Integration |
-| [GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成](#case-205) | Integration |
-| [Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー](#case-206) | Integration |
-| [ビデオ生成における粗いモデル アクションの制約をテストします](#case-207) | Integration |
-| [DaVinci Resolveで合成された透明なモーショングラフィックス](#case-208) | Integration |
-| [はBlenderの大まかなレイアウトからシネマレンズへと進化](#case-209) | Integration |
-| [Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築](#case-210) | Integration |
-| [Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング](#case-211) | Integration |
-| [西部劇のジオメトリをムービークリップにします Blender](#case-212) | Integration |
-| [絵コンテから編集までアニメーション殺陣](#case-213) | Integration |
-| [Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング](#case-214) | Integration |
-| [Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング](#case-215) | Integration |
-| [Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。](#case-216) | Integration |
-| [Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー](#case-217) | Integration |
-| [Blender グレーモデルから映画のような映像へ](#case-218) | Integration |
-| [Astra を使用した Blender の戦闘シーンのプリビズ化](#case-219) | Integration |
-| [Blender アニメーションから素晴らしいビデオへ](#case-220) | Integration |
-| [Dreamina ラフ モデル レンダリング パイプラインをテスト](#case-221) | Integration |
-| [Blender ジオメトリから Dreamina フィルム レンダリングへ](#case-222) | Integration |
-| [は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します](#case-223) | Integration |
-| [Blender を使用して空間とレンズをプリセットし、ビデオを生成します](#case-224) | Integration |
-| [桃園をモデル化し、編集中に 30 秒の短編映画を完成させました](#case-225) | Integration |
-| [は Astra を使用して Blender ビデオ レンズ モーション設計を支援します](#case-226) | Integration |
+| [3D キャニオン車プレビューを使用した Seedance フッテージの制約](#case-182) | Integration |
+| [古代インド王国の 3D 世界をビデオに変換](#case-183) | Integration |
+| [コード化されたピラミッドがギザの最後のショットを導く](#case-184) | Integration |
+| [Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ](#case-185) | Integration |
+| [WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します](#case-186) | Integration |
+| [Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします](#case-187) | Integration |
+| [コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション](#case-188) | Integration |
+| [GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します](#case-189) | Integration |
+| [ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較](#case-190) | Integration |
+| [は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。](#case-191) | Integration |
+| [人体の化学の層を通過する 30 秒のビデオを作成します](#case-192) | Integration |
+| [化石データから翼竜を復元してアニメーション化する](#case-193) | Integration |
+| [Astra が AI 映画制作における宇宙計画を推進](#case-194) | Integration |
+| [ドリーミナのラフモデルをフルビデオチャレンジでテストする](#case-195) | Integration |
+| [GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成](#case-196) | Integration |
+| [Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー](#case-197) | Integration |
+| [ビデオ生成における粗いモデル アクションの制約をテストします](#case-198) | Integration |
+| [DaVinci Resolveで合成された透明なモーショングラフィックス](#case-199) | Integration |
+| [はBlenderの大まかなレイアウトからシネマレンズへと進化](#case-200) | Integration |
+| [Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築](#case-201) | Integration |
+| [Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング](#case-202) | Integration |
+| [西部劇のジオメトリをムービークリップにします Blender](#case-203) | Integration |
+| [絵コンテから編集までアニメーション殺陣](#case-204) | Integration |
+| [Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング](#case-205) | Integration |
+| [Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング](#case-206) | Integration |
+| [Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。](#case-207) | Integration |
+| [Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー](#case-208) | Integration |
+| [Blender グレーモデルから映画のような映像へ](#case-209) | Integration |
+| [Astra を使用した Blender の戦闘シーンのプリビズ化](#case-210) | Integration |
+| [Blender アニメーションから素晴らしいビデオへ](#case-211) | Integration |
+| [Dreamina ラフ モデル レンダリング パイプラインをテスト](#case-212) | Integration |
+| [Blender ジオメトリから Dreamina フィルム レンダリングへ](#case-213) | Integration |
+| [は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します](#case-214) | Integration |
+| [Blender を使用して空間とレンズをプリセットし、ビデオを生成します](#case-215) | Integration |
+| [桃園をモデル化し、編集中に 30 秒の短編映画を完成させました](#case-216) | Integration |
+| [は Astra を使用して Blender ビデオ レンズ モーション設計を支援します](#case-217) | Integration |
 
 <a id="case-38"></a>
 ### ケース 38: [GPT-6 Astra を使用して、長編 AI 広告ビデオ自動化プロセスを構築する](https://x.com/EXM7777/status/2097713112250253528) (投稿者 [@EXM7777](https://x.com/EXM7777))
@@ -129,8 +129,8 @@ Type: Integration | Date: 2026-10-26
 
 ---
 
-<a id="case-191"></a>
-### ケース 191: [3D キャニオン車プレビューを使用した Seedance フッテージの制約](https://x.com/JSFILMZ0412/status/2096577565695598727) (投稿者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-182"></a>
+### ケース 182: [3D キャニオン車プレビューを使用した Seedance フッテージの制約](https://x.com/JSFILMZ0412/status/2096577565695598727) (投稿者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **峡谷と車のアニメーションのプレイブラストと Seedance ビデオ プロセス。**
 
@@ -147,8 +147,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-192"></a>
-### ケース 192: [古代インド王国の 3D 世界をビデオに変換](https://x.com/karankendre/status/2097035475899064618) (投稿者 [@karankendre](https://x.com/karankendre))
+<a id="case-183"></a>
+### ケース 183: [古代インド王国の 3D 世界をビデオに変換](https://x.com/karankendre/status/2097035475899064618) (投稿者 [@karankendre](https://x.com/karankendre))
 
 **Three.js 古代インド王国と Seedance のリドロー比較。**
 
@@ -165,8 +165,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-193"></a>
-### ケース 193: [コード化されたピラミッドがギザの最後のショットを導く](https://x.com/higgsfield_ai/status/2096088339548115037) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-184"></a>
+### ケース 184: [コード化されたピラミッドがギザの最後のショットを導く](https://x.com/higgsfield_ai/status/2096088339548115037) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **GPT-6 Astraはグレートピラミッドシーンの地理を提供し、Seedance 2.5は最終画像を提供します.**
 
@@ -180,8 +180,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-194"></a>
-### ケース 194: [Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ](https://x.com/nrqa__/status/2097365909858082950) (投稿者 [@nrqa__](https://x.com/nrqa__))
+<a id="case-185"></a>
+### ケース 185: [Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ](https://x.com/nrqa__/status/2097365909858082950) (投稿者 [@nrqa__](https://x.com/nrqa__))
 
 **ショットとレイアウトがロックされた最終レンダリングされたビデオ。**
 
@@ -198,8 +198,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-195"></a>
-### ケース 195: [WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します](https://x.com/wavespeed_ai/status/2097000693194170429) (投稿者 [@wavespeed_ai](https://x.com/wavespeed_ai))
+<a id="case-186"></a>
+### ケース 186: [WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します](https://x.com/wavespeed_ai/status/2097000693194170429) (投稿者 [@wavespeed_ai](https://x.com/wavespeed_ai))
 
 **Astraはシーンを作成しカメラを制御した後、Seedance2.5のビデオプロセスを呼び出します.**
 
@@ -214,8 +214,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-196"></a>
-### ケース 196: [Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします](https://x.com/Parul_Gautam7/status/2097358081336410559) (投稿者 [@Parul_Gautam7](https://x.com/Parul_Gautam7))
+<a id="case-187"></a>
+### ケース 187: [Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします](https://x.com/Parul_Gautam7/status/2097358081336410559) (投稿者 [@Parul_Gautam7](https://x.com/Parul_Gautam7))
 
 **Dreamina によって生成された最終ビデオ映像。**
 
@@ -232,8 +232,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-197"></a>
-### ケース 197: [コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション](https://x.com/invideoOfficial/status/2108294359854489728) (投稿者 [@invideoOfficial](https://x.com/invideoOfficial))
+<a id="case-188"></a>
+### ケース 188: [コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション](https://x.com/invideoOfficial/status/2108294359854489728) (投稿者 [@invideoOfficial](https://x.com/invideoOfficial))
 
 **デモでは、グラフィックスに Claude Motion を使用し、追加のビジュアル アセットに Invideo MCP を使用します.**
 
@@ -246,8 +246,8 @@ Type: Integration | Date: 2026-10-08
 
 ---
 
-<a id="case-198"></a>
-### ケース 198: [GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します](https://x.com/KanaWorks_AI/status/2097308830627733974) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-189"></a>
+### ケース 189: [GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します](https://x.com/KanaWorks_AI/status/2097308830627733974) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **東京市の 3 次元シーン、飛行機とヘリコプターの衝突シーン、および Seedance 2.5 ビデオの結果。**
 
@@ -263,8 +263,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-199"></a>
-### ケース 199: [ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較](https://x.com/RealDavidIsrael/status/2097028838249079149) (投稿者 [@RealDavidIsrael](https://x.com/RealDavidIsrael))
+<a id="case-190"></a>
+### ケース 190: [ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較](https://x.com/RealDavidIsrael/status/2097028838249079149) (投稿者 [@RealDavidIsrael](https://x.com/RealDavidIsrael))
 
 **文字プレビューとブロック代替の Seedance 効果の比較。**
 
@@ -281,8 +281,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-200"></a>
-### ケース 200: [は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。](https://x.com/atulkumarzz/status/2096631667188457630) (投稿者 [@atulkumarzz](https://x.com/atulkumarzz))
+<a id="case-191"></a>
+### ケース 191: [は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。](https://x.com/atulkumarzz/status/2096631667188457630) (投稿者 [@atulkumarzz](https://x.com/atulkumarzz))
 
 **湾曲した建物の白いフォルムがヤシ林の環境と対照的.**
 
@@ -297,8 +297,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-201"></a>
-### ケース 201: [人体の化学の層を通過する 30 秒のビデオを作成します](https://x.com/higgsfield/status/2097126175458181151) (投稿者 [@higgsfield](https://x.com/higgsfield))
+<a id="case-192"></a>
+### ケース 192: [人体の化学の層を通過する 30 秒のビデオを作成します](https://x.com/higgsfield/status/2097126175458181151) (投稿者 [@higgsfield](https://x.com/higgsfield))
 
 **亜原子粒子から原子、分子、化合物までのフライスルー デモンストレーション。**
 
@@ -314,8 +314,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-202"></a>
-### ケース 202: [化石データから翼竜を復元してアニメーション化する](https://x.com/KanaWorks_AI/status/2097190860685500769) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-193"></a>
+### ケース 193: [化石データから翼竜を復元してアニメーション化する](https://x.com/KanaWorks_AI/status/2097190860685500769) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **翼竜の頭蓋骨の 3D モデル、体型復元およびアニメーション ビデオ。**
 
@@ -332,8 +332,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-203"></a>
-### ケース 203: [Astra が AI 映画制作における宇宙計画を推進](https://x.com/Marco_Exito/status/2097379633255854482) (投稿者 [@Marco_Exito](https://x.com/Marco_Exito))
+<a id="case-194"></a>
+### ケース 194: [Astra が AI 映画制作における宇宙計画を推進](https://x.com/Marco_Exito/status/2097379633255854482) (投稿者 [@Marco_Exito](https://x.com/Marco_Exito))
 
 **Seedance 2.5 でレンダリングされ、CapCut PC で処理されたビデオ映像。**
 
@@ -349,8 +349,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-204"></a>
-### ケース 204: [ドリーミナのラフモデルをフルビデオチャレンジでテストする](https://x.com/Nozelcode/status/2097006404582457627) (投稿者 [@Nozelcode](https://x.com/Nozelcode))
+<a id="case-195"></a>
+### ケース 195: [ドリーミナのラフモデルをフルビデオチャレンジでテストする](https://x.com/Nozelcode/status/2097006404582457627) (投稿者 [@Nozelcode](https://x.com/Nozelcode))
 
 **カメラのレイアウトを維持したラフモデルとSeedanceフィルムのデモンストレーション。**
 
@@ -367,8 +367,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-205"></a>
-### ケース 205: [GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成](https://x.com/riyazmd774/status/2097347162636218630) (投稿者 [@riyazmd774](https://x.com/riyazmd774))
+<a id="case-196"></a>
+### ケース 196: [GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成](https://x.com/riyazmd774/status/2097347162636218630) (投稿者 [@riyazmd774](https://x.com/riyazmd774))
 
 **Seedance 2.5 でレンダリングされた完成したビデオ。**
 
@@ -385,8 +385,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-206"></a>
-### ケース 206: [Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー](https://x.com/Div_pradeep/status/2097355403172749353) (投稿者 [@Div_pradeep](https://x.com/Div_pradeep))
+<a id="case-197"></a>
+### ケース 197: [Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー](https://x.com/Div_pradeep/status/2097355403172749353) (投稿者 [@Div_pradeep](https://x.com/Div_pradeep))
 
 **コード化されたジオメトリの Astra 生成、Blender シーンのセットアップから Seedance 2.5 での最終レンダリングまでのビデオ制作プロセス.**
 
@@ -401,8 +401,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-207"></a>
-### ケース 207: [ビデオ生成における粗いモデル アクションの制約をテストします](https://x.com/YuanA41755085/status/2096828107512787243) (投稿者 [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-198"></a>
+### ケース 198: [ビデオ生成における粗いモデル アクションの制約をテストします](https://x.com/YuanA41755085/status/2096828107512787243) (投稿者 [@YuanA41755085](https://x.com/YuanA41755085))
 
 **Tripo3D モデル、Astra Blender 修正、および Seedance 世代で構成されるアクション ビデオ テスト。**
 
@@ -418,8 +418,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-208"></a>
-### ケース 208: [DaVinci Resolveで合成された透明なモーショングラフィックス](https://x.com/AIWarper/status/2108742919607972053) (投稿者 [@AIWarper](https://x.com/AIWarper))
+<a id="case-199"></a>
+### ケース 199: [DaVinci Resolveで合成された透明なモーショングラフィックス](https://x.com/AIWarper/status/2108742919607972053) (投稿者 [@AIWarper](https://x.com/AIWarper))
 
 **著者はシーン ブロックアウトと Seedance を使用してレポートし、その後、透明エフェクト レイヤーに Claude Motion を使用します.**
 
@@ -432,8 +432,8 @@ Type: Integration | Date: 2026-10-10
 
 ---
 
-<a id="case-209"></a>
-### ケース 209: [はBlenderの大まかなレイアウトからシネマレンズへと進化](https://x.com/TopviewAIhq/status/2096239357586010498) (投稿者 [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-200"></a>
+### ケース 200: [はBlenderの大まかなレイアウトからシネマレンズへと進化](https://x.com/TopviewAIhq/status/2096239357586010498) (投稿者 [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **ラフシーンからモデリング、カメラの動き、最終的なビデオまで。**
 
@@ -449,8 +449,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-210"></a>
-### ケース 210: [Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築](https://x.com/rewind02/status/2097318867777224824) (投稿者 [@rewind02](https://x.com/rewind02))
+<a id="case-201"></a>
+### ケース 201: [Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築](https://x.com/rewind02/status/2097318867777224824) (投稿者 [@rewind02](https://x.com/rewind02))
 
 **キャラクターのリギング、ライティング、手続きの詳細を含む 3D シーンとプレイブラスト。**
 
@@ -466,8 +466,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-211"></a>
-### ケース 211: [Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング](https://x.com/gokayfem/status/2097388624178250123) (投稿者 [@gokayfem](https://x.com/gokayfem))
+<a id="case-202"></a>
+### ケース 202: [Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング](https://x.com/gokayfem/status/2097388624178250123) (投稿者 [@gokayfem](https://x.com/gokayfem))
 
 **3 シーン、4 スタイルの 15 秒の 1080p ビデオ映像。**
 
@@ -484,8 +484,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-212"></a>
-### ケース 212: [西部劇のジオメトリをムービークリップにします Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (投稿者 [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-203"></a>
+### ケース 203: [西部劇のジオメトリをムービークリップにします Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (投稿者 [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **は西部劇のシーンを編集し、ショット シーケンスを完成させることができます。**
 
@@ -501,8 +501,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-213"></a>
-### ケース 213: [絵コンテから編集までアニメーション殺陣](https://x.com/higgsfield_ai/status/2096352124754104618) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-204"></a>
+### ケース 204: [絵コンテから編集までアニメーション殺陣](https://x.com/higgsfield_ai/status/2096352124754104618) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **キャラクターとシーンの連続性を維持したアニメ剣術短編映画。**
 
@@ -519,8 +519,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-214"></a>
-### ケース 214: [Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング](https://x.com/Itx_amelia1/status/2097368252951458030) (投稿者 [@Itx_amelia1](https://x.com/Itx_amelia1))
+<a id="case-205"></a>
+### ケース 205: [Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング](https://x.com/Itx_amelia1/status/2097368252951458030) (投稿者 [@Itx_amelia1](https://x.com/Itx_amelia1))
 
 **Dreamina での最終ビデオ レンダリング。**
 
@@ -537,8 +537,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-215"></a>
-### ケース 215: [Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング](https://x.com/Jackson_00jk/status/2097368601972154755) (投稿者 [@Jackson_00jk](https://x.com/Jackson_00jk))
+<a id="case-206"></a>
+### ケース 206: [Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング](https://x.com/Jackson_00jk/status/2097368601972154755) (投稿者 [@Jackson_00jk](https://x.com/Jackson_00jk))
 
 **Dreamina によって生成された最終レンダリング画像またはビデオ.**
 
@@ -553,8 +553,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-216"></a>
-### ケース 216: [Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。](https://x.com/socialwithaayan/status/2097357944149155908) (投稿者 [@socialwithaayan](https://x.com/socialwithaayan))
+<a id="case-207"></a>
+### ケース 207: [Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。](https://x.com/socialwithaayan/status/2097357944149155908) (投稿者 [@socialwithaayan](https://x.com/socialwithaayan))
 
 **Blender ジオメトリ モデルに基づいて生成された最終ビデオ映像。**
 
@@ -571,8 +571,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-217"></a>
-### ケース 217: [Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー](https://x.com/Hacknaut/status/2097366918474924180) (投稿者 [@Hacknaut](https://x.com/Hacknaut))
+<a id="case-208"></a>
+### ケース 208: [Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー](https://x.com/Hacknaut/status/2097366918474924180) (投稿者 [@Hacknaut](https://x.com/Hacknaut))
 
 **Blender クレイモデルと Dreamina Seedance 2.5 の最終レンダリング ビデオ。**
 
@@ -589,8 +589,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-218"></a>
-### ケース 218: [Blender グレーモデルから映画のような映像へ](https://x.com/Deevid_AI/status/2095919830423498910) (投稿者 [@Deevid_AI](https://x.com/Deevid_AI))
+<a id="case-209"></a>
+### ケース 209: [Blender グレーモデルから映画のような映像へ](https://x.com/Deevid_AI/status/2095919830423498910) (投稿者 [@Deevid_AI](https://x.com/Deevid_AI))
 
 **Blender グレーモデル映画のような映像へ。**
 
@@ -606,8 +606,8 @@ Type: Integration | Date: 2026-09-04
 
 ---
 
-<a id="case-219"></a>
-### ケース 219: [Astra を使用した Blender の戦闘シーンのプリビズ化](https://x.com/JSFILMZ0412/status/2097701958400323722) (投稿者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-210"></a>
+### ケース 210: [Astra を使用した Blender の戦闘シーンのプリビズ化](https://x.com/JSFILMZ0412/status/2097701958400323722) (投稿者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **Blender の戦闘シーンの空間プレビューと Seedance の実写スタイルのビデオ。**
 
@@ -624,8 +624,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-220"></a>
-### ケース 220: [Blender アニメーションから素晴らしいビデオへ](https://x.com/jerrod_lew/status/2096344802371703116) (投稿者 [@jerrod_lew](https://x.com/jerrod_lew))
+<a id="case-211"></a>
+### ケース 211: [Blender アニメーションから素晴らしいビデオへ](https://x.com/jerrod_lew/status/2096344802371703116) (投稿者 [@jerrod_lew](https://x.com/jerrod_lew))
 
 **Blender Magnific によって後処理された 3D シーンとキーフレーム MP4。**
 
@@ -642,8 +642,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-221"></a>
-### ケース 221: [Dreamina ラフ モデル レンダリング パイプラインをテスト](https://x.com/heytafsirul/status/2096628093209510143) (投稿者 [@heytafsirul](https://x.com/heytafsirul))
+<a id="case-212"></a>
+### ケース 212: [Dreamina ラフ モデル レンダリング パイプラインをテスト](https://x.com/heytafsirul/status/2096628093209510143) (投稿者 [@heytafsirul](https://x.com/heytafsirul))
 
 **BlenderのラフモデルをDreamina経由で動画出力しました。**
 
@@ -660,8 +660,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-222"></a>
-### ケース 222: [Blender ジオメトリから Dreamina フィルム レンダリングへ](https://x.com/ayniikapoor/status/2097366179639927081) (投稿者 [@ayniikapoor](https://x.com/ayniikapoor))
+<a id="case-213"></a>
+### ケース 213: [Blender ジオメトリから Dreamina フィルム レンダリングへ](https://x.com/ayniikapoor/status/2097366179639927081) (投稿者 [@ayniikapoor](https://x.com/ayniikapoor))
 
 **フッテージとレイアウトがロックされたビデオが完成しました。**
 
@@ -678,8 +678,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-223"></a>
-### ケース 223: [は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します](https://x.com/PixVerse/status/2097716985077576159) (投稿者 [@PixVerse](https://x.com/PixVerse))
+<a id="case-214"></a>
+### ケース 214: [は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します](https://x.com/PixVerse/status/2097716985077576159) (投稿者 [@PixVerse](https://x.com/PixVerse))
 
 **ライト、スクリーン、5 人の猫パフォーマーによるネオン コンサート ビデオ.**
 
@@ -694,8 +694,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-224"></a>
-### ケース 224: [Blender を使用して空間とレンズをプリセットし、ビデオを生成します](https://x.com/Chengzilhy/status/2097842854467117446) (投稿者 [@Chengzilhy](https://x.com/Chengzilhy))
+<a id="case-215"></a>
+### ケース 215: [Blender を使用して空間とレンズをプリセットし、ビデオを生成します](https://x.com/Chengzilhy/status/2097842854467117446) (投稿者 [@Chengzilhy](https://x.com/Chengzilhy))
 
 **Blender によって生成された 3D モジュールと Seedance 2.5 によって生成されたビデオ。**
 
@@ -712,8 +712,8 @@ Type: Integration | Date: 2026-09-10
 
 ---
 
-<a id="case-225"></a>
-### ケース 225: [桃園をモデル化し、編集中に 30 秒の短編映画を完成させました](https://x.com/nicekate8888/status/2096280438717448531) (投稿者 [@nicekate8888](https://x.com/nicekate8888))
+<a id="case-216"></a>
+### ケース 216: [桃園をモデル化し、編集中に 30 秒の短編映画を完成させました](https://x.com/nicekate8888/status/2096280438717448531) (投稿者 [@nicekate8888](https://x.com/nicekate8888))
 
 **Blender シーン、1 分間のレンズ移動と 30 秒の微編集。**
 
@@ -729,8 +729,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-226"></a>
-### ケース 226: [は Astra を使用して Blender ビデオ レンズ モーション設計を支援します](https://x.com/opener_ai/status/2097480803605418307) (投稿者 [@opener_ai](https://x.com/opener_ai))
+<a id="case-217"></a>
+### ケース 217: [は Astra を使用して Blender ビデオ レンズ モーション設計を支援します](https://x.com/opener_ai/status/2097480803605418307) (投稿者 [@opener_ai](https://x.com/opener_ai))
 
 **レンズの動きとカメラのパスを参考に使用します。**
 

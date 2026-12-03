@@ -11,42 +11,42 @@
 | [Producción con múltiples herramientas, desde el concepto de personajes hasta el montaje y la animación.](#case-40) | Integration |
 | [Las previsiones basadas en el camino terminaron en CapCut](#case-41) | Integration |
 | [Roadster previo y acabado generativo](#case-42) | Integration |
-| [Limitación del metraje Seedance con una vista previa de un automóvil en 3D del cañón Playblast de animación de cañón y automóvil](#case-191) | Integration |
-| [Convierte el mundo 3D de los antiguos reinos indios en vídeo](#case-192) | Integration |
-| [Una pirámide codificada guía el último tiro de Giza](#case-193) | Integration |
-| [Blender para el proceso de renderizado de video Dreamina](#case-194) | Integration |
-| [Conecte el director Blender y la película Seedance a través de WaveSpeed MCP](#case-195) | Integration |
-| [Utilice Astra y Dreamina para convertir modelos geométricos en películas terminadas](#case-196) | Integration |
-| [Una promoción Invideo con gráficos codificados y tomas generadas.](#case-197) | Integration |
-| [Utilice GPT-6 Astra y Blender para crear escenas callejeras de Tokio y escenas de colisiones aéreas](#case-198) | Integration |
-| [Comparación de modelo detallado y vista previa de video de bloque durante la transmisión en vivo](#case-199) | Integration |
-| [transforma el modelo blanco del edificio curvo en un edificio de cocoteros](#case-200) | Integration |
-| [Crea un vídeo de treinta segundos que viaja a través de las capas de la química del cuerpo humano](#case-201) | Integration |
-| [Restaurar y animar un pterosaurio a partir de datos fósiles](#case-202) | Integration |
-| [Astra impulsa la planificación espacial en la producción de películas con IA](#case-203) | Integration |
-| [Pruebe el modelo preliminar de Dreamina para realizar el desafío de video completo](#case-204) | Integration |
-| [GPT-6 Astra Escribe geometría y genera vídeo 3D con Blender con Dreamina](#case-205) | Integration |
-| [Flujo de trabajo espacial GPT-6 Astra para generar geometría Blender para renderizado de video Seedance](#case-206) | Integration |
-| [Prueba las restricciones de las acciones del modelo aproximado en la generación de video.](#case-207) | Integration |
-| [Gráficos en movimiento transparentes compuestos en DaVinci Resolve](#case-208) | Integration |
-| [avanza desde el diseño aproximado de Blender a una lente de cine](#case-209) | Integration |
-| [Cree escenas procedimentales en 3D a través de Blender y canal de generación de video.](#case-210) | Integration |
-| [Renderizado de videoclips multiescena y multiestilo en Blender](#case-211) | Integration |
-| [Convierta la geometría de la escena del oeste en un clip de película Blender](#case-212) | Integration |
-| [Lucha de espadas animada desde el guión gráfico hasta la edición](#case-213) | Integration |
-| [Geometría codificada en Astra y renderizada en vídeo mediante Blender](#case-214) | Integration |
-| [Geometría codificada en Astra y renderizada con Blender y Dreamina](#case-215) | Integration |
-| [Utilice Astra y Dreamina para convertir el modelo blanco Blender en una película terminada](#case-216) | Integration |
-| [Modelado geométrico de Astra y flujo de trabajo de renderizado de video Seedance Modelo de arcilla](#case-217) | Integration |
-| [Blender Modelo gris para vídeo tipo película Modelo gris](#case-218) | Integration |
-| [Previsualizando escenas de batalla en Blender usando Astra](#case-219) | Integration |
-| [Blender animación a vídeo magnífico](#case-220) | Integration |
-| [prueba el canal de renderizado de modelos preliminares de Dreamina](#case-221) | Integration |
-| [Blender para renderizado de película Dreamina](#case-222) | Integration |
-| [convierte el bloqueo de Blender en un vídeo de concierto de Five Cats Neon](#case-223) | Integration |
-| [Utilice Blender para preestablecer el espacio y la lente y generar vídeo](#case-224) | Integration |
-| [Modeló Peach Garden y completó el cortometraje de 30 segundos durante la edición. Escena](#case-225) | Integration |
-| [utiliza Astra para ayudar en el diseño de movimiento de la lente de vídeo Blender](#case-226) | Integration |
+| [Limitación del metraje Seedance con una vista previa de un automóvil en 3D del cañón Playblast de animación de cañón y automóvil](#case-182) | Integration |
+| [Convierte el mundo 3D de los antiguos reinos indios en vídeo](#case-183) | Integration |
+| [Una pirámide codificada guía el último tiro de Giza](#case-184) | Integration |
+| [Blender para el proceso de renderizado de video Dreamina](#case-185) | Integration |
+| [Conecte el director Blender y la película Seedance a través de WaveSpeed MCP](#case-186) | Integration |
+| [Utilice Astra y Dreamina para convertir modelos geométricos en películas terminadas](#case-187) | Integration |
+| [Una promoción Invideo con gráficos codificados y tomas generadas.](#case-188) | Integration |
+| [Utilice GPT-6 Astra y Blender para crear escenas callejeras de Tokio y escenas de colisiones aéreas](#case-189) | Integration |
+| [Comparación de modelo detallado y vista previa de video de bloque durante la transmisión en vivo](#case-190) | Integration |
+| [transforma el modelo blanco del edificio curvo en un edificio de cocoteros](#case-191) | Integration |
+| [Crea un vídeo de treinta segundos que viaja a través de las capas de la química del cuerpo humano](#case-192) | Integration |
+| [Restaurar y animar un pterosaurio a partir de datos fósiles](#case-193) | Integration |
+| [Astra impulsa la planificación espacial en la producción de películas con IA](#case-194) | Integration |
+| [Pruebe el modelo preliminar de Dreamina para realizar el desafío de video completo](#case-195) | Integration |
+| [GPT-6 Astra Escribe geometría y genera vídeo 3D con Blender con Dreamina](#case-196) | Integration |
+| [Flujo de trabajo espacial GPT-6 Astra para generar geometría Blender para renderizado de video Seedance](#case-197) | Integration |
+| [Prueba las restricciones de las acciones del modelo aproximado en la generación de video.](#case-198) | Integration |
+| [Gráficos en movimiento transparentes compuestos en DaVinci Resolve](#case-199) | Integration |
+| [avanza desde el diseño aproximado de Blender a una lente de cine](#case-200) | Integration |
+| [Cree escenas procedimentales en 3D a través de Blender y canal de generación de video.](#case-201) | Integration |
+| [Renderizado de videoclips multiescena y multiestilo en Blender](#case-202) | Integration |
+| [Convierta la geometría de la escena del oeste en un clip de película Blender](#case-203) | Integration |
+| [Lucha de espadas animada desde el guión gráfico hasta la edición](#case-204) | Integration |
+| [Geometría codificada en Astra y renderizada en vídeo mediante Blender](#case-205) | Integration |
+| [Geometría codificada en Astra y renderizada con Blender y Dreamina](#case-206) | Integration |
+| [Utilice Astra y Dreamina para convertir el modelo blanco Blender en una película terminada](#case-207) | Integration |
+| [Modelado geométrico de Astra y flujo de trabajo de renderizado de video Seedance Modelo de arcilla](#case-208) | Integration |
+| [Blender Modelo gris para vídeo tipo película Modelo gris](#case-209) | Integration |
+| [Previsualizando escenas de batalla en Blender usando Astra](#case-210) | Integration |
+| [Blender animación a vídeo magnífico](#case-211) | Integration |
+| [prueba el canal de renderizado de modelos preliminares de Dreamina](#case-212) | Integration |
+| [Blender para renderizado de película Dreamina](#case-213) | Integration |
+| [convierte el bloqueo de Blender en un vídeo de concierto de Five Cats Neon](#case-214) | Integration |
+| [Utilice Blender para preestablecer el espacio y la lente y generar vídeo](#case-215) | Integration |
+| [Modeló Peach Garden y completó el cortometraje de 30 segundos durante la edición. Escena](#case-216) | Integration |
+| [utiliza Astra para ayudar en el diseño de movimiento de la lente de vídeo Blender](#case-217) | Integration |
 
 <a id="case-38"></a>
 ### Caso 38: [Utilice GPT-6 Astra para crear un proceso de automatización de vídeo publicitario con IA de formato largo](https://x.com/EXM7777/status/2097713112250253528) (por [@EXM7777](https://x.com/EXM7777))
@@ -134,8 +134,8 @@ Type: Integration | Date: 2026-10-26
 
 ---
 
-<a id="case-191"></a>
-### Caso 191: [Limitación del metraje Seedance con una vista previa de un automóvil en 3D del cañón Playblast de animación de cañón y automóvil](https://x.com/JSFILMZ0412/status/2096577565695598727) (por [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-182"></a>
+### Caso 182: [Limitación del metraje Seedance con una vista previa de un automóvil en 3D del cañón Playblast de animación de cañón y automóvil](https://x.com/JSFILMZ0412/status/2096577565695598727) (por [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **y proceso de video Seedance.**
 
@@ -153,8 +153,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-192"></a>
-### Caso 192: [Convierte el mundo 3D de los antiguos reinos indios en vídeo](https://x.com/karankendre/status/2097035475899064618) (por [@karankendre](https://x.com/karankendre))
+<a id="case-183"></a>
+### Caso 183: [Convierte el mundo 3D de los antiguos reinos indios en vídeo](https://x.com/karankendre/status/2097035475899064618) (por [@karankendre](https://x.com/karankendre))
 
 **Three.js antiguo reino indio y Seedance vuelven a dibujar la comparación.**
 
@@ -172,8 +172,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-193"></a>
-### Caso 193: [Una pirámide codificada guía el último tiro de Giza](https://x.com/higgsfield_ai/status/2096088339548115037) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-184"></a>
+### Caso 184: [Una pirámide codificada guía el último tiro de Giza](https://x.com/higgsfield_ai/status/2096088339548115037) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **GPT-6 Astra proporciona la geometría para la escena de la Gran Pirámide, y Seedance 2.5 entrega las imágenes finales.**
 
@@ -188,8 +188,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-194"></a>
-### Caso 194: [Blender para el proceso de renderizado de video Dreamina](https://x.com/nrqa__/status/2097365909858082950) (por [@nrqa__](https://x.com/nrqa__))
+<a id="case-185"></a>
+### Caso 185: [Blender para el proceso de renderizado de video Dreamina](https://x.com/nrqa__/status/2097365909858082950) (por [@nrqa__](https://x.com/nrqa__))
 
 **Video renderizado final con toma y diseño bloqueados.**
 
@@ -207,8 +207,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-195"></a>
-### Caso 195: [Conecte el director Blender y la película Seedance a través de WaveSpeed MCP](https://x.com/wavespeed_ai/status/2097000693194170429) (por [@wavespeed_ai](https://x.com/wavespeed_ai))
+<a id="case-186"></a>
+### Caso 186: [Conecte el director Blender y la película Seedance a través de WaveSpeed MCP](https://x.com/wavespeed_ai/status/2097000693194170429) (por [@wavespeed_ai](https://x.com/wavespeed_ai))
 
 **Astra llama al proceso de vídeo de Seedance2.5 después de crear la escena y controlar la cámara.**
 
@@ -224,8 +224,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-196"></a>
-### Caso 196: [Utilice Astra y Dreamina para convertir modelos geométricos en películas terminadas](https://x.com/Parul_Gautam7/status/2097358081336410559) (por [@Parul_Gautam7](https://x.com/Parul_Gautam7))
+<a id="case-187"></a>
+### Caso 187: [Utilice Astra y Dreamina para convertir modelos geométricos en películas terminadas](https://x.com/Parul_Gautam7/status/2097358081336410559) (por [@Parul_Gautam7](https://x.com/Parul_Gautam7))
 
 **Video final generado por Dreamina.**
 
@@ -243,8 +243,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-197"></a>
-### Caso 197: [Una promoción Invideo con gráficos codificados y tomas generadas.](https://x.com/invideoOfficial/status/2108294359854489728) (por [@invideoOfficial](https://x.com/invideoOfficial))
+<a id="case-188"></a>
+### Caso 188: [Una promoción Invideo con gráficos codificados y tomas generadas.](https://x.com/invideoOfficial/status/2108294359854489728) (por [@invideoOfficial](https://x.com/invideoOfficial))
 
 **La demostración utiliza Claude Motion para los gráficos e Invideo MCP para recursos visuales adicionales.**
 
@@ -257,8 +257,8 @@ Type: Integration | Date: 2026-10-08
 
 ---
 
-<a id="case-198"></a>
-### Caso 198: [Utilice GPT-6 Astra y Blender para crear escenas callejeras de Tokio y escenas de colisiones aéreas](https://x.com/KanaWorks_AI/status/2097308830627733974) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-189"></a>
+### Caso 189: [Utilice GPT-6 Astra y Blender para crear escenas callejeras de Tokio y escenas de colisiones aéreas](https://x.com/KanaWorks_AI/status/2097308830627733974) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **Escena tridimensional de la ciudad de Tokio, escena de colisión de avión y helicóptero y resultados del video Seedance 2.5.**
 
@@ -275,8 +275,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-199"></a>
-### Caso 199: [Comparación de modelo detallado y vista previa de video de bloque durante la transmisión en vivo](https://x.com/RealDavidIsrael/status/2097028838249079149) (por [@RealDavidIsrael](https://x.com/RealDavidIsrael))
+<a id="case-190"></a>
+### Caso 190: [Comparación de modelo detallado y vista previa de video de bloque durante la transmisión en vivo](https://x.com/RealDavidIsrael/status/2097028838249079149) (por [@RealDavidIsrael](https://x.com/RealDavidIsrael))
 
 **Comparación del efecto Seedance entre la vista previa del personaje y la alternativa de bloqueo.**
 
@@ -294,8 +294,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-200"></a>
-### Caso 200: [transforma el modelo blanco del edificio curvo en un edificio de cocoteros](https://x.com/atulkumarzz/status/2096631667188457630) (por [@atulkumarzz](https://x.com/atulkumarzz))
+<a id="case-191"></a>
+### Caso 191: [transforma el modelo blanco del edificio curvo en un edificio de cocoteros](https://x.com/atulkumarzz/status/2096631667188457630) (por [@atulkumarzz](https://x.com/atulkumarzz))
 
 **La forma blanca del edificio curvo contrasta con el entorno del cocotero.**
 
@@ -311,8 +311,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-201"></a>
-### Caso 201: [Crea un vídeo de treinta segundos que viaja a través de las capas de la química del cuerpo humano](https://x.com/higgsfield/status/2097126175458181151) (por [@higgsfield](https://x.com/higgsfield))
+<a id="case-192"></a>
+### Caso 192: [Crea un vídeo de treinta segundos que viaja a través de las capas de la química del cuerpo humano](https://x.com/higgsfield/status/2097126175458181151) (por [@higgsfield](https://x.com/higgsfield))
 
 **Demostración aérea de partículas subatómicas a átomos, moléculas y compuestos.**
 
@@ -329,8 +329,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-202"></a>
-### Caso 202: [Restaurar y animar un pterosaurio a partir de datos fósiles](https://x.com/KanaWorks_AI/status/2097190860685500769) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-193"></a>
+### Caso 193: [Restaurar y animar un pterosaurio a partir de datos fósiles](https://x.com/KanaWorks_AI/status/2097190860685500769) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **Modelo 3D del cráneo de pterosaurio, restauración de la forma del cuerpo y vídeo de animación.**
 
@@ -348,8 +348,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-203"></a>
-### Caso 203: [Astra impulsa la planificación espacial en la producción de películas con IA](https://x.com/Marco_Exito/status/2097379633255854482) (por [@Marco_Exito](https://x.com/Marco_Exito))
+<a id="case-194"></a>
+### Caso 194: [Astra impulsa la planificación espacial en la producción de películas con IA](https://x.com/Marco_Exito/status/2097379633255854482) (por [@Marco_Exito](https://x.com/Marco_Exito))
 
 **Material de vídeo renderizado con Seedance 2.5 y procesado por CapCut PC.**
 
@@ -366,8 +366,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-204"></a>
-### Caso 204: [Pruebe el modelo preliminar de Dreamina para realizar el desafío de video completo](https://x.com/Nozelcode/status/2097006404582457627) (por [@Nozelcode](https://x.com/Nozelcode))
+<a id="case-195"></a>
+### Caso 195: [Pruebe el modelo preliminar de Dreamina para realizar el desafío de video completo](https://x.com/Nozelcode/status/2097006404582457627) (por [@Nozelcode](https://x.com/Nozelcode))
 
 **Una demostración del modelo aproximado y la película Seedance que mantiene el diseño de la cámara.**
 
@@ -385,8 +385,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-205"></a>
-### Caso 205: [GPT-6 Astra Escribe geometría y genera vídeo 3D con Blender con Dreamina](https://x.com/riyazmd774/status/2097347162636218630) (por [@riyazmd774](https://x.com/riyazmd774))
+<a id="case-196"></a>
+### Caso 196: [GPT-6 Astra Escribe geometría y genera vídeo 3D con Blender con Dreamina](https://x.com/riyazmd774/status/2097347162636218630) (por [@riyazmd774](https://x.com/riyazmd774))
 
 **Video terminado renderizado por Seedance 2.5.**
 
@@ -404,8 +404,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-206"></a>
-### Caso 206: [Flujo de trabajo espacial GPT-6 Astra para generar geometría Blender para renderizado de video Seedance](https://x.com/Div_pradeep/status/2097355403172749353) (por [@Div_pradeep](https://x.com/Div_pradeep))
+<a id="case-197"></a>
+### Caso 197: [Flujo de trabajo espacial GPT-6 Astra para generar geometría Blender para renderizado de video Seedance](https://x.com/Div_pradeep/status/2097355403172749353) (por [@Div_pradeep](https://x.com/Div_pradeep))
 
 **Un proceso de producción de video desde la generación Astra de geometría codificada, configuración de escena Blender hasta renderizado final en Seedance 2.5.**
 
@@ -421,8 +421,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-207"></a>
-### Caso 207: [Prueba las restricciones de las acciones del modelo aproximado en la generación de video.](https://x.com/YuanA41755085/status/2096828107512787243) (por [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-198"></a>
+### Caso 198: [Prueba las restricciones de las acciones del modelo aproximado en la generación de video.](https://x.com/YuanA41755085/status/2096828107512787243) (por [@YuanA41755085](https://x.com/YuanA41755085))
 
 **Prueba de video de acción que consta del modelo Tripo3D, modificación Astra Blender y generación Seedance.**
 
@@ -439,8 +439,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-208"></a>
-### Caso 208: [Gráficos en movimiento transparentes compuestos en DaVinci Resolve](https://x.com/AIWarper/status/2108742919607972053) (por [@AIWarper](https://x.com/AIWarper))
+<a id="case-199"></a>
+### Caso 199: [Gráficos en movimiento transparentes compuestos en DaVinci Resolve](https://x.com/AIWarper/status/2108742919607972053) (por [@AIWarper](https://x.com/AIWarper))
 
 **El autor informa que usa un bloqueo de escena y Seedance, luego usa Claude Motion para una capa de efectos transparente.**
 
@@ -453,8 +453,8 @@ Type: Integration | Date: 2026-10-10
 
 ---
 
-<a id="case-209"></a>
-### Caso 209: [avanza desde el diseño aproximado de Blender a una lente de cine](https://x.com/TopviewAIhq/status/2096239357586010498) (por [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-200"></a>
+### Caso 200: [avanza desde el diseño aproximado de Blender a una lente de cine](https://x.com/TopviewAIhq/status/2096239357586010498) (por [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **La demostración de Topview pasa del boceto de escena al modelado, el movimiento de cámara y el vídeo final.**
 
@@ -469,8 +469,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-210"></a>
-### Caso 210: [Cree escenas procedimentales en 3D a través de Blender y canal de generación de video.](https://x.com/rewind02/status/2097318867777224824) (por [@rewind02](https://x.com/rewind02))
+<a id="case-201"></a>
+### Caso 201: [Cree escenas procedimentales en 3D a través de Blender y canal de generación de video.](https://x.com/rewind02/status/2097318867777224824) (por [@rewind02](https://x.com/rewind02))
 
 **Escena y juego en 3D con manipulación de personajes, iluminación y detalles de procedimiento.**
 
@@ -487,8 +487,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-211"></a>
-### Caso 211: [Renderizado de videoclips multiescena y multiestilo en Blender](https://x.com/gokayfem/status/2097388624178250123) (por [@gokayfem](https://x.com/gokayfem))
+<a id="case-202"></a>
+### Caso 202: [Renderizado de videoclips multiescena y multiestilo en Blender](https://x.com/gokayfem/status/2097388624178250123) (por [@gokayfem](https://x.com/gokayfem))
 
 **15 segundos de metraje de vídeo de 1080p en 3 escenas, 4 estilos.**
 
@@ -506,8 +506,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-212"></a>
-### Caso 212: [Convierta la geometría de la escena del oeste en un clip de película Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (por [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-203"></a>
+### Caso 203: [Convierta la geometría de la escena del oeste en un clip de película Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (por [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **puede editar escenas occidentales y completar secuencias de tomas.**
 
@@ -524,8 +524,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-213"></a>
-### Caso 213: [Lucha de espadas animada desde el guión gráfico hasta la edición](https://x.com/higgsfield_ai/status/2096352124754104618) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-204"></a>
+### Caso 204: [Lucha de espadas animada desde el guión gráfico hasta la edición](https://x.com/higgsfield_ai/status/2096352124754104618) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Un cortometraje anime de lucha con espadas que mantiene la continuidad de personajes y escenas.**
 
@@ -543,8 +543,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-214"></a>
-### Caso 214: [Geometría codificada en Astra y renderizada en vídeo mediante Blender](https://x.com/Itx_amelia1/status/2097368252951458030) (por [@Itx_amelia1](https://x.com/Itx_amelia1))
+<a id="case-205"></a>
+### Caso 205: [Geometría codificada en Astra y renderizada en vídeo mediante Blender](https://x.com/Itx_amelia1/status/2097368252951458030) (por [@Itx_amelia1](https://x.com/Itx_amelia1))
 
 **Renderizado de vídeo final en Dreamina.**
 
@@ -562,8 +562,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-215"></a>
-### Caso 215: [Geometría codificada en Astra y renderizada con Blender y Dreamina](https://x.com/Jackson_00jk/status/2097368601972154755) (por [@Jackson_00jk](https://x.com/Jackson_00jk))
+<a id="case-206"></a>
+### Caso 206: [Geometría codificada en Astra y renderizada con Blender y Dreamina](https://x.com/Jackson_00jk/status/2097368601972154755) (por [@Jackson_00jk](https://x.com/Jackson_00jk))
 
 **Imagen renderizada final o vídeo generado por Dreamina.**
 
@@ -579,8 +579,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-216"></a>
-### Caso 216: [Utilice Astra y Dreamina para convertir el modelo blanco Blender en una película terminada](https://x.com/socialwithaayan/status/2097357944149155908) (por [@socialwithaayan](https://x.com/socialwithaayan))
+<a id="case-207"></a>
+### Caso 207: [Utilice Astra y Dreamina para convertir el modelo blanco Blender en una película terminada](https://x.com/socialwithaayan/status/2097357944149155908) (por [@socialwithaayan](https://x.com/socialwithaayan))
 
 **Secuencia de video final generada en base al modelo de geometría Blender.**
 
@@ -598,8 +598,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-217"></a>
-### Caso 217: [Modelado geométrico de Astra y flujo de trabajo de renderizado de video Seedance Modelo de arcilla](https://x.com/Hacknaut/status/2097366918474924180) (por [@Hacknaut](https://x.com/Hacknaut))
+<a id="case-208"></a>
+### Caso 208: [Modelado geométrico de Astra y flujo de trabajo de renderizado de video Seedance Modelo de arcilla](https://x.com/Hacknaut/status/2097366918474924180) (por [@Hacknaut](https://x.com/Hacknaut))
 
 **Blender y video de renderizado final Dreamina Seedance 2.5.**
 
@@ -617,8 +617,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-218"></a>
-### Caso 218: [Blender Modelo gris para vídeo tipo película Modelo gris](https://x.com/Deevid_AI/status/2095919830423498910) (por [@Deevid_AI](https://x.com/Deevid_AI))
+<a id="case-209"></a>
+### Caso 209: [Blender Modelo gris para vídeo tipo película Modelo gris](https://x.com/Deevid_AI/status/2095919830423498910) (por [@Deevid_AI](https://x.com/Deevid_AI))
 
 **Blender para vídeo tipo película.**
 
@@ -635,8 +635,8 @@ Type: Integration | Date: 2026-09-04
 
 ---
 
-<a id="case-219"></a>
-### Caso 219: [Previsualizando escenas de batalla en Blender usando Astra](https://x.com/JSFILMZ0412/status/2097701958400323722) (por [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-210"></a>
+### Caso 210: [Previsualizando escenas de batalla en Blender usando Astra](https://x.com/JSFILMZ0412/status/2097701958400323722) (por [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **Blender vista previa del espacio de la escena de batalla y video de estilo de la vida real Seedance.**
 
@@ -654,8 +654,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-220"></a>
-### Caso 220: [Blender animación a vídeo magnífico](https://x.com/jerrod_lew/status/2096344802371703116) (por [@jerrod_lew](https://x.com/jerrod_lew))
+<a id="case-211"></a>
+### Caso 211: [Blender animación a vídeo magnífico](https://x.com/jerrod_lew/status/2096344802371703116) (por [@jerrod_lew](https://x.com/jerrod_lew))
 
 **Blender Escena 3D y fotograma clave MP4 postprocesados por Magnific.**
 
@@ -673,8 +673,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-221"></a>
-### Caso 221: [prueba el canal de renderizado de modelos preliminares de Dreamina](https://x.com/heytafsirul/status/2096628093209510143) (por [@heytafsirul](https://x.com/heytafsirul))
+<a id="case-212"></a>
+### Caso 212: [prueba el canal de renderizado de modelos preliminares de Dreamina](https://x.com/heytafsirul/status/2096628093209510143) (por [@heytafsirul](https://x.com/heytafsirul))
 
 **Blender vídeo de salida de modelo aproximado a través de Dreamina.**
 
@@ -692,8 +692,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-222"></a>
-### Caso 222: [Blender para renderizado de película Dreamina](https://x.com/ayniikapoor/status/2097366179639927081) (por [@ayniikapoor](https://x.com/ayniikapoor))
+<a id="case-213"></a>
+### Caso 213: [Blender para renderizado de película Dreamina](https://x.com/ayniikapoor/status/2097366179639927081) (por [@ayniikapoor](https://x.com/ayniikapoor))
 
 **Video terminado con metraje y diseño bloqueados.**
 
@@ -711,8 +711,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-223"></a>
-### Caso 223: [convierte el bloqueo de Blender en un vídeo de concierto de Five Cats Neon](https://x.com/PixVerse/status/2097716985077576159) (por [@PixVerse](https://x.com/PixVerse))
+<a id="case-214"></a>
+### Caso 214: [convierte el bloqueo de Blender en un vídeo de concierto de Five Cats Neon](https://x.com/PixVerse/status/2097716985077576159) (por [@PixVerse](https://x.com/PixVerse))
 
 **Vídeo de concierto de neón con luces, pantalla y cinco gatos artistas.**
 
@@ -728,8 +728,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-224"></a>
-### Caso 224: [Utilice Blender para preestablecer el espacio y la lente y generar vídeo](https://x.com/Chengzilhy/status/2097842854467117446) (por [@Chengzilhy](https://x.com/Chengzilhy))
+<a id="case-215"></a>
+### Caso 215: [Utilice Blender para preestablecer el espacio y la lente y generar vídeo](https://x.com/Chengzilhy/status/2097842854467117446) (por [@Chengzilhy](https://x.com/Chengzilhy))
 
 **El módulo 3D generado por Blender y el video generado por Seedance 2.5.**
 
@@ -747,8 +747,8 @@ Type: Integration | Date: 2026-09-10
 
 ---
 
-<a id="case-225"></a>
-### Caso 225: [Modeló Peach Garden y completó el cortometraje de 30 segundos durante la edición. Escena](https://x.com/nicekate8888/status/2096280438717448531) (por [@nicekate8888](https://x.com/nicekate8888))
+<a id="case-216"></a>
+### Caso 216: [Modeló Peach Garden y completó el cortometraje de 30 segundos durante la edición. Escena](https://x.com/nicekate8888/status/2096280438717448531) (por [@nicekate8888](https://x.com/nicekate8888))
 
 **El flujo parte de Blender y termina con un montaje de treinta segundos.**
 
@@ -765,8 +765,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-226"></a>
-### Caso 226: [utiliza Astra para ayudar en el diseño de movimiento de la lente de vídeo Blender](https://x.com/opener_ai/status/2097480803605418307) (por [@opener_ai](https://x.com/opener_ai))
+<a id="case-217"></a>
+### Caso 217: [utiliza Astra para ayudar en el diseño de movimiento de la lente de vídeo Blender](https://x.com/opener_ai/status/2097480803605418307) (por [@opener_ai](https://x.com/opener_ai))
 
 **Movimiento de la lente y trayectorias de la cámara utilizadas como referencia.**
 

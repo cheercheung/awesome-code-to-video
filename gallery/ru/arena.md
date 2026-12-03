@@ -8,20 +8,17 @@
 | --- | --- |
 | [Один файл Three.js тестирует на трех моделях](#case-43) | Evaluation |
 | [Две модели на лампе BridgeBench](#case-44) | Evaluation |
-| [Четыре модели анимируют пеликан на велосипеде](#case-45) | Evaluation |
-| [Четыре модели на трехмерном тесте жидкого движения](#case-46) | Evaluation |
-| [Astra и Fable протестированы на кодированной анимации.](#case-47) | Evaluation |
-| [Два поясняющих инструмента в одном кратком описании Второй мировой войны](#case-227) | Evaluation |
-| [Сравнение дождливой ночи Нью-Йорка и осенних сцен.](#case-228) | Evaluation |
-| [Два пеликана SVG едут в течение пяти сезонов](#case-229) | Evaluation |
-| [Два запуска анимации с разными вариантами ресурсов.](#case-230) | Evaluation |
-| [Тест двойной модели в Токийском переулке дождливой ночью](#case-231) | Evaluation |
-| [Общая подсказка о подсказках](#case-232) | Evaluation |
-| [Замок Химэдзи и эксперимент «Пять миссий и четыре модели»](#case-233) | Evaluation |
-| [Тест анимации двойной модели из четырех кодовых картинок](#case-234) | Evaluation |
-| [Продукт-фильм короткий рендерирован дважды в Remotion](#case-235) | Evaluation |
-| [Сравнение четырехколесной модели велосипедного пеликана SVG с инверсной кинематикой](#case-236) | Evaluation |
-| [Сравнение контура Fox SVG](#case-237) | Evaluation |
+| [Четыре модели на трехмерном тесте жидкого движения](#case-45) | Evaluation |
+| [Astra и Fable протестированы на кодированной анимации.](#case-46) | Evaluation |
+| [Два поясняющих инструмента в одном кратком описании Второй мировой войны](#case-218) | Evaluation |
+| [Сравнение дождливой ночи Нью-Йорка и осенних сцен.](#case-219) | Evaluation |
+| [Два запуска анимации с разными вариантами ресурсов.](#case-220) | Evaluation |
+| [Тест двойной модели в Токийском переулке дождливой ночью](#case-221) | Evaluation |
+| [Общая подсказка о подсказках](#case-222) | Evaluation |
+| [Замок Химэдзи и эксперимент «Пять миссий и четыре модели»](#case-223) | Evaluation |
+| [Тест анимации двойной модели из четырех кодовых картинок](#case-224) | Evaluation |
+| [Продукт-фильм короткий рендерирован дважды в Remotion](#case-225) | Evaluation |
+| [Сравнение контура Fox SVG](#case-226) | Evaluation |
 
 <a id="case-43"></a>
 ### Пример 43: [Один файл Three.js тестирует на трех моделях](https://x.com/AI_Screening/status/2113688082474221830) (автор [@AI_Screening](https://x.com/AI_Screening))
@@ -53,21 +50,7 @@ Type: Evaluation | Date: 2026-09-04
 ---
 
 <a id="case-45"></a>
-### Пример 45: [Четыре модели анимируют пеликан на велосипеде](https://x.com/rubenssoto_ai/status/2110192618269221048) (автор [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**Оригинальный пост показывает тест на велосипед SVG на Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol и GPT-6 Astra.**
-
-<a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="Кадр из видео · Четыре модели анимируют пеликан на велосипеде" width="520"></a>
-
-- Опубликованные модели · Gemini 4
-- Источник метрики snapshot (2026-10-15) · 637 Любим, 111,880 взгляды
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-46"></a>
-### Пример 46: [Четыре модели на трехмерном тесте жидкого движения](https://x.com/ann_nnng/status/2110234900616126769) (автор [@ann_nnng](https://x.com/ann_nnng))
+### Пример 45: [Четыре модели на трехмерном тесте жидкого движения](https://x.com/ann_nnng/status/2110234900616126769) (автор [@ann_nnng](https://x.com/ann_nnng))
 
 **Создатель сравнивает тот же эффект отключения на четырех моделях с помощью Three.js с WebGL.**
 
@@ -81,8 +64,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-47"></a>
-### Пример 47: [Astra и Fable протестированы на кодированной анимации.](https://x.com/leo114119/status/2117209849842761983) (автор [@leo114119](https://x.com/leo114119))
+<a id="case-46"></a>
+### Пример 46: [Astra и Fable протестированы на кодированной анимации.](https://x.com/leo114119/status/2117209849842761983) (автор [@leo114119](https://x.com/leo114119))
 
 **Создатель показывает две анимации кода браузера и дает качественное сравнение скриптов и визуальных деталей.**
 
@@ -95,8 +78,8 @@ Type: Evaluation | Date: 2026-11-02
 
 ---
 
-<a id="case-227"></a>
-### Пример 227: [Два поясняющих инструмента в одном кратком описании Второй мировой войны](https://x.com/motion_so/status/2108614312684380287) (автор [@motion_so](https://x.com/motion_so))
+<a id="case-218"></a>
+### Пример 218: [Два поясняющих инструмента в одном кратком описании Второй мировой войны](https://x.com/motion_so/status/2108614312684380287) (автор [@motion_so](https://x.com/motion_so))
 
 **Тот же запрос отправляется Claude Motion и Motion.**
 
@@ -119,8 +102,8 @@ Type: Evaluation | Date: 2026-10-09
 
 ---
 
-<a id="case-228"></a>
-### Пример 228: [Сравнение дождливой ночи Нью-Йорка и осенних сцен.](https://x.com/thehypedotnews/status/2110153216772202945) (автор [@thehypedotnews](https://x.com/thehypedotnews))
+<a id="case-219"></a>
+### Пример 219: [Сравнение дождливой ночи Нью-Йорка и осенних сцен.](https://x.com/thehypedotnews/status/2110153216772202945) (автор [@thehypedotnews](https://x.com/thehypedotnews))
 
 **Выборочное видеонаблюдение за улицами Нью-Йорка и осенними парками дождливой ночью, аннотация с двумя моделями и наложение времени и затрат.**
 
@@ -136,30 +119,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-229"></a>
-### Пример 229: [Два пеликана SVG едут в течение пяти сезонов](https://x.com/marcthecreatorr/status/2120151349924938083) (автор [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Fable 5.2 и Gemini 4 Hydrogen получают один и тот же анимированный бриф SVG с указанием времени и стоимости отчета источника для каждого.**
-
-<a href="https://x.com/marcthecreatorr/status/2120151349924938083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp" alt="Кадр из видео · Два пеликана SVG едут в течение пяти сезонов" width="520"></a>
-
-- Опубликованные модели · Fable 5.2, Gemini 4 Hydrogen
-- Инструменты · SVG
-
-**Промпт:**
-
-```
-create an svg of a pelican riding a bicycle across five animated seasons.
-```
-
-[Промпт](../../prompts/ctv-0641.md)
-
-Type: Evaluation | Date: 2026-11-10
-
----
-
-<a id="case-230"></a>
-### Пример 230: [Два запуска анимации с разными вариантами ресурсов.](https://x.com/SahilPanhotra/status/2117591930100195752) (автор [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-220"></a>
+### Пример 220: [Два запуска анимации с разными вариантами ресурсов.](https://x.com/SahilPanhotra/status/2117591930100195752) (автор [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **Fable 5.5 и GPT 6.1 Sol получили по одному брифу.**
 
@@ -174,8 +135,8 @@ Type: Evaluation | Date: 2026-11-03
 
 ---
 
-<a id="case-231"></a>
-### Пример 231: [Тест двойной модели в Токийском переулке дождливой ночью](https://x.com/anxuanng/status/2110833108228706461) (автор [@anxuanng](https://x.com/anxuanng))
+<a id="case-221"></a>
+### Пример 221: [Тест двойной модели в Токийском переулке дождливой ночью](https://x.com/anxuanng/status/2110833108228706461) (автор [@anxuanng](https://x.com/anxuanng))
 
 **сообщает о разнице между одинаковыми объективами, ограничениями фокусировки и размытия для Opus Wet Streets и Argon Wooden Studios.**
 
@@ -191,8 +152,8 @@ Type: Evaluation | Date: 2026-10-15
 
 ---
 
-<a id="case-232"></a>
-### Пример 232: [Общая подсказка о подсказках](https://x.com/motion_so/status/2109412370175115294) (автор [@motion_so](https://x.com/motion_so))
+<a id="case-222"></a>
+### Пример 222: [Общая подсказка о подсказках](https://x.com/motion_so/status/2109412370175115294) (автор [@motion_so](https://x.com/motion_so))
 
 **В исходном посте Claude Motion и Motion сравниваются по одному и тому же учебному предмету.**
 
@@ -213,8 +174,8 @@ Type: Evaluation | Date: 2026-10-11
 
 ---
 
-<a id="case-233"></a>
-### Пример 233: [Замок Химэдзи и эксперимент «Пять миссий и четыре модели»](https://x.com/petergyang/status/2110116795516661832) (автор [@petergyang](https://x.com/petergyang))
+<a id="case-223"></a>
+### Пример 223: [Замок Химэдзи и эксперимент «Пять миссий и четыре модели»](https://x.com/petergyang/status/2110116795516661832) (автор [@petergyang](https://x.com/petergyang))
 
 **Видеовыборочное наблюдение шаг за шагом демонстрирует четыре модели замка Химэдзи и предоставляет конкретные сценарии для одного и того же испытания.**
 
@@ -229,8 +190,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-234"></a>
-### Пример 234: [Тест анимации двойной модели из четырех кодовых картинок](https://x.com/ThatSalariedGuy/status/2110340959338971611) (автор [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
+<a id="case-224"></a>
+### Пример 224: [Тест анимации двойной модели из четырех кодовых картинок](https://x.com/ThatSalariedGuy/status/2110340959338971611) (автор [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
 
 **Автор указывает разрешение, частоту кадров и цель сравнения.**
 
@@ -245,8 +206,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-235"></a>
-### Пример 235: [Продукт-фильм короткий рендерирован дважды в Remotion](https://x.com/HelloVyom/status/2110991617423454328) (автор [@HelloVyom](https://x.com/HelloVyom))
+<a id="case-225"></a>
+### Пример 225: [Продукт-фильм короткий рендерирован дважды в Remotion](https://x.com/HelloVyom/status/2110991617423454328) (автор [@HelloVyom](https://x.com/HelloVyom))
 
 **Gemini 4 Argon и Opus 5.5 получили одинаковую короткую запись. в статье представлены как кодо-произведенные фильмы в боковом видео.**
 
@@ -260,25 +221,8 @@ Type: Evaluation | Date: 2026-10-16
 
 ---
 
-<a id="case-236"></a>
-### Пример 236: [Сравнение четырехколесной модели велосипедного пеликана SVG с инверсной кинематикой](https://x.com/Lonely__MH/status/2096786035623748083) (автор [@Lonely__MH](https://x.com/Lonely__MH))
-
-**Анимация соединения педалей и ног четырех моделей с одной и той же подсказкой.**
-
-Запустите Astra, Opus5, Gemini3.7Flash и GLM5.3Flash через ZenMux.
-
-<a href="https://x.com/Lonely__MH/status/2096786035623748083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp" alt="Кадр из видео · Сравнение четырехколесной модели велосипедного пеликана SVG с инверсной кинематикой" width="520"></a>
-
-- Опубликованные модели · GPT-6 Astra
-- Инструменты · SVG
-- Источник метрики snapshot (2026-09-08) · 15 Любим, 3,473 взгляды
-
-Type: Evaluation | Date: 2026-09-07
-
----
-
-<a id="case-237"></a>
-### Пример 237: [Сравнение контура Fox SVG](https://x.com/marcthecreatorr/status/2125254550416175477) (автор [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-226"></a>
+### Пример 226: [Сравнение контура Fox SVG](https://x.com/marcthecreatorr/status/2125254550416175477) (автор [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **Opus 5.6 против Opus 5.5 анимационный короткометражный фильм SVG. обе модели используют одну и ту же подсказку, и все, что вы видите, было создано с использованием чистого кода, без генерации видео. посмотрите, как плавно 5.6 обрабатывает анимацию и цикличность.**
 

@@ -8,20 +8,17 @@
 | --- | --- |
 | [Un único archivo Three.js prueba en tres modelos](#case-43) | Evaluation |
 | [Dos modelos en la lámpara de lava BridgeBench](#case-44) | Evaluation |
-| [Cuatro modelos animan un pelican en una bicicleta](#case-45) | Evaluation |
-| [Cuatro modelos en una prueba de movimiento líquido tridimensional](#case-46) | Evaluation |
-| [Astra y Fable probados en una animación codificada](#case-47) | Evaluation |
-| [Dos herramientas explicativas en un informe de la Segunda Guerra Mundial](#case-227) | Evaluation |
-| [Comparación de escenas de noche lluviosa y otoño de Nueva York](#case-228) | Evaluation |
-| [Dos pelícanos SVG recorren cinco estaciones](#case-229) | Evaluation |
-| [Dos ejecuciones de animación con diferentes opciones de activos](#case-230) | Evaluation |
-| [Prueba de modelo dual en el callejón de Tokio en una noche lluviosa](#case-231) | Evaluation |
-| [Un mensaje compartido sobre mensajes](#case-232) | Evaluation |
-| [El castillo de Himeji y el experimento del cuatro modelo de las cinco misiones](#case-233) | Evaluation |
-| [Prueba de animación de modelo dual de cuatro pinturas de código](#case-234) | Evaluation |
-| [Una breve película producida dos veces en Remotion](#case-235) | Evaluation |
-| [Comparación del modelo ciclista Pelican SVG con cinemática inversa](#case-236) | Evaluation |
-| [Comparación de bucles Fox SVG](#case-237) | Evaluation |
+| [Cuatro modelos en una prueba de movimiento líquido tridimensional](#case-45) | Evaluation |
+| [Astra y Fable probados en una animación codificada](#case-46) | Evaluation |
+| [Dos herramientas explicativas en un informe de la Segunda Guerra Mundial](#case-218) | Evaluation |
+| [Comparación de escenas de noche lluviosa y otoño de Nueva York](#case-219) | Evaluation |
+| [Dos ejecuciones de animación con diferentes opciones de activos](#case-220) | Evaluation |
+| [Prueba de modelo dual en el callejón de Tokio en una noche lluviosa](#case-221) | Evaluation |
+| [Un mensaje compartido sobre mensajes](#case-222) | Evaluation |
+| [El castillo de Himeji y el experimento del cuatro modelo de las cinco misiones](#case-223) | Evaluation |
+| [Prueba de animación de modelo dual de cuatro pinturas de código](#case-224) | Evaluation |
+| [Una breve película producida dos veces en Remotion](#case-225) | Evaluation |
+| [Comparación de bucles Fox SVG](#case-226) | Evaluation |
 
 <a id="case-43"></a>
 ### Caso 43: [Un único archivo Three.js prueba en tres modelos](https://x.com/AI_Screening/status/2113688082474221830) (por [@AI_Screening](https://x.com/AI_Screening))
@@ -55,22 +52,7 @@ Type: Evaluation | Date: 2026-09-04
 ---
 
 <a id="case-45"></a>
-### Caso 45: [Cuatro modelos animan un pelican en una bicicleta](https://x.com/rubenssoto_ai/status/2110192618269221048) (por [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**El post original muestra un test de ciclismo SVG en Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol y GPT-6 Astra.**
-
-<a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="Vista previa · Cuatro modelos animan un pelican en una bicicleta" width="520"></a>
-
-- Modelos reportados · Gemini 4
-- Instantánea de métricas de origen
-A (2026-10-15) · 637 le gusta, 111,880 vistas
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-46"></a>
-### Caso 46: [Cuatro modelos en una prueba de movimiento líquido tridimensional](https://x.com/ann_nnng/status/2110234900616126769) (por [@ann_nnng](https://x.com/ann_nnng))
+### Caso 45: [Cuatro modelos en una prueba de movimiento líquido tridimensional](https://x.com/ann_nnng/status/2110234900616126769) (por [@ann_nnng](https://x.com/ann_nnng))
 
 **El creador compara el mismo efecto de deslizamiento en cuatro modelos utilizando Three.js con WebGL.**
 
@@ -85,8 +67,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-47"></a>
-### Caso 47: [Astra y Fable probados en una animación codificada](https://x.com/leo114119/status/2117209849842761983) (por [@leo114119](https://x.com/leo114119))
+<a id="case-46"></a>
+### Caso 46: [Astra y Fable probados en una animación codificada](https://x.com/leo114119/status/2117209849842761983) (por [@leo114119](https://x.com/leo114119))
 
 **El creador muestra dos animaciones de código de navegador y ofrece una comparación cualitativa de los guiones y detalles visuales.**
 
@@ -100,8 +82,8 @@ Type: Evaluation | Date: 2026-11-02
 
 ---
 
-<a id="case-227"></a>
-### Caso 227: [Dos herramientas explicativas en un informe de la Segunda Guerra Mundial](https://x.com/motion_so/status/2108614312684380287) (por [@motion_so](https://x.com/motion_so))
+<a id="case-218"></a>
+### Caso 218: [Dos herramientas explicativas en un informe de la Segunda Guerra Mundial](https://x.com/motion_so/status/2108614312684380287) (por [@motion_so](https://x.com/motion_so))
 
 **El mismo mensaje se envía a Claude Motion y Motion.**
 
@@ -124,8 +106,8 @@ Type: Evaluation | Date: 2026-10-09
 
 ---
 
-<a id="case-228"></a>
-### Caso 228: [Comparación de escenas de noche lluviosa y otoño de Nueva York](https://x.com/thehypedotnews/status/2110153216772202945) (por [@thehypedotnews](https://x.com/thehypedotnews))
+<a id="case-219"></a>
+### Caso 219: [Comparación de escenas de noche lluviosa y otoño de Nueva York](https://x.com/thehypedotnews/status/2110153216772202945) (por [@thehypedotnews](https://x.com/thehypedotnews))
 
 **Observación de muestreo en video de las calles de Nueva York y parques otoñales en una noche lluviosa, anotación de dos modelos y superposición de costos y tiempo.**
 
@@ -142,30 +124,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-229"></a>
-### Caso 229: [Dos pelícanos SVG recorren cinco estaciones](https://x.com/marcthecreatorr/status/2120151349924938083) (por [@marcthecreatorr](https://x.com/marcthecreatorr))
-
-**Fable 5.2 y Gemini 4 Hydrogen reciben el mismo resumen animado de SVG, con el tiempo y el costo de informes de origen para cada uno.**
-
-<a href="https://x.com/marcthecreatorr/status/2120151349924938083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp" alt="Vista previa · Dos pelícanos SVG recorren cinco estaciones" width="520"></a>
-
-- Modelos reportados · Fable 5.2, Gemini 4 Hydrogen
-- Herramientas · SVG
-
-**Prompt:**
-
-```
-create an svg of a pelican riding a bicycle across five animated seasons.
-```
-
-[Prompt](../../prompts/ctv-0641.md)
-
-Type: Evaluation | Date: 2026-11-10
-
----
-
-<a id="case-230"></a>
-### Caso 230: [Dos ejecuciones de animación con diferentes opciones de activos](https://x.com/SahilPanhotra/status/2117591930100195752) (por [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-220"></a>
+### Caso 220: [Dos ejecuciones de animación con diferentes opciones de activos](https://x.com/SahilPanhotra/status/2117591930100195752) (por [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **Fable 5.5 y GPT 6.1 Sol recibieron un informe.**
 
@@ -181,8 +141,8 @@ Type: Evaluation | Date: 2026-11-03
 
 ---
 
-<a id="case-231"></a>
-### Caso 231: [Prueba de modelo dual en el callejón de Tokio en una noche lluviosa](https://x.com/anxuanng/status/2110833108228706461) (por [@anxuanng](https://x.com/anxuanng))
+<a id="case-221"></a>
+### Caso 221: [Prueba de modelo dual en el callejón de Tokio en una noche lluviosa](https://x.com/anxuanng/status/2110833108228706461) (por [@anxuanng](https://x.com/anxuanng))
 
 **informa la diferencia entre las mismas limitaciones de lente, enfoque y desenfoque para Opus Wet Streets y Argon Wooden Studios Noventa y seis versus ochenta y nueve minutos grabados por el autor.**
 
@@ -197,8 +157,8 @@ Type: Evaluation | Date: 2026-10-15
 
 ---
 
-<a id="case-232"></a>
-### Caso 232: [Un mensaje compartido sobre mensajes](https://x.com/motion_so/status/2109412370175115294) (por [@motion_so](https://x.com/motion_so))
+<a id="case-222"></a>
+### Caso 222: [Un mensaje compartido sobre mensajes](https://x.com/motion_so/status/2109412370175115294) (por [@motion_so](https://x.com/motion_so))
 
 **La publicación original compara Claude Motion y Motion en el mismo tema educativo.**
 
@@ -219,8 +179,8 @@ Type: Evaluation | Date: 2026-10-11
 
 ---
 
-<a id="case-233"></a>
-### Caso 233: [El castillo de Himeji y el experimento del cuatro modelo de las cinco misiones](https://x.com/petergyang/status/2110116795516661832) (por [@petergyang](https://x.com/petergyang))
+<a id="case-223"></a>
+### Caso 223: [El castillo de Himeji y el experimento del cuatro modelo de las cinco misiones](https://x.com/petergyang/status/2110116795516661832) (por [@petergyang](https://x.com/petergyang))
 
 **La observación de muestreo en video demuestra los cuatro modelos del Castillo Himeji paso a paso y proporciona escenarios específicos para la misma prueba.**
 
@@ -236,8 +196,8 @@ Type: Evaluation | Date: 2026-10-13
 
 ---
 
-<a id="case-234"></a>
-### Caso 234: [Prueba de animación de modelo dual de cuatro pinturas de código](https://x.com/ThatSalariedGuy/status/2110340959338971611) (por [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
+<a id="case-224"></a>
+### Caso 224: [Prueba de animación de modelo dual de cuatro pinturas de código](https://x.com/ThatSalariedGuy/status/2110340959338971611) (por [@ThatSalariedGuy](https://x.com/ThatSalariedGuy))
 
 **El autor proporciona la resolución, la velocidad de fotogramas y el objetivo de comparación.**
 
@@ -253,8 +213,8 @@ Type: Evaluation | Date: 2026-10-14
 
 ---
 
-<a id="case-235"></a>
-### Caso 235: [Una breve película producida dos veces en Remotion](https://x.com/HelloVyom/status/2110991617423454328) (por [@HelloVyom](https://x.com/HelloVyom))
+<a id="case-225"></a>
+### Caso 225: [Una breve película producida dos veces en Remotion](https://x.com/HelloVyom/status/2110991617423454328) (por [@HelloVyom](https://x.com/HelloVyom))
 
 **Gemini 4 Argon y Opus 5.5 recibieron el mismo breve. el post presenta ambos filmes producidos por código en un vídeo lateral.**
 
@@ -269,26 +229,8 @@ Type: Evaluation | Date: 2026-10-16
 
 ---
 
-<a id="case-236"></a>
-### Caso 236: [Comparación del modelo ciclista Pelican SVG con cinemática inversa](https://x.com/Lonely__MH/status/2096786035623748083) (por [@Lonely__MH](https://x.com/Lonely__MH))
-
-**La animación del varillaje de pedales y patas de los cuatro modelos con el mismo mensaje.**
-
-Ejecute Astra, Opus5, Gemini3.7Flash y GLM5.3Flash a través de ZenMux.
-
-<a href="https://x.com/Lonely__MH/status/2096786035623748083"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp" alt="Vista previa · Comparación del modelo ciclista Pelican SVG con cinemática inversa" width="520"></a>
-
-- Modelos reportados · GPT-6 Astra
-- Herramientas · SVG
-- Instantánea de métricas de origen
-A (2026-09-08) · 15 le gusta, 3,473 vistas
-
-Type: Evaluation | Date: 2026-09-07
-
----
-
-<a id="case-237"></a>
-### Caso 237: [Comparación de bucles Fox SVG](https://x.com/marcthecreatorr/status/2125254550416175477) (por [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-226"></a>
+### Caso 226: [Comparación de bucles Fox SVG](https://x.com/marcthecreatorr/status/2125254550416175477) (por [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **Opus 5.6 y Opus 5.5 reciben la misma instrucción.**
 

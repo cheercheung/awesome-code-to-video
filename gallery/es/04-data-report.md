@@ -11,8 +11,8 @@
 | [Partitura de práctica coral medida por medida](#case-15) | Demo |
 | [Construya una escena conceptual de centro de datos de IA con equipos y animación superior](#case-16) | Demo |
 | [Un siglo de géneros cinematográficos en movimiento](#case-17) | Demo |
-| [Linternas animadas a partir de una partitura de concierto](#case-75) | Demo |
-| [Una escena de cocina USD en un render Direct3D 12](#case-76) | Demo |
+| [Linternas animadas a partir de una partitura de concierto](#case-74) | Demo |
+| [Una escena de cocina USD en un render Direct3D 12](#case-75) | Demo |
 
 <a id="case-13"></a>
 ### Caso 13: [LilyPond sincronizada con una sonata](https://x.com/imjustnewatai/status/2119919644836347926) (por [@imjustnewatai](https://x.com/imjustnewatai))
@@ -94,8 +94,8 @@ Type: Demo | Date: 2026-10-10
 
 ---
 
-<a id="case-75"></a>
-### Caso 75: [Linternas animadas a partir de una partitura de concierto](https://x.com/mhmazur/status/2096563272665211268) (por [@mhmazur](https://x.com/mhmazur))
+<a id="case-74"></a>
+### Caso 74: [Linternas animadas a partir de una partitura de concierto](https://x.com/mhmazur/status/2096563272665211268) (por [@mhmazur](https://x.com/mhmazur))
 
 **Python asigna eventos de puntuación según el movimiento de la linterna y el agua.**
 
@@ -120,8 +120,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-76"></a>
-### Caso 76: [Una escena de cocina USD en un render Direct3D 12](https://x.com/masafumi/status/2097662568265555973) (por [@masafumi](https://x.com/masafumi))
+<a id="case-75"></a>
+### Caso 75: [Una escena de cocina USD en un render Direct3D 12](https://x.com/masafumi/status/2097662568265555973) (por [@masafumi](https://x.com/masafumi))
 
 **La fuente demuestra el camino que rastrea el público USD Kitchen Set con un flujo de trabajo de rendimiento Direct3D 12 y graba la escena en tiempo real.**
 

@@ -11,8 +11,8 @@
 | [Taktweise Partitur für Chorübungen](#case-15) | Demo |
 | [Erstellen Sie eine Konzeptszene für ein KI-Rechenzentrum mit Ausrüstung und Top-Animation](#case-16) | Demo |
 | [Ein Jahrhundert Filmgenres in Bewegung](#case-17) | Demo |
-| [Laternen animiert aus einer Konzertpartitur](#case-75) | Demo |
-| [Eine US-Dollar-Küchengeschichte in einem Direct3D 12-Render](#case-76) | Demo |
+| [Laternen animiert aus einer Konzertpartitur](#case-74) | Demo |
+| [Eine US-Dollar-Küchengeschichte in einem Direct3D 12-Render](#case-75) | Demo |
 
 <a id="case-13"></a>
 ### Fall 13: [LilyPond Notation synchronisiert zu einer Sonate](https://x.com/imjustnewatai/status/2119919644836347926) (von [@imjustnewatai](https://x.com/imjustnewatai))
@@ -90,8 +90,8 @@ Type: Demo | Date: 2026-10-10
 
 ---
 
-<a id="case-75"></a>
-### Fall 75: [Laternen animiert aus einer Konzertpartitur](https://x.com/mhmazur/status/2096563272665211268) (von [@mhmazur](https://x.com/mhmazur))
+<a id="case-74"></a>
+### Fall 74: [Laternen animiert aus einer Konzertpartitur](https://x.com/mhmazur/status/2096563272665211268) (von [@mhmazur](https://x.com/mhmazur))
 
 **Python ordnet Punkteereignisse der Laternen- und Wasserbewegung zu.**
 
@@ -115,8 +115,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-76"></a>
-### Fall 76: [Eine US-Dollar-Küchengeschichte in einem Direct3D 12-Render](https://x.com/masafumi/status/2097662568265555973) (von [@masafumi](https://x.com/masafumi))
+<a id="case-75"></a>
+### Fall 75: [Eine US-Dollar-Küchengeschichte in einem Direct3D 12-Render](https://x.com/masafumi/status/2097662568265555973) (von [@masafumi](https://x.com/masafumi))
 
 **Die Quelle zeigt den Weg, der den öffentlichen USD Kitchen Set mit einem Direct3D 12 Rendering Workflow verfolgt und die Real-Time-Szenen registriert.**
 

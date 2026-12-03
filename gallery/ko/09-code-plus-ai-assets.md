@@ -11,42 +11,42 @@
 | [캐릭터 컨셉부터 리깅, 애니메이션까지 멀티툴 제작](#case-40) | Integration |
 | [경로 기반 예측은 CapCut에서 완료되었습니다.](#case-41) | Integration |
 | [Roadster 사전 시각화 및 생성적 마무리](#case-42) | Integration |
-| [3D 협곡 자동차 미리보기로 Seedance 영상 제한](#case-191) | Integration |
-| [고대 인도 왕국의 3D 세계를 비디오로 변환](#case-192) | Integration |
-| [암호화 된 피라미드가 마지막 지자 촬영을 안내합니다.](#case-193) | Integration |
-| [Blender 지오메트리](#case-194) | Integration |
-| [WaveSpeed MCP를 통해 Blender 감독과 Seedance 필름을 연결합니다.](#case-195) | Integration |
-| [Astra 및 Dreamina를 사용하여 기하학적 모델을 완성된 영화로 렌더링](#case-196) | Integration |
-| [코딩된 그래픽과 생성된 장면이 포함된 인비디오 프로모션](#case-197) | Integration |
-| [GPT-6 Astra 및 Blender를 사용하여 도쿄 거리 장면 및 공중 충돌 장면을 만듭니다.](#case-198) | Integration |
-| [라이브 방송 중 세부 모델 및 블록 비디오 미리보기 비교](#case-199) | Integration |
-| [는 곡선 건물 흰색 모델을 코코넛 숲 건물로 렌더링합니다.](#case-200) | Integration |
-| [인체 화학의 층위를 여행하는 30초짜리 비디오 제작](#case-201) | Integration |
-| [화석 데이터에서 익룡 복원 및 애니메이션](#case-202) | Integration |
-| [Astra는 AI 영화 제작에서 공간 계획을 주도합니다.](#case-203) | Integration |
-| [Dreamina 러프 모델을 전체 비디오 챌린지로 테스트](#case-204) | Integration |
-| [GPT-6 Astra Dreamina를 사용하여 Blender로 기하학을 작성하고 3D 비디오를 생성합니다.](#case-205) | Integration |
-| [Seedance 비디오 렌더링을 위한 블렌더 기하학을 생성하기 위한 GPT-6 Astra 공간 워크플로우](#case-206) | Integration |
-| [비디오 생성 시 대략적인 모델 동작의 제약 조건을 테스트합니다.](#case-207) | Integration |
-| [DaVinci Resolve에서 합성된 투명한 모션 그래픽](#case-208) | Integration |
-| [는 Blender의 대략적인 레이아웃에서 시네마 렌즈로 발전합니다.](#case-209) | Integration |
-| [Blender 및 비디오 생성 파이프라인을 통해 절차적 3D 장면 구축](#case-210) | Integration |
-| [Blender에서 다중 장면 및 다중 스타일 비디오 클립 렌더링](#case-211) | Integration |
-| [서부 장면의 기하학적 구조를 동영상 클립으로 만들기 Blender](#case-212) | Integration |
-| [스토리보드부터 편집까지 애니메이션 칼싸움](#case-213) | Integration |
-| [Astra 인코딩된 형상 및 Blender를 통해 비디오로 렌더링](#case-214) | Integration |
-| [Astra로 인코딩된 형상 및 Blender 및 Dreamina로 렌더링됨](#case-215) | Integration |
-| [Astra와 Dreamina를 사용하여 Blender 흰색 모델을 완성된 필름으로 렌더링](#case-216) | Integration |
-| [Astra 기하학적 모델링 및 Seedance 비디오 렌더링 워크플로우](#case-217) | Integration |
-| [Blender 그레이 모델을 영화 같은 영상으로](#case-218) | Integration |
-| [Astra를 사용하여 Blender에서 전투 장면 사전 시각화](#case-219) | Integration |
-| [Blender 애니메이션을 웅장한 비디오로](#case-220) | Integration |
-| [, Dreamina 러프 모델 렌더링 파이프라인 테스트](#case-221) | Integration |
-| [Blender 지오메트리](#case-222) | Integration |
-| [는 Blender 블록아웃을 Five Cats Neon 콘서트 비디오로 전환합니다.](#case-223) | Integration |
-| [Blender를 사용하여 공간과 렌즈를 사전 설정하고 비디오를 생성합니다.](#case-224) | Integration |
-| [복숭아 정원을 모델로 하고 편집 중 30초짜리 단편영화를 완성했습니다.](#case-225) | Integration |
-| [는 Astra를 사용하여 Blender 비디오 렌즈 모션 설계를 지원합니다.](#case-226) | Integration |
+| [3D 협곡 자동차 미리보기로 Seedance 영상 제한](#case-182) | Integration |
+| [고대 인도 왕국의 3D 세계를 비디오로 변환](#case-183) | Integration |
+| [암호화 된 피라미드가 마지막 지자 촬영을 안내합니다.](#case-184) | Integration |
+| [Blender 지오메트리](#case-185) | Integration |
+| [WaveSpeed MCP를 통해 Blender 감독과 Seedance 필름을 연결합니다.](#case-186) | Integration |
+| [Astra 및 Dreamina를 사용하여 기하학적 모델을 완성된 영화로 렌더링](#case-187) | Integration |
+| [코딩된 그래픽과 생성된 장면이 포함된 인비디오 프로모션](#case-188) | Integration |
+| [GPT-6 Astra 및 Blender를 사용하여 도쿄 거리 장면 및 공중 충돌 장면을 만듭니다.](#case-189) | Integration |
+| [라이브 방송 중 세부 모델 및 블록 비디오 미리보기 비교](#case-190) | Integration |
+| [는 곡선 건물 흰색 모델을 코코넛 숲 건물로 렌더링합니다.](#case-191) | Integration |
+| [인체 화학의 층위를 여행하는 30초짜리 비디오 제작](#case-192) | Integration |
+| [화석 데이터에서 익룡 복원 및 애니메이션](#case-193) | Integration |
+| [Astra는 AI 영화 제작에서 공간 계획을 주도합니다.](#case-194) | Integration |
+| [Dreamina 러프 모델을 전체 비디오 챌린지로 테스트](#case-195) | Integration |
+| [GPT-6 Astra Dreamina를 사용하여 Blender로 기하학을 작성하고 3D 비디오를 생성합니다.](#case-196) | Integration |
+| [Seedance 비디오 렌더링을 위한 블렌더 기하학을 생성하기 위한 GPT-6 Astra 공간 워크플로우](#case-197) | Integration |
+| [비디오 생성 시 대략적인 모델 동작의 제약 조건을 테스트합니다.](#case-198) | Integration |
+| [DaVinci Resolve에서 합성된 투명한 모션 그래픽](#case-199) | Integration |
+| [는 Blender의 대략적인 레이아웃에서 시네마 렌즈로 발전합니다.](#case-200) | Integration |
+| [Blender 및 비디오 생성 파이프라인을 통해 절차적 3D 장면 구축](#case-201) | Integration |
+| [Blender에서 다중 장면 및 다중 스타일 비디오 클립 렌더링](#case-202) | Integration |
+| [서부 장면의 기하학적 구조를 동영상 클립으로 만들기 Blender](#case-203) | Integration |
+| [스토리보드부터 편집까지 애니메이션 칼싸움](#case-204) | Integration |
+| [Astra 인코딩된 형상 및 Blender를 통해 비디오로 렌더링](#case-205) | Integration |
+| [Astra로 인코딩된 형상 및 Blender 및 Dreamina로 렌더링됨](#case-206) | Integration |
+| [Astra와 Dreamina를 사용하여 Blender 흰색 모델을 완성된 필름으로 렌더링](#case-207) | Integration |
+| [Astra 기하학적 모델링 및 Seedance 비디오 렌더링 워크플로우](#case-208) | Integration |
+| [Blender 그레이 모델을 영화 같은 영상으로](#case-209) | Integration |
+| [Astra를 사용하여 Blender에서 전투 장면 사전 시각화](#case-210) | Integration |
+| [Blender 애니메이션을 웅장한 비디오로](#case-211) | Integration |
+| [, Dreamina 러프 모델 렌더링 파이프라인 테스트](#case-212) | Integration |
+| [Blender 지오메트리](#case-213) | Integration |
+| [는 Blender 블록아웃을 Five Cats Neon 콘서트 비디오로 전환합니다.](#case-214) | Integration |
+| [Blender를 사용하여 공간과 렌즈를 사전 설정하고 비디오를 생성합니다.](#case-215) | Integration |
+| [복숭아 정원을 모델로 하고 편집 중 30초짜리 단편영화를 완성했습니다.](#case-216) | Integration |
+| [는 Astra를 사용하여 Blender 비디오 렌즈 모션 설계를 지원합니다.](#case-217) | Integration |
 
 <a id="case-38"></a>
 ### 사례 38: [GPT-6 Astra를 사용하여 장문의 AI 광고 비디오 자동화 프로세스 구축](https://x.com/EXM7777/status/2097713112250253528) (작성자 [@EXM7777](https://x.com/EXM7777))
@@ -127,8 +127,8 @@ Type: Integration | Date: 2026-10-26
 
 ---
 
-<a id="case-191"></a>
-### 사례 191: [3D 협곡 자동차 미리보기로 Seedance 영상 제한](https://x.com/JSFILMZ0412/status/2096577565695598727) (작성자 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-182"></a>
+### 사례 182: [3D 협곡 자동차 미리보기로 Seedance 영상 제한](https://x.com/JSFILMZ0412/status/2096577565695598727) (작성자 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **협곡 및 자동차 애니메이션 재생 및 Seedance 비디오 프로세스.**
 
@@ -145,8 +145,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-192"></a>
-### 사례 192: [고대 인도 왕국의 3D 세계를 비디오로 변환](https://x.com/karankendre/status/2097035475899064618) (작성자 [@karankendre](https://x.com/karankendre))
+<a id="case-183"></a>
+### 사례 183: [고대 인도 왕국의 3D 세계를 비디오로 변환](https://x.com/karankendre/status/2097035475899064618) (작성자 [@karankendre](https://x.com/karankendre))
 
 **Three.js 고대 인도 왕국과 Seedance 다시 그리기 비교. 저자는 Astra를 사용하여 Three.js 세계를 구축한 다음 화면 녹화를 Seedance2.5에 제출합니다.**
 
@@ -163,8 +163,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-193"></a>
-### 사례 193: [암호화 된 피라미드가 마지막 지자 촬영을 안내합니다.](https://x.com/higgsfield_ai/status/2096088339548115037) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-184"></a>
+### 사례 184: [암호화 된 피라미드가 마지막 지자 촬영을 안내합니다.](https://x.com/higgsfield_ai/status/2096088339548115037) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **GPT-6 Astra는 위대한 피라미드 장면의 지질을 제공하고, Seedance 2.5는 최종 이미지를 제공합니다.**
 
@@ -178,8 +178,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-194"></a>
-### 사례 194: [Blender 지오메트리](https://x.com/nrqa__/status/2097365909858082950) (작성자 [@nrqa__](https://x.com/nrqa__))
+<a id="case-185"></a>
+### 사례 185: [Blender 지오메트리](https://x.com/nrqa__/status/2097365909858082950) (작성자 [@nrqa__](https://x.com/nrqa__))
 
 **샷과 레이아웃이 잠긴 최종 렌더링된 비디오입니다.**
 
@@ -196,8 +196,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-195"></a>
-### 사례 195: [WaveSpeed MCP를 통해 Blender 감독과 Seedance 필름을 연결합니다.](https://x.com/wavespeed_ai/status/2097000693194170429) (작성자 [@wavespeed_ai](https://x.com/wavespeed_ai))
+<a id="case-186"></a>
+### 사례 186: [WaveSpeed MCP를 통해 Blender 감독과 Seedance 필름을 연결합니다.](https://x.com/wavespeed_ai/status/2097000693194170429) (작성자 [@wavespeed_ai](https://x.com/wavespeed_ai))
 
 **Astra는 장면을 생성하고 카메라를 제어한 후 Seedance2.5의 비디오 프로세스를 호출합니다.**
 
@@ -212,8 +212,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-196"></a>
-### 사례 196: [Astra 및 Dreamina를 사용하여 기하학적 모델을 완성된 영화로 렌더링](https://x.com/Parul_Gautam7/status/2097358081336410559) (작성자 [@Parul_Gautam7](https://x.com/Parul_Gautam7))
+<a id="case-187"></a>
+### 사례 187: [Astra 및 Dreamina를 사용하여 기하학적 모델을 완성된 영화로 렌더링](https://x.com/Parul_Gautam7/status/2097358081336410559) (작성자 [@Parul_Gautam7](https://x.com/Parul_Gautam7))
 
 **Dreamina가 생성한 최종 영상 영상.**
 
@@ -230,8 +230,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-197"></a>
-### 사례 197: [코딩된 그래픽과 생성된 장면이 포함된 인비디오 프로모션](https://x.com/invideoOfficial/status/2108294359854489728) (작성자 [@invideoOfficial](https://x.com/invideoOfficial))
+<a id="case-188"></a>
+### 사례 188: [코딩된 그래픽과 생성된 장면이 포함된 인비디오 프로모션](https://x.com/invideoOfficial/status/2108294359854489728) (작성자 [@invideoOfficial](https://x.com/invideoOfficial))
 
 **데모에서는 그래픽에 Claude Motion를 사용하고 추가 시각적 자산에 Invideo MCP를 사용합니다.**
 
@@ -244,8 +244,8 @@ Type: Integration | Date: 2026-10-08
 
 ---
 
-<a id="case-198"></a>
-### 사례 198: [GPT-6 Astra 및 Blender를 사용하여 도쿄 거리 장면 및 공중 충돌 장면을 만듭니다.](https://x.com/KanaWorks_AI/status/2097308830627733974) (작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-189"></a>
+### 사례 189: [GPT-6 Astra 및 Blender를 사용하여 도쿄 거리 장면 및 공중 충돌 장면을 만듭니다.](https://x.com/KanaWorks_AI/status/2097308830627733974) (작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **도쿄 도심 입체 장면, 비행기와 헬리콥터 충돌 장면 및 Seedance 2.5 영상 결과입니다.**
 
@@ -261,8 +261,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-199"></a>
-### 사례 199: [라이브 방송 중 세부 모델 및 블록 비디오 미리보기 비교](https://x.com/RealDavidIsrael/status/2097028838249079149) (작성자 [@RealDavidIsrael](https://x.com/RealDavidIsrael))
+<a id="case-190"></a>
+### 사례 190: [라이브 방송 중 세부 모델 및 블록 비디오 미리보기 비교](https://x.com/RealDavidIsrael/status/2097028838249079149) (작성자 [@RealDavidIsrael](https://x.com/RealDavidIsrael))
 
 **캐릭터 미리보기와 블록얼터너티브의 Seedance 효과 비교.**
 
@@ -279,8 +279,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-200"></a>
-### 사례 200: [는 곡선 건물 흰색 모델을 코코넛 숲 건물로 렌더링합니다.](https://x.com/atulkumarzz/status/2096631667188457630) (작성자 [@atulkumarzz](https://x.com/atulkumarzz))
+<a id="case-191"></a>
+### 사례 191: [는 곡선 건물 흰색 모델을 코코넛 숲 건물로 렌더링합니다.](https://x.com/atulkumarzz/status/2096631667188457630) (작성자 [@atulkumarzz](https://x.com/atulkumarzz))
 
 **곡선형 건물의 흰색 형태가 코코넛 숲 환경과 대조를 이룹니다.**
 
@@ -295,8 +295,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-201"></a>
-### 사례 201: [인체 화학의 층위를 여행하는 30초짜리 비디오 제작](https://x.com/higgsfield/status/2097126175458181151) (작성자 [@higgsfield](https://x.com/higgsfield))
+<a id="case-192"></a>
+### 사례 192: [인체 화학의 층위를 여행하는 30초짜리 비디오 제작](https://x.com/higgsfield/status/2097126175458181151) (작성자 [@higgsfield](https://x.com/higgsfield))
 
 **아원자 입자를 원자, 분자 및 화합물로 플라이스루 시연합니다.**
 
@@ -312,8 +312,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-202"></a>
-### 사례 202: [화석 데이터에서 익룡 복원 및 애니메이션](https://x.com/KanaWorks_AI/status/2097190860685500769) (작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-193"></a>
+### 사례 193: [화석 데이터에서 익룡 복원 및 애니메이션](https://x.com/KanaWorks_AI/status/2097190860685500769) (작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **익룡 두개골 3D 모델, ಜ ವ 체형 복원 및 애니메이션 영상입니다. 연구 논문, 박물관 자료, 화석 표본. 두개골의 형태와 비율을 분석한 후 Blender MCP를 활용하여 3차원 복원, 생물학적 형태와 영상을 재생성.**
 
@@ -328,8 +328,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-203"></a>
-### 사례 203: [Astra는 AI 영화 제작에서 공간 계획을 주도합니다.](https://x.com/Marco_Exito/status/2097379633255854482) (작성자 [@Marco_Exito](https://x.com/Marco_Exito))
+<a id="case-194"></a>
+### 사례 194: [Astra는 AI 영화 제작에서 공간 계획을 주도합니다.](https://x.com/Marco_Exito/status/2097379633255854482) (작성자 [@Marco_Exito](https://x.com/Marco_Exito))
 
 **Seedance 2.5로 렌더링되고 CapCut PC로 처리된 비디오 영상입니다.**
 
@@ -345,8 +345,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-204"></a>
-### 사례 204: [Dreamina 러프 모델을 전체 비디오 챌린지로 테스트](https://x.com/Nozelcode/status/2097006404582457627) (작성자 [@Nozelcode](https://x.com/Nozelcode))
+<a id="case-195"></a>
+### 사례 195: [Dreamina 러프 모델을 전체 비디오 챌린지로 테스트](https://x.com/Nozelcode/status/2097006404582457627) (작성자 [@Nozelcode](https://x.com/Nozelcode))
 
 **러프 모델의 시연과 카메라 레이아웃을 유지한 Seedance 필름입니다. 저자는 그 어려움을 설명합니다.**
 
@@ -363,8 +363,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-205"></a>
-### 사례 205: [GPT-6 Astra Dreamina를 사용하여 Blender로 기하학을 작성하고 3D 비디오를 생성합니다.](https://x.com/riyazmd774/status/2097347162636218630) (작성자 [@riyazmd774](https://x.com/riyazmd774))
+<a id="case-196"></a>
+### 사례 196: [GPT-6 Astra Dreamina를 사용하여 Blender로 기하학을 작성하고 3D 비디오를 생성합니다.](https://x.com/riyazmd774/status/2097347162636218630) (작성자 [@riyazmd774](https://x.com/riyazmd774))
 
 **Seedance로 렌더링한 완성된 영상 2.5.**
 
@@ -381,8 +381,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-206"></a>
-### 사례 206: [Seedance 비디오 렌더링을 위한 블렌더 기하학을 생성하기 위한 GPT-6 Astra 공간 워크플로우](https://x.com/Div_pradeep/status/2097355403172749353) (작성자 [@Div_pradeep](https://x.com/Div_pradeep))
+<a id="case-197"></a>
+### 사례 197: [Seedance 비디오 렌더링을 위한 블렌더 기하학을 생성하기 위한 GPT-6 Astra 공간 워크플로우](https://x.com/Div_pradeep/status/2097355403172749353) (작성자 [@Div_pradeep](https://x.com/Div_pradeep))
 
 **코딩된 기하학의 Astra 생성, Blender 장면 설정부터 Seedance 2.5의 최종 렌더링까지의 비디오 제작 프로세스.**
 
@@ -397,8 +397,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-207"></a>
-### 사례 207: [비디오 생성 시 대략적인 모델 동작의 제약 조건을 테스트합니다.](https://x.com/YuanA41755085/status/2096828107512787243) (작성자 [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-198"></a>
+### 사례 198: [비디오 생성 시 대략적인 모델 동작의 제약 조건을 테스트합니다.](https://x.com/YuanA41755085/status/2096828107512787243) (작성자 [@YuanA41755085](https://x.com/YuanA41755085))
 
 **Tripo3D 모델, Astra Blender 수정, Seedance 생성으로 구성된 액션 영상 테스트입니다. 모델은 먼저 Tripo3D로 생성된 다음 Blender에서 Astra로 수정되고 마지막으로 Seedance로 비디오가 생성됩니다. 저자는 완성된 영화가 이전 영화에 비해 개선되었다고 생각합니다.**
 
@@ -412,8 +412,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-208"></a>
-### 사례 208: [DaVinci Resolve에서 합성된 투명한 모션 그래픽](https://x.com/AIWarper/status/2108742919607972053) (작성자 [@AIWarper](https://x.com/AIWarper))
+<a id="case-199"></a>
+### 사례 199: [DaVinci Resolve에서 합성된 투명한 모션 그래픽](https://x.com/AIWarper/status/2108742919607972053) (작성자 [@AIWarper](https://x.com/AIWarper))
 
 **저자는 장면 블록아웃과 Seedance를 사용하여 보고한 다음 투명 효과 레이어에 Claude Motion를 사용합니다.**
 
@@ -426,8 +426,8 @@ Type: Integration | Date: 2026-10-10
 
 ---
 
-<a id="case-209"></a>
-### 사례 209: [는 Blender의 대략적인 레이아웃에서 시네마 렌즈로 발전합니다.](https://x.com/TopviewAIhq/status/2096239357586010498) (작성자 [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-200"></a>
+### 사례 200: [는 Blender의 대략적인 레이아웃에서 시네마 렌즈로 발전합니다.](https://x.com/TopviewAIhq/status/2096239357586010498) (작성자 [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **거친 장면부터 모델링, 카메라 움직임, 최종 영상까지.**
 
@@ -443,8 +443,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-210"></a>
-### 사례 210: [Blender 및 비디오 생성 파이프라인을 통해 절차적 3D 장면 구축](https://x.com/rewind02/status/2097318867777224824) (작성자 [@rewind02](https://x.com/rewind02))
+<a id="case-201"></a>
+### 사례 201: [Blender 및 비디오 생성 파이프라인을 통해 절차적 3D 장면 구축](https://x.com/rewind02/status/2097318867777224824) (작성자 [@rewind02](https://x.com/rewind02))
 
 **캐릭터 리깅, 조명 및 절차적 세부 사항을 갖춘 3D 장면 및 플레이블라스트. 먼저 기본 지오메트리로 장면 블록아웃을 수행한 다음 캐릭터 리깅 및 역운동학을 추가하고 플레이블라스트를 렌더링하여 샷을 확인한 다음 마지막으로 자세한 샷 설명을 생성하여 Seedance 2.5에 전달합니다.**
 
@@ -458,8 +458,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-211"></a>
-### 사례 211: [Blender에서 다중 장면 및 다중 스타일 비디오 클립 렌더링](https://x.com/gokayfem/status/2097388624178250123) (작성자 [@gokayfem](https://x.com/gokayfem))
+<a id="case-202"></a>
+### 사례 202: [Blender에서 다중 장면 및 다중 스타일 비디오 클립 렌더링](https://x.com/gokayfem/status/2097388624178250123) (작성자 [@gokayfem](https://x.com/gokayfem))
 
 **3개 장면, 4개 스타일의 15초짜리 1080p 비디오 영상입니다. 1분 이내에 렌더링됨.**
 
@@ -474,8 +474,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-212"></a>
-### 사례 212: [서부 장면의 기하학적 구조를 동영상 클립으로 만들기 Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (작성자 [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-203"></a>
+### 사례 203: [서부 장면의 기하학적 구조를 동영상 클립으로 만들기 Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (작성자 [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **는 서부 장면을 편집하고 샷 시퀀스를 완성할 수 있습니다.**
 
@@ -491,8 +491,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-213"></a>
-### 사례 213: [스토리보드부터 편집까지 애니메이션 칼싸움](https://x.com/higgsfield_ai/status/2096352124754104618) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-204"></a>
+### 사례 204: [스토리보드부터 편집까지 애니메이션 칼싸움](https://x.com/higgsfield_ai/status/2096352124754104618) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **캐릭터와 장면의 연속성을 유지하는 애니메이션 검투 단편영화. 간략한 설명은 Blender 미리보기로 전송되어 영상으로 재생성되고 편집되었습니다.**
 
@@ -507,8 +507,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-214"></a>
-### 사례 214: [Astra 인코딩된 형상 및 Blender를 통해 비디오로 렌더링](https://x.com/Itx_amelia1/status/2097368252951458030) (작성자 [@Itx_amelia1](https://x.com/Itx_amelia1))
+<a id="case-205"></a>
+### 사례 205: [Astra 인코딩된 형상 및 Blender를 통해 비디오로 렌더링](https://x.com/Itx_amelia1/status/2097368252951458030) (작성자 [@Itx_amelia1](https://x.com/Itx_amelia1))
 
 **Dreamina의 최종 비디오 렌더링.**
 
@@ -525,8 +525,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-215"></a>
-### 사례 215: [Astra로 인코딩된 형상 및 Blender 및 Dreamina로 렌더링됨](https://x.com/Jackson_00jk/status/2097368601972154755) (작성자 [@Jackson_00jk](https://x.com/Jackson_00jk))
+<a id="case-206"></a>
+### 사례 206: [Astra로 인코딩된 형상 및 Blender 및 Dreamina로 렌더링됨](https://x.com/Jackson_00jk/status/2097368601972154755) (작성자 [@Jackson_00jk](https://x.com/Jackson_00jk))
 
 **Dreamina에서 생성된 최종 렌더링 이미지 또는 비디오.**
 
@@ -541,8 +541,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-216"></a>
-### 사례 216: [Astra와 Dreamina를 사용하여 Blender 흰색 모델을 완성된 필름으로 렌더링](https://x.com/socialwithaayan/status/2097357944149155908) (작성자 [@socialwithaayan](https://x.com/socialwithaayan))
+<a id="case-207"></a>
+### 사례 207: [Astra와 Dreamina를 사용하여 Blender 흰색 모델을 완성된 필름으로 렌더링](https://x.com/socialwithaayan/status/2097357944149155908) (작성자 [@socialwithaayan](https://x.com/socialwithaayan))
 
 **Blender 지오메트리 모델을 기반으로 생성된 최종 비디오 장면.**
 
@@ -559,8 +559,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-217"></a>
-### 사례 217: [Astra 기하학적 모델링 및 Seedance 비디오 렌더링 워크플로우](https://x.com/Hacknaut/status/2097366918474924180) (작성자 [@Hacknaut](https://x.com/Hacknaut))
+<a id="case-208"></a>
+### 사례 208: [Astra 기하학적 모델링 및 Seedance 비디오 렌더링 워크플로우](https://x.com/Hacknaut/status/2097366918474924180) (작성자 [@Hacknaut](https://x.com/Hacknaut))
 
 **Blender 클레이 모델과 Dreamina Seedance 2.5 최종 렌더링 영상입니다.**
 
@@ -577,8 +577,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-218"></a>
-### 사례 218: [Blender 그레이 모델을 영화 같은 영상으로](https://x.com/Deevid_AI/status/2095919830423498910) (작성자 [@Deevid_AI](https://x.com/Deevid_AI))
+<a id="case-209"></a>
+### 사례 209: [Blender 그레이 모델을 영화 같은 영상으로](https://x.com/Deevid_AI/status/2095919830423498910) (작성자 [@Deevid_AI](https://x.com/Deevid_AI))
 
 **Blender 그레이 모델을 영화 같은 영상으로.**
 
@@ -594,8 +594,8 @@ Type: Integration | Date: 2026-09-04
 
 ---
 
-<a id="case-219"></a>
-### 사례 219: [Astra를 사용하여 Blender에서 전투 장면 사전 시각화](https://x.com/JSFILMZ0412/status/2097701958400323722) (작성자 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-210"></a>
+### 사례 210: [Astra를 사용하여 Blender에서 전투 장면 사전 시각화](https://x.com/JSFILMZ0412/status/2097701958400323722) (작성자 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **Blender 전투씬 공간 미리보기와 Seedance 실생활 스타일 영상입니다.**
 
@@ -612,8 +612,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-220"></a>
-### 사례 220: [Blender 애니메이션을 웅장한 비디오로](https://x.com/jerrod_lew/status/2096344802371703116) (작성자 [@jerrod_lew](https://x.com/jerrod_lew))
+<a id="case-211"></a>
+### 사례 211: [Blender 애니메이션을 웅장한 비디오로](https://x.com/jerrod_lew/status/2096344802371703116) (작성자 [@jerrod_lew](https://x.com/jerrod_lew))
 
 **Blender 3D 장면 및 키프레임 MP4는 Magnific에서 사후 처리되었습니다.**
 
@@ -630,8 +630,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-221"></a>
-### 사례 221: [, Dreamina 러프 모델 렌더링 파이프라인 테스트](https://x.com/heytafsirul/status/2096628093209510143) (작성자 [@heytafsirul](https://x.com/heytafsirul))
+<a id="case-212"></a>
+### 사례 212: [, Dreamina 러프 모델 렌더링 파이프라인 테스트](https://x.com/heytafsirul/status/2096628093209510143) (작성자 [@heytafsirul](https://x.com/heytafsirul))
 
 **Blender 러프 모델 출력 영상은 드리미나를 통해 출력됩니다.**
 
@@ -648,8 +648,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-222"></a>
-### 사례 222: [Blender 지오메트리](https://x.com/ayniikapoor/status/2097366179639927081) (작성자 [@ayniikapoor](https://x.com/ayniikapoor))
+<a id="case-213"></a>
+### 사례 213: [Blender 지오메트리](https://x.com/ayniikapoor/status/2097366179639927081) (작성자 [@ayniikapoor](https://x.com/ayniikapoor))
 
 **푸티지와 레이아웃이 잠긴 상태로 비디오가 완성되었습니다.**
 
@@ -666,8 +666,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-223"></a>
-### 사례 223: [는 Blender 블록아웃을 Five Cats Neon 콘서트 비디오로 전환합니다.](https://x.com/PixVerse/status/2097716985077576159) (작성자 [@PixVerse](https://x.com/PixVerse))
+<a id="case-214"></a>
+### 사례 214: [는 Blender 블록아웃을 Five Cats Neon 콘서트 비디오로 전환합니다.](https://x.com/PixVerse/status/2097716985077576159) (작성자 [@PixVerse](https://x.com/PixVerse))
 
 **조명, 스크린, 고양이 연주자 5명이 등장하는 네온 콘서트 영상.**
 
@@ -682,8 +682,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-224"></a>
-### 사례 224: [Blender를 사용하여 공간과 렌즈를 사전 설정하고 비디오를 생성합니다.](https://x.com/Chengzilhy/status/2097842854467117446) (작성자 [@Chengzilhy](https://x.com/Chengzilhy))
+<a id="case-215"></a>
+### 사례 215: [Blender를 사용하여 공간과 렌즈를 사전 설정하고 비디오를 생성합니다.](https://x.com/Chengzilhy/status/2097842854467117446) (작성자 [@Chengzilhy](https://x.com/Chengzilhy))
 
 **Blender로 생성된 3D 모듈과 Seedance로 생성된 영상 2.5.**
 
@@ -700,8 +700,8 @@ Type: Integration | Date: 2026-09-10
 
 ---
 
-<a id="case-225"></a>
-### 사례 225: [복숭아 정원을 모델로 하고 편집 중 30초짜리 단편영화를 완성했습니다.](https://x.com/nicekate8888/status/2096280438717448531) (작성자 [@nicekate8888](https://x.com/nicekate8888))
+<a id="case-216"></a>
+### 사례 216: [복숭아 정원을 모델로 하고 편집 중 30초짜리 단편영화를 완성했습니다.](https://x.com/nicekate8888/status/2096280438717448531) (작성자 [@nicekate8888](https://x.com/nicekate8888))
 
 **Blender 장면, 렌즈 이동 1분, 미세 편집 30초.**
 
@@ -717,8 +717,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-226"></a>
-### 사례 226: [는 Astra를 사용하여 Blender 비디오 렌즈 모션 설계를 지원합니다.](https://x.com/opener_ai/status/2097480803605418307) (작성자 [@opener_ai](https://x.com/opener_ai))
+<a id="case-217"></a>
+### 사례 217: [는 Astra를 사용하여 Blender 비디오 렌즈 모션 설계를 지원합니다.](https://x.com/opener_ai/status/2097480803605418307) (작성자 [@opener_ai](https://x.com/opener_ai))
 
 **참조용으로 사용되는 렌즈 동작 및 카메라 경로입니다. 자산을 Hedra로 가져오고 Seedance 2.5를 사용하여 렌더링했습니다. 결과적인 렌즈 모션은 거칠지만 유용하고 세밀하게 조정되었으며 작성자는 이것이 비디오 모션 디자인에 매우 적합하다고 생각합니다.**
 

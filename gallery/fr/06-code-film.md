@@ -11,29 +11,29 @@
 | [Blender Court métrage en arrière-salle](#case-25) | Demo |
 | [Un court métrage narratif entièrement codé](#case-26) | Demo |
 | [Une créature jouant du piano et un chat noir](#case-27) | Demo |
-| [Le progrès humain et les 30 prochaines années](#case-120) | Demo |
-| [Une histoire de dinosaures au crayon](#case-121) | Demo |
-| [Un court métrage d'animation de 83 secondes réalisé par des équipes d'agents](#case-122) | Demo |
-| [Renards, oiseaux en papier et son écrit en Python](#case-123) | Demo |
-| [Un incident imaginaire de Hugging Face](#case-124) | Demo |
-| [Un robot géant attrape un météore](#case-125) | Demo |
-| [Une animation de 42 secondes dans un moteur de rendu HTML](#case-126) | Demo |
-| [Un court assemblé avec JavaScript et Python](#case-127) | Demo |
-| [Huit mondes dans un court métrage Three.js de deux minutes](#case-128) | Demo |
-| [Une histoire de la civilisation rendue par code](#case-129) | Demo |
-| [Une histoire cinématographique des sciences](#case-130) | Demo |
-| [Action de style anime rendue dans Three.js](#case-131) | Demo |
-| [Un oiseau mécanique prend vie](#case-132) | Demo |
-| [Histoire humaine dans les scènes procédurales](#case-133) | Demo |
-| [Six plans à travers un bazar de Bombay](#case-134) | Demo |
-| [Cadres Impact dans un short en forme de bâton](#case-135) | Demo |
-| [Clawd short avec planification et exécution séparées](#case-136) | Demo |
-| [Utilisez Blender pour créer un court métrage du dernier train de la ville abandonnée.](#case-137) | Demo |
-| [Organisez vos photos de voyage au Japon en vidéos Remotion](#case-138) | Demo |
-| [Court-métrage scène de rue en Bretagne](#case-139) | Demo |
-| [La balade du thé dans Three.js](#case-140) | Demo |
-| [Court métrage d'animation rendu par code](#case-141) | Demo |
-| [Quatre siècles de New York en voxels](#case-142) | Demo |
+| [Le progrès humain et les 30 prochaines années](#case-111) | Demo |
+| [Une histoire de dinosaures au crayon](#case-112) | Demo |
+| [Un court métrage d'animation de 83 secondes réalisé par des équipes d'agents](#case-113) | Demo |
+| [Renards, oiseaux en papier et son écrit en Python](#case-114) | Demo |
+| [Un incident imaginaire de Hugging Face](#case-115) | Demo |
+| [Un robot géant attrape un météore](#case-116) | Demo |
+| [Une animation de 42 secondes dans un moteur de rendu HTML](#case-117) | Demo |
+| [Un court assemblé avec JavaScript et Python](#case-118) | Demo |
+| [Huit mondes dans un court métrage Three.js de deux minutes](#case-119) | Demo |
+| [Une histoire de la civilisation rendue par code](#case-120) | Demo |
+| [Une histoire cinématographique des sciences](#case-121) | Demo |
+| [Action de style anime rendue dans Three.js](#case-122) | Demo |
+| [Un oiseau mécanique prend vie](#case-123) | Demo |
+| [Histoire humaine dans les scènes procédurales](#case-124) | Demo |
+| [Six plans à travers un bazar de Bombay](#case-125) | Demo |
+| [Cadres Impact dans un short en forme de bâton](#case-126) | Demo |
+| [Clawd short avec planification et exécution séparées](#case-127) | Demo |
+| [Utilisez Blender pour créer un court métrage du dernier train de la ville abandonnée.](#case-128) | Demo |
+| [Organisez vos photos de voyage au Japon en vidéos Remotion](#case-129) | Demo |
+| [Court-métrage scène de rue en Bretagne](#case-130) | Demo |
+| [La balade du thé dans Three.js](#case-131) | Demo |
+| [Court métrage d'animation rendu par code](#case-132) | Demo |
+| [Quatre siècles de New York en voxels](#case-133) | Demo |
 
 <a id="case-23"></a>
 ### Cas 23: [La vie d'une mouche des fruits dans JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (par [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -114,8 +114,8 @@ Type: Demo | Date: 2026-09-25
 
 ---
 
-<a id="case-120"></a>
-### Cas 120: [Le progrès humain et les 30 prochaines années](https://x.com/imjustnewatai/status/2106081142143168580) (par [@imjustnewatai](https://x.com/imjustnewatai))
+<a id="case-111"></a>
+### Cas 111: [Le progrès humain et les 30 prochaines années](https://x.com/imjustnewatai/status/2106081142143168580) (par [@imjustnewatai](https://x.com/imjustnewatai))
 
 **La source montre un film d'animation de trois minutes avec une musique originale, réalisé à partir d'un bref selon son auteur.**
 
@@ -136,8 +136,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-121"></a>
-### Cas 121: [Une histoire de dinosaures au crayon](https://x.com/kevin_t_ngo/status/2104638743634391408) (par [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+<a id="case-112"></a>
+### Cas 112: [Une histoire de dinosaures au crayon](https://x.com/kevin_t_ngo/status/2104638743634391408) (par [@kevin_t_ngo](https://x.com/kevin_t_ngo))
 
 **Le créateur dit que Sonnet 5.5 a dessiné les images animées dans JavaScript pour ce film en moins d'une minute.**
 
@@ -150,8 +150,8 @@ Type: Demo | Date: 2026-09-28
 
 ---
 
-<a id="case-122"></a>
-### Cas 122: [Un court métrage d'animation de 83 secondes réalisé par des équipes d'agents](https://x.com/0xMovez/status/2117987052419428576) (par [@0xMovez](https://x.com/0xMovez))
+<a id="case-113"></a>
+### Cas 113: [Un court métrage d'animation de 83 secondes réalisé par des équipes d'agents](https://x.com/0xMovez/status/2117987052419428576) (par [@0xMovez](https://x.com/0xMovez))
 
 **L'auteur rapporte un travail parallèle de huit équipes et environ trois heures pour un résultat rendu par le code.**
 
@@ -165,8 +165,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-123"></a>
-### Cas 123: [Renards, oiseaux en papier et son écrit en Python](https://x.com/chetaslua/status/2117224839010459987) (par [@chetaslua](https://x.com/chetaslua))
+<a id="case-114"></a>
+### Cas 114: [Renards, oiseaux en papier et son écrit en Python](https://x.com/chetaslua/status/2117224839010459987) (par [@chetaslua](https://x.com/chetaslua))
 
 **L'auteur attribue à Fable 5.5 la génération des images, de la partition et des effets dans Python pour un court métrage de 66 secondes.**
 
@@ -181,8 +181,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-124"></a>
-### Cas 124: [Un incident imaginaire de Hugging Face](https://x.com/chetaslua/status/2105884276864782557) (par [@chetaslua](https://x.com/chetaslua))
+<a id="case-115"></a>
+### Cas 115: [Un incident imaginaire de Hugging Face](https://x.com/chetaslua/status/2105884276864782557) (par [@chetaslua](https://x.com/chetaslua))
 
 **La source identifie le code et Blender comme pipeline visuel, avec ElevenLabs fourni pour l'audio parlé.**
 
@@ -196,8 +196,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-125"></a>
-### Cas 125: [Un robot géant attrape un météore](https://x.com/seeconvm/status/2119052317227987018) (par [@seeconvm](https://x.com/seeconvm))
+<a id="case-116"></a>
+### Cas 116: [Un robot géant attrape un météore](https://x.com/seeconvm/status/2119052317227987018) (par [@seeconvm](https://x.com/seeconvm))
 
 **Le créateur signale un court métrage contenant uniquement du code et décrit la répartition de la production entre six équipes d'agents.**
 
@@ -210,8 +210,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-126"></a>
-### Cas 126: [Une animation de 42 secondes dans un moteur de rendu HTML](https://x.com/0xMovez/status/2117700681867903169) (par [@0xMovez](https://x.com/0xMovez))
+<a id="case-117"></a>
+### Cas 117: [Une animation de 42 secondes dans un moteur de rendu HTML](https://x.com/0xMovez/status/2117700681867903169) (par [@0xMovez](https://x.com/0xMovez))
 
 **Le court métrage Three.js utilise des images rendues en code et en son synthétisé, selon son créateur.**
 
@@ -225,8 +225,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-127"></a>
-### Cas 127: [Un court assemblé avec JavaScript et Python](https://x.com/devteamdrew/status/2118008142403649662) (par [@devteamdrew](https://x.com/devteamdrew))
+<a id="case-118"></a>
+### Cas 118: [Un court assemblé avec JavaScript et Python](https://x.com/devteamdrew/status/2118008142403649662) (par [@devteamdrew](https://x.com/devteamdrew))
 
 **Le créateur rapporte des trames générées par le code et une production de 19 heures entre plusieurs équipes d'agents.**
 
@@ -240,8 +240,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-128"></a>
-### Cas 128: [Huit mondes dans un court métrage Three.js de deux minutes](https://x.com/0xMovez/status/2121001440470577157) (par [@0xMovez](https://x.com/0xMovez))
+<a id="case-119"></a>
+### Cas 119: [Huit mondes dans un court métrage Three.js de deux minutes](https://x.com/0xMovez/status/2121001440470577157) (par [@0xMovez](https://x.com/0xMovez))
 
 **Le créateur rapporte 16 prises de vue et environ 3 000 images rendues, avec les visuels réalisés en Three.js.**
 
@@ -255,8 +255,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-129"></a>
-### Cas 129: [Une histoire de la civilisation rendue par code](https://x.com/ziwenxu_/status/2105983571848741045) (par [@ziwenxu_](https://x.com/ziwenxu_))
+<a id="case-120"></a>
+### Cas 120: [Une histoire de la civilisation rendue par code](https://x.com/ziwenxu_/status/2105983571848741045) (par [@ziwenxu_](https://x.com/ziwenxu_))
 
 **La vidéo présente une brève histoire depuis les débuts de la civilisation jusqu'à nos jours.**
 
@@ -279,8 +279,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-130"></a>
-### Cas 130: [Une histoire cinématographique des sciences](https://x.com/DeryaTR_/status/2119974354260013293) (par [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-121"></a>
+### Cas 121: [Une histoire cinématographique des sciences](https://x.com/DeryaTR_/status/2119974354260013293) (par [@DeryaTR_](https://x.com/DeryaTR_))
 
 **Un film 3D suit les découvertes scientifiques depuis les débuts de l'histoire jusqu'à un avenir spéculatif.**
 
@@ -293,8 +293,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-131"></a>
-### Cas 131: [Action de style anime rendue dans Three.js](https://x.com/anstapnever/status/2119772039037014524) (par [@anstapnever](https://x.com/anstapnever))
+<a id="case-122"></a>
+### Cas 122: [Action de style anime rendue dans Three.js](https://x.com/anstapnever/status/2119772039037014524) (par [@anstapnever](https://x.com/anstapnever))
 
 **L'auteur décrit une séquence animée de 78 secondes construite avec Three.js sans génération d'image source.**
 
@@ -308,8 +308,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-132"></a>
-### Cas 132: [Un oiseau mécanique prend vie](https://x.com/camperaigg/status/2117666378174050352) (par [@camperaigg](https://x.com/camperaigg))
+<a id="case-123"></a>
+### Cas 123: [Un oiseau mécanique prend vie](https://x.com/camperaigg/status/2117666378174050352) (par [@camperaigg](https://x.com/camperaigg))
 
 **L'auteur rapporte avoir demandé à Claude Code un court métrage de 60 secondes combinant art de la scène, animation et musique.**
 
@@ -322,8 +322,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-133"></a>
-### Cas 133: [Histoire humaine dans les scènes procédurales](https://x.com/blueemi99/status/2106041578204655748) (par [@blueemi99](https://x.com/blueemi99))
+<a id="case-124"></a>
+### Cas 124: [Histoire humaine dans les scènes procédurales](https://x.com/blueemi99/status/2106041578204655748) (par [@blueemi99](https://x.com/blueemi99))
 
 **Le créateur rapporte avoir généré les modèles et les scènes animées en code sur environ une heure.**
 
@@ -336,8 +336,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-134"></a>
-### Cas 134: [Six plans à travers un bazar de Bombay](https://x.com/higgsfield_ai/status/2119918834841010320) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-125"></a>
+### Cas 125: [Six plans à travers un bazar de Bombay](https://x.com/higgsfield_ai/status/2119918834841010320) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Le créateur rapporte avoir dessiné le bazar dans Three.js et découpé le résultat dans un film de 21,5 secondes.**
 
@@ -351,8 +351,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-135"></a>
-### Cas 135: [Cadres Impact dans un short en forme de bâton](https://x.com/camperaigg/status/2117717189059026969) (par [@camperaigg](https://x.com/camperaigg))
+<a id="case-126"></a>
+### Cas 126: [Cadres Impact dans un short en forme de bâton](https://x.com/camperaigg/status/2117717189059026969) (par [@camperaigg](https://x.com/camperaigg))
 
 **L'étude de mouvement utilise des cadres d'accents brusques lors d'un duel stylisé.**
 
@@ -375,8 +375,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-136"></a>
-### Cas 136: [Clawd short avec planification et exécution séparées](https://x.com/kloss_xyz/status/2119910613828980846) (par [@kloss_xyz](https://x.com/kloss_xyz))
+<a id="case-127"></a>
+### Cas 127: [Clawd short avec planification et exécution séparées](https://x.com/kloss_xyz/status/2119910613828980846) (par [@kloss_xyz](https://x.com/kloss_xyz))
 
 **L'auteur a utilisé Fable 5.2 pour le brief, Opus 5.5 pour la production et Blender avec Python pour les visuels.**
 
@@ -390,8 +390,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-137"></a>
-### Cas 137: [Utilisez Blender pour créer un court métrage du dernier train de la ville abandonnée.](https://x.com/pankajkumar_dev/status/2096523790884987199) (par [@pankajkumar_dev](https://x.com/pankajkumar_dev))
+<a id="case-128"></a>
+### Cas 128: [Utilisez Blender pour créer un court métrage du dernier train de la ville abandonnée.](https://x.com/pankajkumar_dev/status/2096523790884987199) (par [@pankajkumar_dev](https://x.com/pankajkumar_dev))
 
 **Court métrage sur le train de maintenance et scène Blender sous la pluie, le brouillard et l'architecture brutaliste.**
 
@@ -407,8 +407,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-138"></a>
-### Cas 138: [Organisez vos photos de voyage au Japon en vidéos Remotion](https://x.com/Firisis_/status/2096389164279214456) (par [@Firisis_](https://x.com/Firisis_))
+<a id="case-129"></a>
+### Cas 129: [Organisez vos photos de voyage au Japon en vidéos Remotion](https://x.com/Firisis_/status/2096389164279214456) (par [@Firisis_](https://x.com/Firisis_))
 
 **Une vidéo de voyage comprenant des cartes, des titres, des illustrations, des transitions et des bandes sonores.**
 
@@ -424,8 +424,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-139"></a>
-### Cas 139: [Court-métrage scène de rue en Bretagne](https://x.com/thomas_guilcher/status/2095845691373351276) (par [@thomas_guilcher](https://x.com/thomas_guilcher))
+<a id="case-130"></a>
+### Cas 130: [Court-métrage scène de rue en Bretagne](https://x.com/thomas_guilcher/status/2095845691373351276) (par [@thomas_guilcher](https://x.com/thomas_guilcher))
 
 **Court métrage sur une scène de rue en Bretagne.**
 
@@ -440,8 +440,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-140"></a>
-### Cas 140: [La balade du thé dans Three.js](https://x.com/chetaslua/status/2125253343480275008) (par [@chetaslua](https://x.com/chetaslua))
+<a id="case-131"></a>
+### Cas 131: [La balade du thé dans Three.js](https://x.com/chetaslua/status/2125253343480275008) (par [@chetaslua](https://x.com/chetaslua))
 
 **Le créateur attribue le clip à Three.js et ne signale aucun élément externe.**
 
@@ -453,8 +453,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-141"></a>
-### Cas 141: [Court métrage d'animation rendu par code](https://x.com/chetaslua/status/2125331978891461023) (par [@chetaslua](https://x.com/chetaslua))
+<a id="case-132"></a>
+### Cas 132: [Court métrage d'animation rendu par code](https://x.com/chetaslua/status/2125331978891461023) (par [@chetaslua](https://x.com/chetaslua))
 
 **Code pur, aucun actif externe utilisé.**
 
@@ -468,8 +468,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-142"></a>
-### Cas 142: [Quatre siècles de New York en voxels](https://x.com/LeeLinAI123/status/2125362983278682164) (par [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-133"></a>
+### Cas 133: [Quatre siècles de New York en voxels](https://x.com/LeeLinAI123/status/2125362983278682164) (par [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **Le créateur raconte l'utilisation d'environ 158.000 cubes dans une timeline codée de 30 secondes.**
 

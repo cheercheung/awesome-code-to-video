@@ -11,30 +11,30 @@
 | [Blender'de 1990'lardan kalma bir oyuncak reklamı](#case-3) | Demo |
 | [HTML, Machine Age tarzı yeniden yapım videosunu yayınladı](#case-4) | Demo |
 | [HyperFrames'te altı çizgi başlatma filmi kısa](#case-5) | Demo |
-| [Kodla işlenmiş otomotiv reklamı](#case-48) | Demo |
-| [Başlık kartları, bilgi grafikleri ve kapanış animasyonu](#case-49) | Demo |
-| [Bir HyperFrames yerel anlatım ile başlatıldı](#case-50) | Demo |
-| [Referans odaklı, kodlanmış lansman filmi](#case-51) | Demo |
-| [Tahrik malzemesi HyperFrames römork](#case-52) | Demo |
-| [Kimi K3.1, Three.js'de lansman videosu](#case-53) | Demo |
-| [Netflix'ten ilham alan marka videosu](#case-54) | Demo |
-| [Tek bir çalışma alanında üretilen lansman videosu](#case-55) | Demo |
-| [Çekimden bitirmeye kadar bir lansman iş akışı](#case-56) | Demo |
-| [Blender Haber programı açılış animasyonu](#case-57) | Demo |
-| [Animasyonlu marka maskotu](#case-58) | Demo |
-| [Kişisel tanıtım ve kayan medya kiti](#case-59) | Demo |
-| [3D olarak ayrılmış bir ürün arayüzü](#case-60) | Demo |
-| [Tamamen kodla oluşturulmuş bir ticari ürün](#case-61) | Demo |
-| [HyperFrames videoyu yayınla](#case-62) | Demo |
-| [Canvas akıllı saat reklamı ve TTS süreci](#case-63) | Demo |
-| [AntSeed'in Three.js'de lansmanı](#case-64) | Demo |
-| [Bir promosyon için aksaklık tipografisi](#case-65) | Demo |
-| [Remotion'de bir İhale İzci reklamı oluşturun](#case-66) | Demo |
-| [Bir hareket tasarımcısının brifinginden bir teaser](#case-67) | Demo |
-| [Three.js'de Orchestral lansman öncesi remiksi](#case-68) | Demo |
-| [AdCar TV için 30 ila 60 saniyelik bir tanıtım videosu oluşturun](#case-69) | Demo |
-| [J-POP 3.0 kitapları için 3D e-kitap reklamları oluşturun](#case-70) | Demo |
-| [24 saniyelik uzay temalı yayın kutlaması kısa filmi](#case-71) | Demo |
+| [Kodla işlenmiş otomotiv reklamı](#case-47) | Demo |
+| [Başlık kartları, bilgi grafikleri ve kapanış animasyonu](#case-48) | Demo |
+| [Bir HyperFrames yerel anlatım ile başlatıldı](#case-49) | Demo |
+| [Referans odaklı, kodlanmış lansman filmi](#case-50) | Demo |
+| [Tahrik malzemesi HyperFrames römork](#case-51) | Demo |
+| [Kimi K3.1, Three.js'de lansman videosu](#case-52) | Demo |
+| [Netflix'ten ilham alan marka videosu](#case-53) | Demo |
+| [Tek bir çalışma alanında üretilen lansman videosu](#case-54) | Demo |
+| [Çekimden bitirmeye kadar bir lansman iş akışı](#case-55) | Demo |
+| [Blender Haber programı açılış animasyonu](#case-56) | Demo |
+| [Animasyonlu marka maskotu](#case-57) | Demo |
+| [Kişisel tanıtım ve kayan medya kiti](#case-58) | Demo |
+| [3D olarak ayrılmış bir ürün arayüzü](#case-59) | Demo |
+| [Tamamen kodla oluşturulmuş bir ticari ürün](#case-60) | Demo |
+| [HyperFrames videoyu yayınla](#case-61) | Demo |
+| [Canvas akıllı saat reklamı ve TTS süreci](#case-62) | Demo |
+| [AntSeed'in Three.js'de lansmanı](#case-63) | Demo |
+| [Bir promosyon için aksaklık tipografisi](#case-64) | Demo |
+| [Remotion'de bir İhale İzci reklamı oluşturun](#case-65) | Demo |
+| [Bir hareket tasarımcısının brifinginden bir teaser](#case-66) | Demo |
+| [Three.js'de Orchestral lansman öncesi remiksi](#case-67) | Demo |
+| [AdCar TV için 30 ila 60 saniyelik bir tanıtım videosu oluşturun](#case-68) | Demo |
+| [J-POP 3.0 kitapları için 3D e-kitap reklamları oluşturun](#case-69) | Demo |
+| [24 saniyelik uzay temalı yayın kutlaması kısa filmi](#case-70) | Demo |
 
 <a id="case-1"></a>
 ### Örnek 1: [Marka Remotion Pazarlama Videosu](https://x.com/bridgemindai/status/2095963477542056143) (yazan [@bridgemindai](https://x.com/bridgemindai))
@@ -117,8 +117,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-48"></a>
-### Örnek 48: [Kodla işlenmiş otomotiv reklamı](https://x.com/higgsfield_ai/status/2108312022429602298) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-47"></a>
+### Örnek 47: [Kodla işlenmiş otomotiv reklamı](https://x.com/higgsfield_ai/status/2108312022429602298) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Higgsfield, yaratıcının resimli sahneleri koda atfettiği bir otomotiv reklamı için Claude Motion ve Katana'yı kullanıyor.**
 
@@ -131,8 +131,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-49"></a>
-### Örnek 49: [Başlık kartları, bilgi grafikleri ve kapanış animasyonu](https://x.com/burkenstocks/status/2108297521114271997) (yazan [@burkenstocks](https://x.com/burkenstocks))
+<a id="case-48"></a>
+### Örnek 48: [Başlık kartları, bilgi grafikleri ve kapanış animasyonu](https://x.com/burkenstocks/status/2108297521114271997) (yazan [@burkenstocks](https://x.com/burkenstocks))
 
 **Kaynak, bir videoyu çerçeveleyen küçük animasyonlu parçalar için Claude Motion'nin kullanımını gösteriyor.**
 
@@ -145,8 +145,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-50"></a>
-### Örnek 50: [Bir HyperFrames yerel anlatım ile başlatıldı](https://x.com/SuguruKun_ai/status/2096133389107769703) (yazan [@SuguruKun_ai](https://x.com/SuguruKun_ai))
+<a id="case-49"></a>
+### Örnek 49: [Bir HyperFrames yerel anlatım ile başlatıldı](https://x.com/SuguruKun_ai/status/2096133389107769703) (yazan [@SuguruKun_ai](https://x.com/SuguruKun_ai))
 
 **Kaynak, HyperFrames'i resimler için ve Voicebox'u yazarın kendi sesinde yerel olarak oluşturulan bir öykü için kredi veriyor.**
 
@@ -160,8 +160,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-51"></a>
-### Örnek 51: [Referans odaklı, kodlanmış lansman filmi](https://x.com/higgsfield_ai/status/2108370085178138694) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-50"></a>
+### Örnek 50: [Referans odaklı, kodlanmış lansman filmi](https://x.com/higgsfield_ai/status/2108370085178138694) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yazar, Claude ve Katana'dan kaynak videonun kompozisyonlarını incelemesini ve bunları kod odaklı harekete çevirmesini isteyen bir istem yayınlıyor.**
 
@@ -174,8 +174,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-52"></a>
-### Örnek 52: [Tahrik malzemesi HyperFrames römork](https://x.com/genevieve__h/status/2110133407351017847) (yazan [@genevieve__h](https://x.com/genevieve__h))
+<a id="case-51"></a>
+### Örnek 51: [Tahrik malzemesi HyperFrames römork](https://x.com/genevieve__h/status/2110133407351017847) (yazan [@genevieve__h](https://x.com/genevieve__h))
 
 **Video Örnekleme Gözlemi HyperFrames fragmanındaki tanıtım ve sağlanan çeşitli uygulama malzemeleri Lyria Music yalnızca kaynağa göre açıklanmıştır.**
 
@@ -192,8 +192,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-53"></a>
-### Örnek 53: [Kimi K3.1, Three.js'de lansman videosu](https://x.com/Bhavani_00007/status/2113683399680700591) (yazan [@Bhavani_00007](https://x.com/Bhavani_00007))
+<a id="case-52"></a>
+### Örnek 52: [Kimi K3.1, Three.js'de lansman videosu](https://x.com/Bhavani_00007/status/2113683399680700591) (yazan [@Bhavani_00007](https://x.com/Bhavani_00007))
 
 **Kaynak, Kimi K3.1 ve Three.js ile oluşturulmuş kendi temalı bir lansman filmini bildiriyor.**
 
@@ -209,8 +209,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-54"></a>
-### Örnek 54: [Netflix'ten ilham alan marka videosu](https://x.com/zentalksai/status/2113710465797009464) (yazan [@zentalksai](https://x.com/zentalksai))
+<a id="case-53"></a>
+### Örnek 53: [Netflix'ten ilham alan marka videosu](https://x.com/zentalksai/status/2113710465797009464) (yazan [@zentalksai](https://x.com/zentalksai))
 
 **Kaynak, bir Kimi K3.1 markalama denemesi sunuyor ve reklam öğesinin tamamen oluşturulan kod aracılığıyla canlandırılmasını açıklıyor.**
 
@@ -224,8 +224,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-55"></a>
-### Örnek 55: [Tek bir çalışma alanında üretilen lansman videosu](https://x.com/axultan/status/2108339788701126724) (yazan [@axultan](https://x.com/axultan))
+<a id="case-54"></a>
+### Örnek 54: [Tek bir çalışma alanında üretilen lansman videosu](https://x.com/axultan/status/2108339788701126724) (yazan [@axultan](https://x.com/axultan))
 
 **Yazar, bir saatlik uçtan uca çalışma ile planlamadan post prodüksiyona kadar Claude Motion ve Katana'nın kullanıldığını bildiriyor.**
 
@@ -238,8 +238,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-56"></a>
-### Örnek 56: [Çekimden bitirmeye kadar bir lansman iş akışı](https://x.com/higgsfield_ai/status/2108362169163358365) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-55"></a>
+### Örnek 55: [Çekimden bitirmeye kadar bir lansman iş akışı](https://x.com/higgsfield_ai/status/2108362169163358365) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yaratıcı, geleneksel çekim ve tasarım iş akışını Claude ve Katana prodüksiyonuyla karşılaştırıyor ve iki saatlik bir çalışma rapor ediyor.**
 
@@ -251,8 +251,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-57"></a>
-### Örnek 57: [Blender Haber programı açılış animasyonu](https://x.com/higgsfield_ai/status/2096320620862841139) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-56"></a>
+### Örnek 56: [Blender Haber programı açılış animasyonu](https://x.com/higgsfield_ai/status/2096320620862841139) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Dünya, yörünge unsurları ve dinamik başlıklar içeren haber açılış filmi.**
 
@@ -266,8 +266,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-58"></a>
-### Örnek 58: [Animasyonlu marka maskotu](https://x.com/higgsfield_ai/status/2108322424492339297) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-57"></a>
+### Örnek 57: [Animasyonlu marka maskotu](https://x.com/higgsfield_ai/status/2108322424492339297) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yaratıcı, markalı bir maskotu canlandırmak için Claude Motion ve Katana'yı birleştiriyor.**
 
@@ -280,8 +280,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-59"></a>
-### Örnek 59: [Kişisel tanıtım ve kayan medya kiti](https://x.com/chasen_liao/status/2114194687959740679) (yazan [@chasen_liao](https://x.com/chasen_liao))
+<a id="case-58"></a>
+### Örnek 58: [Kişisel tanıtım ve kayan medya kiti](https://x.com/chasen_liao/status/2114194687959740679) (yazan [@chasen_liao](https://x.com/chasen_liao))
 
 **Yazar, Claude Code ve DeepSeek V4.1 Flash ile 52 saniyelik medya kiti de dahil olmak üzere iki Remotion videosu oluşturdu.**
 
@@ -295,8 +295,8 @@ Type: Demo | Date: 2026-10-25
 
 ---
 
-<a id="case-60"></a>
-### Örnek 60: [3D olarak ayrılmış bir ürün arayüzü](https://x.com/higgsfield_ai/status/2108324188100686223) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-59"></a>
+### Örnek 59: [3D olarak ayrılmış bir ürün arayüzü](https://x.com/higgsfield_ai/status/2108324188100686223) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yayınlanan Strata özeti Claude Motion ve Katana'dan kullanıcı arayüzü ekranlarını katmanlı üç boyutlu bir lansman filmine dönüştürmelerini istiyor.**
 
@@ -317,8 +317,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-61"></a>
-### Örnek 61: [Tamamen kodla oluşturulmuş bir ticari ürün](https://x.com/higgsfield_ai/status/2108337982231228481) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-60"></a>
+### Örnek 60: [Tamamen kodla oluşturulmuş bir ticari ürün](https://x.com/higgsfield_ai/status/2108337982231228481) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Kaynak, Claude Motion ve Katana'nın ilk geçiş kod tabanlı reklamı olduğunu belirtiyor.**
 
@@ -331,8 +331,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-62"></a>
-### Örnek 62: [HyperFrames videoyu yayınla](https://x.com/hanifproduktif/status/2110182874913910978) (yazan [@hanifproduktif](https://x.com/hanifproduktif))
+<a id="case-61"></a>
+### Örnek 61: [HyperFrames videoyu yayınla](https://x.com/hanifproduktif/status/2110182874913910978) (yazan [@hanifproduktif](https://x.com/hanifproduktif))
 
 **İş bölümünü ve araçları netleştirin.**
 
@@ -348,8 +348,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-63"></a>
-### Örnek 63: [Canvas akıllı saat reklamı ve TTS süreci](https://x.com/Majin_AppSheet/status/2110267143912837215) (yazan [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+<a id="case-62"></a>
+### Örnek 62: [Canvas akıllı saat reklamı ve TTS süreci](https://x.com/Majin_AppSheet/status/2110267143912837215) (yazan [@Majin_AppSheet](https://x.com/Majin_AppSheet))
 
 **Orijinal açıklama Kanvas TTS, Nano Banana resimleri ve ayrı üretilen müzik sentezi Ekran kaydının otomatik olarak düzenlenmesi yalnızca bir sonraki adımdır.**
 
@@ -363,8 +363,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-64"></a>
-### Örnek 64: [AntSeed'in Three.js'de lansmanı](https://x.com/AntSeed/status/2113717837168566696) (yazan [@AntSeed](https://x.com/AntSeed))
+<a id="case-63"></a>
+### Örnek 63: [AntSeed'in Three.js'de lansmanı](https://x.com/AntSeed/status/2113717837168566696) (yazan [@AntSeed](https://x.com/AntSeed))
 
 **AntSeed ekibi, Three.js fırlatma noktası için Kimi K3.1 Pro'yi kullandığını ve çalıştırma için ABD 0,1016'yı rapor ediyor.**
 
@@ -378,8 +378,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-65"></a>
-### Örnek 65: [Bir promosyon için aksaklık tipografisi](https://x.com/higgsfield_ai/status/2108330828216565858) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-64"></a>
+### Örnek 64: [Bir promosyon için aksaklık tipografisi](https://x.com/higgsfield_ai/status/2108330828216565858) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yaratıcı, bu Katana noktasındaki kinetik metni, aksaklıkları ve sahne geçişlerini kodla oluşturulan katmanlar olarak tanımlar.**
 
@@ -392,8 +392,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-66"></a>
-### Örnek 66: [Remotion'de bir İhale İzci reklamı oluşturun](https://x.com/Abdullah_Ops1/status/2096249736349024682) (yazan [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
+<a id="case-65"></a>
+### Örnek 65: [Remotion'de bir İhale İzci reklamı oluşturun](https://x.com/Abdullah_Ops1/status/2096249736349024682) (yazan [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
 
 **Tam reklam videosu.**
 
@@ -409,8 +409,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-67"></a>
-### Örnek 67: [Bir hareket tasarımcısının brifinginden bir teaser](https://x.com/higgsfield_ai/status/2108400820198985759) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-66"></a>
+### Örnek 66: [Bir hareket tasarımcısının brifinginden bir teaser](https://x.com/higgsfield_ai/status/2108400820198985759) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yazar, lansman teaserının ilk işlenmiş versiyonunu Claude Motion ve Katana'ya borçludur.**
 
@@ -423,8 +423,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-68"></a>
-### Örnek 68: [Three.js'de Orchestral lansman öncesi remiksi](https://x.com/marcthecreatorr/status/2113702615263359305) (yazan [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-67"></a>
+### Örnek 67: [Three.js'de Orchestral lansman öncesi remiksi](https://x.com/marcthecreatorr/status/2113702615263359305) (yazan [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **Yaratıcı, her görünür karenin Three.js'de çizildiği, lansman öncesi bir filmin çok yinelemeli yeniden yapımını bildiriyor.**
 
@@ -437,8 +437,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-69"></a>
-### Örnek 69: [AdCar TV için 30 ila 60 saniyelik bir tanıtım videosu oluşturun](https://x.com/d4m1n/status/2096258259459964963) (yazan [@d4m1n](https://x.com/d4m1n))
+<a id="case-68"></a>
+### Örnek 68: [AdCar TV için 30 ila 60 saniyelik bir tanıtım videosu oluşturun](https://x.com/d4m1n/status/2096258259459964963) (yazan [@d4m1n](https://x.com/d4m1n))
 
 **Marka tanıtım videosu, 3D araba animasyonu ve sesli film müziği.**
 
@@ -455,8 +455,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-70"></a>
-### Örnek 70: [J-POP 3.0 kitapları için 3D e-kitap reklamları oluşturun](https://x.com/TeKe0824/status/2096563405041889687) (yazan [@TeKe0824](https://x.com/TeKe0824))
+<a id="case-69"></a>
+### Örnek 69: [J-POP 3.0 kitapları için 3D e-kitap reklamları oluşturun](https://x.com/TeKe0824/status/2096563405041889687) (yazan [@TeKe0824](https://x.com/TeKe0824))
 
 **, kitabın tamamı okunabilen üç boyutlu e-kitap modeli ve reklam filmidir.**
 
@@ -472,8 +472,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-71"></a>
-### Örnek 71: [24 saniyelik uzay temalı yayın kutlaması kısa filmi](https://x.com/takamasa045/status/2096068927415849406) (yazan [@takamasa045](https://x.com/takamasa045))
+<a id="case-70"></a>
+### Örnek 70: [24 saniyelik uzay temalı yayın kutlaması kısa filmi](https://x.com/takamasa045/status/2096068927415849406) (yazan [@takamasa045](https://x.com/takamasa045))
 
 **Yazar, üretim araçları olarak Astra, HyperFrames ve ElevenLabs'ı kullanarak Astra'nın lansmanı ve kota sıfırlamasıyla ilgili 24 saniyelik bir evren kutlama videosu oluşturdu.**
 

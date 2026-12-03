@@ -11,30 +11,30 @@
 | [Blender의 1990년대 장난감 광고](#case-3) | Demo |
 | [HTML 리메이크 머신 에이지 스타일 출시 영상](#case-4) | Demo |
 | [HyperFrames에서 6선 출시 영화 짧은](#case-5) | Demo |
-| [코드 렌더링된 자동차 광고](#case-48) | Demo |
-| [타이틀 카드, 인포그래픽 및 클로징 애니메이션](#case-49) | Demo |
-| [HyperFrames는 현지 이야기로 출시되었습니다.](#case-50) | Demo |
-| [코드로 제작된 레퍼런스 주도 출시 영상](#case-51) | Demo |
-| [드라이브 재료 HyperFrames 트레일러](#case-52) | Demo |
-| [Kimi K3.1 Three.js 출시 영상](#case-53) | Demo |
-| [넷플릭스에서 영감을 받은 브랜드 영상](#case-54) | Demo |
-| [단일 작업 공간에서 제작된 동영상 출시](#case-55) | Demo |
-| [촬영부터 마무리까지 출시 워크플로우](#case-56) | Demo |
-| [Blender 뉴스 프로그램 오프닝 애니메이션](#case-57) | Demo |
-| [애니메이션 브랜드 마스코트](#case-58) | Demo |
-| [개인 소개 및 스크롤 미디어 키트](#case-59) | Demo |
-| [3D로 분리된 제품 인터페이스](#case-60) | Demo |
-| [완전히 코드로 구축된 상용 제품](#case-61) | Demo |
-| [HyperFrames 동영상 게시](#case-62) | Demo |
-| [Canvas 스마트워치 광고 및 TTS 프로세스](#case-63) | Demo |
-| [Three.js에서 AntSeed 출시](#case-64) | Demo |
-| [프로모션용 글리치 타이포그래피](#case-65) | Demo |
-| [Remotion에서 Tender Scout 광고 만들기](#case-66) | Demo |
-| [모션 디자이너의 브리핑 티저](#case-67) | Demo |
-| [Three.js의 오케스트라 사전 출시 리믹스](#case-68) | Demo |
-| [AdCar TV용 30~60초 소개 비디오 만들기](#case-69) | Demo |
-| [J-POP 3.0 도서용 3D 전자책 광고 제작](#case-70) | Demo |
-| [24초 우주를 주제로 한 개봉 기념 단편영화](#case-71) | Demo |
+| [코드 렌더링된 자동차 광고](#case-47) | Demo |
+| [타이틀 카드, 인포그래픽 및 클로징 애니메이션](#case-48) | Demo |
+| [HyperFrames는 현지 이야기로 출시되었습니다.](#case-49) | Demo |
+| [코드로 제작된 레퍼런스 주도 출시 영상](#case-50) | Demo |
+| [드라이브 재료 HyperFrames 트레일러](#case-51) | Demo |
+| [Kimi K3.1 Three.js 출시 영상](#case-52) | Demo |
+| [넷플릭스에서 영감을 받은 브랜드 영상](#case-53) | Demo |
+| [단일 작업 공간에서 제작된 동영상 출시](#case-54) | Demo |
+| [촬영부터 마무리까지 출시 워크플로우](#case-55) | Demo |
+| [Blender 뉴스 프로그램 오프닝 애니메이션](#case-56) | Demo |
+| [애니메이션 브랜드 마스코트](#case-57) | Demo |
+| [개인 소개 및 스크롤 미디어 키트](#case-58) | Demo |
+| [3D로 분리된 제품 인터페이스](#case-59) | Demo |
+| [완전히 코드로 구축된 상용 제품](#case-60) | Demo |
+| [HyperFrames 동영상 게시](#case-61) | Demo |
+| [Canvas 스마트워치 광고 및 TTS 프로세스](#case-62) | Demo |
+| [Three.js에서 AntSeed 출시](#case-63) | Demo |
+| [프로모션용 글리치 타이포그래피](#case-64) | Demo |
+| [Remotion에서 Tender Scout 광고 만들기](#case-65) | Demo |
+| [모션 디자이너의 브리핑 티저](#case-66) | Demo |
+| [Three.js의 오케스트라 사전 출시 리믹스](#case-67) | Demo |
+| [AdCar TV용 30~60초 소개 비디오 만들기](#case-68) | Demo |
+| [J-POP 3.0 도서용 3D 전자책 광고 제작](#case-69) | Demo |
+| [24초 우주를 주제로 한 개봉 기념 단편영화](#case-70) | Demo |
 
 <a id="case-1"></a>
 ### 사례 1: [브랜드 Remotion 마케팅 영상](https://x.com/bridgemindai/status/2095963477542056143) (작성자 [@bridgemindai](https://x.com/bridgemindai))
@@ -115,8 +115,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-48"></a>
-### 사례 48: [코드 렌더링된 자동차 광고](https://x.com/higgsfield_ai/status/2108312022429602298) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-47"></a>
+### 사례 47: [코드 렌더링된 자동차 광고](https://x.com/higgsfield_ai/status/2108312022429602298) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Higgsfield는 제작자가 코드에 부여한 사진 장면이 있는 자동차 광고에 Claude Motion 및 Katana를 사용합니다.**
 
@@ -129,8 +129,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-49"></a>
-### 사례 49: [타이틀 카드, 인포그래픽 및 클로징 애니메이션](https://x.com/burkenstocks/status/2108297521114271997) (작성자 [@burkenstocks](https://x.com/burkenstocks))
+<a id="case-48"></a>
+### 사례 48: [타이틀 카드, 인포그래픽 및 클로징 애니메이션](https://x.com/burkenstocks/status/2108297521114271997) (작성자 [@burkenstocks](https://x.com/burkenstocks))
 
 **소스는 비디오를 구성하는 작은 애니메이션 조각에 Claude Motion를 사용하는 방법을 보여줍니다.**
 
@@ -143,8 +143,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-50"></a>
-### 사례 50: [HyperFrames는 현지 이야기로 출시되었습니다.](https://x.com/SuguruKun_ai/status/2096133389107769703) (작성자 [@SuguruKun_ai](https://x.com/SuguruKun_ai))
+<a id="case-49"></a>
+### 사례 49: [HyperFrames는 현지 이야기로 출시되었습니다.](https://x.com/SuguruKun_ai/status/2096133389107769703) (작성자 [@SuguruKun_ai](https://x.com/SuguruKun_ai))
 
 **출처는 사진을위한 HyperFrames와 지역적으로 생성 된 이야기를위한 Voicebox를 저자의 목소리로 인증합니다.**
 
@@ -158,8 +158,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-51"></a>
-### 사례 51: [코드로 제작된 레퍼런스 주도 출시 영상](https://x.com/higgsfield_ai/status/2108370085178138694) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-50"></a>
+### 사례 50: [코드로 제작된 레퍼런스 주도 출시 영상](https://x.com/higgsfield_ai/status/2108370085178138694) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **작성자는 Claude와 Katana에게 소스 비디오의 구성을 검사하고 이를 코드 기반 모션으로 변환하도록 요청하는 프롬프트를 게시합니다.**
 
@@ -172,8 +172,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-52"></a>
-### 사례 52: [드라이브 재료 HyperFrames 트레일러](https://x.com/genevieve__h/status/2110133407351017847) (작성자 [@genevieve__h](https://x.com/genevieve__h))
+<a id="case-51"></a>
+### 사례 51: [드라이브 재료 HyperFrames 트레일러](https://x.com/genevieve__h/status/2110133407351017847) (작성자 [@genevieve__h](https://x.com/genevieve__h))
 
 **비디오 샘플링 관찰 HyperFrames 예고편의 소개와 제공되는 다양한 응용 자료인 Lyria Music은 출처에 따라만 설명됩니다.**
 
@@ -190,8 +190,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-53"></a>
-### 사례 53: [Kimi K3.1 Three.js 출시 영상](https://x.com/Bhavani_00007/status/2113683399680700591) (작성자 [@Bhavani_00007](https://x.com/Bhavani_00007))
+<a id="case-52"></a>
+### 사례 52: [Kimi K3.1 Three.js 출시 영상](https://x.com/Bhavani_00007/status/2113683399680700591) (작성자 [@Bhavani_00007](https://x.com/Bhavani_00007))
 
 **소스는 Kimi K3.1 및 Three.js로 제작된 자체 테마 출시 영화를 보고합니다. 저자는 5분간의 달리기와 US 1.10을 보고합니다.**
 
@@ -205,8 +205,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-54"></a>
-### 사례 54: [넷플릭스에서 영감을 받은 브랜드 영상](https://x.com/zentalksai/status/2113710465797009464) (작성자 [@zentalksai](https://x.com/zentalksai))
+<a id="case-53"></a>
+### 사례 53: [넷플릭스에서 영감을 받은 브랜드 영상](https://x.com/zentalksai/status/2113710465797009464) (작성자 [@zentalksai](https://x.com/zentalksai))
 
 **소스는 Kimi K3.1 브랜딩 실험을 제시하고 생성된 코드를 통해 광고 소재 전체에 애니메이션을 적용하는 방법을 설명합니다.**
 
@@ -220,8 +220,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-55"></a>
-### 사례 55: [단일 작업 공간에서 제작된 동영상 출시](https://x.com/axultan/status/2108339788701126724) (작성자 [@axultan](https://x.com/axultan))
+<a id="case-54"></a>
+### 사례 54: [단일 작업 공간에서 제작된 동영상 출시](https://x.com/axultan/status/2108339788701126724) (작성자 [@axultan](https://x.com/axultan))
 
 **저자는 기획부터 후반 작업까지 Claude Motion와 Katana를 사용하여 1시간 동안 실행했다고 보고합니다.**
 
@@ -234,8 +234,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-56"></a>
-### 사례 56: [촬영부터 마무리까지 출시 워크플로우](https://x.com/higgsfield_ai/status/2108362169163358365) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-55"></a>
+### 사례 55: [촬영부터 마무리까지 출시 워크플로우](https://x.com/higgsfield_ai/status/2108362169163358365) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **제작자는 기존의 촬영 및 디자인 워크플로우를 Claude 및 Katana 프로덕션과 비교하고 2시간 실행을 보고합니다.**
 
@@ -247,8 +247,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-57"></a>
-### 사례 57: [Blender 뉴스 프로그램 오프닝 애니메이션](https://x.com/higgsfield_ai/status/2096320620862841139) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-56"></a>
+### 사례 56: [Blender 뉴스 프로그램 오프닝 애니메이션](https://x.com/higgsfield_ai/status/2096320620862841139) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **지구, 궤도 요소 및 동적 제목이 포함된 뉴스 오프닝 영화.**
 
@@ -262,8 +262,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-58"></a>
-### 사례 58: [애니메이션 브랜드 마스코트](https://x.com/higgsfield_ai/status/2108322424492339297) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-57"></a>
+### 사례 57: [애니메이션 브랜드 마스코트](https://x.com/higgsfield_ai/status/2108322424492339297) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **제작자는 Claude Motion와 Katana를 결합하여 브랜드 마스코트에 애니메이션을 적용했습니다.**
 
@@ -276,8 +276,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-59"></a>
-### 사례 59: [개인 소개 및 스크롤 미디어 키트](https://x.com/chasen_liao/status/2114194687959740679) (작성자 [@chasen_liao](https://x.com/chasen_liao))
+<a id="case-58"></a>
+### 사례 58: [개인 소개 및 스크롤 미디어 키트](https://x.com/chasen_liao/status/2114194687959740679) (작성자 [@chasen_liao](https://x.com/chasen_liao))
 
 **저자는 52초 미디어 키트를 포함하여 Claude Code 및 DeepSeek V4.1 플래시를 사용하여 2개의 Remotion 비디오를 제작했습니다.**
 
@@ -291,8 +291,8 @@ Type: Demo | Date: 2026-10-25
 
 ---
 
-<a id="case-60"></a>
-### 사례 60: [3D로 분리된 제품 인터페이스](https://x.com/higgsfield_ai/status/2108324188100686223) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-59"></a>
+### 사례 59: [3D로 분리된 제품 인터페이스](https://x.com/higgsfield_ai/status/2108324188100686223) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **게시된 Strata 브리핑에서는 Claude Motion와 Katana에게 UI 화면을 계층화된 3차원 출시 필름으로 바꾸도록 요청합니다.**
 
@@ -313,8 +313,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-61"></a>
-### 사례 61: [완전히 코드로 구축된 상용 제품](https://x.com/higgsfield_ai/status/2108337982231228481) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-60"></a>
+### 사례 60: [완전히 코드로 구축된 상용 제품](https://x.com/higgsfield_ai/status/2108337982231228481) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **소스는 첫 번째 패스 코드 기반 광고로 Claude Motion 및 Katana를 제공합니다.**
 
@@ -327,8 +327,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-62"></a>
-### 사례 62: [HyperFrames 동영상 게시](https://x.com/hanifproduktif/status/2110182874913910978) (작성자 [@hanifproduktif](https://x.com/hanifproduktif))
+<a id="case-61"></a>
+### 사례 61: [HyperFrames 동영상 게시](https://x.com/hanifproduktif/status/2110182874913910978) (작성자 [@hanifproduktif](https://x.com/hanifproduktif))
 
 **작업과 도구의 구분을 명확히 합니다. 다른 작성자의 GeminiApp 애니메이션 작업은 용도가 다릅니다. 소스는 따로 보관하세요.**
 
@@ -342,8 +342,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-63"></a>
-### 사례 63: [Canvas 스마트워치 광고 및 TTS 프로세스](https://x.com/Majin_AppSheet/status/2110267143912837215) (작성자 [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+<a id="case-62"></a>
+### 사례 62: [Canvas 스마트워치 광고 및 TTS 프로세스](https://x.com/Majin_AppSheet/status/2110267143912837215) (작성자 [@Majin_AppSheet](https://x.com/Majin_AppSheet))
 
 **원본 설명 캔버스 TTS, 나노 바나나 사진 및 별도로 제작된 음악 합성 화면 녹화 자동 편집은 다음 단계에 불과합니다.**
 
@@ -357,8 +357,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-64"></a>
-### 사례 64: [Three.js에서 AntSeed 출시](https://x.com/AntSeed/status/2113717837168566696) (작성자 [@AntSeed](https://x.com/AntSeed))
+<a id="case-63"></a>
+### 사례 63: [Three.js에서 AntSeed 출시](https://x.com/AntSeed/status/2113717837168566696) (작성자 [@AntSeed](https://x.com/AntSeed))
 
 **AntSeed 팀은 Three.js 발사 지점에 Kimi K3.1 Pro를 사용하고 실행에 대해 US 0.1016을 보고합니다.**
 
@@ -372,8 +372,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-65"></a>
-### 사례 65: [프로모션용 글리치 타이포그래피](https://x.com/higgsfield_ai/status/2108330828216565858) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-64"></a>
+### 사례 64: [프로모션용 글리치 타이포그래피](https://x.com/higgsfield_ai/status/2108330828216565858) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **제작자는 이 Katana 지점에서 코드 렌더링된 레이어로 동적 텍스트, 결함 및 장면 전환을 식별합니다.**
 
@@ -386,8 +386,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-66"></a>
-### 사례 66: [Remotion에서 Tender Scout 광고 만들기](https://x.com/Abdullah_Ops1/status/2096249736349024682) (작성자 [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
+<a id="case-65"></a>
+### 사례 65: [Remotion에서 Tender Scout 광고 만들기](https://x.com/Abdullah_Ops1/status/2096249736349024682) (작성자 [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
 
 **전체 광고 영상입니다.**
 
@@ -403,8 +403,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-67"></a>
-### 사례 67: [모션 디자이너의 브리핑 티저](https://x.com/higgsfield_ai/status/2108400820198985759) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-66"></a>
+### 사례 66: [모션 디자이너의 브리핑 티저](https://x.com/higgsfield_ai/status/2108400820198985759) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **저자는 출시 티저의 첫 번째 렌더링 버전으로 Claude Motion와 Katana를 인정했습니다.**
 
@@ -417,8 +417,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-68"></a>
-### 사례 68: [Three.js의 오케스트라 사전 출시 리믹스](https://x.com/marcthecreatorr/status/2113702615263359305) (작성자 [@marcthecreatorr](https://x.com/marcthecreatorr))
+<a id="case-67"></a>
+### 사례 67: [Three.js의 오케스트라 사전 출시 리믹스](https://x.com/marcthecreatorr/status/2113702615263359305) (작성자 [@marcthecreatorr](https://x.com/marcthecreatorr))
 
 **제작자는 Three.js에 표시된 모든 프레임을 사용하여 출시 전 영화의 다중 반복 리메이크를 보고합니다.**
 
@@ -431,8 +431,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-69"></a>
-### 사례 69: [AdCar TV용 30~60초 소개 비디오 만들기](https://x.com/d4m1n/status/2096258259459964963) (작성자 [@d4m1n](https://x.com/d4m1n))
+<a id="case-68"></a>
+### 사례 68: [AdCar TV용 30~60초 소개 비디오 만들기](https://x.com/d4m1n/status/2096258259459964963) (작성자 [@d4m1n](https://x.com/d4m1n))
 
 **브랜드 소개 영상, 3D 자동차 애니메이션, 음성 사운드트랙. 기존 코드/3D 뷰어 저장소에서 Astra, Remotion, ffmpeg 및 기본 Qwen3TTS를 사용합니다.**
 
@@ -447,8 +447,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-70"></a>
-### 사례 70: [J-POP 3.0 도서용 3D 전자책 광고 제작](https://x.com/TeKe0824/status/2096563405041889687) (작성자 [@TeKe0824](https://x.com/TeKe0824))
+<a id="case-69"></a>
+### 사례 69: [J-POP 3.0 도서용 3D 전자책 광고 제작](https://x.com/TeKe0824/status/2096563405041889687) (작성자 [@TeKe0824](https://x.com/TeKe0824))
 
 **는 책 전체를 읽을 수 있는 입체형 전자책 모델이자 광고필름입니다. 내레이션 및 음향 효과 데이터 제작에는 Astra, Blender, Fish Audio가 사용되며, 배경 음악 추가에는 Final Cut Pro가 사용됩니다.**
 
@@ -462,8 +462,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-71"></a>
-### 사례 71: [24초 우주를 주제로 한 개봉 기념 단편영화](https://x.com/takamasa045/status/2096068927415849406) (작성자 [@takamasa045](https://x.com/takamasa045))
+<a id="case-70"></a>
+### 사례 70: [24초 우주를 주제로 한 개봉 기념 단편영화](https://x.com/takamasa045/status/2096068927415849406) (작성자 [@takamasa045](https://x.com/takamasa045))
 
 **저자는 Astra, HyperFrames 및 ElevenLabs를 제작 도구로 사용하여 Astra의 출시 및 할당량 재설정에 관한 24초짜리 우주 축하 비디오를 만들었습니다. 저자는 Astra, HyperFrames 및 ElevenLabs를 사용하여 Astra 출시 및 할당량 재설정에 관한 24초짜리 우주 축하 동영상을 만들었습니다.**
 

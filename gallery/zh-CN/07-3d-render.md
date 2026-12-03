@@ -11,48 +11,48 @@
 | [摄像头在灯泡上骑行](#case-30) | Demo |
 | [手机控制氩网球](#case-31) | Demo |
 | [纯 Python 日光库，带有自制渲染管道](#case-32) | Demo |
-| [Fable 5.2 刚刚在 Blender 中打造了布加迪陀飞轮](#case-143) | Demo |
-| [夏季宫殿公园在布兰德重建](#case-144) | Demo |
-| [Blender 城堡和视频](#case-145) | Demo |
-| [查吉机场景点](#case-146) | Demo |
-| [由 Blender 和 Three.js 构建的短路](#case-147) | Demo |
-| [使用 Bricklink Studio 设计积木并渲染 4K 视频](#case-148) | Demo |
-| [使用 Blender 渲染泰姬陵场景](#case-149) | Demo |
-| [用 22,874 个积木重建巴黎圣母院](#case-150) | Demo |
-| [Blender 中的 32 秒火箭场景](#case-151) | Demo |
-| [融合 Blender 企业飞船](#case-152) | Demo |
-| [根据照片和视频重建 Blender 中的 OP-XY 并为其制作动画](#case-153) | Demo |
-| [使用 GPT-6 Astra 将视频重建为 Three.js 场景](#case-154) | Demo |
-| [Blender 中的程序飞机装配](#case-155) | Demo |
-| [将视频角色和环境重建为 Blender 动画](#case-156) | Demo |
-| [使用动感白模操控悬疑短片《最后一秒》五镜头分镜](#case-157) | Demo |
-| [使用Blender MCP制作花屋爆炸动画](#case-158) | Demo |
-| [没有游戏引擎的开放世界城市预告片](#case-159) | Demo |
-| [甜甜圈造型和糖霜掉落显示动画](#case-160) | Demo |
-| [生成 MacBook Pro 模型并在 Blender 中创建视频](#case-161) | Demo |
-| [单Python黑洞渲染](#case-162) | Demo |
-| [根据历史资料重建维也纳圣斯蒂芬大教堂](#case-163) | Demo |
-| [Blender Python 动画有声](#case-164) | Demo |
-| [黑洞模型和电影飞越](#case-165) | Demo |
-| [霸王龙模型绑定和动画](#case-166) | Demo |
-| [Blender 一艘搁浅在海上的船的动画](#case-167) | Demo |
-| [半人马座绑定和动画失败](#case-168) | Demo |
-| [用 1025 个拆解零件搭建 3D 相机](#case-169) | Demo |
-| [三宝 Blender 飞龙工艺](#case-170) | Demo |
-| [Mixar Blender 空间站](#case-171) | Demo |
-| [使用Blender制作大象在学校奔跑的动画](#case-172) | Demo |
-| [咖啡店拍照到Blender漫游](#case-173) | Demo |
-| [展示了 Blender 从基本网格到装配蝙蝠的过程](#case-174) | Demo |
-| [将大河人物插画制作成3D视频并记录制作过程](#case-175) | Demo |
-| [在Blender中构建Strandbeest风格的机械行走结构](#case-176) | Demo |
-| [与Renoise相结合的3D场景和音频轨道](#case-177) | Demo |
-| [从照片创建可跳舞的 3D 角色](#case-178) | Demo |
-| [从拍品照片到房屋参观视频](#case-179) | Demo |
-| [云端之上的凤凰](#case-180) | Demo |
-| [Python天文台动画](#case-181) | Demo |
-| [爆炸机械手表动画](#case-182) | Demo |
-| [冰冷的山景](#case-183) | Demo |
-| [手表内的微型世界](#case-184) | Demo |
+| [Fable 5.2 刚刚在 Blender 中打造了布加迪陀飞轮](#case-134) | Demo |
+| [夏季宫殿公园在布兰德重建](#case-135) | Demo |
+| [Blender 城堡和视频](#case-136) | Demo |
+| [查吉机场景点](#case-137) | Demo |
+| [由 Blender 和 Three.js 构建的短路](#case-138) | Demo |
+| [使用 Bricklink Studio 设计积木并渲染 4K 视频](#case-139) | Demo |
+| [使用 Blender 渲染泰姬陵场景](#case-140) | Demo |
+| [用 22,874 个积木重建巴黎圣母院](#case-141) | Demo |
+| [Blender 中的 32 秒火箭场景](#case-142) | Demo |
+| [融合 Blender 企业飞船](#case-143) | Demo |
+| [根据照片和视频重建 Blender 中的 OP-XY 并为其制作动画](#case-144) | Demo |
+| [使用 GPT-6 Astra 将视频重建为 Three.js 场景](#case-145) | Demo |
+| [Blender 中的程序飞机装配](#case-146) | Demo |
+| [将视频角色和环境重建为 Blender 动画](#case-147) | Demo |
+| [使用动感白模操控悬疑短片《最后一秒》五镜头分镜](#case-148) | Demo |
+| [使用Blender MCP制作花屋爆炸动画](#case-149) | Demo |
+| [没有游戏引擎的开放世界城市预告片](#case-150) | Demo |
+| [甜甜圈造型和糖霜掉落显示动画](#case-151) | Demo |
+| [生成 MacBook Pro 模型并在 Blender 中创建视频](#case-152) | Demo |
+| [单Python黑洞渲染](#case-153) | Demo |
+| [根据历史资料重建维也纳圣斯蒂芬大教堂](#case-154) | Demo |
+| [Blender Python 动画有声](#case-155) | Demo |
+| [黑洞模型和电影飞越](#case-156) | Demo |
+| [霸王龙模型绑定和动画](#case-157) | Demo |
+| [Blender 一艘搁浅在海上的船的动画](#case-158) | Demo |
+| [半人马座绑定和动画失败](#case-159) | Demo |
+| [用 1025 个拆解零件搭建 3D 相机](#case-160) | Demo |
+| [三宝 Blender 飞龙工艺](#case-161) | Demo |
+| [Mixar Blender 空间站](#case-162) | Demo |
+| [使用Blender制作大象在学校奔跑的动画](#case-163) | Demo |
+| [咖啡店拍照到Blender漫游](#case-164) | Demo |
+| [展示了 Blender 从基本网格到装配蝙蝠的过程](#case-165) | Demo |
+| [将大河人物插画制作成3D视频并记录制作过程](#case-166) | Demo |
+| [在Blender中构建Strandbeest风格的机械行走结构](#case-167) | Demo |
+| [与Renoise相结合的3D场景和音频轨道](#case-168) | Demo |
+| [从照片创建可跳舞的 3D 角色](#case-169) | Demo |
+| [从拍品照片到房屋参观视频](#case-170) | Demo |
+| [云端之上的凤凰](#case-171) | Demo |
+| [Python天文台动画](#case-172) | Demo |
+| [爆炸机械手表动画](#case-173) | Demo |
+| [冰冷的山景](#case-174) | Demo |
+| [手表内的微型世界](#case-175) | Demo |
 
 <a id="case-28"></a>
 ### 案例 28: [Pixel CAD 變成一部爆炸視頻電影](https://x.com/sundarpichai/status/2110059840957768027) (作者 [@sundarpichai](https://x.com/sundarpichai))
@@ -133,8 +133,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-143"></a>
-### 案例 143: [Fable 5.2 刚刚在 Blender 中打造了布加迪陀飞轮](https://x.com/xikhar/status/2119966147328299284) (作者 [@xikhar](https://x.com/xikhar))
+<a id="case-134"></a>
+### 案例 134: [Fable 5.2 刚刚在 Blender 中打造了布加迪陀飞轮](https://x.com/xikhar/status/2119966147328299284) (作者 [@xikhar](https://x.com/xikhar))
 
 **Fable 5.2刚刚在Blender中内置了一个布加迪陀飞轮。**
 
@@ -150,8 +150,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-144"></a>
-### 案例 144: [夏季宫殿公园在布兰德重建](https://x.com/Saccc_c/status/2097225315089256814) (作者 [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-135"></a>
+### 案例 135: [夏季宫殿公园在布兰德重建](https://x.com/Saccc_c/status/2097225315089256814) (作者 [@Saccc_c](https://x.com/Saccc_c))
 
 **消息来源发布了分开的示威电影,模拟了旗帜,并获得了Astra和Blender的信用.**
 
@@ -165,8 +165,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-145"></a>
-### 案例 145: [Blender 城堡和视频](https://x.com/nemumusitocha/status/2095989696094720158) (作者 [@nemumusitocha](https://x.com/nemumusitocha))
+<a id="case-136"></a>
+### 案例 136: [Blender 城堡和视频](https://x.com/nemumusitocha/status/2095989696094720158) (作者 [@nemumusitocha](https://x.com/nemumusitocha))
 
 **Blender 城堡和视频。**
 
@@ -182,8 +182,8 @@ Type: Demo | Date: 2026-09-04
 
 ---
 
-<a id="case-146"></a>
-### 案例 146: [查吉机场景点](https://x.com/crystalsssup/status/2113698280991580577) (作者 [@crystalsssup](https://x.com/crystalsssup))
+<a id="case-137"></a>
+### 案例 137: [查吉机场景点](https://x.com/crystalsssup/status/2113698280991580577) (作者 [@crystalsssup](https://x.com/crystalsssup))
 
 **作者批准Kimi K3.1 Pro和Blender为构建资产和收集,播放和录制机场场景.**
 
@@ -197,8 +197,8 @@ Type: Demo | Date: 2026-10-23
 
 ---
 
-<a id="case-147"></a>
-### 案例 147: [由 Blender 和 Three.js 构建的短路](https://x.com/superalesha/status/2111411889217651196) (作者 [@superalesha](https://x.com/superalesha))
+<a id="case-138"></a>
+### 案例 138: [由 Blender 和 Three.js 构建的短路](https://x.com/superalesha/status/2111411889217651196) (作者 [@superalesha](https://x.com/superalesha))
 
 **创建者在 Blender 和 Three.js 视频工作流程中演示了 DeepSeek V4.1 Flash。**
 
@@ -214,8 +214,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-148"></a>
-### 案例 148: [使用 Bricklink Studio 设计积木并渲染 4K 视频](https://x.com/dkundel/status/2096297005924729240) (作者 [@dkundel](https://x.com/dkundel))
+<a id="case-139"></a>
+### 案例 139: [使用 Bricklink Studio 设计积木并渲染 4K 视频](https://x.com/dkundel/status/2096297005924729240) (作者 [@dkundel](https://x.com/dkundel))
 
 **程序块设计、零件清单和 4K 演示。**
 
@@ -231,8 +231,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-149"></a>
-### 案例 149: [使用 Blender 渲染泰姬陵场景](https://x.com/senthilnayagam/status/2096543077917986823) (作者 [@senthilnayagam](https://x.com/senthilnayagam))
+<a id="case-140"></a>
+### 案例 140: [使用 Blender 渲染泰姬陵场景](https://x.com/senthilnayagam/status/2096543077917986823) (作者 [@senthilnayagam](https://x.com/senthilnayagam))
 
 **泰姬陵 Blender 渲染视频.**
 
@@ -246,8 +246,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-150"></a>
-### 案例 150: [用 22,874 个积木重建巴黎圣母院](https://x.com/higgsfield/status/2097116143022669928) (作者 [@higgsfield](https://x.com/higgsfield))
+<a id="case-141"></a>
+### 案例 141: [用 22,874 个积木重建巴黎圣母院](https://x.com/higgsfield/status/2097116143022669928) (作者 [@higgsfield](https://x.com/higgsfield))
 
 **巴黎圣母院模型和动画。**
 
@@ -263,8 +263,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-151"></a>
-### 案例 151: [Blender 中的 32 秒火箭场景](https://x.com/superalesha/status/2111807210976379052) (作者 [@superalesha](https://x.com/superalesha))
+<a id="case-142"></a>
+### 案例 142: [Blender 中的 32 秒火箭场景](https://x.com/superalesha/status/2111807210976379052) (作者 [@superalesha](https://x.com/superalesha))
 
 **源报告从提示到剪辑一天，包括 16 小时的渲染和额外的预览工作.**
 
@@ -278,8 +278,8 @@ Type: Demo | Date: 2026-10-18
 
 ---
 
-<a id="case-152"></a>
-### 案例 152: [融合 Blender 企业飞船](https://x.com/DeryaTR_/status/2110166300622471434) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
+<a id="case-143"></a>
+### 案例 143: [融合 Blender 企业飞船](https://x.com/DeryaTR_/status/2110166300622471434) (作者 [@DeryaTR_](https://x.com/DeryaTR_))
 
 **视频采样观测企业号飞船模型在星空中。**
 
@@ -296,8 +296,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-153"></a>
-### 案例 153: [根据照片和视频重建 Blender 中的 OP-XY 并为其制作动画](https://x.com/mrblackstudio/status/2097082023990960277) (作者 [@mrblackstudio](https://x.com/mrblackstudio))
+<a id="case-144"></a>
+### 案例 144: [根据照片和视频重建 Blender 中的 OP-XY 并为其制作动画](https://x.com/mrblackstudio/status/2097082023990960277) (作者 [@mrblackstudio](https://x.com/mrblackstudio))
 
 **Blender OP-XY 合成器的模型和动画场景。**
 
@@ -313,8 +313,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-154"></a>
-### 案例 154: [使用 GPT-6 Astra 将视频重建为 Three.js 场景](https://x.com/henry19840301/status/2097588270171660321) (作者 [@henry19840301](https://x.com/henry19840301))
+<a id="case-145"></a>
+### 案例 145: [使用 GPT-6 Astra 将视频重建为 Three.js 场景](https://x.com/henry19840301/status/2097588270171660321) (作者 [@henry19840301](https://x.com/henry19840301))
 
 **Three.js 重建结果，包括几何、材质、灯光和运动.**
 
@@ -328,8 +328,8 @@ Type: Demo | Date: 2026-09-09
 
 ---
 
-<a id="case-155"></a>
-### 案例 155: [Blender 中的程序飞机装配](https://x.com/higgsfield_ai/status/2119918248955392431) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-146"></a>
+### 案例 146: [Blender 中的程序飞机装配](https://x.com/higgsfield_ai/status/2119918248955392431) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **创建者报告了用代码对装配进行建模并描述了零件库存和影片简介之间的关系.**
 
@@ -343,8 +343,8 @@ Type: Demo | Date: 2026-11-09
 
 ---
 
-<a id="case-156"></a>
-### 案例 156: [将视频角色和环境重建为 Blender 动画](https://x.com/IsekaiBardGuild/status/2096526691674054700) (作者 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+<a id="case-147"></a>
+### 案例 147: [将视频角色和环境重建为 Blender 动画](https://x.com/IsekaiBardGuild/status/2096526691674054700) (作者 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
 
 **环境模型、三视图、绑定角色和视频再现。**
 
@@ -360,8 +360,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-157"></a>
-### 案例 157: [使用动感白模操控悬疑短片《最后一秒》五镜头分镜](https://x.com/YuanA41755085/status/2096632198539710721) (作者 [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-148"></a>
+### 案例 148: [使用动感白模操控悬疑短片《最后一秒》五镜头分镜](https://x.com/YuanA41755085/status/2096632198539710721) (作者 [@YuanA41755085](https://x.com/YuanA41755085))
 
 **是一个时长 15 秒的五镜头悬疑片段和动态白色模型，围绕两个人穿过下降的大门。**
 
@@ -377,8 +377,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-158"></a>
-### 案例 158: [使用Blender MCP制作花屋爆炸动画](https://x.com/KanaWorks_AI/status/2097153139795468365) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-149"></a>
+### 案例 149: [使用Blender MCP制作花屋爆炸动画](https://x.com/KanaWorks_AI/status/2097153139795468365) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **渲染的花店爆炸视图动画和可编辑的 Blender 3D 项目文件.**
 
@@ -392,8 +392,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-159"></a>
-### 案例 159: [没有游戏引擎的开放世界城市预告片](https://x.com/hanghuang_/status/2121361932456427644) (作者 [@hanghuang_](https://x.com/hanghuang_))
+<a id="case-150"></a>
+### 案例 150: [没有游戏引擎的开放世界城市预告片](https://x.com/hanghuang_/status/2121361932456427644) (作者 [@hanghuang_](https://x.com/hanghuang_))
 
 **作者报告在 Blender 中对布景、角色和汽车进行编码，然后渲染 4K 预告片.**
 
@@ -407,8 +407,8 @@ Type: Demo | Date: 2026-11-13
 
 ---
 
-<a id="case-160"></a>
-### 案例 160: [甜甜圈造型和糖霜掉落显示动画](https://x.com/op7418/status/2096077414157922681) (作者 [@op7418](https://x.com/op7418))
+<a id="case-151"></a>
+### 案例 151: [甜甜圈造型和糖霜掉落显示动画](https://x.com/op7418/status/2096077414157922681) (作者 [@op7418](https://x.com/op7418))
 
 **作者首先使用Astra渲染了Blender中的甜甜圈模型大约10分钟，然后要求显示视频以获得糖霜掉落的动画和相机运动。**
 
@@ -424,8 +424,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-161"></a>
-### 案例 161: [生成 MacBook Pro 模型并在 Blender 中创建视频](https://x.com/blueemi99/status/2096206007193976876) (作者 [@blueemi99](https://x.com/blueemi99))
+<a id="case-152"></a>
+### 案例 152: [生成 MacBook Pro 模型并在 Blender 中创建视频](https://x.com/blueemi99/status/2096206007193976876) (作者 [@blueemi99](https://x.com/blueemi99))
 
 **MacBook Pro 模型和演示影片。**
 
@@ -441,8 +441,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-162"></a>
-### 案例 162: [单Python黑洞渲染](https://x.com/abhinavflac/status/2110052226844791094) (作者 [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-153"></a>
+### 案例 153: [单Python黑洞渲染](https://x.com/abhinavflac/status/2110052226844791094) (作者 [@abhinavflac](https://x.com/abhinavflac))
 
 **黑洞、吸积环以及星空特写变化的视频采样观测。**
 
@@ -458,8 +458,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-163"></a>
-### 案例 163: [根据历史资料重建维也纳圣斯蒂芬大教堂](https://x.com/benedictk__/status/2097004822645837938) (作者 [@benedictk__](https://x.com/benedictk__))
+<a id="case-154"></a>
+### 案例 154: [根据历史资料重建维也纳圣斯蒂芬大教堂](https://x.com/benedictk__/status/2097004822645837938) (作者 [@benedictk__](https://x.com/benedictk__))
 
 **根据文档布置讲坛六个尖塔的 Blender 场景。**
 
@@ -475,8 +475,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-164"></a>
-### 案例 164: [Blender Python 动画有声](https://x.com/aicreataro/status/2110148938636611865) (作者 [@aicreataro](https://x.com/aicreataro))
+<a id="case-155"></a>
+### 案例 155: [Blender Python 动画有声](https://x.com/aicreataro/status/2110148938636611865) (作者 [@aicreataro](https://x.com/aicreataro))
 
 **视频采样观察抽象球体和线动画 Blender 界面细节未在示例中显示。**
 
@@ -492,8 +492,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-165"></a>
-### 案例 165: [黑洞模型和电影飞越](https://x.com/higgsfield_ai/status/2097029957130272784) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-156"></a>
+### 案例 156: [黑洞模型和电影飞越](https://x.com/higgsfield_ai/status/2097029957130272784) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **黑洞 3D 场景和希格斯菲尔德胶片。**
 
@@ -509,8 +509,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-166"></a>
-### 案例 166: [霸王龙模型绑定和动画](https://x.com/majidmanzarpour/status/2096133339329536249) (作者 [@majidmanzarpour](https://x.com/majidmanzarpour))
+<a id="case-157"></a>
+### 案例 157: [霸王龙模型绑定和动画](https://x.com/majidmanzarpour/status/2096133339329536249) (作者 [@majidmanzarpour](https://x.com/majidmanzarpour))
 
 **Tripo 创建了霸王龙模型，由 Astra 进行装配和动画处理，并使用 Three.js 进行渲染。**
 
@@ -526,8 +526,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-167"></a>
-### 案例 167: [Blender 一艘搁浅在海上的船的动画](https://x.com/Ananth7e/status/2096159964247277835) (作者 [@Ananth7e](https://x.com/Ananth7e))
+<a id="case-158"></a>
+### 案例 158: [Blender 一艘搁浅在海上的船的动画](https://x.com/Ananth7e/status/2096159964247277835) (作者 [@Ananth7e](https://x.com/Ananth7e))
 
 **作者在Medium文件中要求通过Blender MCP建模和动画生成Astra搁浅在海上的船。**
 
@@ -543,8 +543,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-168"></a>
-### 案例 168: [半人马座绑定和动画失败](https://x.com/andrestaltz/status/2096552362802315747) (作者 [@andrestaltz](https://x.com/andrestaltz))
+<a id="case-159"></a>
+### 案例 159: [半人马座绑定和动画失败](https://x.com/andrestaltz/status/2096552362802315747) (作者 [@andrestaltz](https://x.com/andrestaltz))
 
 **动画尝试与目标参考不匹配。**
 
@@ -560,8 +560,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-169"></a>
-### 案例 169: [用 1025 个拆解零件搭建 3D 相机](https://x.com/higgsfield_ai/status/2096441158465683634) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-160"></a>
+### 案例 160: [用 1025 个拆解零件搭建 3D 相机](https://x.com/higgsfield_ai/status/2096441158465683634) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **可分为 1025 个用于相机动画的建模对象。**
 
@@ -577,8 +577,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-170"></a>
-### 案例 170: [三宝 Blender 飞龙工艺](https://x.com/ashen_one/status/2110192210964521388) (作者 [@ashen_one](https://x.com/ashen_one))
+<a id="case-161"></a>
+### 案例 161: [三宝 Blender 飞龙工艺](https://x.com/ashen_one/status/2110192210964521388) (作者 [@ashen_one](https://x.com/ashen_one))
 
 **视频采样观察：飞龙模型运动、翅膀和海岸。**
 
@@ -594,8 +594,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-171"></a>
-### 案例 171: [Mixar Blender 空间站](https://x.com/_satyam_ai/status/2110097633922662752) (作者 [@_satyam_ai](https://x.com/_satyam_ai))
+<a id="case-162"></a>
+### 案例 162: [Mixar Blender 空间站](https://x.com/_satyam_ai/status/2110097633922662752) (作者 [@_satyam_ai](https://x.com/_satyam_ai))
 
 **地球上空环形空间站和舱室的视频采样观测。**
 
@@ -611,8 +611,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-172"></a>
-### 案例 172: [使用Blender制作大象在学校奔跑的动画](https://x.com/Yuupapa_free/status/2096432585111216201) (作者 [@Yuupapa_free](https://x.com/Yuupapa_free))
+<a id="case-163"></a>
+### 案例 163: [使用Blender制作大象在学校奔跑的动画](https://x.com/Yuupapa_free/status/2096432585111216201) (作者 [@Yuupapa_free](https://x.com/Yuupapa_free))
 
 **15秒学校跑步动画。**
 
@@ -628,8 +628,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-173"></a>
-### 案例 173: [咖啡店拍照到Blender漫游](https://x.com/harrisonitsme/status/2096143359505269079) (作者 [@harrisonitsme](https://x.com/harrisonitsme))
+<a id="case-164"></a>
+### 案例 164: [咖啡店拍照到Blender漫游](https://x.com/harrisonitsme/status/2096143359505269079) (作者 [@harrisonitsme](https://x.com/harrisonitsme))
 
 **作者拍摄了Astra咖啡店的照片。**
 
@@ -645,8 +645,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-174"></a>
-### 案例 174: [展示了 Blender 从基本网格到装配蝙蝠的过程](https://x.com/Asteri_eth/status/2096667808494989579) (作者 [@Asteri_eth](https://x.com/Asteri_eth))
+<a id="case-165"></a>
+### 案例 165: [展示了 Blender 从基本网格到装配蝙蝠的过程](https://x.com/Asteri_eth/status/2096667808494989579) (作者 [@Asteri_eth](https://x.com/Asteri_eth))
 
 **雕刻、纹理、渲染和动画蝙蝠。**
 
@@ -662,8 +662,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-175"></a>
-### 案例 175: [将大河人物插画制作成3D视频并记录制作过程](https://x.com/taiga_aii/status/2096856029657268545) (作者 [@taiga_aii](https://x.com/taiga_aii))
+<a id="case-166"></a>
+### 案例 166: [将大河人物插画制作成3D视频并记录制作过程](https://x.com/taiga_aii/status/2096856029657268545) (作者 [@taiga_aii](https://x.com/taiga_aii))
 
 **是基于 Taiga 角色并带有编辑字幕的 Blender 3D 视频制作过程的屏幕录制。**
 
@@ -679,8 +679,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-176"></a>
-### 案例 176: [在Blender中构建Strandbeest风格的机械行走结构](https://x.com/aiclass_g2/status/2096432472695418931) (作者 [@aiclass_g2](https://x.com/aiclass_g2))
+<a id="case-167"></a>
+### 案例 167: [在Blender中构建Strandbeest风格的机械行走结构](https://x.com/aiclass_g2/status/2096432472695418931) (作者 [@aiclass_g2](https://x.com/aiclass_g2))
 
 **以 Theo Jansen Strandbeest 为模型的 3D 机械动画。**
 
@@ -696,8 +696,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-177"></a>
-### 案例 177: [与Renoise相结合的3D场景和音频轨道](https://x.com/renoiseai/status/2097250512030892290) (作者 [@renoiseai](https://x.com/renoiseai))
+<a id="case-168"></a>
+### 案例 168: [与Renoise相结合的3D场景和音频轨道](https://x.com/renoiseai/status/2097250512030892290) (作者 [@renoiseai](https://x.com/renoiseai))
 
 **该消息来源介绍了一张由Astra、Blender 和 Renoise 命令线工作流的短篇文本制作的剪辑.**
 
@@ -711,8 +711,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-178"></a>
-### 案例 178: [从照片创建可跳舞的 3D 角色](https://x.com/SoyKokii/status/2097451599119749543) (作者 [@SoyKokii](https://x.com/SoyKokii))
+<a id="case-169"></a>
+### 案例 169: [从照片创建可跳舞的 3D 角色](https://x.com/SoyKokii/status/2097451599119749543) (作者 [@SoyKokii](https://x.com/SoyKokii))
 
 **3D角色模型，可以移动、改变表情和跳舞。**
 
@@ -728,8 +728,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-179"></a>
-### 案例 179: [从拍品照片到房屋参观视频](https://x.com/alexalbert__/status/2094860187743986169) (作者 [@alexalbert__](https://x.com/alexalbert__))
+<a id="case-170"></a>
+### 案例 170: [从拍品照片到房屋参观视频](https://x.com/alexalbert__/status/2094860187743986169) (作者 [@alexalbert__](https://x.com/alexalbert__))
 
 **团队表示，Fable 5.1 从土地照片开始，设计并渲染房屋，然后通过代码生成电影般的游览。**
 
@@ -743,8 +743,8 @@ Type: Demo | Date: 2026-09-01
 
 ---
 
-<a id="case-180"></a>
-### 案例 180: [云端之上的凤凰](https://x.com/chetaslua/status/2125226204764733481) (作者 [@chetaslua](https://x.com/chetaslua))
+<a id="case-171"></a>
+### 案例 171: [云端之上的凤凰](https://x.com/chetaslua/status/2125226204764733481) (作者 [@chetaslua](https://x.com/chetaslua))
 
 **Opus 5.6 用纯代码实现了这一点。**
 
@@ -758,8 +758,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-181"></a>
-### 案例 181: [Python天文台动画](https://x.com/LeeLinAI123/status/2125403314221142191) (作者 [@LeeLinAI123](https://x.com/LeeLinAI123))
+<a id="case-172"></a>
+### 案例 172: [Python天文台动画](https://x.com/LeeLinAI123/status/2125403314221142191) (作者 [@LeeLinAI123](https://x.com/LeeLinAI123))
 
 **克劳德 Opus 5.6 在 Python 中绘制了每一帧。**
 
@@ -774,8 +774,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-182"></a>
-### 案例 182: [爆炸机械手表动画](https://x.com/lucian__03/status/2125364841858953393) (作者 [@lucian__03](https://x.com/lucian__03))
+<a id="case-173"></a>
+### 案例 173: [爆炸机械手表动画](https://x.com/lucian__03/status/2125364841858953393) (作者 [@lucian__03](https://x.com/lucian__03))
 
 **该夹子可分离并重新组装骨架手表，以显示齿轮和弹簧。**
 
@@ -789,8 +789,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-183"></a>
-### 案例 183: [冰冷的山景](https://x.com/Mr_Salio/status/2125255537122046339) (作者 [@Mr_Salio](https://x.com/Mr_Salio))
+<a id="case-174"></a>
+### 案例 174: [冰冷的山景](https://x.com/Mr_Salio/status/2125255537122046339) (作者 [@Mr_Salio](https://x.com/Mr_Salio))
 
 **Opus 5.6 正在杀死视频生成器。**
 
@@ -804,8 +804,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-184"></a>
-### 案例 184: [手表内的微型世界](https://x.com/RezAIT00/status/2125285225769164985) (作者 [@RezAIT00](https://x.com/RezAIT00))
+<a id="case-175"></a>
+### 案例 175: [手表内的微型世界](https://x.com/RezAIT00/status/2125285225769164985) (作者 [@RezAIT00](https://x.com/RezAIT00))
 
 **该来源展示了一个使用 Opus 5.6 制作动画的微型手表场景，并报告了 50 分钟的运行时间.**
 

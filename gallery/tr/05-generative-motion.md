@@ -11,49 +11,41 @@
 | [12 sanat tarzı ile animasyon yapan bir kedi](#case-20) | Demo |
 | [Görünür animasyon kontrolü ile parçacık çubuk](#case-21) | Demo |
 | [Çizgi çiziminden deniz manzarasının yağlıboya resmine adım adım](#case-22) | Demo |
-| [Piksel piksel oluşturulmuş düzenlenebilir hareketli grafikler](#case-77) | Demo |
-| [Kodla yazılmış bir Katana dizisi](#case-78) | Demo |
-| [Gemini'nin çizdiği hareketli bir manzara](#case-79) | Demo |
-| [JavaScript New York silüeti çizimi](#case-80) | Demo |
-| [Devin referans görüntüsü Frieren SVG'ye aktarıldı](#case-81) | Demo |
-| [Uzun bir koşunun ardından Katana hareket çalışması](#case-82) | Demo |
-| [Açık brifingden soyut hareket çalışması](#case-83) | Demo |
-| [Ağaç animasyonu olarak anlatılan bir yaşam döngüsü](#case-84) | Demo |
-| [Pelikan SVG animasyonu](#case-85) | Demo |
-| [Tek istemde hareket tasarımı çalışması](#case-86) | Demo |
-| [45 saniyelik dinamik grafikler ve genel uyarı sözcükleri](#case-87) | Demo |
-| [Küçük animasyonlu vurgulara sahip, kodla boyanmış görüntüler](#case-88) | Demo |
-| [Antigravity CLI'nin SVG'ye referans videosu](#case-89) | Demo |
-| [Katana'da üç boyutlu hareketli grafikler](#case-90) | Demo |
-| [After Effects'te özel efektler ve hareketli grafikler oluşturun](#case-91) | Demo |
-| [Manhattan fotoğrafı yağlı boyayı kodlamak için](#case-92) | Demo |
-| [SVG Model tercihi hiciv animasyonu](#case-93) | Demo |
-| [Animasyonlu resim ve sentezlenmiş ses](#case-94) | Demo |
-| [Havai fişekli piksel sanat adası](#case-95) | Demo |
-| [Kara Deliğe Yolculuk animasyon sahnesi](#case-96) | Demo |
-| [Kod tabanlı bir hareket sekansını ayarlama](#case-97) | Demo |
-| [SVG olarak çizilen bisikletli bir pelikan](#case-98) | Demo |
-| [Claude Motion'de yapılmış kısa animasyon](#case-99) | Demo |
-| [SVG'de Nintendo Switch hareketi](#case-100) | Demo |
-| [Düzenlenebilir çerçevelere sahip hareketli grafik](#case-101) | Demo |
-| [Tek zaman çizelgesinde oluşturma ve düzenleme](#case-102) | Demo |
-| [Ekran kontrol panelli bisiklet pelikanı](#case-103) | Demo |
-| [SVG kredi kartı makine performans testi](#case-104) | Demo |
-| [Gemini Carbon ve Flash ile programlanmış animasyon](#case-105) | Demo |
-| [Devin SVG Pelikan Sürüşü](#case-106) | Demo |
-| [SVG Pelikan Klasik Testi](#case-107) | Demo |
-| [Pelican animasyonu, SVG için takım seçimi testini atlıyor](#case-108) | Demo |
-| [Sahne videoları oluşturmak için dört fotoğraf kodlanmıştır](#case-109) | Demo |
-| [HyperFrames Dinamik efektli on beş saniyelik metin yığınlama geri bildirimi](#case-110) | Demo |
-| [Astra, Bilgisayar Kullanımı yoluyla Rive durumu makinesi animasyonu yaratıyor](#case-111) | Demo |
-| [SVG JS'siz Pelikan animasyonu](#case-112) | Demo |
-| [Daisy Bell SVG Spektrumu](#case-113) | Demo |
-| [ASCII ve ikili dinamik otoportreler oluşturmak için kodu kullanın](#case-114) | Demo |
-| [Yedi katmanlı dinamik geometrik kompozisyon animasyonu](#case-115) | Demo |
-| [Pelikan SVG oluşturma ve animasyon](#case-116) | Demo |
-| [Hareket halindeki bir kaligrafi makinesi](#case-117) | Demo |
-| [Tek dosyalı müzik animasyonu](#case-118) | Demo |
-| [Koşan bir inek animasyon testi](#case-119) | Demo |
+| [Piksel piksel oluşturulmuş düzenlenebilir hareketli grafikler](#case-76) | Demo |
+| [Kodla yazılmış bir Katana dizisi](#case-77) | Demo |
+| [Gemini'nin çizdiği hareketli bir manzara](#case-78) | Demo |
+| [JavaScript New York silüeti çizimi](#case-79) | Demo |
+| [Devin referans görüntüsü Frieren SVG'ye aktarıldı](#case-80) | Demo |
+| [Uzun bir koşunun ardından Katana hareket çalışması](#case-81) | Demo |
+| [Açık brifingden soyut hareket çalışması](#case-82) | Demo |
+| [Ağaç animasyonu olarak anlatılan bir yaşam döngüsü](#case-83) | Demo |
+| [Tek istemde hareket tasarımı çalışması](#case-84) | Demo |
+| [45 saniyelik dinamik grafikler ve genel uyarı sözcükleri](#case-85) | Demo |
+| [Küçük animasyonlu vurgulara sahip, kodla boyanmış görüntüler](#case-86) | Demo |
+| [Antigravity CLI'nin SVG'ye referans videosu](#case-87) | Demo |
+| [Katana'da üç boyutlu hareketli grafikler](#case-88) | Demo |
+| [After Effects'te özel efektler ve hareketli grafikler oluşturun](#case-89) | Demo |
+| [Manhattan fotoğrafı yağlı boyayı kodlamak için](#case-90) | Demo |
+| [SVG Model tercihi hiciv animasyonu](#case-91) | Demo |
+| [Animasyonlu resim ve sentezlenmiş ses](#case-92) | Demo |
+| [Havai fişekli piksel sanat adası](#case-93) | Demo |
+| [Kara Deliğe Yolculuk animasyon sahnesi](#case-94) | Demo |
+| [Kod tabanlı bir hareket sekansını ayarlama](#case-95) | Demo |
+| [Claude Motion'de yapılmış kısa animasyon](#case-96) | Demo |
+| [SVG'de Nintendo Switch hareketi](#case-97) | Demo |
+| [Düzenlenebilir çerçevelere sahip hareketli grafik](#case-98) | Demo |
+| [Tek zaman çizelgesinde oluşturma ve düzenleme](#case-99) | Demo |
+| [SVG kredi kartı makine performans testi](#case-100) | Demo |
+| [Gemini Carbon ve Flash ile programlanmış animasyon](#case-101) | Demo |
+| [Sahne videoları oluşturmak için dört fotoğraf kodlanmıştır](#case-102) | Demo |
+| [HyperFrames Dinamik efektli on beş saniyelik metin yığınlama geri bildirimi](#case-103) | Demo |
+| [Astra, Bilgisayar Kullanımı yoluyla Rive durumu makinesi animasyonu yaratıyor](#case-104) | Demo |
+| [Daisy Bell SVG Spektrumu](#case-105) | Demo |
+| [ASCII ve ikili dinamik otoportreler oluşturmak için kodu kullanın](#case-106) | Demo |
+| [Yedi katmanlı dinamik geometrik kompozisyon animasyonu](#case-107) | Demo |
+| [Hareket halindeki bir kaligrafi makinesi](#case-108) | Demo |
+| [Tek dosyalı müzik animasyonu](#case-109) | Demo |
+| [Koşan bir inek animasyon testi](#case-110) | Demo |
 
 <a id="case-18"></a>
 ### Örnek 18: [nokta baskı tarzı denizanası, deniz feneri, yüzük](https://x.com/kevin_t_ngo/status/2099477219877978289) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -127,8 +119,8 @@ Type: Demo | Date: 2026-09-22
 
 ---
 
-<a id="case-77"></a>
-### Örnek 77: [Piksel piksel oluşturulmuş düzenlenebilir hareketli grafikler](https://x.com/higgsfield_ai/status/2108378429737628038) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-76"></a>
+### Örnek 76: [Piksel piksel oluşturulmuş düzenlenebilir hareketli grafikler](https://x.com/higgsfield_ai/status/2108378429737628038) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yazar tüm kareleri koda atfeder ve ortaya çıkan sırayı düzenlenebilir olarak tanımlar.**
 
@@ -140,8 +132,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-78"></a>
-### Örnek 78: [Kodla yazılmış bir Katana dizisi](https://x.com/adilinthewild/status/2108311819660177652) (yazan [@adilinthewild](https://x.com/adilinthewild))
+<a id="case-77"></a>
+### Örnek 77: [Kodla yazılmış bir Katana dizisi](https://x.com/adilinthewild/status/2108311819660177652) (yazan [@adilinthewild](https://x.com/adilinthewild))
 
 **Kaynak, Claude Motion ve Katana ile oluşturulmuş tamamen kod tabanlı bir hareket çalışması sunuyor.**
 
@@ -154,8 +146,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-79"></a>
-### Örnek 79: [Gemini'nin çizdiği hareketli bir manzara](https://x.com/Google/status/2121004369617485896) (yazan [@Google](https://x.com/Google))
+<a id="case-78"></a>
+### Örnek 78: [Gemini'nin çizdiği hareketli bir manzara](https://x.com/Google/status/2121004369617485896) (yazan [@Google](https://x.com/Google))
 
 **Demo, animasyonlu kod olarak bir manzara oluşturmak için Google AI Studio'daki Gemini 4 Hydrogen'yi kullanıyor.**
 
@@ -167,8 +159,8 @@ Type: Demo | Date: 2026-11-12
 
 ---
 
-<a id="case-80"></a>
-### Örnek 80: [JavaScript New York silüeti çizimi](https://x.com/chetaslua/status/2109896242704912818) (yazan [@chetaslua](https://x.com/chetaslua))
+<a id="case-79"></a>
+### Örnek 79: [JavaScript New York silüeti çizimi](https://x.com/chetaslua/status/2109896242704912818) (yazan [@chetaslua](https://x.com/chetaslua))
 
 **Video örnekleme gözlemi: New York silüeti çizimi ve çerçevede aydınlık ve karanlık değişiklikler.**
 
@@ -191,8 +183,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-81"></a>
-### Örnek 81: [Devin referans görüntüsü Frieren SVG'ye aktarıldı](https://x.com/notjazii/status/2110104441760403923) (yazan [@notjazii](https://x.com/notjazii))
+<a id="case-80"></a>
+### Örnek 80: [Devin referans görüntüsü Frieren SVG'ye aktarıldı](https://x.com/notjazii/status/2110104441760403923) (yazan [@notjazii](https://x.com/notjazii))
 
 **SVG portresini ve Frieren karakterinin kısmi hareketlerini gözlemlemek için video örnekleme.**
 
@@ -208,8 +200,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-82"></a>
-### Örnek 82: [Uzun bir koşunun ardından Katana hareket çalışması](https://x.com/higgsfield_ai/status/2108372803464692139) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-81"></a>
+### Örnek 81: [Uzun bir koşunun ardından Katana hareket çalışması](https://x.com/higgsfield_ai/status/2108372803464692139) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Kaynak, Claude Motion ve Katana'nın bu hareket etüdü üzerinde üç saat çalışmasına izin verdiğini bildiriyor.**
 
@@ -222,8 +214,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-83"></a>
-### Örnek 83: [Açık brifingden soyut hareket çalışması](https://x.com/notjazii/status/2117221957104239010) (yazan [@notjazii](https://x.com/notjazii))
+<a id="case-82"></a>
+### Örnek 82: [Açık brifingden soyut hareket çalışması](https://x.com/notjazii/status/2117221957104239010) (yazan [@notjazii](https://x.com/notjazii))
 
 **Kaynak, Fable'a açık uçlu bir animasyon özeti verildiğini ve sonucun yaklaşık bir saatte alındığını bildiriyor.**
 
@@ -236,8 +228,8 @@ Type: Demo | Date: 2026-11-02
 
 ---
 
-<a id="case-84"></a>
-### Örnek 84: [Ağaç animasyonu olarak anlatılan bir yaşam döngüsü](https://x.com/notjazii/status/2117972258090357164) (yazan [@notjazii](https://x.com/notjazii))
+<a id="case-83"></a>
+### Örnek 83: [Ağaç animasyonu olarak anlatılan bir yaşam döngüsü](https://x.com/notjazii/status/2117972258090357164) (yazan [@notjazii](https://x.com/notjazii))
 
 **Kaynak, Fable 5.5 ile canlandırılan bir ağaç yaşam döngüsünü gösteriyor.**
 
@@ -250,25 +242,8 @@ Type: Demo | Date: 2026-11-04
 
 ---
 
-<a id="case-85"></a>
-### Örnek 85: [Pelikan SVG animasyonu](https://x.com/DeryaTR_/status/2096000334418038940) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
-
-**Pelikan SVG animasyonu.**
-
-Yazar, Astra tarafından oluşturulan SVG GIF ekran kaydını ürün açıklamasıyla birlikte göstermektedir. Doğrulanmamış SVG kaynak kodu.
-
-<a href="https://x.com/DeryaTR_/status/2096000334418038940"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="Önizleme · Pelikan SVG animasyonu" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · SVG
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 313 beğeniler, 21,518 görüntülemeler
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-86"></a>
-### Örnek 86: [Tek istemde hareket tasarımı çalışması](https://x.com/Saccc_c/status/2105985484472377531) (yazan [@Saccc_c](https://x.com/Saccc_c))
+<a id="case-84"></a>
+### Örnek 84: [Tek istemde hareket tasarımı çalışması](https://x.com/Saccc_c/status/2105985484472377531) (yazan [@Saccc_c](https://x.com/Saccc_c))
 
 **Yazar, bir talimattan oluşturulan bir Fable 5.5 hareket etüdünü sunuyor ve bunların test bağlamını orijinal yazıya bağlıyor.**
 
@@ -282,8 +257,8 @@ Type: Demo | Date: 2026-10-02
 
 ---
 
-<a id="case-87"></a>
-### Örnek 87: [45 saniyelik dinamik grafikler ve genel uyarı sözcükleri](https://x.com/IamEmily2050/status/2111381391246320012) (yazan [@IamEmily2050](https://x.com/IamEmily2050))
+<a id="case-85"></a>
+### Örnek 85: [45 saniyelik dinamik grafikler ve genel uyarı sözcükleri](https://x.com/IamEmily2050/status/2111381391246320012) (yazan [@IamEmily2050](https://x.com/IamEmily2050))
 
 **Orijinal metinde açıklanan görevler ve ürünler.**
 
@@ -306,8 +281,8 @@ Type: Demo | Date: 2026-10-17
 
 ---
 
-<a id="case-88"></a>
-### Örnek 88: [Küçük animasyonlu vurgulara sahip, kodla boyanmış görüntüler](https://x.com/chetaslua/status/2119981510199808368) (yazan [@chetaslua](https://x.com/chetaslua))
+<a id="case-86"></a>
+### Örnek 86: [Küçük animasyonlu vurgulara sahip, kodla boyanmış görüntüler](https://x.com/chetaslua/status/2119981510199808368) (yazan [@chetaslua](https://x.com/chetaslua))
 
 **Kaynak, görüntülerin Fable 5.2 ile kod halinde çizildiğini ve sonuca ince hareketler eklendiğini bildiriyor.**
 
@@ -320,8 +295,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-89"></a>
-### Örnek 89: [Antigravity CLI'nin SVG'ye referans videosu](https://x.com/HarshithLucky3/status/2110250886706712728) (yazan [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-87"></a>
+### Örnek 87: [Antigravity CLI'nin SVG'ye referans videosu](https://x.com/HarshithLucky3/status/2110250886706712728) (yazan [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **Yazar, ilk çalıştırmanın yaklaşık yirmi dakika sürdüğünü, herhangi bir takip istemi yapılmadığını ve orijinal filmleri, benzerlik veya başarı oranını kare kare doğrulamadan yan yana gösterdiğini bildirmektedir.**
 
@@ -335,8 +310,8 @@ Type: Demo | Date: 2026-10-14
 
 ---
 
-<a id="case-90"></a>
-### Örnek 90: [Katana'da üç boyutlu hareketli grafikler](https://x.com/higgsfield_ai/status/2108423513480876234) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-88"></a>
+### Örnek 88: [Katana'da üç boyutlu hareketli grafikler](https://x.com/higgsfield_ai/status/2108423513480876234) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yazar, Claude ve Higgsfield Katana'sındaki kodlarla sıralanmış 3 boyutlu grafikleri gösteriyor.**
 
@@ -348,8 +323,8 @@ Type: Demo | Date: 2026-10-09
 
 ---
 
-<a id="case-91"></a>
-### Örnek 91: [After Effects'te özel efektler ve hareketli grafikler oluşturun](https://x.com/icreatelife/status/2096261585249370516) (yazan [@icreatelife](https://x.com/icreatelife))
+<a id="case-89"></a>
+### Örnek 89: [After Effects'te özel efektler ve hareketli grafikler oluşturun](https://x.com/icreatelife/status/2096261585249370516) (yazan [@icreatelife](https://x.com/icreatelife))
 
 **özel efektler/hareketli grafik videosu.**
 
@@ -365,8 +340,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-92"></a>
-### Örnek 92: [Manhattan fotoğrafı yağlı boyayı kodlamak için](https://x.com/_philschmid/status/2110064538569560107) (yazan [@_philschmid](https://x.com/_philschmid))
+<a id="case-90"></a>
+### Örnek 90: [Manhattan fotoğrafı yağlı boyayı kodlamak için](https://x.com/_philschmid/status/2110064538569560107) (yazan [@_philschmid](https://x.com/_philschmid))
 
 **Video örnekleme gözlemi, fotoğraf girişi istemleri ve orijinal görüntüleri ve işlemeleri yan yana getiren yağlıboya yeniden yapılandırma arayüzü.**
 
@@ -380,8 +355,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-93"></a>
-### Örnek 93: [SVG Model tercihi hiciv animasyonu](https://x.com/HarshithLucky3/status/2110050746700116479) (yazan [@HarshithLucky3](https://x.com/HarshithLucky3))
+<a id="case-91"></a>
+### Örnek 91: [SVG Model tercihi hiciv animasyonu](https://x.com/HarshithLucky3/status/2110050746700116479) (yazan [@HarshithLucky3](https://x.com/HarshithLucky3))
 
 **Video örnekleme gözlemi GEMINI HATER/ME etiketli çizgi film karakterleri ve çizgi animasyonu.**
 
@@ -395,8 +370,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-94"></a>
-### Örnek 94: [Animasyonlu resim ve sentezlenmiş ses](https://x.com/kickingkeys/status/2119945841997672698) (yazan [@kickingkeys](https://x.com/kickingkeys))
+<a id="case-92"></a>
+### Örnek 92: [Animasyonlu resim ve sentezlenmiş ses](https://x.com/kickingkeys/status/2119945841997672698) (yazan [@kickingkeys](https://x.com/kickingkeys))
 
 **Oluşturucu, kodda hem görüntüyü hem de sesi işler ve kaynak iş parçacığında daha fazla eşleşen istem modeli çalıştırmasını bağlar.**
 
@@ -409,8 +384,8 @@ Type: Demo | Date: 2026-11-10
 
 ---
 
-<a id="case-95"></a>
-### Örnek 95: [Havai fişekli piksel sanat adası](https://x.com/abhinavflac/status/2117693193429139965) (yazan [@abhinavflac](https://x.com/abhinavflac))
+<a id="case-93"></a>
+### Örnek 93: [Havai fişekli piksel sanat adası](https://x.com/abhinavflac/status/2117693193429139965) (yazan [@abhinavflac](https://x.com/abhinavflac))
 
 **Klip köy aktivitelerini, tekneleri, şelaleleri, fenerleri ve havai fişekleri canlandırıyor.**
 
@@ -425,8 +400,8 @@ Type: Demo | Date: 2026-11-03
 
 ---
 
-<a id="case-96"></a>
-### Örnek 96: [Kara Deliğe Yolculuk animasyon sahnesi](https://x.com/omarsar0/status/2096692234196283511) (yazan [@omarsar0](https://x.com/omarsar0))
+<a id="case-94"></a>
+### Örnek 94: [Kara Deliğe Yolculuk animasyon sahnesi](https://x.com/omarsar0/status/2096692234196283511) (yazan [@omarsar0](https://x.com/omarsar0))
 
 **JavaScript ve özel WebGL /GLSL gölgelendirici destekli animasyonlar.**
 
@@ -440,8 +415,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-97"></a>
-### Örnek 97: [Kod tabanlı bir hareket sekansını ayarlama](https://x.com/higgsfield_ai/status/2108318576470089979) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-95"></a>
+### Örnek 95: [Kod tabanlı bir hareket sekansını ayarlama](https://x.com/higgsfield_ai/status/2108318576470089979) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Demo, mevcut bir diziyi tam olarak yeniden oluşturmadan ayarlamak için Claude Motion ve Katana'yı kullanır.**
 
@@ -454,23 +429,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-98"></a>
-### Örnek 98: [SVG olarak çizilen bisikletli bir pelikan](https://x.com/ItsmeAjayKV/status/2116461400931565791) (yazan [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
-
-**Yazar, animasyonlu karşılaştırmayı SVG olarak oluşturmak için Fable 5.5'yi kullanıyor.**
-
-<a href="https://x.com/marmaduke091/status/2116301812907258341"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="Önizleme · SVG olarak çizilen bisikletli bir pelikan" width="520"></a>
-
-- Bildirilen modeller · Fable 5.5
-- Araçlar · SVG
-- Kaynak metriklerinin anlık görüntüsü (2026-11-02) · 82 beğeniler, 4,203 görüntülemeler
-
-Type: Demo | Date: 2026-10-31
-
----
-
-<a id="case-99"></a>
-### Örnek 99: [Claude Motion'de yapılmış kısa animasyon](https://x.com/drewfallon12/status/2108335303102537835) (yazan [@drewfallon12](https://x.com/drewfallon12))
+<a id="case-96"></a>
+### Örnek 96: [Claude Motion'de yapılmış kısa animasyon](https://x.com/drewfallon12/status/2108335303102537835) (yazan [@drewfallon12](https://x.com/drewfallon12))
 
 **Yazar, üretim kıyaslaması sağlanmadan Claude Motion'den bitmiş bir hareket örneği yayınlıyor.**
 
@@ -483,8 +443,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-100"></a>
-### Örnek 100: [SVG'de Nintendo Switch hareketi](https://x.com/ishuagra02/status/2105779174921359470) (yazan [@ishuagra02](https://x.com/ishuagra02))
+<a id="case-97"></a>
+### Örnek 97: [SVG'de Nintendo Switch hareketi](https://x.com/ishuagra02/status/2105779174921359470) (yazan [@ishuagra02](https://x.com/ishuagra02))
 
 **Yazar, bir el konsolu çevresinde SVG görselleri oluşturmak için Fable 5.5'yi kullanıyor ve animasyonlu çıktıyı paylaşıyor.**
 
@@ -506,8 +466,8 @@ Type: Demo | Date: 2026-10-01
 
 ---
 
-<a id="case-101"></a>
-### Örnek 101: [Düzenlenebilir çerçevelere sahip hareketli grafik](https://x.com/higgsfield_ai/status/2108318230574227524) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-98"></a>
+### Örnek 98: [Düzenlenebilir çerçevelere sahip hareketli grafik](https://x.com/higgsfield_ai/status/2108318230574227524) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Yazar, Claude Motion ve Katana'da tek bir çalıştırma rapor ediyor ve oluşturulan görselleri düzenlenebilir olarak tanımlıyor.**
 
@@ -520,8 +480,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-102"></a>
-### Örnek 102: [Tek zaman çizelgesinde oluşturma ve düzenleme](https://x.com/higgsfield_ai/status/2108346535499227448) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-99"></a>
+### Örnek 99: [Tek zaman çizelgesinde oluşturma ve düzenleme](https://x.com/higgsfield_ai/status/2108346535499227448) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Kaynak, Claude Motion ve Katana'nın aynı kod tabanlı üretim akışı içinde olduğunu gösteriyor.**
 
@@ -534,22 +494,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-103"></a>
-### Örnek 103: [Ekran kontrol panelli bisiklet pelikanı](https://x.com/leo114119/status/2113228446398877911) (yazan [@leo114119](https://x.com/leo114119))
-
-**Yaratıcı, Kimi K3.1 testinden bir animasyon kaydını paylaşıyor ve düzenini, renklerini ve kontrollerini gösteriyor.**
-
-<a href="https://x.com/leo114119/status/2113228446398877911"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="Önizleme · Ekran kontrol panelli bisiklet pelikanı" width="520"></a>
-
-- Bildirilen modeller · Kimi K3.1
-- Kaynak metriklerinin anlık görüntüsü (2026-10-23) · 42 beğeniler, 11,297 görüntülemeler
-
-Type: Demo | Date: 2026-10-22
-
----
-
-<a id="case-104"></a>
-### Örnek 104: [SVG kredi kartı makine performans testi](https://x.com/mirochill/status/2106431107516514517) (yazan [@mirochill](https://x.com/mirochill))
+<a id="case-100"></a>
+### Örnek 100: [SVG kredi kartı makine performans testi](https://x.com/mirochill/status/2106431107516514517) (yazan [@mirochill](https://x.com/mirochill))
 
 **İzometrik Stil Kaydırma Makinesi Referansını Gösteren Kendi Videosu, farklı modellerin tarihsel bir görev referansıdır.**
 
@@ -563,8 +509,8 @@ Type: Demo | Date: 2026-10-03
 
 ---
 
-<a id="case-105"></a>
-### Örnek 105: [Gemini Carbon ve Flash ile programlanmış animasyon](https://x.com/AnikaCodes/status/2116055328005685507) (yazan [@AnikaCodes](https://x.com/AnikaCodes))
+<a id="case-101"></a>
+### Örnek 101: [Gemini Carbon ve Flash ile programlanmış animasyon](https://x.com/AnikaCodes/status/2116055328005685507) (yazan [@AnikaCodes](https://x.com/AnikaCodes))
 
 **Kaynak, animasyon kodunun yazılmasında iki Gemini 4 varyantının bulunduğunu belirtiyor.**
 
@@ -579,65 +525,8 @@ Type: Demo | Date: 2026-10-30
 
 ---
 
-<a id="case-106"></a>
-### Örnek 106: [Devin SVG Pelikan Sürüşü](https://x.com/LiuweijiaVip/status/2110048380412199047) (yazan [@LiuweijiaVip](https://x.com/LiuweijiaVip))
-
-**Video örnekleme gözlemi Devin, yeşil bir arabaya binen ve düğmeleri kontrol eden bir pelikan oluşturdu.**
-
-Devin'in spesifik parametreleri ve tam adımları orijinal metne tabidir. Bilinmeyen kısımlar doldurulmayacaktır.
-
-<a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="Önizleme · Devin SVG Pelikan Sürüşü" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · SVG
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 31 beğeniler, 16,981 görüntülemeler
-
-**İstem:**
-
-```
-创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制
-```
-
-[İstem](../../prompts/ctv-0281.md)
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-107"></a>
-### Örnek 107: [SVG Pelikan Klasik Testi](https://x.com/berryxia/status/2110153188192248026) (yazan [@berryxia](https://x.com/berryxia))
-
-**Video Örneği Gözlemi Sahil arka planında kırmızı bisiklet, hız göstergesi ve SVG pelikan.**
-
-<a href="https://x.com/berryxia/status/2110153188192248026"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="Önizleme · SVG Pelikan Klasik Testi" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · SVG
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 26 beğeniler, 8,927 görüntülemeler
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-108"></a>
-### Örnek 108: [Pelican animasyonu, SVG için takım seçimi testini atlıyor](https://x.com/GKev1n/status/2110346623847170289) (yazan [@GKev1n](https://x.com/GKev1n))
-
-**Yazar, modelin SVG kodu yerine görüntü ve grafik ardışık düzenlerini çağırdığını bildiriyor.**
-
-Takım yönlendirme farklılıklarını koru, SVG yetenek başarısına eşdeğer değildir.
-
-<a href="https://x.com/GKev1n/status/2110346623847170289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="Önizleme · Pelican animasyonu, SVG için takım seçimi testini atlıyor" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · SVG
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 22 beğeniler, 17,066 görüntülemeler
-
-Type: Demo | Date: 2026-10-14
-
----
-
-<a id="case-109"></a>
-### Örnek 109: [Sahne videoları oluşturmak için dört fotoğraf kodlanmıştır](https://x.com/ai_ai_ailover/status/2096175723614703738) (yazan [@ai_ai_ailover](https://x.com/ai_ai_ailover))
+<a id="case-102"></a>
+### Örnek 102: [Sahne videoları oluşturmak için dört fotoğraf kodlanmıştır](https://x.com/ai_ai_ailover/status/2096175723614703738) (yazan [@ai_ai_ailover](https://x.com/ai_ai_ailover))
 
 **Yazar, 4 fotoğrafı Codex'te kodla oluşturulan videolara dönüştürmek için Astra'yı kullandı.**
 
@@ -652,8 +541,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-110"></a>
-### Örnek 110: [HyperFrames Dinamik efektli on beş saniyelik metin yığınlama geri bildirimi](https://x.com/SahilPanhotra/status/2110703103679115541) (yazan [@SahilPanhotra](https://x.com/SahilPanhotra))
+<a id="case-103"></a>
+### Örnek 103: [HyperFrames Dinamik efektli on beş saniyelik metin yığınlama geri bildirimi](https://x.com/SahilPanhotra/status/2110703103679115541) (yazan [@SahilPanhotra](https://x.com/SahilPanhotra))
 
 **Ekranı çevreleyen büyük miktarda metinle ilgili bir sorunu bildirir.**
 
@@ -669,8 +558,8 @@ Type: Demo | Date: 2026-10-15
 
 ---
 
-<a id="case-111"></a>
-### Örnek 111: [Astra, Bilgisayar Kullanımı yoluyla Rive durumu makinesi animasyonu yaratıyor](https://x.com/dashiAIxz/status/2097152855526576253) (yazan [@dashiAIxz](https://x.com/dashiAIxz))
+<a id="case-104"></a>
+### Örnek 104: [Astra, Bilgisayar Kullanımı yoluyla Rive durumu makinesi animasyonu yaratıyor](https://x.com/dashiAIxz/status/2097152855526576253) (yazan [@dashiAIxz](https://x.com/dashiAIxz))
 
 **Rive animasyon efektleri, durum makineleri aracılığıyla uygulanan model çizimi ve animasyon kontrolü için statik stiller içerir.**
 
@@ -685,23 +574,8 @@ Type: Demo | Date: 2026-09-08
 
 ---
 
-<a id="case-112"></a>
-### Örnek 112: [SVG JS'siz Pelikan animasyonu](https://x.com/procesor_x/status/2110056817728369054) (yazan [@procesor_x](https://x.com/procesor_x))
-
-**Video örnekleme gözlemi HTML / SVG Deniz kenarında yeşil bisiklete binen bir pelikanın animasyonu.**
-
-<a href="https://x.com/procesor_x/status/2110056817728369054"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="Önizleme · SVG JS&#x27;siz Pelikan animasyonu" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · SVG
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 18 beğeniler, 2,000 görüntülemeler
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-113"></a>
-### Örnek 113: [Daisy Bell SVG Spektrumu](https://x.com/AdamHoltererer/status/2110039082764280146) (yazan [@AdamHoltererer](https://x.com/AdamHoltererer))
+<a id="case-105"></a>
+### Örnek 105: [Daisy Bell SVG Spektrumu](https://x.com/AdamHoltererer/status/2110039082764280146) (yazan [@AdamHoltererer](https://x.com/AdamHoltererer))
 
 **Video örnekleme gözlemi Daisy Bell spektrum eğrisi paneli doğrulama sesini izlemiyor.**
 
@@ -715,8 +589,8 @@ Type: Demo | Date: 2026-10-13
 
 ---
 
-<a id="case-114"></a>
-### Örnek 114: [ASCII ve ikili dinamik otoportreler oluşturmak için kodu kullanın](https://x.com/Skoorbkaz/status/2096390330597736853) (yazan [@Skoorbkaz](https://x.com/Skoorbkaz))
+<a id="case-106"></a>
+### Örnek 106: [ASCII ve ikili dinamik otoportreler oluşturmak için kodu kullanın](https://x.com/Skoorbkaz/status/2096390330597736853) (yazan [@Skoorbkaz](https://x.com/Skoorbkaz))
 
 **2891 kare grafik animasyon, sentezlenmiş müzik ve sinirsel sesli anlatım.**
 
@@ -731,8 +605,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-115"></a>
-### Örnek 115: [Yedi katmanlı dinamik geometrik kompozisyon animasyonu](https://x.com/0xArtix/status/2096359972724527171) (yazan [@0xArtix](https://x.com/0xArtix))
+<a id="case-107"></a>
+### Örnek 107: [Yedi katmanlı dinamik geometrik kompozisyon animasyonu](https://x.com/0xArtix/status/2096359972724527171) (yazan [@0xArtix](https://x.com/0xArtix))
 
 **448 panel, sürekli deforme olan 7 katmanlı Blender geometrik sanatı.**
 
@@ -746,24 +620,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-116"></a>
-### Örnek 116: [Pelikan SVG oluşturma ve animasyon](https://x.com/simonw/status/2094938927727804684) (yazan [@simonw](https://x.com/simonw))
-
-**Max dosyası, Pelican SVG'yi oluşturur ve ardından onu ayrı olarak canlandırır.**
-
-Maliyet ve adım adım süreç açıklanmaktadır. Bu tek seferlik bir atış değil.
-
-<a href="https://x.com/simonw/status/2094938927727804684"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="Önizleme · Pelikan SVG oluşturma ve animasyon" width="520"></a>
-
-- Bildirilen modeller · Fable 5.1
-- Araçlar · SVG
-
-Type: Demo | Date: 2026-09-02
-
----
-
-<a id="case-117"></a>
-### Örnek 117: [Hareket halindeki bir kaligrafi makinesi](https://x.com/lemomo_ai/status/2125250592243155013) (yazan [@lemomo_ai](https://x.com/lemomo_ai))
+<a id="case-108"></a>
+### Örnek 108: [Hareket halindeki bir kaligrafi makinesi](https://x.com/lemomo_ai/status/2125250592243155013) (yazan [@lemomo_ai](https://x.com/lemomo_ai))
 
 **Yazar, Opus 5.6'den kendi konusunu seçmesini ve ardından makinenin animasyonlu bir videosunu hazırlamasını istedi.**
 
@@ -775,8 +633,8 @@ Type: Demo | Date: 2026-11-24
 
 ---
 
-<a id="case-118"></a>
-### Örnek 118: [Tek dosyalı müzik animasyonu](https://x.com/notjazii/status/2125517704031621562) (yazan [@notjazii](https://x.com/notjazii))
+<a id="case-109"></a>
+### Örnek 109: [Tek dosyalı müzik animasyonu](https://x.com/notjazii/status/2125517704031621562) (yazan [@notjazii](https://x.com/notjazii))
 
 **opus 5.6 tarafından yapılan müzik animasyonu. gördüğünüz her şey opus yönlendirilmiş model tarafından tamamen tek bir html dosyasındaki kodla yapılmıştır. modele herhangi bir kamu malı şarkıyı seçme ve onu kod kullanarak sıfırdan yeniden oluşturma seçeneği verildi, aman Tanrım, pişirildi.**
 
@@ -788,8 +646,8 @@ Type: Demo | Date: 2026-11-25
 
 ---
 
-<a id="case-119"></a>
-### Örnek 119: [Koşan bir inek animasyon testi](https://x.com/GKev1n/status/2125159991808061883) (yazan [@GKev1n](https://x.com/GKev1n))
+<a id="case-110"></a>
+### Örnek 110: [Koşan bir inek animasyon testi](https://x.com/GKev1n/status/2125159991808061883) (yazan [@GKev1n](https://x.com/GKev1n))
 
 **Yaratıcı, tek istemli animasyon denemesinin sonucunu paylaşıyor ve ineğin hareketindeki eksikliklere dikkat çekiyor.**
 

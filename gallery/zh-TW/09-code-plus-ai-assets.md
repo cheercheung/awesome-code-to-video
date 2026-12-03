@@ -11,42 +11,42 @@
 | [從角色概念到綁定和動畫的多工具製作](#case-40) | Integration |
 | [基於路徑的預測在CapCut完成](#case-41) | Integration |
 | [Roadster 預覽與產生整理](#case-42) | Integration |
-| [使用 3D 峽谷汽車預覽約束 Seedance 素材](#case-191) | Integration |
-| [將古印度王國的 3D 世界轉換為視頻](#case-192) | Integration |
-| [編碼的金字塔引導吉薩的最後射擊](#case-193) | Integration |
-| [Blender幾何體到Dreamina影片渲染過程](#case-194) | Integration |
-| [透過 WaveSpeed MCP 連接 Blender 導演和 Seedance 膠卷](#case-195) | Integration |
-| [使用 Astra 和 Dreamina 將幾何模型渲染成成品影片](#case-196) | Integration |
-| [帶有編碼圖形和生成鏡頭的影片內宣傳片](#case-197) | Integration |
-| [使用GPT-6 Astra和Blender創造東京街景和空中碰撞場景](#case-198) | Integration |
-| [直播時詳細模型與區塊影片預覽對比](#case-199) | Integration |
-| [將弧形建築白色模型渲染成椰林建築](#case-200) | Integration |
-| [創建一個三十秒的視頻，穿越人體化學的各個層面](#case-201) | Integration |
-| [從化石資料中恢復翼龍並為其製作動畫](#case-202) | Integration |
-| [Astra 推動 AI 電影製作中的空間規劃](#case-203) | Integration |
-| [測試 Dreamina 粗糙模型到完整影片挑戰](#case-204) | Integration |
-| [GPT-6 Astra 使用 Blender 和 Dreamina 寫入幾何圖形並產生 3D 視頻](#case-205) | Integration |
-| [GPT-6 Astra 空間工作流程，用於產生 Blender 幾何圖形以進行 Seedance 視訊渲染](#case-206) | Integration |
-| [測試粗略模型動作對影片產生的約束](#case-207) | Integration |
-| [在 DaVinci Resolve 合成的透明運動圖形](#case-208) | Integration |
-| [從 Blender 的粗略佈局升級為電影鏡頭](#case-209) | Integration |
-| [透過 Blender 和視訊產生管道建構程式 3D 場景](#case-210) | Integration |
-| [在Blender中渲染多場景與多風格影片剪輯](#case-211) | Integration |
-| [將西部場景幾何體製作成影片剪輯 Blender](#case-212) | Integration |
-| [動畫劍戰從分鏡到編輯](#case-213) | Integration |
-| [Astra 編碼幾何體並透過 Blender 渲染為視頻](#case-214) | Integration |
-| [Astra 編碼幾何體並使用 Blender 和 Dreamina 渲染](#case-215) | Integration |
-| [使用Astra和Dreamina将Blender白色模型渲染成成品胶片](#case-216) | Integration |
-| [Astra 几何建模和 Seedance 视频渲染工作流程](#case-217) | Integration |
-| [Blender 灰色模型到電影般的視頻](#case-218) | Integration |
-| [使用 Astra 預覽 Blender 中的戰鬥場景](#case-219) | Integration |
-| [Blender 動畫到放大視頻](#case-220) | Integration |
-| [測試 Dreamina Rough 模型渲染管道](#case-221) | Integration |
-| [Blender 幾何到 Dreamina 影片渲染](#case-222) | Integration |
-| [將 Blender 遮擋變成五貓霓虹燈音樂會視頻](#case-223) | Integration |
-| [使用Blender预设空间和镜头并生成视频](#case-224) | Integration |
-| [模仿桃园并在剪辑过程中完成了30秒的短片](#case-225) | Integration |
-| [使用Astra辅助Blender视频镜头运动设计](#case-226) | Integration |
+| [使用 3D 峽谷汽車預覽約束 Seedance 素材](#case-182) | Integration |
+| [將古印度王國的 3D 世界轉換為視頻](#case-183) | Integration |
+| [編碼的金字塔引導吉薩的最後射擊](#case-184) | Integration |
+| [Blender幾何體到Dreamina影片渲染過程](#case-185) | Integration |
+| [透過 WaveSpeed MCP 連接 Blender 導演和 Seedance 膠卷](#case-186) | Integration |
+| [使用 Astra 和 Dreamina 將幾何模型渲染成成品影片](#case-187) | Integration |
+| [帶有編碼圖形和生成鏡頭的影片內宣傳片](#case-188) | Integration |
+| [使用GPT-6 Astra和Blender創造東京街景和空中碰撞場景](#case-189) | Integration |
+| [直播時詳細模型與區塊影片預覽對比](#case-190) | Integration |
+| [將弧形建築白色模型渲染成椰林建築](#case-191) | Integration |
+| [創建一個三十秒的視頻，穿越人體化學的各個層面](#case-192) | Integration |
+| [從化石資料中恢復翼龍並為其製作動畫](#case-193) | Integration |
+| [Astra 推動 AI 電影製作中的空間規劃](#case-194) | Integration |
+| [測試 Dreamina 粗糙模型到完整影片挑戰](#case-195) | Integration |
+| [GPT-6 Astra 使用 Blender 和 Dreamina 寫入幾何圖形並產生 3D 視頻](#case-196) | Integration |
+| [GPT-6 Astra 空間工作流程，用於產生 Blender 幾何圖形以進行 Seedance 視訊渲染](#case-197) | Integration |
+| [測試粗略模型動作對影片產生的約束](#case-198) | Integration |
+| [在 DaVinci Resolve 合成的透明運動圖形](#case-199) | Integration |
+| [從 Blender 的粗略佈局升級為電影鏡頭](#case-200) | Integration |
+| [透過 Blender 和視訊產生管道建構程式 3D 場景](#case-201) | Integration |
+| [在Blender中渲染多場景與多風格影片剪輯](#case-202) | Integration |
+| [將西部場景幾何體製作成影片剪輯 Blender](#case-203) | Integration |
+| [動畫劍戰從分鏡到編輯](#case-204) | Integration |
+| [Astra 編碼幾何體並透過 Blender 渲染為視頻](#case-205) | Integration |
+| [Astra 編碼幾何體並使用 Blender 和 Dreamina 渲染](#case-206) | Integration |
+| [使用Astra和Dreamina将Blender白色模型渲染成成品胶片](#case-207) | Integration |
+| [Astra 几何建模和 Seedance 视频渲染工作流程](#case-208) | Integration |
+| [Blender 灰色模型到電影般的視頻](#case-209) | Integration |
+| [使用 Astra 預覽 Blender 中的戰鬥場景](#case-210) | Integration |
+| [Blender 動畫到放大視頻](#case-211) | Integration |
+| [測試 Dreamina Rough 模型渲染管道](#case-212) | Integration |
+| [Blender 幾何到 Dreamina 影片渲染](#case-213) | Integration |
+| [將 Blender 遮擋變成五貓霓虹燈音樂會視頻](#case-214) | Integration |
+| [使用Blender预设空间和镜头并生成视频](#case-215) | Integration |
+| [模仿桃园并在剪辑过程中完成了30秒的短片](#case-216) | Integration |
+| [使用Astra辅助Blender视频镜头运动设计](#case-217) | Integration |
 
 <a id="case-38"></a>
 ### 案例 38: [使用GPT-6 Astra建立長篇AI廣告影片自動化流程](https://x.com/EXM7777/status/2097713112250253528) (作者 [@EXM7777](https://x.com/EXM7777))
@@ -129,8 +129,8 @@ Type: Integration | Date: 2026-10-26
 
 ---
 
-<a id="case-191"></a>
-### 案例 191: [使用 3D 峽谷汽車預覽約束 Seedance 素材](https://x.com/JSFILMZ0412/status/2096577565695598727) (作者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-182"></a>
+### 案例 182: [使用 3D 峽谷汽車預覽約束 Seedance 素材](https://x.com/JSFILMZ0412/status/2096577565695598727) (作者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **峽谷和汽車動畫播放預覽和 Seedance 視訊處理。**
 
@@ -147,8 +147,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-192"></a>
-### 案例 192: [將古印度王國的 3D 世界轉換為視頻](https://x.com/karankendre/status/2097035475899064618) (作者 [@karankendre](https://x.com/karankendre))
+<a id="case-183"></a>
+### 案例 183: [將古印度王國的 3D 世界轉換為視頻](https://x.com/karankendre/status/2097035475899064618) (作者 [@karankendre](https://x.com/karankendre))
 
 **Three.js古印度王國與Seedance重畫對比。**
 
@@ -165,8 +165,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-193"></a>
-### 案例 193: [編碼的金字塔引導吉薩的最後射擊](https://x.com/higgsfield_ai/status/2096088339548115037) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-184"></a>
+### 案例 184: [編碼的金字塔引導吉薩的最後射擊](https://x.com/higgsfield_ai/status/2096088339548115037) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **GPT-6 Astra為大金字塔場景提供了地質,而Seedance 2.5則提供了最終影象.**
 
@@ -180,8 +180,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-194"></a>
-### 案例 194: [Blender幾何體到Dreamina影片渲染過程](https://x.com/nrqa__/status/2097365909858082950) (作者 [@nrqa__](https://x.com/nrqa__))
+<a id="case-185"></a>
+### 案例 185: [Blender幾何體到Dreamina影片渲染過程](https://x.com/nrqa__/status/2097365909858082950) (作者 [@nrqa__](https://x.com/nrqa__))
 
 **具有鎖定鏡頭和佈局的最終渲染影片。**
 
@@ -198,8 +198,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-195"></a>
-### 案例 195: [透過 WaveSpeed MCP 連接 Blender 導演和 Seedance 膠卷](https://x.com/wavespeed_ai/status/2097000693194170429) (作者 [@wavespeed_ai](https://x.com/wavespeed_ai))
+<a id="case-186"></a>
+### 案例 186: [透過 WaveSpeed MCP 連接 Blender 導演和 Seedance 膠卷](https://x.com/wavespeed_ai/status/2097000693194170429) (作者 [@wavespeed_ai](https://x.com/wavespeed_ai))
 
 **Astra建立場景並控制攝影機後呼叫Seedance2.5的視訊流程.**
 
@@ -214,8 +214,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-196"></a>
-### 案例 196: [使用 Astra 和 Dreamina 將幾何模型渲染成成品影片](https://x.com/Parul_Gautam7/status/2097358081336410559) (作者 [@Parul_Gautam7](https://x.com/Parul_Gautam7))
+<a id="case-187"></a>
+### 案例 187: [使用 Astra 和 Dreamina 將幾何模型渲染成成品影片](https://x.com/Parul_Gautam7/status/2097358081336410559) (作者 [@Parul_Gautam7](https://x.com/Parul_Gautam7))
 
 **Dreamina 產生的最終影片片段。**
 
@@ -232,8 +232,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-197"></a>
-### 案例 197: [帶有編碼圖形和生成鏡頭的影片內宣傳片](https://x.com/invideoOfficial/status/2108294359854489728) (作者 [@invideoOfficial](https://x.com/invideoOfficial))
+<a id="case-188"></a>
+### 案例 188: [帶有編碼圖形和生成鏡頭的影片內宣傳片](https://x.com/invideoOfficial/status/2108294359854489728) (作者 [@invideoOfficial](https://x.com/invideoOfficial))
 
 **此示範使用 Claude Motion 作為圖形，使用 Invideo MCP 作為附加視覺資源.**
 
@@ -246,8 +246,8 @@ Type: Integration | Date: 2026-10-08
 
 ---
 
-<a id="case-198"></a>
-### 案例 198: [使用GPT-6 Astra和Blender創造東京街景和空中碰撞場景](https://x.com/KanaWorks_AI/status/2097308830627733974) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-189"></a>
+### 案例 189: [使用GPT-6 Astra和Blender創造東京街景和空中碰撞場景](https://x.com/KanaWorks_AI/status/2097308830627733974) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **東京城市三維場景、飛機和直升機碰撞場景以及Seedance 2.5影片的結果。**
 
@@ -263,8 +263,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-199"></a>
-### 案例 199: [直播時詳細模型與區塊影片預覽對比](https://x.com/RealDavidIsrael/status/2097028838249079149) (作者 [@RealDavidIsrael](https://x.com/RealDavidIsrael))
+<a id="case-190"></a>
+### 案例 190: [直播時詳細模型與區塊影片預覽對比](https://x.com/RealDavidIsrael/status/2097028838249079149) (作者 [@RealDavidIsrael](https://x.com/RealDavidIsrael))
 
 **Seedance 字元預覽和區塊替代效果的比較。**
 
@@ -281,8 +281,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-200"></a>
-### 案例 200: [將弧形建築白色模型渲染成椰林建築](https://x.com/atulkumarzz/status/2096631667188457630) (作者 [@atulkumarzz](https://x.com/atulkumarzz))
+<a id="case-191"></a>
+### 案例 191: [將弧形建築白色模型渲染成椰林建築](https://x.com/atulkumarzz/status/2096631667188457630) (作者 [@atulkumarzz](https://x.com/atulkumarzz))
 
 **弧形建築的白色形態與椰林環境形成鮮明對比.**
 
@@ -297,8 +297,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-201"></a>
-### 案例 201: [創建一個三十秒的視頻，穿越人體化學的各個層面](https://x.com/higgsfield/status/2097126175458181151) (作者 [@higgsfield](https://x.com/higgsfield))
+<a id="case-192"></a>
+### 案例 192: [創建一個三十秒的視頻，穿越人體化學的各個層面](https://x.com/higgsfield/status/2097126175458181151) (作者 [@higgsfield](https://x.com/higgsfield))
 
 **從亞原子粒子到原子、分子和化合物的飛行展示。**
 
@@ -314,8 +314,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-202"></a>
-### 案例 202: [從化石資料中恢復翼龍並為其製作動畫](https://x.com/KanaWorks_AI/status/2097190860685500769) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+<a id="case-193"></a>
+### 案例 193: [從化石資料中恢復翼龍並為其製作動畫](https://x.com/KanaWorks_AI/status/2097190860685500769) (作者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
 
 **翼龍頭骨3D模型，ಜವ體形還原及動畫影片。**
 
@@ -332,8 +332,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-203"></a>
-### 案例 203: [Astra 推動 AI 電影製作中的空間規劃](https://x.com/Marco_Exito/status/2097379633255854482) (作者 [@Marco_Exito](https://x.com/Marco_Exito))
+<a id="case-194"></a>
+### 案例 194: [Astra 推動 AI 電影製作中的空間規劃](https://x.com/Marco_Exito/status/2097379633255854482) (作者 [@Marco_Exito](https://x.com/Marco_Exito))
 
 **使用 Seedance 2.5 渲染並由 CapCut PC 處理的影片片段。**
 
@@ -349,8 +349,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-204"></a>
-### 案例 204: [測試 Dreamina 粗糙模型到完整影片挑戰](https://x.com/Nozelcode/status/2097006404582457627) (作者 [@Nozelcode](https://x.com/Nozelcode))
+<a id="case-195"></a>
+### 案例 195: [測試 Dreamina 粗糙模型到完整影片挑戰](https://x.com/Nozelcode/status/2097006404582457627) (作者 [@Nozelcode](https://x.com/Nozelcode))
 
 **保留相機佈局的粗略模型和 Seedance 膠片的示範。**
 
@@ -367,8 +367,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-205"></a>
-### 案例 205: [GPT-6 Astra 使用 Blender 和 Dreamina 寫入幾何圖形並產生 3D 視頻](https://x.com/riyazmd774/status/2097347162636218630) (作者 [@riyazmd774](https://x.com/riyazmd774))
+<a id="case-196"></a>
+### 案例 196: [GPT-6 Astra 使用 Blender 和 Dreamina 寫入幾何圖形並產生 3D 視頻](https://x.com/riyazmd774/status/2097347162636218630) (作者 [@riyazmd774](https://x.com/riyazmd774))
 
 **由 Seedance 2.5 渲染的完成影片。**
 
@@ -385,8 +385,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-206"></a>
-### 案例 206: [GPT-6 Astra 空間工作流程，用於產生 Blender 幾何圖形以進行 Seedance 視訊渲染](https://x.com/Div_pradeep/status/2097355403172749353) (作者 [@Div_pradeep](https://x.com/Div_pradeep))
+<a id="case-197"></a>
+### 案例 197: [GPT-6 Astra 空間工作流程，用於產生 Blender 幾何圖形以進行 Seedance 視訊渲染](https://x.com/Div_pradeep/status/2097355403172749353) (作者 [@Div_pradeep](https://x.com/Div_pradeep))
 
 **從 Astra 產生編碼幾何體、Blender 場景設定到 Seedance 2.5 中最終渲染的影片製作過程.**
 
@@ -401,8 +401,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-207"></a>
-### 案例 207: [測試粗略模型動作對影片產生的約束](https://x.com/YuanA41755085/status/2096828107512787243) (作者 [@YuanA41755085](https://x.com/YuanA41755085))
+<a id="case-198"></a>
+### 案例 198: [測試粗略模型動作對影片產生的約束](https://x.com/YuanA41755085/status/2096828107512787243) (作者 [@YuanA41755085](https://x.com/YuanA41755085))
 
 **動作影片測試由Tripo3D模型、Astra Blender修改版和Seedance世代組成。**
 
@@ -418,8 +418,8 @@ Type: Integration | Date: 2026-09-07
 
 ---
 
-<a id="case-208"></a>
-### 案例 208: [在 DaVinci Resolve 合成的透明運動圖形](https://x.com/AIWarper/status/2108742919607972053) (作者 [@AIWarper](https://x.com/AIWarper))
+<a id="case-199"></a>
+### 案例 199: [在 DaVinci Resolve 合成的透明運動圖形](https://x.com/AIWarper/status/2108742919607972053) (作者 [@AIWarper](https://x.com/AIWarper))
 
 **作者報告使用場景遮蔽和 Seedance ，然後使用 Claude Motion 作為透明效果層.**
 
@@ -432,8 +432,8 @@ Type: Integration | Date: 2026-10-10
 
 ---
 
-<a id="case-209"></a>
-### 案例 209: [從 Blender 的粗略佈局升級為電影鏡頭](https://x.com/TopviewAIhq/status/2096239357586010498) (作者 [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-200"></a>
+### 案例 200: [從 Blender 的粗略佈局升級為電影鏡頭](https://x.com/TopviewAIhq/status/2096239357586010498) (作者 [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **從粗糙的場景到建模、相機移動和最終視訊。**
 
@@ -449,8 +449,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-210"></a>
-### 案例 210: [透過 Blender 和視訊產生管道建構程式 3D 場景](https://x.com/rewind02/status/2097318867777224824) (作者 [@rewind02](https://x.com/rewind02))
+<a id="case-201"></a>
+### 案例 201: [透過 Blender 和視訊產生管道建構程式 3D 場景](https://x.com/rewind02/status/2097318867777224824) (作者 [@rewind02](https://x.com/rewind02))
 
 **3D 場景和播放預覽，包含角色綁定、燈光和程式細節。**
 
@@ -466,8 +466,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-211"></a>
-### 案例 211: [在Blender中渲染多場景與多風格影片剪輯](https://x.com/gokayfem/status/2097388624178250123) (作者 [@gokayfem](https://x.com/gokayfem))
+<a id="case-202"></a>
+### 案例 202: [在Blender中渲染多場景與多風格影片剪輯](https://x.com/gokayfem/status/2097388624178250123) (作者 [@gokayfem](https://x.com/gokayfem))
 
 **15 秒的 1080p 影片片段，3 個場景，4 種風格。**
 
@@ -484,8 +484,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-212"></a>
-### 案例 212: [將西部場景幾何體製作成影片剪輯 Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (作者 [@TopviewAIhq](https://x.com/TopviewAIhq))
+<a id="case-203"></a>
+### 案例 203: [將西部場景幾何體製作成影片剪輯 Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (作者 [@TopviewAIhq](https://x.com/TopviewAIhq))
 
 **可以編輯西部場景並完成鏡頭序列。**
 
@@ -501,8 +501,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-213"></a>
-### 案例 213: [動畫劍戰從分鏡到編輯](https://x.com/higgsfield_ai/status/2096352124754104618) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-204"></a>
+### 案例 204: [動畫劍戰從分鏡到編輯](https://x.com/higgsfield_ai/status/2096352124754104618) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **一部保持人物和场景连续性的动漫剑斗短片。**
 
@@ -519,8 +519,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-214"></a>
-### 案例 214: [Astra 編碼幾何體並透過 Blender 渲染為視頻](https://x.com/Itx_amelia1/status/2097368252951458030) (作者 [@Itx_amelia1](https://x.com/Itx_amelia1))
+<a id="case-205"></a>
+### 案例 205: [Astra 編碼幾何體並透過 Blender 渲染為視頻](https://x.com/Itx_amelia1/status/2097368252951458030) (作者 [@Itx_amelia1](https://x.com/Itx_amelia1))
 
 **Dreamina 中的最終影片渲染。**
 
@@ -537,8 +537,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-215"></a>
-### 案例 215: [Astra 編碼幾何體並使用 Blender 和 Dreamina 渲染](https://x.com/Jackson_00jk/status/2097368601972154755) (作者 [@Jackson_00jk](https://x.com/Jackson_00jk))
+<a id="case-206"></a>
+### 案例 206: [Astra 編碼幾何體並使用 Blender 和 Dreamina 渲染](https://x.com/Jackson_00jk/status/2097368601972154755) (作者 [@Jackson_00jk](https://x.com/Jackson_00jk))
 
 **Dreamina 生成的最终渲染图像或视频.**
 
@@ -553,8 +553,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-216"></a>
-### 案例 216: [使用Astra和Dreamina将Blender白色模型渲染成成品胶片](https://x.com/socialwithaayan/status/2097357944149155908) (作者 [@socialwithaayan](https://x.com/socialwithaayan))
+<a id="case-207"></a>
+### 案例 207: [使用Astra和Dreamina将Blender白色模型渲染成成品胶片](https://x.com/socialwithaayan/status/2097357944149155908) (作者 [@socialwithaayan](https://x.com/socialwithaayan))
 
 **基于 Blender 几何模型生成的最终视频片段。**
 
@@ -571,8 +571,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-217"></a>
-### 案例 217: [Astra 几何建模和 Seedance 视频渲染工作流程](https://x.com/Hacknaut/status/2097366918474924180) (作者 [@Hacknaut](https://x.com/Hacknaut))
+<a id="case-208"></a>
+### 案例 208: [Astra 几何建模和 Seedance 视频渲染工作流程](https://x.com/Hacknaut/status/2097366918474924180) (作者 [@Hacknaut](https://x.com/Hacknaut))
 
 **Blender 黏土模型和 Dreamina Seedance 2.5 最終渲染影片。**
 
@@ -589,8 +589,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-218"></a>
-### 案例 218: [Blender 灰色模型到電影般的視頻](https://x.com/Deevid_AI/status/2095919830423498910) (作者 [@Deevid_AI](https://x.com/Deevid_AI))
+<a id="case-209"></a>
+### 案例 209: [Blender 灰色模型到電影般的視頻](https://x.com/Deevid_AI/status/2095919830423498910) (作者 [@Deevid_AI](https://x.com/Deevid_AI))
 
 **Blender 灰色模型到电影般的视频。**
 
@@ -606,8 +606,8 @@ Type: Integration | Date: 2026-09-04
 
 ---
 
-<a id="case-219"></a>
-### 案例 219: [使用 Astra 預覽 Blender 中的戰鬥場景](https://x.com/JSFILMZ0412/status/2097701958400323722) (作者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+<a id="case-210"></a>
+### 案例 210: [使用 Astra 預覽 Blender 中的戰鬥場景](https://x.com/JSFILMZ0412/status/2097701958400323722) (作者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
 
 **Blender 戰鬥場景空間預覽和 Seedance 真實風格影片。**
 
@@ -624,8 +624,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-220"></a>
-### 案例 220: [Blender 動畫到放大視頻](https://x.com/jerrod_lew/status/2096344802371703116) (作者 [@jerrod_lew](https://x.com/jerrod_lew))
+<a id="case-211"></a>
+### 案例 211: [Blender 動畫到放大視頻](https://x.com/jerrod_lew/status/2096344802371703116) (作者 [@jerrod_lew](https://x.com/jerrod_lew))
 
 **Blender 3D 場景和關鍵影格 MP4 由 Magnific 進行後處理。**
 
@@ -642,8 +642,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-221"></a>
-### 案例 221: [測試 Dreamina Rough 模型渲染管道](https://x.com/heytafsirul/status/2096628093209510143) (作者 [@heytafsirul](https://x.com/heytafsirul))
+<a id="case-212"></a>
+### 案例 212: [測試 Dreamina Rough 模型渲染管道](https://x.com/heytafsirul/status/2096628093209510143) (作者 [@heytafsirul](https://x.com/heytafsirul))
 
 **Blender 粗略模型透過Dreamina輸出影片。**
 
@@ -660,8 +660,8 @@ Type: Integration | Date: 2026-09-06
 
 ---
 
-<a id="case-222"></a>
-### 案例 222: [Blender 幾何到 Dreamina 影片渲染](https://x.com/ayniikapoor/status/2097366179639927081) (作者 [@ayniikapoor](https://x.com/ayniikapoor))
+<a id="case-213"></a>
+### 案例 213: [Blender 幾何到 Dreamina 影片渲染](https://x.com/ayniikapoor/status/2097366179639927081) (作者 [@ayniikapoor](https://x.com/ayniikapoor))
 
 **已完成的視頻，鏡頭和佈局已鎖定。**
 
@@ -678,8 +678,8 @@ Type: Integration | Date: 2026-09-08
 
 ---
 
-<a id="case-223"></a>
-### 案例 223: [將 Blender 遮擋變成五貓霓虹燈音樂會視頻](https://x.com/PixVerse/status/2097716985077576159) (作者 [@PixVerse](https://x.com/PixVerse))
+<a id="case-214"></a>
+### 案例 214: [將 Blender 遮擋變成五貓霓虹燈音樂會視頻](https://x.com/PixVerse/status/2097716985077576159) (作者 [@PixVerse](https://x.com/PixVerse))
 
 **霓虹燈音樂會視頻，配有燈光、螢幕和五隻貓表演者.**
 
@@ -694,8 +694,8 @@ Type: Integration | Date: 2026-09-09
 
 ---
 
-<a id="case-224"></a>
-### 案例 224: [使用Blender预设空间和镜头并生成视频](https://x.com/Chengzilhy/status/2097842854467117446) (作者 [@Chengzilhy](https://x.com/Chengzilhy))
+<a id="case-215"></a>
+### 案例 215: [使用Blender预设空间和镜头并生成视频](https://x.com/Chengzilhy/status/2097842854467117446) (作者 [@Chengzilhy](https://x.com/Chengzilhy))
 
 **Blender生成的3D模块和Seedance 2.5生成的视频。**
 
@@ -712,8 +712,8 @@ Type: Integration | Date: 2026-09-10
 
 ---
 
-<a id="case-225"></a>
-### 案例 225: [模仿桃园并在剪辑过程中完成了30秒的短片](https://x.com/nicekate8888/status/2096280438717448531) (作者 [@nicekate8888](https://x.com/nicekate8888))
+<a id="case-216"></a>
+### 案例 216: [模仿桃园并在剪辑过程中完成了30秒的短片](https://x.com/nicekate8888/status/2096280438717448531) (作者 [@nicekate8888](https://x.com/nicekate8888))
 
 **Blender场景，1分钟的镜头移动和30秒的精细剪辑。**
 
@@ -729,8 +729,8 @@ Type: Integration | Date: 2026-09-05
 
 ---
 
-<a id="case-226"></a>
-### 案例 226: [使用Astra辅助Blender视频镜头运动设计](https://x.com/opener_ai/status/2097480803605418307) (作者 [@opener_ai](https://x.com/opener_ai))
+<a id="case-217"></a>
+### 案例 217: [使用Astra辅助Blender视频镜头运动设计](https://x.com/opener_ai/status/2097480803605418307) (作者 [@opener_ai](https://x.com/opener_ai))
 
 **镜头运动和相机路径用作参考。**
 

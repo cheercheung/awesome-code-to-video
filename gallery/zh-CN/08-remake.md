@@ -11,12 +11,12 @@
 | [宿舍照片变成循环房间视频](#case-35) | Demo |
 | [使用 Remotion 复制 Devin Jatho 的视频风格](#case-36) | Demo |
 | [将保存的编辑调整为运动参考](#case-37) | Demo |
-| [使用Codex和Remotion重现DJ主题动画](#case-185) | Demo |
-| [重建Canvas发布视频的可编辑动画](#case-186) | Demo |
-| [在 HyperFrames 发布视频中重建 Astra](#case-187) | Demo |
-| [逐个镜头重现 iPhone 17 Pro 广告并提供可编辑的时间线](#case-188) | Demo |
-| [动画参考重建为 Three.js 短片](#case-189) | Demo |
-| [参考动画的代码重构](#case-190) | Demo |
+| [使用Codex和Remotion重现DJ主题动画](#case-176) | Demo |
+| [重建Canvas发布视频的可编辑动画](#case-177) | Demo |
+| [在 HyperFrames 发布视频中重建 Astra](#case-178) | Demo |
+| [逐个镜头重现 iPhone 17 Pro 广告并提供可编辑的时间线](#case-179) | Demo |
+| [动画参考重建为 Three.js 短片](#case-180) | Demo |
+| [参考动画的代码重构](#case-181) | Demo |
 
 <a id="case-33"></a>
 ### 案例 33: [用代码重建的流行动画](https://x.com/alexandr_wang/status/2109904717027627374) (作者 [@alexandr_wang](https://x.com/alexandr_wang))
@@ -97,8 +97,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-185"></a>
-### 案例 185: [使用Codex和Remotion重现DJ主题动画](https://x.com/369Serena/status/2096238284351447502) (作者 [@369Serena](https://x.com/369Serena))
+<a id="case-176"></a>
+### 案例 176: [使用Codex和Remotion重现DJ主题动画](https://x.com/369Serena/status/2096238284351447502) (作者 [@369Serena](https://x.com/369Serena))
 
 **DJ 主题视频动画。**
 
@@ -114,8 +114,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-186"></a>
-### 案例 186: [重建Canvas发布视频的可编辑动画](https://x.com/higgsfield_ai/status/2096543590159880342) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-177"></a>
+### 案例 177: [重建Canvas发布视频的可编辑动画](https://x.com/higgsfield_ai/status/2096543590159880342) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **由希格斯菲尔德生成的材料组成的可编辑动画和合成.**
 
@@ -129,8 +129,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-187"></a>
-### 案例 187: [在 HyperFrames 发布视频中重建 Astra](https://x.com/WaterrrMiao/status/2096240164138004729) (作者 [@WaterrrMiao](https://x.com/WaterrrMiao))
+<a id="case-178"></a>
+### 案例 178: [在 HyperFrames 发布视频中重建 Astra](https://x.com/WaterrrMiao/status/2096240164138004729) (作者 [@WaterrrMiao](https://x.com/WaterrrMiao))
 
 **HTML 发布可在预览中编辑的视频。**
 
@@ -146,8 +146,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-188"></a>
-### 案例 188: [逐个镜头重现 iPhone 17 Pro 广告并提供可编辑的时间线](https://x.com/chatcutapp/status/2096925943575330908) (作者 [@chatcutapp](https://x.com/chatcutapp))
+<a id="case-179"></a>
+### 案例 179: [逐个镜头重现 iPhone 17 Pro 广告并提供可编辑的时间线](https://x.com/chatcutapp/status/2096925943575330908) (作者 [@chatcutapp](https://x.com/chatcutapp))
 
 **iPhone 17 Pro 广告重建，包括 3D 建模、动画、动作效果和音乐。**
 
@@ -163,8 +163,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-189"></a>
-### 案例 189: [动画参考重建为 Three.js 短片](https://x.com/anstapnever/status/2119082173387137034) (作者 [@anstapnever](https://x.com/anstapnever))
+<a id="case-180"></a>
+### 案例 180: [动画参考重建为 Three.js 短片](https://x.com/anstapnever/status/2119082173387137034) (作者 [@anstapnever](https://x.com/anstapnever))
 
 **消息来源描述了 77 秒的代码重建，并表示未使用图像生成.**
 
@@ -178,8 +178,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-190"></a>
-### 案例 190: [参考动画的代码重构](https://x.com/Inmerson/status/2107090731630244285) (作者 [@Inmerson](https://x.com/Inmerson))
+<a id="case-181"></a>
+### 案例 181: [参考动画的代码重构](https://x.com/Inmerson/status/2107090731630244285) (作者 [@Inmerson](https://x.com/Inmerson))
 
 **对蘑菇和小生物的可见重建动画进行采样。**
 

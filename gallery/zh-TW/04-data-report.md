@@ -11,8 +11,8 @@
 | [合唱團練習樂譜](#case-15) | Demo |
 | [用設備和頂級動畫建立AI資料中心概念場景](#case-16) | Demo |
 | [一個世紀的動態電影類型](#case-17) | Demo |
-| [協奏曲樂譜動畫燈籠](#case-75) | Demo |
-| [在 Direct3D 12 播放中使用 USD 廚房場景](#case-76) | Demo |
+| [協奏曲樂譜動畫燈籠](#case-74) | Demo |
+| [在 Direct3D 12 播放中使用 USD 廚房場景](#case-75) | Demo |
 
 <a id="case-13"></a>
 ### 案例 13: [LilyPond 記譜與奏鳴曲同步](https://x.com/imjustnewatai/status/2119919644836347926) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -90,8 +90,8 @@ Type: Demo | Date: 2026-10-10
 
 ---
 
-<a id="case-75"></a>
-### 案例 75: [協奏曲樂譜動畫燈籠](https://x.com/mhmazur/status/2096563272665211268) (作者 [@mhmazur](https://x.com/mhmazur))
+<a id="case-74"></a>
+### 案例 74: [協奏曲樂譜動畫燈籠](https://x.com/mhmazur/status/2096563272665211268) (作者 [@mhmazur](https://x.com/mhmazur))
 
 **Python 將得分事件映射到燈籠和水運動。**
 
@@ -115,8 +115,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-76"></a>
-### 案例 76: [在 Direct3D 12 播放中使用 USD 廚房場景](https://x.com/masafumi/status/2097662568265555973) (作者 [@masafumi](https://x.com/masafumi))
+<a id="case-75"></a>
+### 案例 75: [在 Direct3D 12 播放中使用 USD 廚房場景](https://x.com/masafumi/status/2097662568265555973) (作者 [@masafumi](https://x.com/masafumi))
 
 **該訊息來源展示了跟蹤公共USD廚房套件的路徑,並使用 Direct3D 12 顯示工作流,並記錄了實時場景.**
 

@@ -11,12 +11,12 @@
 | [A dormitory photo becomes a looping room video](#case-35) | Demo |
 | [uses Remotion to replicate Devin Jatho’s video style](#case-36) | Demo |
 | [Adapting a saved edit into a motion reference](#case-37) | Demo |
-| [uses Codex and Remotion to reproduce the DJ theme animation](#case-185) | Demo |
-| [Rebuild the editable animation of Canvas published video](#case-186) | Demo |
-| [Rebuilding Astra in HyperFrames Release Video](#case-187) | Demo |
-| [Reproduce iPhone 17 Pro ad shot by shot and deliver editable timeline](#case-188) | Demo |
-| [An anime reference rebuilt as a Three.js short](#case-189) | Demo |
-| [Code reconstruction of reference animation](#case-190) | Demo |
+| [uses Codex and Remotion to reproduce the DJ theme animation](#case-176) | Demo |
+| [Rebuild the editable animation of Canvas published video](#case-177) | Demo |
+| [Rebuilding Astra in HyperFrames Release Video](#case-178) | Demo |
+| [Reproduce iPhone 17 Pro ad shot by shot and deliver editable timeline](#case-179) | Demo |
+| [An anime reference rebuilt as a Three.js short](#case-180) | Demo |
+| [Code reconstruction of reference animation](#case-181) | Demo |
 
 <a id="case-33"></a>
 ### Case 33: [A trending animation rebuilt with code](https://x.com/alexandr_wang/status/2109904717027627374) (by [@alexandr_wang](https://x.com/alexandr_wang))
@@ -97,8 +97,8 @@ Type: Demo | Date: 2026-10-08
 
 ---
 
-<a id="case-185"></a>
-### Case 185: [uses Codex and Remotion to reproduce the DJ theme animation](https://x.com/369Serena/status/2096238284351447502) (by [@369Serena](https://x.com/369Serena))
+<a id="case-176"></a>
+### Case 176: [uses Codex and Remotion to reproduce the DJ theme animation](https://x.com/369Serena/status/2096238284351447502) (by [@369Serena](https://x.com/369Serena))
 
 **DJ theme video animation.**
 
@@ -114,8 +114,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-186"></a>
-### Case 186: [Rebuild the editable animation of Canvas published video](https://x.com/higgsfield_ai/status/2096543590159880342) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
+<a id="case-177"></a>
+### Case 177: [Rebuild the editable animation of Canvas published video](https://x.com/higgsfield_ai/status/2096543590159880342) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
 
 **Editable animation and compositing composed of Higgsfield generated materials.**
 
@@ -129,8 +129,8 @@ Type: Demo | Date: 2026-09-06
 
 ---
 
-<a id="case-187"></a>
-### Case 187: [Rebuilding Astra in HyperFrames Release Video](https://x.com/WaterrrMiao/status/2096240164138004729) (by [@WaterrrMiao](https://x.com/WaterrrMiao))
+<a id="case-178"></a>
+### Case 178: [Rebuilding Astra in HyperFrames Release Video](https://x.com/WaterrrMiao/status/2096240164138004729) (by [@WaterrrMiao](https://x.com/WaterrrMiao))
 
 **HTML publishing video that can be edited in preview.**
 
@@ -146,8 +146,8 @@ Type: Demo | Date: 2026-09-05
 
 ---
 
-<a id="case-188"></a>
-### Case 188: [Reproduce iPhone 17 Pro ad shot by shot and deliver editable timeline](https://x.com/chatcutapp/status/2096925943575330908) (by [@chatcutapp](https://x.com/chatcutapp))
+<a id="case-179"></a>
+### Case 179: [Reproduce iPhone 17 Pro ad shot by shot and deliver editable timeline](https://x.com/chatcutapp/status/2096925943575330908) (by [@chatcutapp](https://x.com/chatcutapp))
 
 **iPhone 17 Pro ad reconstruction including 3D modeling, animation, motion effects and music.**
 
@@ -163,8 +163,8 @@ Type: Demo | Date: 2026-09-07
 
 ---
 
-<a id="case-189"></a>
-### Case 189: [An anime reference rebuilt as a Three.js short](https://x.com/anstapnever/status/2119082173387137034) (by [@anstapnever](https://x.com/anstapnever))
+<a id="case-180"></a>
+### Case 180: [An anime reference rebuilt as a Three.js short](https://x.com/anstapnever/status/2119082173387137034) (by [@anstapnever](https://x.com/anstapnever))
 
 **The source describes a 77-second code rebuild and says that image generation was not used.**
 
@@ -178,8 +178,8 @@ Type: Demo | Date: 2026-11-07
 
 ---
 
-<a id="case-190"></a>
-### Case 190: [Code reconstruction of reference animation](https://x.com/Inmerson/status/2107090731630244285) (by [@Inmerson](https://x.com/Inmerson))
+<a id="case-181"></a>
+### Case 181: [Code reconstruction of reference animation](https://x.com/Inmerson/status/2107090731630244285) (by [@Inmerson](https://x.com/Inmerson))
 
 **Sampling visible reconstructed animation of mushrooms and small creatures.**
 
