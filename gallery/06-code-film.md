@@ -4,19 +4,479 @@
 
 [Launch films and product promos](01-launch-promo.md) · [Repository and developer product videos](02-dev-product.md) · [Explainers and tutorials](03-explainer.md) · [Data and report animation](04-data-report.md) · [Generative art and motion graphics](05-generative-motion.md) · [Code-rendered narrative shorts](06-code-film.md) · [3D and Blender renders](07-3d-render.md) · [Ad and style remakes](08-remake.md) · [Code plus generated assets](09-code-plus-ai-assets.md) · [Same-brief model comparisons](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="Preview · A fruit fly&#x27;s life in JavaScript" width="320"></a><br><a href="../README.md#case-95"><b>A fruit fly&#x27;s life in JavaScript</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-15</td><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="Preview · A paper-collage town asks a question" width="320"></a><br><a href="../README.md#case-96"><b>A paper-collage town asks a question</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-22</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Preview · Blender Back room short film" width="320"></a><br><a href="../README.md#case-97"><b>Blender Back room short film</b></a><br><a href="https://x.com/duncantrussell">@duncantrussell</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="Preview · A narrative short rendered entirely in code" width="320"></a><br><a href="../README.md#case-98"><b>A narrative short rendered entirely in code</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="Preview · A piano-playing creature and a black cat" width="320"></a><br><a href="../README.md#case-99"><b>A piano-playing creature and a black cat</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-25</td><td width="50%" valign="top"><a href="https://x.com/imjustnewatai/status/2106081142143168580"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="Preview · Human progress and the next 30 years" width="320"></a><br><a href="../README.md#case-100"><b>Human progress and the next 30 years</b></a><br><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 2026-10-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="Preview · A crayon history of dinosaurs" width="320"></a><br><a href="../README.md#case-101"><b>A crayon history of dinosaurs</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-28</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2117987052419428576"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="Preview · An 83-second animated short built by agent teams" width="320"></a><br><a href="../README.md#case-102"><b>An 83-second animated short built by agent teams</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-04</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="Preview · Foxes, paper birds and sound written in Python" width="320"></a><br><a href="../README.md#case-103"><b>Foxes, paper birds and sound written in Python</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-02</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2105884276864782557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="Preview · An imagined Hugging Face incident" width="320"></a><br><a href="../README.md#case-104"><b>An imagined Hugging Face incident</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-10-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/seeconvm/status/2119052317227987018"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="Preview · A giant robot catches a meteor" width="320"></a><br><a href="../README.md#case-105"><b>A giant robot catches a meteor</b></a><br><a href="https://x.com/seeconvm">@seeconvm</a> · 2026-11-07</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2117700681867903169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="Preview · A 42-second animation in one HTML renderer" width="320"></a><br><a href="../README.md#case-106"><b>A 42-second animation in one HTML renderer</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-03</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/devteamdrew/status/2118008142403649662"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="Preview · A short assembled with JavaScript and Python" width="320"></a><br><a href="../README.md#case-107"><b>A short assembled with JavaScript and Python</b></a><br><a href="https://x.com/devteamdrew">@devteamdrew</a> · 2026-11-04</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2121001440470577157"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="Preview · Eight worlds in a two-minute Three.js short" width="320"></a><br><a href="../README.md#case-108"><b>Eight worlds in a two-minute Three.js short</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-12</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ziwenxu_/status/2105983571848741045"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="Preview · A code-rendered history of civilization" width="320"></a><br><a href="../README.md#case-109"><b>A code-rendered history of civilization</b></a><br><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · 2026-10-02</td><td width="50%" valign="top"><a href="https://x.com/DeryaTR_/status/2119974354260013293"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="Preview · A cinematic history of science" width="320"></a><br><a href="../README.md#case-110"><b>A cinematic history of science</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2026-11-10</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/anstapnever/status/2119772039037014524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="Preview · Anime-style action rendered in Three.js" width="320"></a><br><a href="../README.md#case-111"><b>Anime-style action rendered in Three.js</b></a><br><a href="https://x.com/anstapnever">@anstapnever</a> · 2026-11-09</td><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2117666378174050352"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="Preview · A clockwork bird comes to life" width="320"></a><br><a href="../README.md#case-112"><b>A clockwork bird comes to life</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-03</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/blueemi99/status/2106041578204655748"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="Preview · Human history in procedural scenes" width="320"></a><br><a href="../README.md#case-113"><b>Human history in procedural scenes</b></a><br><a href="https://x.com/blueemi99">@blueemi99</a> · 2026-10-02</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2119918834841010320"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="Preview · Six shots through a Bombay bazaar" width="320"></a><br><a href="../README.md#case-114"><b>Six shots through a Bombay bazaar</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2117717189059026969"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="Preview · Impact frames in a stick-figure short" width="320"></a><br><a href="../README.md#case-115"><b>Impact frames in a stick-figure short</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-03</td><td width="50%" valign="top"><a href="https://x.com/kloss_xyz/status/2119910613828980846"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="Preview · Clawd short with separate planning and execution" width="320"></a><br><a href="../README.md#case-116"><b>Clawd short with separate planning and execution</b></a><br><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="Preview · Use Blender to create a short film of The Last Train in the Abandoned City" width="320"></a><br><a href="../README.md#case-117"><b>Use Blender to create a short film of The Last Train in the Abandoned City</b></a><br><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/Firisis_/status/2096389164279214456"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="Preview · Organize Japan travel photos into Remotion videos" width="320"></a><br><a href="../README.md#case-118"><b>Organize Japan travel photos into Remotion videos</b></a><br><a href="https://x.com/Firisis_">@Firisis_</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/thomas_guilcher/status/2095845691373351276"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="Preview · Brittany street scene short film" width="320"></a><br><a href="../README.md#case-119"><b>Brittany street scene short film</b></a><br><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125253343480275008"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="Preview · The Tea Ride in Three.js" width="320"></a><br><a href="../README.md#case-120"><b>The Tea Ride in Three.js</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125331978891461023"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="Preview · Code-rendered anime short" width="320"></a><br><a href="../README.md#case-121"><b>Code-rendered anime short</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td><td width="50%" valign="top"><a href="https://x.com/LeeLinAI123/status/2125362983278682164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="Preview · Four centuries of New York in voxels" width="320"></a><br><a href="../README.md#case-122"><b>Four centuries of New York in voxels</b></a><br><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 2026-11-24</td></tr>
-</table>
+| Case | Type |
+| --- | --- |
+| [A fruit fly's life in JavaScript](#case-23) | Demo |
+| [A paper-collage town asks a question](#case-24) | Demo |
+| [Blender Back room short film](#case-25) | Demo |
+| [A narrative short rendered entirely in code](#case-26) | Demo |
+| [A piano-playing creature and a black cat](#case-27) | Demo |
+| [Human progress and the next 30 years](#case-120) | Demo |
+| [A crayon history of dinosaurs](#case-121) | Demo |
+| [An 83-second animated short built by agent teams](#case-122) | Demo |
+| [Foxes, paper birds and sound written in Python](#case-123) | Demo |
+| [An imagined Hugging Face incident](#case-124) | Demo |
+| [A giant robot catches a meteor](#case-125) | Demo |
+| [A 42-second animation in one HTML renderer](#case-126) | Demo |
+| [A short assembled with JavaScript and Python](#case-127) | Demo |
+| [Eight worlds in a two-minute Three.js short](#case-128) | Demo |
+| [A code-rendered history of civilization](#case-129) | Demo |
+| [A cinematic history of science](#case-130) | Demo |
+| [Anime-style action rendered in Three.js](#case-131) | Demo |
+| [A clockwork bird comes to life](#case-132) | Demo |
+| [Human history in procedural scenes](#case-133) | Demo |
+| [Six shots through a Bombay bazaar](#case-134) | Demo |
+| [Impact frames in a stick-figure short](#case-135) | Demo |
+| [Clawd short with separate planning and execution](#case-136) | Demo |
+| [Use Blender to create a short film of The Last Train in the Abandoned City](#case-137) | Demo |
+| [Organize Japan travel photos into Remotion videos](#case-138) | Demo |
+| [Brittany street scene short film](#case-139) | Demo |
+| [The Tea Ride in Three.js](#case-140) | Demo |
+| [Code-rendered anime short](#case-141) | Demo |
+| [Four centuries of New York in voxels](#case-142) | Demo |
+
+<a id="case-23"></a>
+### Case 23: [A fruit fly's life in JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**The short uses a print-like treatment.**
+
+The author credits Opus 5 and says each frame was drawn in JavaScript.
+
+<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="Preview · A fruit fly&#x27;s life in JavaScript" width="520"></a>
+
+- Reported models · Opus 5
+- Source metrics snapshot (2026-11-09) · 6,837 likes
+
+Type: Demo | Date: 2026-09-15
+
+---
+
+<a id="case-24"></a>
+### Case 24: [A paper-collage town asks a question](https://x.com/kevin_t_ngo/status/2102437977435893771) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**The short uses JavaScript to animate a paper-cutout town.**
+
+A girl's question sets the story apart from the other characters' requests.
+
+<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="Preview · A paper-collage town asks a question" width="520"></a>
+
+- Reported models · Opus 5.5
+- Source metrics snapshot (2026-11-09) · 6,186 likes
+
+Type: Demo | Date: 2026-09-22
+
+---
+
+<a id="case-25"></a>
+### Case 25: [Blender Back room short film](https://x.com/duncantrussell/status/2096003511104508411) (by [@duncantrussell](https://x.com/duncantrussell))
+
+**Blender Backroom short film.**
+
+Scene creation, VHS effects, sound effects. About 5 prompts. 30 minutes to produce, 20 minutes to export. The author clearly renders for Blender. It is not a direct output of Vincent video model.
+
+<a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Preview · Blender Back room short film" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-09-06) · 5,143 likes, 2,158,261 views
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-26"></a>
+### Case 26: [A narrative short rendered entirely in code](https://x.com/chetaslua/status/2117169796290916732) (by [@chetaslua](https://x.com/chetaslua))
+
+**The creator attributes the pictures to Fable 5.5 and reports a single prompt.**
+
+The source does not establish that other runs reproduce it.
+
+<a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="Preview · A narrative short rendered entirely in code" width="520"></a>
+
+- Reported models · Fable 5.5, Fable 5.1, Opus 5.5
+- Source metrics snapshot (2026-11-02) · 3,692 likes, 406,661 views
+
+Type: Demo | Date: 2026-11-02
+
+---
+
+<a id="case-27"></a>
+### Case 27: [A piano-playing creature and a black cat](https://x.com/kevin_t_ngo/status/2103482164193165711) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**The creator credits Opus 5.5 with composing the piano track and uses JavaScript to draw the animation.**
+
+<a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="Preview · A piano-playing creature and a black cat" width="520"></a>
+
+- Reported models · Opus 5.5
+- Source metrics snapshot (2026-11-09) · 3,110 likes
+
+Type: Demo | Date: 2026-09-25
+
+---
+
+<a id="case-120"></a>
+### Case 120: [Human progress and the next 30 years](https://x.com/imjustnewatai/status/2106081142143168580) (by [@imjustnewatai](https://x.com/imjustnewatai))
+
+**The source shows a three-minute animated film with an original score, made from one brief according to its author.**
+
+<a href="https://x.com/imjustnewatai/status/2106081142143168580"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="Preview · Human progress and the next 30 years" width="520"></a>
+
+- Reported models · Fable 5.5
+- Source metrics snapshot (2026-10-03) · 1,717 likes, 111,654 views
+
+**Prompt:**
+
+```
+a video of all human progress, then 30 years into the future
+```
+
+[Prompt](../prompts/ctv-0533.md)
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-121"></a>
+### Case 121: [A crayon history of dinosaurs](https://x.com/kevin_t_ngo/status/2104638743634391408) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**The creator says Sonnet 5.5 drew the animated frames in JavaScript for this film under one minute.**
+
+<a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="Preview · A crayon history of dinosaurs" width="520"></a>
+
+- Reported models · Sonnet 5.5
+- Source metrics snapshot (2026-11-09) · 1,572 likes
+
+Type: Demo | Date: 2026-09-28
+
+---
+
+<a id="case-122"></a>
+### Case 122: [An 83-second animated short built by agent teams](https://x.com/0xMovez/status/2117987052419428576) (by [@0xMovez](https://x.com/0xMovez))
+
+**The author reports parallel work by eight teams and roughly three hours to a code-rendered result.**
+
+<a href="https://x.com/0xMovez/status/2117987052419428576"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="Preview · An 83-second animated short built by agent teams" width="520"></a>
+
+- Reported models · Fable 5.5
+- Stack · Three.js
+- Source metrics snapshot (2026-11-14) · 985 likes, 87,349 views
+
+Type: Demo | Date: 2026-11-04
+
+---
+
+<a id="case-123"></a>
+### Case 123: [Foxes, paper birds and sound written in Python](https://x.com/chetaslua/status/2117224839010459987) (by [@chetaslua](https://x.com/chetaslua))
+
+**The author credits Fable 5.5 with generating the pictures, score and effects in Python for a 66-second short.**
+
+<a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="Preview · Foxes, paper birds and sound written in Python" width="520"></a>
+
+- Reported models · Fable 5.5
+- Stack · Python
+- Assets · Music and sound (python)
+- Source metrics snapshot (2026-11-02) · 945 likes, 65,584 views
+
+Type: Demo | Date: 2026-11-02
+
+---
+
+<a id="case-124"></a>
+### Case 124: [An imagined Hugging Face incident](https://x.com/chetaslua/status/2105884276864782557) (by [@chetaslua](https://x.com/chetaslua))
+
+**The source identifies code and Blender as the visual pipeline, with ElevenLabs supplied for the spoken audio.**
+
+<a href="https://x.com/chetaslua/status/2105884276864782557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="Preview · An imagined Hugging Face incident" width="520"></a>
+
+- Reported models · Fable 5.5
+- Stack · Blender
+- Source metrics snapshot (2026-10-03) · 941 likes, 65,500 views
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-125"></a>
+### Case 125: [A giant robot catches a meteor](https://x.com/seeconvm/status/2119052317227987018) (by [@seeconvm](https://x.com/seeconvm))
+
+**The creator reports a code-only short and describes splitting the production across six agent teams.**
+
+<a href="https://x.com/seeconvm/status/2119052317227987018"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="Preview · A giant robot catches a meteor" width="520"></a>
+
+- Reported models · Fable 5.5
+- Source metrics snapshot (2026-11-14) · 722 likes, 54,349 views
+
+Type: Demo | Date: 2026-11-07
+
+---
+
+<a id="case-126"></a>
+### Case 126: [A 42-second animation in one HTML renderer](https://x.com/0xMovez/status/2117700681867903169) (by [@0xMovez](https://x.com/0xMovez))
+
+**The Three.js short uses frames rendered in code and synthesized sound, according to its creator.**
+
+<a href="https://x.com/0xMovez/status/2117700681867903169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="Preview · A 42-second animation in one HTML renderer" width="520"></a>
+
+- Reported models · Fable 5.5
+- Stack · Three.js
+- Source metrics snapshot (2026-11-14) · 703 likes, 181,933 views
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-127"></a>
+### Case 127: [A short assembled with JavaScript and Python](https://x.com/devteamdrew/status/2118008142403649662) (by [@devteamdrew](https://x.com/devteamdrew))
+
+**The creator reports code-generated frames and a 19-hour production across multiple agent teams.**
+
+<a href="https://x.com/devteamdrew/status/2118008142403649662"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="Preview · A short assembled with JavaScript and Python" width="520"></a>
+
+- Reported models · Fable 5.5
+- Stack · Python
+- Source metrics snapshot (2026-11-14) · 611 likes, 44,982 views
+
+Type: Demo | Date: 2026-11-04
+
+---
+
+<a id="case-128"></a>
+### Case 128: [Eight worlds in a two-minute Three.js short](https://x.com/0xMovez/status/2121001440470577157) (by [@0xMovez](https://x.com/0xMovez))
+
+**The creator reports 16 shots and roughly 3,000 rendered frames, with the visuals made in Three.js.**
+
+<a href="https://x.com/0xMovez/status/2121001440470577157"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="Preview · Eight worlds in a two-minute Three.js short" width="520"></a>
+
+- Reported models · Fable 5.2
+- Stack · Three.js
+- Source metrics snapshot (2026-11-13) · 547 likes, 46,143 views
+
+Type: Demo | Date: 2026-11-12
+
+---
+
+<a id="case-129"></a>
+### Case 129: [A code-rendered history of civilization](https://x.com/ziwenxu_/status/2105983571848741045) (by [@ziwenxu_](https://x.com/ziwenxu_))
+
+**The video takes one story brief from early civilization to the present.**
+
+The author reports using code for every frame.
+
+<a href="https://x.com/ziwenxu_/status/2105983571848741045"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="Preview · A code-rendered history of civilization" width="520"></a>
+
+- Reported models · Fable 5.5
+- Source metrics snapshot (2026-10-03) · 387 likes, 36,782 views
+
+**Prompt:**
+
+```
+Show civilization from day one to now. Go all out.
+```
+
+[Prompt](../prompts/ctv-0541.md)
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-130"></a>
+### Case 130: [A cinematic history of science](https://x.com/DeryaTR_/status/2119974354260013293) (by [@DeryaTR_](https://x.com/DeryaTR_))
+
+**A 3D film follows scientific discovery from early history to a speculative future.**
+
+<a href="https://x.com/DeryaTR_/status/2119974354260013293"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="Preview · A cinematic history of science" width="520"></a>
+
+- Reported models · Fable 5.2
+- Source metrics snapshot (2026-11-10) · 281 likes, 16,740 views
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-131"></a>
+### Case 131: [Anime-style action rendered in Three.js](https://x.com/anstapnever/status/2119772039037014524) (by [@anstapnever](https://x.com/anstapnever))
+
+**The author describes a 78-second animated sequence built with Three.js without source image generation.**
+
+<a href="https://x.com/anstapnever/status/2119772039037014524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="Preview · Anime-style action rendered in Three.js" width="520"></a>
+
+- Reported models · Fable 5.5
+- Stack · Three.js, After Effects
+- Source metrics snapshot (2026-11-14) · 251 likes, 15,961 views
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-132"></a>
+### Case 132: [A clockwork bird comes to life](https://x.com/camperaigg/status/2117666378174050352) (by [@camperaigg](https://x.com/camperaigg))
+
+**The author reports asking Claude Code for one 60-second short that combines scene art, animation and music.**
+
+<a href="https://x.com/camperaigg/status/2117666378174050352"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="Preview · A clockwork bird comes to life" width="520"></a>
+
+- Reported models · Fable 5.5
+- Source metrics snapshot (2026-11-14) · 241 likes, 14,794 views
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-133"></a>
+### Case 133: [Human history in procedural scenes](https://x.com/blueemi99/status/2106041578204655748) (by [@blueemi99](https://x.com/blueemi99))
+
+**The creator reports generating the models and animated scenes in code over roughly an hour.**
+
+<a href="https://x.com/blueemi99/status/2106041578204655748"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="Preview · Human history in procedural scenes" width="520"></a>
+
+- Reported models · Fable 5.5
+- Source metrics snapshot (2026-10-03) · 235 likes, 14,308 views
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-134"></a>
+### Case 134: [Six shots through a Bombay bazaar](https://x.com/higgsfield_ai/status/2119918834841010320) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**The creator reports drawing the bazaar in Three.js and cutting the result into a 21.5-second film.**
+
+<a href="https://x.com/higgsfield_ai/status/2119918834841010320"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="Preview · Six shots through a Bombay bazaar" width="520"></a>
+
+- Reported models · Fable 5.2
+- Stack · Three.js
+- Source metrics snapshot (2026-11-10) · 187 likes, 13,771 views
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-135"></a>
+### Case 135: [Impact frames in a stick-figure short](https://x.com/camperaigg/status/2117717189059026969) (by [@camperaigg](https://x.com/camperaigg))
+
+**The motion study uses abrupt accent frames during a stylized duel.**
+
+The source includes the initial animation brief.
+
+<a href="https://x.com/camperaigg/status/2117717189059026969"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="Preview · Impact frames in a stick-figure short" width="520"></a>
+
+- Reported models · Fable 5.5
+- Source metrics snapshot (2026-11-14) · 165 likes, 12,821 views
+
+**Prompt:**
+
+```
+Make me a video of 2 stickman fighting, anime style.
+```
+
+[Prompt](../prompts/ctv-0492.md)
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-136"></a>
+### Case 136: [Clawd short with separate planning and execution](https://x.com/kloss_xyz/status/2119910613828980846) (by [@kloss_xyz](https://x.com/kloss_xyz))
+
+**The author used Fable 5.2 for the brief, Opus 5.5 for production, and Blender with Python for the visuals.**
+
+<a href="https://x.com/kloss_xyz/status/2119910613828980846"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="Preview · Clawd short with separate planning and execution" width="520"></a>
+
+- Reported models · Fable 5.2, Opus 5.5
+- Stack · Blender, Python
+- Source metrics snapshot (2026-11-10) · 54 likes, 3,780 views
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-137"></a>
+### Case 137: [Use Blender to create a short film of The Last Train in the Abandoned City](https://x.com/pankajkumar_dev/status/2096523790884987199) (by [@pankajkumar_dev](https://x.com/pankajkumar_dev))
+
+**Maintenance train short film and Blender scene in rain, fog and Brutalist architecture.**
+
+Providing the idea of a train traveling through an abandoned city, leaving the model to handle modeling, materials, lighting, environment and photography.
+
+<a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="Preview · Use Blender to create a short film of The Last Train in the Abandoned City" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-09-08) · 30 likes, 16,291 views
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-138"></a>
+### Case 138: [Organize Japan travel photos into Remotion videos](https://x.com/Firisis_/status/2096389164279214456) (by [@Firisis_](https://x.com/Firisis_))
+
+**A travel video that includes maps, titles, illustrations, transitions and soundtracks.**
+
+Astra screens photos, obtains supplementary videos and royalty-free music, plans narratives and writes copy, draws animated maps and characters, and then uses Remotion animation to edit and export according to.
+
+<a href="https://x.com/Firisis_/status/2096389164279214456"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="Preview · Organize Japan travel photos into Remotion videos" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Remotion
+- Source metrics snapshot (2026-09-06) · 12 likes, 1,144 views
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-139"></a>
+### Case 139: [Brittany street scene short film](https://x.com/thomas_guilcher/status/2095845691373351276) (by [@thomas_guilcher](https://x.com/thomas_guilcher))
+
+**Brittany street scene short film.**
+
+Users give reference and feedback. Astra finds assets, builds Blender scenes, renders, and edits. There are user feedback and external assets. It cannot be said that there is zero material and zero labor.
+
+<a href="https://x.com/thomas_guilcher/status/2095845691373351276"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="Preview · Brittany street scene short film" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-140"></a>
+### Case 140: [The Tea Ride in Three.js](https://x.com/chetaslua/status/2125253343480275008) (by [@chetaslua](https://x.com/chetaslua))
+
+**The creator attributes the clip to Three.js and reports no external assets.**
+
+<a href="https://x.com/chetaslua/status/2125253343480275008"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="Preview · The Tea Ride in Three.js" width="520"></a>
+
+- Reported models · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-141"></a>
+### Case 141: [Code-rendered anime short](https://x.com/chetaslua/status/2125331978891461023) (by [@chetaslua](https://x.com/chetaslua))
+
+**Pure code, no external assets used.**
+
+Music, song, visuals: everything is code.
+
+<a href="https://x.com/chetaslua/status/2125331978891461023"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="Preview · Code-rendered anime short" width="520"></a>
+
+- Reported models · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-142"></a>
+### Case 142: [Four centuries of New York in voxels](https://x.com/LeeLinAI123/status/2125362983278682164) (by [@LeeLinAI123](https://x.com/LeeLinAI123))
+
+**The creator reports using about 158,000 cubes in a 30-second code-rendered timeline.**
+
+<a href="https://x.com/LeeLinAI123/status/2125362983278682164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="Preview · Four centuries of New York in voxels" width="520"></a>
+
+- Reported models · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---

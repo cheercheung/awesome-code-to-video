@@ -4,20 +4,509 @@
 
 [Lanzamiento de películas y promociones de productos.](01-launch-promo.md) · [Vídeos de productos para desarrolladores y repositorios](02-dev-product.md) · [Explicadores y tutoriales](03-explainer.md) · [Animación de datos e informes.](04-data-report.md) · [Arte generativo y gráficos en movimiento.](05-generative-motion.md) · [Cortometrajes narrativos renderizados con código Renders](06-code-film.md) · [3D y Blender](07-3d-render.md) · [Remakes de anuncios y estilos Código](08-remake.md) · [más activos generados](09-code-plus-ai-assets.md) · [Comparaciones breves del mismo modelo](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/bridgemindai/status/2095963477542056143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="Vista previa · Remotion Vídeo de marketing de la marca" width="320"></a><br><a href="../../README_es.md#case-1"><b>Remotion Vídeo de marketing de la marca</b></a><br><a href="https://x.com/bridgemindai">@bridgemindai</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/ThomasKanze/status/2106049609072320803"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="Vista previa · Remotion Resultados inusuales al publicar videos" width="320"></a><br><a href="../../README_es.md#case-2"><b>Remotion Resultados inusuales al publicar videos</b></a><br><a href="https://x.com/ThomasKanze">@ThomasKanze</a> · 2026-10-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="Vista previa · Un comercial de juguetes de los años 90 en Blender" width="320"></a><br><a href="../../README_es.md#case-3"><b>Un comercial de juguetes de los años 90 en Blender</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-11-10</td><td width="50%" valign="top"><a href="https://x.com/liu8in/status/2096120563156779229"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="Vista previa · HTML" width="320"></a><br><a href="../../README_es.md#case-4"><b>HTML</b></a><br><a href="https://x.com/liu8in">@liu8in</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/athrix_codes/status/2096209514248958161"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="Vista previa · Una breve película de lanzamiento de seis líneas en HyperFrames" width="320"></a><br><a href="../../README_es.md#case-5"><b>Una breve película de lanzamiento de seis líneas en HyperFrames</b></a><br><a href="https://x.com/athrix_codes">@athrix_codes</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108312022429602298"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0627-1-frame-7efd07d77b6b18f5.webp" alt="Vista previa · Comercial automotriz con código renderizado" width="320"></a><br><a href="../../README_es.md#case-6"><b>Comercial automotriz con código renderizado</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/burkenstocks/status/2108297521114271997"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0630-1-739be855f4695d32.webp" alt="Vista previa · Tarjetas de título, infografías y animación de cierre" width="320"></a><br><a href="../../README_es.md#case-7"><b>Tarjetas de título, infografías y animación de cierre</b></a><br><a href="https://x.com/burkenstocks">@burkenstocks</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/SuguruKun_ai/status/2096133389107769703"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0027-1-c137519b747c9f21.webp" alt="Vista previa · Un HyperFrames lanza con narración local" width="320"></a><br><a href="../../README_es.md#case-8"><b>Un HyperFrames lanza con narración local</b></a><br><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108370085178138694"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0612-1-frame-af1e4e1060fd92ea.webp" alt="Vista previa · Película de lanzamiento basada en referencias realizada en código" width="320"></a><br><a href="../../README_es.md#case-9"><b>Película de lanzamiento basada en referencias realizada en código</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-09</td><td width="50%" valign="top"><a href="https://x.com/genevieve__h/status/2110133407351017847"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0303-1-frame-5d3b325ad5380636.webp" alt="Vista previa · Material de transmisión Remolque HyperFrames" width="320"></a><br><a href="../../README_es.md#case-10"><b>Material de transmisión Remolque HyperFrames</b></a><br><a href="https://x.com/genevieve__h">@genevieve__h</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Bhavani_00007/status/2113683399680700591"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0464-1-fcee9b099efc5c96.webp" alt="Vista previa · Kimi K3.1 vídeo de lanzamiento en Three.js" width="320"></a><br><a href="../../README_es.md#case-11"><b>Kimi K3.1 vídeo de lanzamiento en Three.js</b></a><br><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · 2026-10-23</td><td width="50%" valign="top"><a href="https://x.com/zentalksai/status/2113710465797009464"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0455-1-frame-0866f2e9c3a34c7c.webp" alt="Vista previa · Vídeo de marca inspirado en Netflix" width="320"></a><br><a href="../../README_es.md#case-12"><b>Vídeo de marca inspirado en Netflix</b></a><br><a href="https://x.com/zentalksai">@zentalksai</a> · 2026-10-23</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/axultan/status/2108339788701126724"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0615-1-e30be4094cad7358.webp" alt="Vista previa · Vídeo de lanzamiento producido en un único espacio de trabajo" width="320"></a><br><a href="../../README_es.md#case-13"><b>Vídeo de lanzamiento producido en un único espacio de trabajo</b></a><br><a href="https://x.com/axultan">@axultan</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108362169163358365"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0613-1-frame-76c445a4992ddad7.webp" alt="Vista previa · Un flujo de trabajo de lanzamiento desde el rodaje hasta el acabado" width="320"></a><br><a href="../../README_es.md#case-14"><b>Un flujo de trabajo de lanzamiento desde el rodaje hasta el acabado</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096320620862841139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0062-1-6d375816effc3842.webp" alt="Vista previa · Blender Animación de apertura del programa de noticias" width="320"></a><br><a href="../../README_es.md#case-15"><b>Blender Animación de apertura del programa de noticias</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108322424492339297"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0623-1-frame-65f2e25b41eac9b3.webp" alt="Vista previa · Mascota animada de la marca." width="320"></a><br><a href="../../README_es.md#case-16"><b>Mascota animada de la marca.</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chasen_liao/status/2114194687959740679"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0364-1-081278a44ab037ce.webp" alt="Vista previa · Introducción personal y kit multimedia con desplazamiento" width="320"></a><br><a href="../../README_es.md#case-17"><b>Introducción personal y kit multimedia con desplazamiento</b></a><br><a href="https://x.com/chasen_liao">@chasen_liao</a> · 2026-10-25</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108324188100686223"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0622-1-8969b0f5eaa7c7cb.webp" alt="Vista previa · Una interfaz de producto desmontada en 3D" width="320"></a><br><a href="../../README_es.md#case-18"><b>Una interfaz de producto desmontada en 3D</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108337982231228481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0616-1-8d9aa91869d7a5fb.webp" alt="Vista previa · Un comercial de producto construido íntegramente en código" width="320"></a><br><a href="../../README_es.md#case-19"><b>Un comercial de producto construido íntegramente en código</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/hanifproduktif/status/2110182874913910978"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0315-1-frame-7476fa3e3de1131d.webp" alt="Vista previa · HyperFrames publicar vídeo" width="320"></a><br><a href="../../README_es.md#case-20"><b>HyperFrames publicar vídeo</b></a><br><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · 2026-10-14</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Majin_AppSheet/status/2110267143912837215"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0318-1-96dd48f6dedb5721.webp" alt="Vista previa · Proceso TTS y publicidad de relojes inteligentes Canvas" width="320"></a><br><a href="../../README_es.md#case-21"><b>Proceso TTS y publicidad de relojes inteligentes Canvas</b></a><br><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · 2026-10-14</td><td width="50%" valign="top"><a href="https://x.com/AntSeed/status/2113717837168566696"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0450-1-frame-d9876a77fa6d259d.webp" alt="Vista previa · Lanzamiento de AntSeed en Three.js" width="320"></a><br><a href="../../README_es.md#case-22"><b>Lanzamiento de AntSeed en Three.js</b></a><br><a href="https://x.com/AntSeed">@AntSeed</a> · 2026-10-23</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108330828216565858"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0619-1-2e8ddeb31777fe73.webp" alt="Vista previa · Tipografía con fallos para una promoción." width="320"></a><br><a href="../../README_es.md#case-23"><b>Tipografía con fallos para una promoción.</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/Abdullah_Ops1/status/2096249736349024682"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0049-1-27680ea742604902.webp" alt="Vista previa · Crear un anuncio de Tender Scout en Remotion" width="320"></a><br><a href="../../README_es.md#case-24"><b>Crear un anuncio de Tender Scout en Remotion</b></a><br><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108400820198985759"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0608-1-69444db1287b76a0.webp" alt="Vista previa · Un adelanto del informe de un diseñador de movimiento" width="320"></a><br><a href="../../README_es.md#case-25"><b>Un adelanto del informe de un diseñador de movimiento</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-09</td><td width="50%" valign="top"><a href="https://x.com/marcthecreatorr/status/2113702615263359305"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0459-1-8eea999f87f94344.webp" alt="Vista previa · Remezcla orquestal de prelanzamiento en Three.js" width="320"></a><br><a href="../../README_es.md#case-26"><b>Remezcla orquestal de prelanzamiento en Three.js</b></a><br><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · 2026-10-23</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/d4m1n/status/2096258259459964963"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0051-1-frame-cd37190507632e43.webp" alt="Vista previa · Cree un vídeo introductorio de 30 a 60 segundos para AdCar TV" width="320"></a><br><a href="../../README_es.md#case-27"><b>Cree un vídeo introductorio de 30 a 60 segundos para AdCar TV</b></a><br><a href="https://x.com/d4m1n">@d4m1n</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/TeKe0824/status/2096563405041889687"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0109-1-d7e5c3d71d1bdf67.webp" alt="Vista previa · Cree anuncios de libros electrónicos en 3D para libros J-POP 3.0" width="320"></a><br><a href="../../README_es.md#case-28"><b>Cree anuncios de libros electrónicos en 3D para libros J-POP 3.0</b></a><br><a href="https://x.com/TeKe0824">@TeKe0824</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/takamasa045/status/2096068927415849406"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0016-1-frame-2c66710e1c1523a0.webp" alt="Vista previa · Cortometraje de celebración del lanzamiento con temática espacial de 24 segundos" width="320"></a><br><a href="../../README_es.md#case-29"><b>Cortometraje de celebración del lanzamiento con temática espacial de 24 segundos</b></a><br><a href="https://x.com/takamasa045">@takamasa045</a> · 2026-09-05</td></tr>
-</table>
+| Caso | Tipo |
+| --- | --- |
+| [Remotion Vídeo de marketing de la marca](#case-1) | Demo |
+| [Remotion Resultados inusuales al publicar videos](#case-2) | Demo |
+| [Un comercial de juguetes de los años 90 en Blender](#case-3) | Demo |
+| [HTML](#case-4) | Demo |
+| [Una breve película de lanzamiento de seis líneas en HyperFrames](#case-5) | Demo |
+| [Comercial automotriz con código renderizado](#case-48) | Demo |
+| [Tarjetas de título, infografías y animación de cierre](#case-49) | Demo |
+| [Un HyperFrames lanza con narración local](#case-50) | Demo |
+| [Película de lanzamiento basada en referencias realizada en código](#case-51) | Demo |
+| [Material de transmisión Remolque HyperFrames](#case-52) | Demo |
+| [Kimi K3.1 vídeo de lanzamiento en Three.js](#case-53) | Demo |
+| [Vídeo de marca inspirado en Netflix](#case-54) | Demo |
+| [Vídeo de lanzamiento producido en un único espacio de trabajo](#case-55) | Demo |
+| [Un flujo de trabajo de lanzamiento desde el rodaje hasta el acabado](#case-56) | Demo |
+| [Blender Animación de apertura del programa de noticias](#case-57) | Demo |
+| [Mascota animada de la marca.](#case-58) | Demo |
+| [Introducción personal y kit multimedia con desplazamiento](#case-59) | Demo |
+| [Una interfaz de producto desmontada en 3D](#case-60) | Demo |
+| [Un comercial de producto construido íntegramente en código](#case-61) | Demo |
+| [HyperFrames publicar vídeo](#case-62) | Demo |
+| [Proceso TTS y publicidad de relojes inteligentes Canvas](#case-63) | Demo |
+| [Lanzamiento de AntSeed en Three.js](#case-64) | Demo |
+| [Tipografía con fallos para una promoción.](#case-65) | Demo |
+| [Crear un anuncio de Tender Scout en Remotion](#case-66) | Demo |
+| [Un adelanto del informe de un diseñador de movimiento](#case-67) | Demo |
+| [Remezcla orquestal de prelanzamiento en Three.js](#case-68) | Demo |
+| [Cree un vídeo introductorio de 30 a 60 segundos para AdCar TV](#case-69) | Demo |
+| [Cree anuncios de libros electrónicos en 3D para libros J-POP 3.0](#case-70) | Demo |
+| [Cortometraje de celebración del lanzamiento con temática espacial de 24 segundos](#case-71) | Demo |
+
+<a id="case-1"></a>
+### Caso 1: [Remotion Vídeo de marketing de la marca](https://x.com/bridgemindai/status/2095963477542056143) (por [@bridgemindai](https://x.com/bridgemindai))
+
+**Remotion.**
+
+Nombre de cuenta BridgeMind banda sonora única generada por Python Demostración autooperada de la plataforma No hay revisión independiente de la banda sonora, verificación del proyecto ni aceptación de la marca.
+
+<a href="https://x.com/bridgemindai/status/2095963477542056143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="Vista previa · Remotion Vídeo de marketing de la marca" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · Remotion, Python
+- Activos · Música y sonido (Python)
+- Instantánea de métricas de origen
+A (2026-09-06) · 1,212 le gusta, 57,055 vistas
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-2"></a>
+### Caso 2: [Remotion Resultados inusuales al publicar videos](https://x.com/ThomasKanze/status/2106049609072320803) (por [@ThomasKanze](https://x.com/ThomasKanze))
+
+**La solicitud se muestra en la interfaz inicial del vídeo, seguida de una animación de un caballo dibujado a mano en papel.**
+
+Video de lanzamiento del estilo Machine Age del remake de.
+
+<a href="https://x.com/ThomasKanze/status/2106049609072320803"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="Vista previa · Remotion Resultados inusuales al publicar videos" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · Remotion
+- Instantánea de métricas de origen
+A (2026-10-04) · 1,080 le gusta, 121,047 vistas
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-3"></a>
+### Caso 3: [Un comercial de juguetes de los años 90 en Blender](https://x.com/kevin_t_ngo/status/2119972124211454139) (por [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**El creador informa haber animado el anuncio retro con Python y renderizarlo en Blender.**
+
+<a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="Vista previa · Un comercial de juguetes de los años 90 en Blender" width="520"></a>
+
+- Modelos reportados · Fable 5.2
+- Herramientas · Blender, Python
+- Instantánea de métricas de origen
+A (2026-11-10) · 756 le gusta, 28,717 vistas
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-4"></a>
+### Caso 4: [HTML](https://x.com/liu8in/status/2096120563156779229) (por [@liu8in](https://x.com/liu8in))
+
+**El autor ejecutó Astra en su propio arnés HyperFrames y reprodujo el video de a16z Machine Age como lanzamiento de modelo usando solo HTML.**
+
+El autor ejecutó Astra en su propio arnés HyperFrames y reprodujo el video de Machine Age del a16z como modelo utilizando solo HTML.
+
+<a href="https://x.com/liu8in/status/2096120563156779229"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="Vista previa · HTML" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · HyperFrames
+- Instantánea de métricas de origen
+A (2026-09-06) · 672 le gusta, 47,097 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-5"></a>
+### Caso 5: [Una breve película de lanzamiento de seis líneas en HyperFrames](https://x.com/athrix_codes/status/2096209514248958161) (por [@athrix_codes](https://x.com/athrix_codes))
+
+**El creador informa usando una corta película de prompt y referencia para un lanzamiento de HyperFrames, con una pista de voz de ElevenLabs.**
+
+<a href="https://x.com/athrix_codes/status/2096209514248958161"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="Vista previa · Una breve película de lanzamiento de seis líneas en HyperFrames" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · HyperFrames
+- Activos · Voz (elevenLabs)
+- Instantánea de métricas de origen
+A (2026-09-06) · 556 le gusta, 30,462 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-48"></a>
+### Caso 48: [Comercial automotriz con código renderizado](https://x.com/higgsfield_ai/status/2108312022429602298) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Higgsfield utiliza Claude Motion y Katana para un anuncio de automóviles cuyas escenas ilustradas el creador atribuye al código.**
+
+<a href="https://x.com/higgsfield_ai/status/2108312022429602298"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0627-1-frame-7efd07d77b6b18f5.webp" alt="Vista previa · Comercial automotriz con código renderizado" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-49"></a>
+### Caso 49: [Tarjetas de título, infografías y animación de cierre](https://x.com/burkenstocks/status/2108297521114271997) (por [@burkenstocks](https://x.com/burkenstocks))
+
+**La fuente demuestra el uso de Claude Motion para las pequeñas piezas animadas que encuadran un vídeo.**
+
+<a href="https://x.com/burkenstocks/status/2108297521114271997"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0630-1-739be855f4695d32.webp" alt="Vista previa · Tarjetas de título, infografías y animación de cierre" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-50"></a>
+### Caso 50: [Un HyperFrames lanza con narración local](https://x.com/SuguruKun_ai/status/2096133389107769703) (por [@SuguruKun_ai](https://x.com/SuguruKun_ai))
+
+**La fuente acredita HyperFrames para las imágenes y Voicebox para una narración generada localmente en la propia voz del autor.**
+
+<a href="https://x.com/SuguruKun_ai/status/2096133389107769703"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0027-1-c137519b747c9f21.webp" alt="Vista previa · Un HyperFrames lanza con narración local" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · HyperFrames
+- Instantánea de métricas de origen
+A (2026-09-06) · 395 le gusta, 45,642 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-51"></a>
+### Caso 51: [Película de lanzamiento basada en referencias realizada en código](https://x.com/higgsfield_ai/status/2108370085178138694) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El autor publica un mensaje que pide a Claude y Katana que inspeccionen las composiciones del vídeo fuente y las traduzcan en movimiento impulsado por código.**
+
+<a href="https://x.com/higgsfield_ai/status/2108370085178138694"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0612-1-frame-af1e4e1060fd92ea.webp" alt="Vista previa · Película de lanzamiento basada en referencias realizada en código" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Higgsfield Katana
+
+Type: Demo | Date: 2026-10-09
+
+---
+
+<a id="case-52"></a>
+### Caso 52: [Material de transmisión Remolque HyperFrames](https://x.com/genevieve__h/status/2110133407351017847) (por [@genevieve__h](https://x.com/genevieve__h))
+
+**Observación de muestreo de video La introducción en el avance de HyperFrames y los diversos materiales de aplicación proporcionados por Lyria Music solo se describen según la fuente.**
+
+Los parámetros específicos y los pasos completos de Google Drive, HyperFrames y Lyria están sujetos al texto original. Desconocido.
+
+<a href="https://x.com/genevieve__h/status/2110133407351017847"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0303-1-frame-5d3b325ad5380636.webp" alt="Vista previa · Material de transmisión Remolque HyperFrames" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · HyperFrames
+- Activos · Música y sonido (Lyria)
+- Instantánea de métricas de origen
+A (2026-10-15) · 342 le gusta, 27,763 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-53"></a>
+### Caso 53: [Kimi K3.1 vídeo de lanzamiento en Three.js](https://x.com/Bhavani_00007/status/2113683399680700591) (por [@Bhavani_00007](https://x.com/Bhavani_00007))
+
+**La fuente informa sobre una película de lanzamiento con tema propio construida con Kimi K3.1 y Three.js.**
+
+El autor informa una carrera de cinco minutos y US 1,10.
+
+<a href="https://x.com/Bhavani_00007/status/2113683399680700591"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0464-1-fcee9b099efc5c96.webp" alt="Vista previa · Kimi K3.1 vídeo de lanzamiento en Three.js" width="520"></a>
+
+- Modelos reportados · Kimi K3.1
+- Herramientas · Three.js
+- Instantánea de métricas de origen
+A (2026-10-25) · 316 le gusta, 20,700 vistas
+
+Type: Demo | Date: 2026-10-23
+
+---
+
+<a id="case-54"></a>
+### Caso 54: [Vídeo de marca inspirado en Netflix](https://x.com/zentalksai/status/2113710465797009464) (por [@zentalksai](https://x.com/zentalksai))
+
+**La fuente presenta un experimento de marca Kimi K3.1 y describe la animación de la creatividad completamente a través del código generado.**
+
+<a href="https://x.com/zentalksai/status/2113710465797009464"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0455-1-frame-0866f2e9c3a34c7c.webp" alt="Vista previa · Vídeo de marca inspirado en Netflix" width="520"></a>
+
+- Modelos reportados · Kimi K3.1
+- Herramientas · Python, After Effects
+- Instantánea de métricas de origen
+A (2026-10-25) · 243 le gusta, 39,141 vistas
+
+Type: Demo | Date: 2026-10-23
+
+---
+
+<a id="case-55"></a>
+### Caso 55: [Vídeo de lanzamiento producido en un único espacio de trabajo](https://x.com/axultan/status/2108339788701126724) (por [@axultan](https://x.com/axultan))
+
+**El autor informa que utilizó Claude Motion y Katana desde la planificación hasta la posproducción, con una ejecución de una hora de principio a fin.**
+
+<a href="https://x.com/axultan/status/2108339788701126724"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0615-1-e30be4094cad7358.webp" alt="Vista previa · Vídeo de lanzamiento producido en un único espacio de trabajo" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-56"></a>
+### Caso 56: [Un flujo de trabajo de lanzamiento desde el rodaje hasta el acabado](https://x.com/higgsfield_ai/status/2108362169163358365) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El creador compara un flujo de trabajo convencional de rodaje y diseño con una producción de Claude y Katana e informa una ejecución de dos horas.**
+
+<a href="https://x.com/higgsfield_ai/status/2108362169163358365"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0613-1-frame-76c445a4992ddad7.webp" alt="Vista previa · Un flujo de trabajo de lanzamiento desde el rodaje hasta el acabado" width="520"></a>
+
+- Herramientas · Higgsfield Katana, After Effects
+
+Type: Demo | Date: 2026-10-09
+
+---
+
+<a id="case-57"></a>
+### Caso 57: [Blender Animación de apertura del programa de noticias](https://x.com/higgsfield_ai/status/2096320620862841139) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Película de apertura de noticias con la Tierra, elementos orbitales y títulos dinámicos.**
+
+<a href="https://x.com/higgsfield_ai/status/2096320620862841139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0062-1-6d375816effc3842.webp" alt="Vista previa · Blender Animación de apertura del programa de noticias" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · Blender
+- Instantánea de métricas de origen
+A (2026-09-06) · 134 le gusta, 11,214 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-58"></a>
+### Caso 58: [Mascota animada de la marca.](https://x.com/higgsfield_ai/status/2108322424492339297) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El creador combina Claude Motion y Katana para animar una mascota de marca.**
+
+<a href="https://x.com/higgsfield_ai/status/2108322424492339297"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0623-1-frame-65f2e25b41eac9b3.webp" alt="Vista previa · Mascota animada de la marca." width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-59"></a>
+### Caso 59: [Introducción personal y kit multimedia con desplazamiento](https://x.com/chasen_liao/status/2114194687959740679) (por [@chasen_liao](https://x.com/chasen_liao))
+
+**El autor creó dos videos Remotion con Claude Code y DeepSeek V4.1 Flash, incluido un kit multimedia de 52 segundos.**
+
+<a href="https://x.com/chasen_liao/status/2114194687959740679"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0364-1-081278a44ab037ce.webp" alt="Vista previa · Introducción personal y kit multimedia con desplazamiento" width="520"></a>
+
+- Modelos reportados · DeepSeek V4.1 Flash
+- Herramientas · Remotion
+- Instantánea de métricas de origen
+A (2026-10-26) · 117 le gusta, 12,898 vistas
+
+Type: Demo | Date: 2026-10-25
+
+---
+
+<a id="case-60"></a>
+### Caso 60: [Una interfaz de producto desmontada en 3D](https://x.com/higgsfield_ai/status/2108324188100686223) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El informe de Strata publicado pide a Claude Motion y Katana que conviertan las pantallas de interfaz de usuario en una película de lanzamiento tridimensional en capas.**
+
+<a href="https://x.com/higgsfield_ai/status/2108324188100686223"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0622-1-8969b0f5eaa7c7cb.webp" alt="Vista previa · Una interfaz de producto desmontada en 3D" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+**Prompt:**
+
+```
+Make a launch video for Strata that makes people want to try it. Animate the UI, pull the screens apart in 3D, and go all out.
+```
+
+[Prompt](../../prompts/ctv-0622.md)
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-61"></a>
+### Caso 61: [Un comercial de producto construido íntegramente en código](https://x.com/higgsfield_ai/status/2108337982231228481) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**La fuente atribuye a Claude Motion y Katana un comercial basado en código de primer paso.**
+
+<a href="https://x.com/higgsfield_ai/status/2108337982231228481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0616-1-8d9aa91869d7a5fb.webp" alt="Vista previa · Un comercial de producto construido íntegramente en código" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-62"></a>
+### Caso 62: [HyperFrames publicar vídeo](https://x.com/hanifproduktif/status/2110182874913910978) (por [@hanifproduktif](https://x.com/hanifproduktif))
+
+**Aclarar la división del trabajo y herramientas.**
+
+Las tareas de animación de GeminiApp de otros autores tienen diferentes usos. Mantenga las fuentes por separado.
+
+<a href="https://x.com/hanifproduktif/status/2110182874913910978"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0315-1-frame-7476fa3e3de1131d.webp" alt="Vista previa · HyperFrames publicar vídeo" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · HyperFrames
+- Instantánea de métricas de origen
+A (2026-10-15) · 95 le gusta, 14,300 vistas
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-63"></a>
+### Caso 63: [Proceso TTS y publicidad de relojes inteligentes Canvas](https://x.com/Majin_AppSheet/status/2110267143912837215) (por [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+
+**Descripción original Canvas TTS, imágenes Nano Banana y síntesis musical producida por separado La edición automática de la grabación de pantalla es solo el siguiente paso.**
+
+<a href="https://x.com/Majin_AppSheet/status/2110267143912837215"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0318-1-96dd48f6dedb5721.webp" alt="Vista previa · Proceso TTS y publicidad de relojes inteligentes Canvas" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · Canvas
+- Instantánea de métricas de origen
+A (2026-10-15) · 91 le gusta, 9,808 vistas
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-64"></a>
+### Caso 64: [Lanzamiento de AntSeed en Three.js](https://x.com/AntSeed/status/2113717837168566696) (por [@AntSeed](https://x.com/AntSeed))
+
+**El equipo de AntSeed informa que utiliza Kimi K3.1 Pro para un punto de lanzamiento de Three.js e informa US 0,1016 para la ejecución.**
+
+<a href="https://x.com/AntSeed/status/2113717837168566696"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0450-1-frame-d9876a77fa6d259d.webp" alt="Vista previa · Lanzamiento de AntSeed en Three.js" width="520"></a>
+
+- Modelos reportados · Kimi K3.1
+- Herramientas · Three.js
+- Instantánea de métricas de origen
+A (2026-10-25) · 65 le gusta, 2,313 vistas
+
+Type: Demo | Date: 2026-10-23
+
+---
+
+<a id="case-65"></a>
+### Caso 65: [Tipografía con fallos para una promoción.](https://x.com/higgsfield_ai/status/2108330828216565858) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El creador identifica texto cinético, fallos y transiciones de escenas como las capas renderizadas con código en este spot de Katana.**
+
+<a href="https://x.com/higgsfield_ai/status/2108330828216565858"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0619-1-2e8ddeb31777fe73.webp" alt="Vista previa · Tipografía con fallos para una promoción." width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-66"></a>
+### Caso 66: [Crear un anuncio de Tender Scout en Remotion](https://x.com/Abdullah_Ops1/status/2096249736349024682) (por [@Abdullah_Ops1](https://x.com/Abdullah_Ops1))
+
+**Vídeo publicitario completo.**
+
+Astra divide escenas, crea movimiento, comprueba los fotogramas y los corrige antes de renderizar.
+
+<a href="https://x.com/Abdullah_Ops1/status/2096249736349024682"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0049-1-27680ea742604902.webp" alt="Vista previa · Crear un anuncio de Tender Scout en Remotion" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · Remotion
+- Instantánea de métricas de origen
+A (2026-09-06) · 62 le gusta, 6,063 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-67"></a>
+### Caso 67: [Un adelanto del informe de un diseñador de movimiento](https://x.com/higgsfield_ai/status/2108400820198985759) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El autor le da crédito a Claude Motion y Katana por la primera versión renderizada de un avance de lanzamiento.**
+
+<a href="https://x.com/higgsfield_ai/status/2108400820198985759"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0608-1-69444db1287b76a0.webp" alt="Vista previa · Un adelanto del informe de un diseñador de movimiento" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-09
+
+---
+
+<a id="case-68"></a>
+### Caso 68: [Remezcla orquestal de prelanzamiento en Three.js](https://x.com/marcthecreatorr/status/2113702615263359305) (por [@marcthecreatorr](https://x.com/marcthecreatorr))
+
+**El creador informa sobre una nueva versión de varias iteraciones de una película de prelanzamiento, con cada fotograma visible dibujado en Three.js.**
+
+<a href="https://x.com/marcthecreatorr/status/2113702615263359305"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0459-1-8eea999f87f94344.webp" alt="Vista previa · Remezcla orquestal de prelanzamiento en Three.js" width="520"></a>
+
+- Modelos reportados · Kimi K3.1
+- Instantánea de métricas de origen
+A (2026-10-25) · 50 le gusta, 2,891 vistas
+
+Type: Demo | Date: 2026-10-23
+
+---
+
+<a id="case-69"></a>
+### Caso 69: [Cree un vídeo introductorio de 30 a 60 segundos para AdCar TV](https://x.com/d4m1n/status/2096258259459964963) (por [@d4m1n](https://x.com/d4m1n))
+
+**Vídeo de presentación de la marca, animación de coche en 3D y banda sonora de voz.**
+
+Utiliza Astra, Remotion, ffmpeg y Qwen3TTS nativo en el repositorio de código/visor 3D existente.
+
+<a href="https://x.com/d4m1n/status/2096258259459964963"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0051-1-frame-cd37190507632e43.webp" alt="Vista previa · Cree un vídeo introductorio de 30 a 60 segundos para AdCar TV" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · Remotion, FFmpeg
+- Activos · Voz (qwen 3 tts)
+- Instantánea de métricas de origen
+A (2026-09-06) · 17 le gusta, 1,920 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-70"></a>
+### Caso 70: [Cree anuncios de libros electrónicos en 3D para libros J-POP 3.0](https://x.com/TeKe0824/status/2096563405041889687) (por [@TeKe0824](https://x.com/TeKe0824))
+
+**El vídeo promocional anima tres libros digitales en 3D.**
+
+La fuente utiliza Astra, Blender y Fish Audio, y añade música en Final Cut Pro.
+
+<a href="https://x.com/TeKe0824/status/2096563405041889687"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0109-1-d7e5c3d71d1bdf67.webp" alt="Vista previa · Cree anuncios de libros electrónicos en 3D para libros J-POP 3.0" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · Blender
+- Instantánea de métricas de origen
+A (2026-09-08) · 13 le gusta, 7,703 vistas
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-71"></a>
+### Caso 71: [Cortometraje de celebración del lanzamiento con temática espacial de 24 segundos](https://x.com/takamasa045/status/2096068927415849406) (por [@takamasa045](https://x.com/takamasa045))
+
+**El autor creó un vídeo de celebración del universo de 24 segundos en torno al lanzamiento de Astra y el restablecimiento de cuotas, utilizando Astra, HyperFrames y ElevenLabs como herramientas de producción.**
+
+El autor creó un vídeo de celebración del universo de 24 segundos sobre el lanzamiento y el restablecimiento de cuotas de Astra, utilizando Astra, HyperFrames y ElevenLabs.
+
+<a href="https://x.com/takamasa045/status/2096068927415849406"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0016-1-frame-2c66710e1c1523a0.webp" alt="Vista previa · Cortometraje de celebración del lanzamiento con temática espacial de 24 segundos" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · HyperFrames
+- Activos · Voz (ElevenLabs)
+- Instantánea de métricas de origen
+A (2026-09-06) · 11 le gusta, 1,055 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---

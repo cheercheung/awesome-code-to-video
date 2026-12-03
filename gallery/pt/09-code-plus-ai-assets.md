@@ -4,26 +4,742 @@
 
 [Lançamento de filmes e promoções de produtos](01-launch-promo.md) · [Repositor e desenvolvedor produtos vídeos](02-dev-product.md) · [Explicações e tutoriais](03-explainer.md) · [Animação de dados e relatórios](04-data-report.md) · [Arte e gráficos de movimento](05-generative-motion.md) · [Curtas narrativos renderizados em código](06-code-film.md) · [Renderizações 3D e Blender](07-3d-render.md) · [Anúncios e remakes de estilo Código](08-remake.md) · [mais ativos gerados](09-code-plus-ai-assets.md) · [Comparações breves de modelos](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/EXM7777/status/2097713112250253528"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="Prévia · Use GPT-6 Astra para construir um processo de automação de vídeo publicitário de IA de formato longo" width="320"></a><br><a href="../../README_pt.md#case-181"><b>Use GPT-6 Astra para construir um processo de automação de vídeo publicitário de IA de formato longo</b></a><br><a href="https://x.com/EXM7777">@EXM7777</a> · 2026-09-09</td><td width="50%" valign="top"><a href="https://x.com/ailker/status/2096686034691952874"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="Prévia · Blender é convertida para renderização H3 Max" width="320"></a><br><a href="../../README_pt.md#case-182"><b>Blender é convertida para renderização H3 Max</b></a><br><a href="https://x.com/ailker">@ailker</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096342420543660277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="Prévia · Produção multiferramenta, desde o conceito do personagem até o rigging e animação" width="320"></a><br><a href="../../README_pt.md#case-183"><b>Produção multiferramenta, desde o conceito do personagem até o rigging e animação</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/AmControo/status/2096985316607291672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="Prévia · Previsões baseadas no caminho terminam em CapCut" width="320"></a><br><a href="../../README_pt.md#case-184"><b>Previsões baseadas no caminho terminam em CapCut</b></a><br><a href="https://x.com/AmControo">@AmControo</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/mattworkman/status/2114825275167175105"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="Prévia · Roadster pré-visualização e acabamento generativo" width="320"></a><br><a href="../../README_pt.md#case-185"><b>Roadster pré-visualização e acabamento generativo</b></a><br><a href="https://x.com/mattworkman">@mattworkman</a> · 2026-10-26</td><td width="50%" valign="top"><a href="https://x.com/JSFILMZ0412/status/2096577565695598727"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0113-1-e69bedb65bec9f5b.webp" alt="Prévia · Restringindo a filmagem do Seedance com uma visualização do carro canyon 3D" width="320"></a><br><a href="../../README_pt.md#case-186"><b>Restringindo a filmagem do Seedance com uma visualização do carro canyon 3D</b></a><br><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/karankendre/status/2097035475899064618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0175-1-e09646d1ff588c7e.webp" alt="Prévia · Converta o mundo 3D dos antigos reinos indianos em vídeo" width="320"></a><br><a href="../../README_pt.md#case-187"><b>Converta o mundo 3D dos antigos reinos indianos em vídeo</b></a><br><a href="https://x.com/karankendre">@karankendre</a> · 2026-09-07</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096088339548115037"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0019-1-a5dd3ad70048fad5.webp" alt="Prévia · Uma pirâmide codificada guia o último tiro de Giza" width="320"></a><br><a href="../../README_pt.md#case-188"><b>Uma pirâmide codificada guia o último tiro de Giza</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/nrqa__/status/2097365909858082950"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0214-1-f6d4a9ca18b8a146.webp" alt="Prévia · Blender para processo de renderização de vídeo Dreamina" width="320"></a><br><a href="../../README_pt.md#case-189"><b>Blender para processo de renderização de vídeo Dreamina</b></a><br><a href="https://x.com/nrqa__">@nrqa__</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/wavespeed_ai/status/2097000693194170429"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0163-1-62f51bea54474b4d.webp" alt="Prévia · Conecte o diretor Blender e o filme Seedance através do WaveSpeed MCP" width="320"></a><br><a href="../../README_pt.md#case-190"><b>Conecte o diretor Blender e o filme Seedance através do WaveSpeed MCP</b></a><br><a href="https://x.com/wavespeed_ai">@wavespeed_ai</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Parul_Gautam7/status/2097358081336410559"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0213-1-9ca96773bb44179a.webp" alt="Prévia · Use Astra e Dreamina para transformar modelos geométricos em filmes acabados" width="320"></a><br><a href="../../README_pt.md#case-191"><b>Use Astra e Dreamina para transformar modelos geométricos em filmes acabados</b></a><br><a href="https://x.com/Parul_Gautam7">@Parul_Gautam7</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/invideoOfficial/status/2108294359854489728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0631-1-frame-1b5c795f630ed3da.webp" alt="Prévia · Uma promoção Invideo com gráficos codificados e imagens geradas" width="320"></a><br><a href="../../README_pt.md#case-192"><b>Uma promoção Invideo com gráficos codificados e imagens geradas</b></a><br><a href="https://x.com/invideoOfficial">@invideoOfficial</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/KanaWorks_AI/status/2097308830627733974"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0205-1-8076a4711d0c1dac.webp" alt="Prévia · Use GPT-6 Astra e Blender para criar cenas de ruas de Tóquio e cenas de colisão aérea" width="320"></a><br><a href="../../README_pt.md#case-193"><b>Use GPT-6 Astra e Blender para criar cenas de ruas de Tóquio e cenas de colisão aérea</b></a><br><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/RealDavidIsrael/status/2097028838249079149"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0170-1-23bc7c7d3ceb38ac.webp" alt="Prévia · Comparando modelo detalhado e visualização de vídeo em bloco durante transmissão ao vivo" width="320"></a><br><a href="../../README_pt.md#case-194"><b>Comparando modelo detalhado e visualização de vídeo em bloco durante transmissão ao vivo</b></a><br><a href="https://x.com/RealDavidIsrael">@RealDavidIsrael</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/atulkumarzz/status/2096631667188457630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0118-1-411aea633323c9c1.webp" alt="Prévia · renderiza o modelo branco do edifício curvo em um edifício com coqueiros" width="320"></a><br><a href="../../README_pt.md#case-195"><b>renderiza o modelo branco do edifício curvo em um edifício com coqueiros</b></a><br><a href="https://x.com/atulkumarzz">@atulkumarzz</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/higgsfield/status/2097126175458181151"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0189-1-289f168d9bb928fe.webp" alt="Prévia · Crie um vídeo de trinta segundos que percorre as camadas da química do corpo humano" width="320"></a><br><a href="../../README_pt.md#case-196"><b>Crie um vídeo de trinta segundos que percorre as camadas da química do corpo humano</b></a><br><a href="https://x.com/higgsfield">@higgsfield</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/KanaWorks_AI/status/2097190860685500769"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0196-1-3c446f6231049e83.webp" alt="Prévia · Restaurar e animar um pterossauro a partir de dados fósseis" width="320"></a><br><a href="../../README_pt.md#case-197"><b>Restaurar e animar um pterossauro a partir de dados fósseis</b></a><br><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/Marco_Exito/status/2097379633255854482"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0226-1-77e3a37567544403.webp" alt="Prévia · Astra impulsiona o planejamento espacial na produção de filmes de IA" width="320"></a><br><a href="../../README_pt.md#case-198"><b>Astra impulsiona o planejamento espacial na produção de filmes de IA</b></a><br><a href="https://x.com/Marco_Exito">@Marco_Exito</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Nozelcode/status/2097006404582457627"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0165-1-a5b68addc62ca0e8.webp" alt="Prévia · Teste o modelo aproximado da Dreamina para o desafio de vídeo completo" width="320"></a><br><a href="../../README_pt.md#case-199"><b>Teste o modelo aproximado da Dreamina para o desafio de vídeo completo</b></a><br><a href="https://x.com/Nozelcode">@Nozelcode</a> · 2026-09-07</td><td width="50%" valign="top"><a href="https://x.com/riyazmd774/status/2097347162636218630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0209-1-e46b0112667936db.webp" alt="Prévia · GPT-6 Astra Escreva geometria e gere vídeo 3D com Blender com Dreamina" width="320"></a><br><a href="../../README_pt.md#case-200"><b>GPT-6 Astra Escreva geometria e gere vídeo 3D com Blender com Dreamina</b></a><br><a href="https://x.com/riyazmd774">@riyazmd774</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Div_pradeep/status/2097355403172749353"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0210-1-7ac3eada13fd9327.webp" alt="Prévia · GPT-6 Astra para gerar geometria Blender para renderização de vídeo Seedance" width="320"></a><br><a href="../../README_pt.md#case-201"><b>GPT-6 Astra para gerar geometria Blender para renderização de vídeo Seedance</b></a><br><a href="https://x.com/Div_pradeep">@Div_pradeep</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/YuanA41755085/status/2096828107512787243"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0138-1-a78b5438c22711ac.webp" alt="Prévia · Testa as restrições de ações grosseiras do modelo na geração de vídeo" width="320"></a><br><a href="../../README_pt.md#case-202"><b>Testa as restrições de ações grosseiras do modelo na geração de vídeo</b></a><br><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/AIWarper/status/2108742919607972053"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0600-1-c6a37c467d0f5b49.webp" alt="Prévia · Gráficos em movimento transparentes compostos no DaVinci Resolve" width="320"></a><br><a href="../../README_pt.md#case-203"><b>Gráficos em movimento transparentes compostos no DaVinci Resolve</b></a><br><a href="https://x.com/AIWarper">@AIWarper</a> · 2026-10-10</td><td width="50%" valign="top"><a href="https://x.com/TopviewAIhq/status/2096239357586010498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0047-1-349aef2dac607d94.webp" alt="Prévia · avança do layout aproximado da Blender para uma lente de cinema" width="320"></a><br><a href="../../README_pt.md#case-204"><b>avança do layout aproximado da Blender para uma lente de cinema</b></a><br><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/rewind02/status/2097318867777224824"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0207-1-e533ccb940ffacd4.webp" alt="Prévia · Crie cenas 3D procedimentais por meio de Blender e pipeline de geração de vídeo" width="320"></a><br><a href="../../README_pt.md#case-205"><b>Crie cenas 3D procedimentais por meio de Blender e pipeline de geração de vídeo</b></a><br><a href="https://x.com/rewind02">@rewind02</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/gokayfem/status/2097388624178250123"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0230-1-56b23d6b6faec8af.webp" alt="Prévia · Renderização de videoclipes com múltiplas cenas e vários estilos em Blender" width="320"></a><br><a href="../../README_pt.md#case-206"><b>Renderização de videoclipes com múltiplas cenas e vários estilos em Blender</b></a><br><a href="https://x.com/gokayfem">@gokayfem</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/TopviewAIhq/status/2096252019329716464"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0050-1-82c08b9844249920.webp" alt="Prévia · Transforme a geometria da cena ocidental em um clipe de filme Blender" width="320"></a><br><a href="../../README_pt.md#case-207"><b>Transforme a geometria da cena ocidental em um clipe de filme Blender</b></a><br><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096352124754104618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0067-1-426379ea73564beb.webp" alt="Prévia · Luta de espadas animada do storyboard à edição" width="320"></a><br><a href="../../README_pt.md#case-208"><b>Luta de espadas animada do storyboard à edição</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Itx_amelia1/status/2097368252951458030"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0220-1-89ce734a7bd22d6c.webp" alt="Prévia · Geometria codificada pelo Astra e renderizada em vídeo via Blender" width="320"></a><br><a href="../../README_pt.md#case-209"><b>Geometria codificada pelo Astra e renderizada em vídeo via Blender</b></a><br><a href="https://x.com/Itx_amelia1">@Itx_amelia1</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/Jackson_00jk/status/2097368601972154755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0221-1-6bfa2f432754e77c.webp" alt="Prévia · Geometria codificada pelo Astra e renderizada com Blender e Dreamina" width="320"></a><br><a href="../../README_pt.md#case-210"><b>Geometria codificada pelo Astra e renderizada com Blender e Dreamina</b></a><br><a href="https://x.com/Jackson_00jk">@Jackson_00jk</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/socialwithaayan/status/2097357944149155908"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0212-1-17650aaaa0b019a6.webp" alt="Prévia · Use Astra e Dreamina para transformar o modelo branco Blender em um filme acabado" width="320"></a><br><a href="../../README_pt.md#case-211"><b>Use Astra e Dreamina para transformar o modelo branco Blender em um filme acabado</b></a><br><a href="https://x.com/socialwithaayan">@socialwithaayan</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/Hacknaut/status/2097366918474924180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0217-1-d0c3122bc9326c49.webp" alt="Prévia · Astra e renderização de vídeo Seedance Modelo de argila" width="320"></a><br><a href="../../README_pt.md#case-212"><b>Astra e renderização de vídeo Seedance Modelo de argila</b></a><br><a href="https://x.com/Hacknaut">@Hacknaut</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Deevid_AI/status/2095919830423498910"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0004-1-4bfcd5420962bef2.webp" alt="Prévia · Blender Modelo cinza para vídeo semelhante a um filme Modelo cinza" width="320"></a><br><a href="../../README_pt.md#case-213"><b>Blender Modelo cinza para vídeo semelhante a um filme Modelo cinza</b></a><br><a href="https://x.com/Deevid_AI">@Deevid_AI</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/JSFILMZ0412/status/2097701958400323722"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0251-1-89454729168140a8.webp" alt="Prévia · Pré-visualizando cenas de batalha em Blender usando Astra" width="320"></a><br><a href="../../README_pt.md#case-214"><b>Pré-visualizando cenas de batalha em Blender usando Astra</b></a><br><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · 2026-09-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/jerrod_lew/status/2096344802371703116"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0066-1-40455708459ce699.webp" alt="Prévia · Blender para vídeo Magnific" width="320"></a><br><a href="../../README_pt.md#case-215"><b>Blender para vídeo Magnific</b></a><br><a href="https://x.com/jerrod_lew">@jerrod_lew</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/heytafsirul/status/2096628093209510143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0116-1-4a9ee8be66e352ed.webp" alt="Prévia · testa pipeline de renderização de modelo bruto Dreamina" width="320"></a><br><a href="../../README_pt.md#case-216"><b>testa pipeline de renderização de modelo bruto Dreamina</b></a><br><a href="https://x.com/heytafsirul">@heytafsirul</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ayniikapoor/status/2097366179639927081"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0215-1-7da7f1be7bb4329f.webp" alt="Prévia · Blender para renderização de filme Dreamina" width="320"></a><br><a href="../../README_pt.md#case-217"><b>Blender para renderização de filme Dreamina</b></a><br><a href="https://x.com/ayniikapoor">@ayniikapoor</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/PixVerse/status/2097716985077576159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0255-1-689f428c16dfef31.webp" alt="Prévia · transforma o bloqueio de Blender em um vídeo de show do Five Cats Neon" width="320"></a><br><a href="../../README_pt.md#case-218"><b>transforma o bloqueio de Blender em um vídeo de show do Five Cats Neon</b></a><br><a href="https://x.com/PixVerse">@PixVerse</a> · 2026-09-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Chengzilhy/status/2097842854467117446"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0260-1-a209bfcda84f1a5b.webp" alt="Prévia · Use Blender para predefinir espaço e lente e gerar vídeo" width="320"></a><br><a href="../../README_pt.md#case-219"><b>Use Blender para predefinir espaço e lente e gerar vídeo</b></a><br><a href="https://x.com/Chengzilhy">@Chengzilhy</a> · 2026-09-10</td><td width="50%" valign="top"><a href="https://x.com/nicekate8888/status/2096280438717448531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0054-1-4976037f7d2801c3.webp" alt="Prévia · modelou Peach Garden e completou o curta-metragem de 30 segundos durante a edição Cena" width="320"></a><br><a href="../../README_pt.md#case-220"><b>modelou Peach Garden e completou o curta-metragem de 30 segundos durante a edição Cena</b></a><br><a href="https://x.com/nicekate8888">@nicekate8888</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/opener_ai/status/2097480803605418307"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0247-1-8ff05316828ceb5c.webp" alt="Prévia · usa Astra para auxiliar no design de movimento da lente de vídeo Blender" width="320"></a><br><a href="../../README_pt.md#case-221"><b>usa Astra para auxiliar no design de movimento da lente de vídeo Blender</b></a><br><a href="https://x.com/opener_ai">@opener_ai</a> · 2026-09-09</td></tr>
-</table>
+| Caso | Tipo |
+| --- | --- |
+| [Use GPT-6 Astra para construir um processo de automação de vídeo publicitário de IA de formato longo](#case-38) | Integration |
+| [Blender é convertida para renderização H3 Max](#case-39) | Integration |
+| [Produção multiferramenta, desde o conceito do personagem até o rigging e animação](#case-40) | Integration |
+| [Previsões baseadas no caminho terminam em CapCut](#case-41) | Integration |
+| [Roadster pré-visualização e acabamento generativo](#case-42) | Integration |
+| [Restringindo a filmagem do Seedance com uma visualização do carro canyon 3D](#case-191) | Integration |
+| [Converta o mundo 3D dos antigos reinos indianos em vídeo](#case-192) | Integration |
+| [Uma pirâmide codificada guia o último tiro de Giza](#case-193) | Integration |
+| [Blender para processo de renderização de vídeo Dreamina](#case-194) | Integration |
+| [Conecte o diretor Blender e o filme Seedance através do WaveSpeed MCP](#case-195) | Integration |
+| [Use Astra e Dreamina para transformar modelos geométricos em filmes acabados](#case-196) | Integration |
+| [Uma promoção Invideo com gráficos codificados e imagens geradas](#case-197) | Integration |
+| [Use GPT-6 Astra e Blender para criar cenas de ruas de Tóquio e cenas de colisão aérea](#case-198) | Integration |
+| [Comparando modelo detalhado e visualização de vídeo em bloco durante transmissão ao vivo](#case-199) | Integration |
+| [renderiza o modelo branco do edifício curvo em um edifício com coqueiros](#case-200) | Integration |
+| [Crie um vídeo de trinta segundos que percorre as camadas da química do corpo humano](#case-201) | Integration |
+| [Restaurar e animar um pterossauro a partir de dados fósseis](#case-202) | Integration |
+| [Astra impulsiona o planejamento espacial na produção de filmes de IA](#case-203) | Integration |
+| [Teste o modelo aproximado da Dreamina para o desafio de vídeo completo](#case-204) | Integration |
+| [GPT-6 Astra Escreva geometria e gere vídeo 3D com Blender com Dreamina](#case-205) | Integration |
+| [GPT-6 Astra para gerar geometria Blender para renderização de vídeo Seedance](#case-206) | Integration |
+| [Testa as restrições de ações grosseiras do modelo na geração de vídeo](#case-207) | Integration |
+| [Gráficos em movimento transparentes compostos no DaVinci Resolve](#case-208) | Integration |
+| [avança do layout aproximado da Blender para uma lente de cinema](#case-209) | Integration |
+| [Crie cenas 3D procedimentais por meio de Blender e pipeline de geração de vídeo](#case-210) | Integration |
+| [Renderização de videoclipes com múltiplas cenas e vários estilos em Blender](#case-211) | Integration |
+| [Transforme a geometria da cena ocidental em um clipe de filme Blender](#case-212) | Integration |
+| [Luta de espadas animada do storyboard à edição](#case-213) | Integration |
+| [Geometria codificada pelo Astra e renderizada em vídeo via Blender](#case-214) | Integration |
+| [Geometria codificada pelo Astra e renderizada com Blender e Dreamina](#case-215) | Integration |
+| [Use Astra e Dreamina para transformar o modelo branco Blender em um filme acabado](#case-216) | Integration |
+| [Astra e renderização de vídeo Seedance Modelo de argila](#case-217) | Integration |
+| [Blender Modelo cinza para vídeo semelhante a um filme Modelo cinza](#case-218) | Integration |
+| [Pré-visualizando cenas de batalha em Blender usando Astra](#case-219) | Integration |
+| [Blender para vídeo Magnific](#case-220) | Integration |
+| [testa pipeline de renderização de modelo bruto Dreamina](#case-221) | Integration |
+| [Blender para renderização de filme Dreamina](#case-222) | Integration |
+| [transforma o bloqueio de Blender em um vídeo de show do Five Cats Neon](#case-223) | Integration |
+| [Use Blender para predefinir espaço e lente e gerar vídeo](#case-224) | Integration |
+| [modelou Peach Garden e completou o curta-metragem de 30 segundos durante a edição Cena](#case-225) | Integration |
+| [usa Astra para auxiliar no design de movimento da lente de vídeo Blender](#case-226) | Integration |
+
+<a id="case-38"></a>
+### Caso 38: [Use GPT-6 Astra para construir um processo de automação de vídeo publicitário de IA de formato longo](https://x.com/EXM7777/status/2097713112250253528) (por [@EXM7777](https://x.com/EXM7777))
+
+**Vídeo publicitário de formato longo com mais de 5 minutos, 4K 60fps, suporta múltiplas proporções.**
+
+Astra organiza pesquisas publicitárias, roteiros e mapeamento de cenas no Codex e chama modelos de imagem, vídeo e música para gerar conteúdo. Estabeleceu um processo de geração de vídeos publicitários de formato longo que pode A cena.
+
+<a href="https://x.com/EXM7777/status/2097713112250253528"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="Prévia · Use GPT-6 Astra para construir um processo de automação de vídeo publicitário de IA de formato longo" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Fonte Métrique snapshot (2026-09-10) · 710 Gosto de, 71,359 Visão
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-39"></a>
+### Caso 39: [Blender é convertida para renderização H3 Max](https://x.com/ailker/status/2096686034691952874) (por [@ailker](https://x.com/ailker))
+
+**Uma nova versão de renderização da cena de vídeo de 30 segundos.**
+
+Astra e PATINA montaram o cenário. Tiro fixo Blender. H3 Max acompanhou a renderização da animação. O autor disse que 30 segundos produziram um filme de 30 segundos. A comparação de 5.000x é baseada na renderização M4 estimada, e não na medição real.
+
+<a href="https://x.com/ailker/status/2096686034691952874"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="Prévia · Blender é convertida para renderização H3 Max" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-08) · 687 Gosto de, 53,636 Visão
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-40"></a>
+### Caso 40: [Produção multiferramenta, desde o conceito do personagem até o rigging e animação](https://x.com/higgsfield_ai/status/2096342420543660277) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**inclui o processo de produção de personagens, incluindo topologia, UV, vinculação e acesso à animação de desenho animado.**
+
+Converta conceitos e texturas para 3D Blender Complete topologia, UV, vinculação e verifique se há retrabalho antes de entrar na geração de vídeo.
+
+<a href="https://x.com/higgsfield_ai/status/2096342420543660277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="Prévia · Produção multiferramenta, desde o conceito do personagem até o rigging e animação" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Imagens (Soul)
+- Fonte Métrique snapshot (2026-09-06) · 617 Gosto de, 40,102 Visão
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-41"></a>
+### Caso 41: [Previsões baseadas no caminho terminam em CapCut](https://x.com/AmControo/status/2096985316607291672) (por [@AmControo](https://x.com/AmControo))
+
+**A fonte descreve estabelecer a câmera e o movimento do personagem no portão de visualização, depois render em Seedance e terminar em CapCut.**
+
+<a href="https://x.com/AmControo/status/2096985316607291672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="Prévia · Previsões baseadas no caminho terminam em CapCut" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Fonte Métrique snapshot (2026-09-08) · 536 Gosto de, 42,365 Visão
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-42"></a>
+### Caso 42: [Roadster pré-visualização e acabamento generativo](https://x.com/mattworkman/status/2114825275167175105) (por [@mattworkman](https://x.com/mattworkman))
+
+**O fluxo de trabalho usa um movimento de carro e câmera Blender para guiar o acabamento de imagem para vídeo em Seedance.**
+
+<a href="https://x.com/mattworkman/status/2114825275167175105"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="Prévia · Roadster pré-visualização e acabamento generativo" width="520"></a>
+
+- Modelos relatados · GPT-6.1 Terra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-10-27) · 518 Gosto de, 51,071 Visão
+
+Type: Integration | Date: 2026-10-26
+
+---
+
+<a id="case-191"></a>
+### Caso 191: [Restringindo a filmagem do Seedance com uma visualização do carro canyon 3D](https://x.com/JSFILMZ0412/status/2096577565695598727) (por [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+
+**canyon e playblast de animação de carro e processo de vídeo Seedance.**
+
+O Astra gera a animação do carro canyon em Blender, exporta a referência de movimento da lente e a envia para o Seedance2.5 junto com a referência da imagem.
+
+<a href="https://x.com/JSFILMZ0412/status/2096577565695598727"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0113-1-e69bedb65bec9f5b.webp" alt="Prévia · Restringindo a filmagem do Seedance com uma visualização do carro canyon 3D" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-08) · 428 Gosto de, 32,211 Visão
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-192"></a>
+### Caso 192: [Converta o mundo 3D dos antigos reinos indianos em vídeo](https://x.com/karankendre/status/2097035475899064618) (por [@karankendre](https://x.com/karankendre))
+
+**Three.js antigo reino indiano e comparação de redesenho Seedance.**
+
+O autor usa o Astra para construir o mundo Three.js e depois envia a gravação da tela para o Seedance2.5 Geometria.
+
+<a href="https://x.com/karankendre/status/2097035475899064618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0175-1-e09646d1ff588c7e.webp" alt="Prévia · Converta o mundo 3D dos antigos reinos indianos em vídeo" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Three.js
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-09) · 395 Gosto de, 17,830 Visão
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-193"></a>
+### Caso 193: [Uma pirâmide codificada guia o último tiro de Giza](https://x.com/higgsfield_ai/status/2096088339548115037) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**GPT-6 Astra fornece a geometria para a cena da Grande Pirâmide, e Seedance 2.5 entrega as imagens finais.**
+
+<a href="https://x.com/higgsfield_ai/status/2096088339548115037"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0019-1-a5dd3ad70048fad5.webp" alt="Prévia · Uma pirâmide codificada guia o último tiro de Giza" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-06) · 367 Gosto de, 33,214 Visão
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-194"></a>
+### Caso 194: [Blender para processo de renderização de vídeo Dreamina](https://x.com/nrqa__/status/2097365909858082950) (por [@nrqa__](https://x.com/nrqa__))
+
+**Vídeo final renderizado com imagem e layout bloqueados.**
+
+Geometria codificada Astra passada para Dreamina via Blender e Clay Renderer Plugin e renderizada por Seedance 2.5.
+
+<a href="https://x.com/nrqa__/status/2097365909858082950"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0214-1-f6d4a9ca18b8a146.webp" alt="Prévia · Blender para processo de renderização de vídeo Dreamina" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 270 Gosto de, 142,299 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-195"></a>
+### Caso 195: [Conecte o diretor Blender e o filme Seedance através do WaveSpeed MCP](https://x.com/wavespeed_ai/status/2097000693194170429) (por [@wavespeed_ai](https://x.com/wavespeed_ai))
+
+**Astra chama o processo de vídeo do Seedance2.5 após criar a cena e controlar a câmera.**
+
+<a href="https://x.com/wavespeed_ai/status/2097000693194170429"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0163-1-62f51bea54474b4d.webp" alt="Prévia · Conecte o diretor Blender e o filme Seedance através do WaveSpeed MCP" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-09) · 269 Gosto de, 15,842 Visão
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-196"></a>
+### Caso 196: [Use Astra e Dreamina para transformar modelos geométricos em filmes acabados](https://x.com/Parul_Gautam7/status/2097358081336410559) (por [@Parul_Gautam7](https://x.com/Parul_Gautam7))
+
+**Vídeo final gerado por Dreamina.**
+
+Codificação de geometria complexa tratada pelo Astra. Modelo alimentado no Dreamina via Blender e Clay Renderer Plugin. Renderizado por Seedance.
+
+<a href="https://x.com/Parul_Gautam7/status/2097358081336410559"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0213-1-9ca96773bb44179a.webp" alt="Prévia · Use Astra e Dreamina para transformar modelos geométricos em filmes acabados" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 213 Gosto de, 42,636 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-197"></a>
+### Caso 197: [Uma promoção Invideo com gráficos codificados e imagens geradas](https://x.com/invideoOfficial/status/2108294359854489728) (por [@invideoOfficial](https://x.com/invideoOfficial))
+
+**A demonstração usa Claude Motion para os gráficos e Invideo MCP para recursos visuais adicionais.**
+
+<a href="https://x.com/invideoOfficial/status/2108294359854489728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0631-1-frame-1b5c795f630ed3da.webp" alt="Prévia · Uma promoção Invideo com gráficos codificados e imagens geradas" width="520"></a>
+
+- Modelos relatados · Claude Motion
+- Ferramentas · Claude Motion
+
+Type: Integration | Date: 2026-10-08
+
+---
+
+<a id="case-198"></a>
+### Caso 198: [Use GPT-6 Astra e Blender para criar cenas de ruas de Tóquio e cenas de colisão aérea](https://x.com/KanaWorks_AI/status/2097308830627733974) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+
+**Cena tridimensional da cidade de Tóquio, cena de colisão de avião e helicóptero e os resultados do vídeo Seedance 2.5.**
+
+Use GPT-6 Astra combinado com Blender para produzir conteúdo 3D e, em seguida, entregue-o ao Seedance 2.5 para vídeo. A postagem original afirmava que a produção 3D demorou cerca de 2 horas e o.
+
+<a href="https://x.com/KanaWorks_AI/status/2097308830627733974"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0205-1-8076a4711d0c1dac.webp" alt="Prévia · Use GPT-6 Astra e Blender para criar cenas de ruas de Tóquio e cenas de colisão aérea" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-09) · 209 Gosto de, 50,719 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-199"></a>
+### Caso 199: [Comparando modelo detalhado e visualização de vídeo em bloco durante transmissão ao vivo](https://x.com/RealDavidIsrael/status/2097028838249079149) (por [@RealDavidIsrael](https://x.com/RealDavidIsrael))
+
+**Comparação do efeito Seedance entre a visualização do personagem e a alternativa do bloco. "Astra visualizado em Blender" .**
+
+Os caracteres finos levam a movimentos rígidos. Use blocos para corresponder à referência de aparência da imagem.
+
+<a href="https://x.com/RealDavidIsrael/status/2097028838249079149"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0170-1-23bc7c7d3ceb38ac.webp" alt="Prévia · Comparando modelo detalhado e visualização de vídeo em bloco durante transmissão ao vivo" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance worse)
+- Fonte Métrique snapshot (2026-09-09) · 196 Gosto de, 14,119 Visão
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-200"></a>
+### Caso 200: [renderiza o modelo branco do edifício curvo em um edifício com coqueiros](https://x.com/atulkumarzz/status/2096631667188457630) (por [@atulkumarzz](https://x.com/atulkumarzz))
+
+**A forma branca do edifício curvo contrasta com o ambiente do coqueiral.**
+
+<a href="https://x.com/atulkumarzz/status/2096631667188457630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0118-1-411aea633323c9c1.webp" alt="Prévia · renderiza o modelo branco do edifício curvo em um edifício com coqueiros" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-08) · 192 Gosto de, 134,212 Visão
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-201"></a>
+### Caso 201: [Crie um vídeo de trinta segundos que percorre as camadas da química do corpo humano](https://x.com/higgsfield/status/2097126175458181151) (por [@higgsfield](https://x.com/higgsfield))
+
+**Demonstração fly-through de partículas subatômicas até átomos, moléculas e compostos.**
+
+Astra produziu a visualização do Blender e Higgsfield completou a renderização final e comparação lado a lado.
+
+<a href="https://x.com/higgsfield/status/2097126175458181151"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0189-1-289f168d9bb928fe.webp" alt="Prévia · Crie um vídeo de trinta segundos que percorre as camadas da química do corpo humano" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-09) · 121 Gosto de, 9,645 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-202"></a>
+### Caso 202: [Restaurar e animar um pterossauro a partir de dados fósseis](https://x.com/KanaWorks_AI/status/2097190860685500769) (por [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+
+**modelo 3D do crânio de pterossauro, restauração da forma do corpo e vídeo de animação.**
+
+Artigos de pesquisa, materiais de museu e espécimes fósseis. Depois de analisar a forma e proporção do crânio, use Blender MCP para restauração 3D, regenerar a forma biológica e vídeo.
+
+<a href="https://x.com/KanaWorks_AI/status/2097190860685500769"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0196-1-3c446f6231049e83.webp" alt="Prévia · Restaurar e animar um pterossauro a partir de dados fósseis" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-09) · 120 Gosto de, 52,826 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-203"></a>
+### Caso 203: [Astra impulsiona o planejamento espacial na produção de filmes de IA](https://x.com/Marco_Exito/status/2097379633255854482) (por [@Marco_Exito](https://x.com/Marco_Exito))
+
+**Imagens de vídeo renderizadas com Seedance 2.5 e processadas pelo CapCut PC.**
+
+O Astra codifica a geometria da cena e mantém a composição. Importe para Blender e transfira para Dreamina com um clique através do plug-in Clay Renderer. Seedance 2.5 ou 2.0 é responsável pela renderização visual final.
+
+<a href="https://x.com/Marco_Exito/status/2097379633255854482"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0226-1-77e3a37567544403.webp" alt="Prévia · Astra impulsiona o planejamento espacial na produção de filmes de IA" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-10) · 117 Gosto de, 45,274 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-204"></a>
+### Caso 204: [Teste o modelo aproximado da Dreamina para o desafio de vídeo completo](https://x.com/Nozelcode/status/2097006404582457627) (por [@Nozelcode](https://x.com/Nozelcode))
+
+**Uma demonstração do modelo bruto e do filme Seedance que mantém o layout da câmera.**
+
+O autor descreve os desafios. Geometria de código Astra, modelagem Blender e ClayRenderer são entregues ao DreaminaSeedance2.5.
+
+<a href="https://x.com/Nozelcode/status/2097006404582457627"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0165-1-a5b68addc62ca0e8.webp" alt="Prévia · Teste o modelo aproximado da Dreamina para o desafio de vídeo completo" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-09) · 100 Gosto de, 6,038 Visão
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-205"></a>
+### Caso 205: [GPT-6 Astra Escreva geometria e gere vídeo 3D com Blender com Dreamina](https://x.com/riyazmd774/status/2097347162636218630) (por [@riyazmd774](https://x.com/riyazmd774))
+
+**Vídeo finalizado renderizado por Seedance 2.5.**
+
+Astra escreveu a geometria que Blender gerou a cena Clay Renderer Plugin transferiu o modelo Seedance 2.5 adicionou o estilo visual final. Formando um fluxo de trabalho desde o código até a cena 3D e o vídeo finalizado Fluxo de trabalho espacial.
+
+<a href="https://x.com/riyazmd774/status/2097347162636218630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0209-1-e46b0112667936db.webp" alt="Prévia · GPT-6 Astra Escreva geometria e gere vídeo 3D com Blender com Dreamina" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-09) · 100 Gosto de, 51,099 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-206"></a>
+### Caso 206: [GPT-6 Astra para gerar geometria Blender para renderização de vídeo Seedance](https://x.com/Div_pradeep/status/2097355403172749353) (por [@Div_pradeep](https://x.com/Div_pradeep))
+
+**Um processo de produção de vídeo desde a geração Astra de geometria codificada, configuração de cena Blender até a renderização final em Seedance 2.5.**
+
+<a href="https://x.com/Div_pradeep/status/2097355403172749353"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0210-1-7ac3eada13fd9327.webp" alt="Prévia · GPT-6 Astra para gerar geometria Blender para renderização de vídeo Seedance" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 95 Gosto de, 55,904 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-207"></a>
+### Caso 207: [Testa as restrições de ações grosseiras do modelo na geração de vídeo](https://x.com/YuanA41755085/status/2096828107512787243) (por [@YuanA41755085](https://x.com/YuanA41755085))
+
+**Teste de vídeo de ação composto pelo modelo Tripo3D, modificação Astra Blender e geração Seedance.**
+
+O modelo é gerado primeiro com Tripo3D, depois modificado pelo Astra em Blender e, finalmente, o vídeo é gerado com Seedance. O autor sente que o filme final é uma melhoria em comparação com.
+
+<a href="https://x.com/YuanA41755085/status/2096828107512787243"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0138-1-a78b5438c22711ac.webp" alt="Prévia · Testa as restrições de ações grosseiras do modelo na geração de vídeo" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-08) · 94 Gosto de, 16,467 Visão
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-208"></a>
+### Caso 208: [Gráficos em movimento transparentes compostos no DaVinci Resolve](https://x.com/AIWarper/status/2108742919607972053) (por [@AIWarper](https://x.com/AIWarper))
+
+**O autor relata o uso de um bloqueio de cena e Seedance e, em seguida, usa Claude Motion para uma camada de efeitos transparentes.**
+
+<a href="https://x.com/AIWarper/status/2108742919607972053"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0600-1-c6a37c467d0f5b49.webp" alt="Prévia · Gráficos em movimento transparentes compostos no DaVinci Resolve" width="520"></a>
+
+- Modelos relatados · Opus 5.5, Claude Motion
+- Ferramentas · Claude Motion
+
+Type: Integration | Date: 2026-10-10
+
+---
+
+<a id="case-209"></a>
+### Caso 209: [avança do layout aproximado da Blender para uma lente de cinema](https://x.com/TopviewAIhq/status/2096239357586010498) (por [@TopviewAIhq](https://x.com/TopviewAIhq))
+
+**A demonstração da Topview passa do rascunho da cena à modelagem, ao movimento de câmera e ao vídeo final.**
+
+<a href="https://x.com/TopviewAIhq/status/2096239357586010498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0047-1-349aef2dac607d94.webp" alt="Prévia · avança do layout aproximado da Blender para uma lente de cinema" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-06) · 68 Gosto de, 4,989 Visão
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-210"></a>
+### Caso 210: [Crie cenas 3D procedimentais por meio de Blender e pipeline de geração de vídeo](https://x.com/rewind02/status/2097318867777224824) (por [@rewind02](https://x.com/rewind02))
+
+**Cena 3D e playblast com rigging de personagens, iluminação e detalhes processuais.**
+
+Primeiro execute o bloqueio de cena com geometria básica, depois adicione rigging de personagem e cinemática inversa, renderize playblast para verificar a cena e, finalmente, gere uma descrição detalhada da cena e entregue-a ao Seedance 2.5.
+
+<a href="https://x.com/rewind02/status/2097318867777224824"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0207-1-e533ccb940ffacd4.webp" alt="Prévia · Crie cenas 3D procedimentais por meio de Blender e pipeline de geração de vídeo" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-09) · 57 Gosto de, 1,729 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-211"></a>
+### Caso 211: [Renderização de videoclipes com múltiplas cenas e vários estilos em Blender](https://x.com/gokayfem/status/2097388624178250123) (por [@gokayfem](https://x.com/gokayfem))
+
+**15 segundos de vídeo 1080p em 3 cenas, 4 estilos.**
+
+Renderizado em menos de um minuto.
+
+<a href="https://x.com/gokayfem/status/2097388624178250123"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0230-1-56b23d6b6faec8af.webp" alt="Prévia · Renderização de videoclipes com múltiplas cenas e vários estilos em Blender" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (H3 Max)
+- Fonte Métrique snapshot (2026-09-10) · 44 Gosto de, 2,216 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-212"></a>
+### Caso 212: [Transforme a geometria da cena ocidental em um clipe de filme Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (por [@TopviewAIhq](https://x.com/TopviewAIhq))
+
+**pode editar cenas de faroeste e completar sequências de tomadas.**
+
+Deixe Astra reconstruir cenas clássicas de faroeste em Topview.
+
+<a href="https://x.com/TopviewAIhq/status/2096252019329716464"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0050-1-82c08b9844249920.webp" alt="Prévia · Transforme a geometria da cena ocidental em um clipe de filme Blender" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-06) · 41 Gosto de, 1,922 Visão
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-213"></a>
+### Caso 213: [Luta de espadas animada do storyboard à edição](https://x.com/higgsfield_ai/status/2096352124754104618) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Um curta-metragem de anime de luta com espadas que mantém a continuidade de personagens e cenas.**
+
+Breve descrição transferida para visualização do Blender, regenerada em filmagem e editada.
+
+<a href="https://x.com/higgsfield_ai/status/2096352124754104618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0067-1-426379ea73564beb.webp" alt="Prévia · Luta de espadas animada do storyboard à edição" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-06) · 38 Gosto de, 7,169 Visão
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-214"></a>
+### Caso 214: [Geometria codificada pelo Astra e renderizada em vídeo via Blender](https://x.com/Itx_amelia1/status/2097368252951458030) (por [@Itx_amelia1](https://x.com/Itx_amelia1))
+
+**Renderização final do vídeo em Dreamina.**
+
+Modelo de argila construído com geometria codificada Astra Blender Renderizado via Clay Renderer Plugin para Dreamina Seedance 2.5. O autor diz que o render custou menos que um almoço.
+
+<a href="https://x.com/Itx_amelia1/status/2097368252951458030"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0220-1-89ce734a7bd22d6c.webp" alt="Prévia · Geometria codificada pelo Astra e renderizada em vídeo via Blender" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 37 Gosto de, 16,023 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-215"></a>
+### Caso 215: [Geometria codificada pelo Astra e renderizada com Blender e Dreamina](https://x.com/Jackson_00jk/status/2097368601972154755) (por [@Jackson_00jk](https://x.com/Jackson_00jk))
+
+**Imagem final renderizada ou vídeo gerado por Dreamina.**
+
+<a href="https://x.com/Jackson_00jk/status/2097368601972154755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0221-1-6bfa2f432754e77c.webp" alt="Prévia · Geometria codificada pelo Astra e renderizada com Blender e Dreamina" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.0, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 37 Gosto de, 13,584 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-216"></a>
+### Caso 216: [Use Astra e Dreamina para transformar o modelo branco Blender em um filme acabado](https://x.com/socialwithaayan/status/2097357944149155908) (por [@socialwithaayan](https://x.com/socialwithaayan))
+
+**Vídeo final gerado com base no modelo geométrico Blender.**
+
+Geometria escrita por Astra importada para Blender Enviada para Dreamina via Clay Renderer Plugin Renderizado por Seedance 2.5. Lente e layout permanecem bloqueados Seedance 2.5 é responsável por adicionar efeitos visuais Fluxo de trabalho de modelagem geométrica.
+
+<a href="https://x.com/socialwithaayan/status/2097357944149155908"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0212-1-17650aaaa0b019a6.webp" alt="Prévia · Use Astra e Dreamina para transformar o modelo branco Blender em um filme acabado" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 35 Gosto de, 33,948 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-217"></a>
+### Caso 217: [Astra e renderização de vídeo Seedance Modelo de argila](https://x.com/Hacknaut/status/2097366918474924180) (por [@Hacknaut](https://x.com/Hacknaut))
+
+**Blender e vídeo de renderização final Dreamina Seedance 2.5.**
+
+Cena construída com geometria codificada Astra Blender entregue a Dreamina via Clay Renderer Plugin Renderizado por Seedance 2.5. O autor afirma que o custo de renderização é menor que um almoço.
+
+<a href="https://x.com/Hacknaut/status/2097366918474924180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0217-1-d0c3122bc9326c49.webp" alt="Prévia · Astra e renderização de vídeo Seedance Modelo de argila" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 34 Gosto de, 1,594 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-218"></a>
+### Caso 218: [Blender Modelo cinza para vídeo semelhante a um filme Modelo cinza](https://x.com/Deevid_AI/status/2095919830423498910) (por [@Deevid_AI](https://x.com/Deevid_AI))
+
+**Blender para vídeo semelhante a um filme.**
+
+Deevid esclareceu o processo de geração do vídeo final de IA do modelo branco Blender do Astra. A postagem raiz apenas esclareceu o papel imediato do Astra e não provou que ele completou todas as etapas de forma independente.
+
+<a href="https://x.com/Deevid_AI/status/2095919830423498910"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0004-1-4bfcd5420962bef2.webp" alt="Prévia · Blender Modelo cinza para vídeo semelhante a um filme Modelo cinza" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-06) · 33 Gosto de, 2,428 Visão
+
+Type: Integration | Date: 2026-09-04
+
+---
+
+<a id="case-219"></a>
+### Caso 219: [Pré-visualizando cenas de batalha em Blender usando Astra](https://x.com/JSFILMZ0412/status/2097701958400323722) (por [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+
+**Blender visualização do espaço da cena de batalha e vídeo estilo vida real Seedance.**
+
+Use o Astra para concluir o layout do espaço e a visualização da lente no Blender e, em seguida, entregue-o ao Seedance para gerar o vídeo Animação.
+
+<a href="https://x.com/JSFILMZ0412/status/2097701958400323722"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0251-1-89454729168140a8.webp" alt="Prévia · Pré-visualizando cenas de batalha em Blender usando Astra" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 33 Gosto de, 2,399 Visão
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-220"></a>
+### Caso 220: [Blender para vídeo Magnific](https://x.com/jerrod_lew/status/2096344802371703116) (por [@jerrod_lew](https://x.com/jerrod_lew))
+
+**Blender Cena 3D e quadro-chave MP4 pós-processado pela Magnific.**
+
+Modelagem Astra e exportação de quadros-chave e depois entregues às ferramentas de vídeo.
+
+<a href="https://x.com/jerrod_lew/status/2096344802371703116"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0066-1-40455708459ce699.webp" alt="Prévia · Blender para vídeo Magnific" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (H3)
+- Fonte Métrique snapshot (2026-09-06) · 31 Gosto de, 1,680 Visão
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-221"></a>
+### Caso 221: [testa pipeline de renderização de modelo bruto Dreamina](https://x.com/heytafsirul/status/2096628093209510143) (por [@heytafsirul](https://x.com/heytafsirul))
+
+**Blender modelo bruto de saída de vídeo através do Dreamina.**
+
+A geometria escrita do Astra Blender foi entregue ao Dreamina Seedance2.5 para renderização por meio do plug-in Clay Renderer Geometria.
+
+<a href="https://x.com/heytafsirul/status/2096628093209510143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0116-1-4a9ee8be66e352ed.webp" alt="Prévia · testa pipeline de renderização de modelo bruto Dreamina" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-08) · 27 Gosto de, 14,253 Visão
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-222"></a>
+### Caso 222: [Blender para renderização de filme Dreamina](https://x.com/ayniikapoor/status/2097366179639927081) (por [@ayniikapoor](https://x.com/ayniikapoor))
+
+**Vídeo finalizado com filmagem e layout bloqueados.**
+
+Geometria codificada do Astra enviada para Dreamina via Blender e Clay Renderer Plugin Efeitos visuais renderizados por Seedance.
+
+<a href="https://x.com/ayniikapoor/status/2097366179639927081"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0215-1-7da7f1be7bb4329f.webp" alt="Prévia · Blender para renderização de filme Dreamina" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Dreamina, Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 25 Gosto de, 12,267 Visão
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-223"></a>
+### Caso 223: [transforma o bloqueio de Blender em um vídeo de show do Five Cats Neon](https://x.com/PixVerse/status/2097716985077576159) (por [@PixVerse](https://x.com/PixVerse))
+
+**Vídeo de concerto Neon com luzes, tela e cinco artistas de gatos.**
+
+<a href="https://x.com/PixVerse/status/2097716985077576159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0255-1-689f428c16dfef31.webp" alt="Prévia · transforma o bloqueio de Blender em um vídeo de show do Five Cats Neon" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (PixVerse)
+- Fonte Métrique snapshot (2026-09-10) · 21 Gosto de, 932 Visão
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-224"></a>
+### Caso 224: [Use Blender para predefinir espaço e lente e gerar vídeo](https://x.com/Chengzilhy/status/2097842854467117446) (por [@Chengzilhy](https://x.com/Chengzilhy))
+
+**O módulo 3D gerado pelo Blender e o vídeo gerado pelo Seedance 2.5.**
+
+Deixe o GPT-6 Astra chamar o Blender para criar cenas 3D e pré-visualizações de tomadas e, em seguida, entregar os resultados ao Seedance 2.5 para gerar vídeos. O autor afirma que um filme estável pode ser obtido em uma geração, e os repetidos.
+
+<a href="https://x.com/Chengzilhy/status/2097842854467117446"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0260-1-a209bfcda84f1a5b.webp" alt="Prévia · Use Blender para predefinir espaço e lente e gerar vídeo" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance 2.5)
+- Fonte Métrique snapshot (2026-09-10) · 17 Gosto de, 746 Visão
+
+Type: Integration | Date: 2026-09-10
+
+---
+
+<a id="case-225"></a>
+### Caso 225: [modelou Peach Garden e completou o curta-metragem de 30 segundos durante a edição Cena](https://x.com/nicekate8888/status/2096280438717448531) (por [@nicekate8888](https://x.com/nicekate8888))
+
+**O fluxo parte do Blender e termina com uma montagem de trinta segundos.**
+
+O autor relata cerca de 110 minutos de trabalho, incluindo a comunicação.
+
+<a href="https://x.com/nicekate8888/status/2096280438717448531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0054-1-4976037f7d2801c3.webp" alt="Prévia · modelou Peach Garden e completou o curta-metragem de 30 segundos durante a edição Cena" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-06) · 16 Gosto de, 29,326 Visão
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-226"></a>
+### Caso 226: [usa Astra para auxiliar no design de movimento da lente de vídeo Blender](https://x.com/opener_ai/status/2097480803605418307) (por [@opener_ai](https://x.com/opener_ai))
+
+**Movimento da lente e caminhos da câmera usados como referência.**
+
+Ativos importados para o Hedra e renderizados usando Seedance 2.5. O movimento da lente resultante é áspero, mas útil e bem ajustado, e o autor acha que é adequado para design de movimento de vídeo.
+
+<a href="https://x.com/opener_ai/status/2097480803605418307"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0247-1-8ff05316828ceb5c.webp" alt="Prévia · usa Astra para auxiliar no design de movimento da lente de vídeo Blender" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Fonte Métrique snapshot (2026-09-10) · 13 Gosto de, 962 Visão
+
+Type: Integration | Date: 2026-09-09
+
+---

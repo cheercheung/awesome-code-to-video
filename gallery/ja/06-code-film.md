@@ -4,19 +4,479 @@
 
 [映画と製品プロモーションの発売](01-launch-promo.md) · [リポジトリと開発者製品のビデオ](02-dev-product.md) · [説明とチュートリアル](03-explainer.md) · [データとレポートのアニメーション](04-data-report.md) · [ジェネレーティブ アートとモーション グラフィックス](05-generative-motion.md) · [コードレンダリングされた物語短編](06-code-film.md) · [3D および Blender レンダリング](07-3d-render.md) · [広告とスタイルのリメイク](08-remake.md) · [コードと生成されたアセット](09-code-plus-ai-assets.md) · [同じ概要モデルの比較](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="プレビュー · JavaScript におけるショウジョウバエの生活" width="320"></a><br><a href="../../README_ja.md#case-95"><b>JavaScript におけるショウジョウバエの生活</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-15</td><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="プレビュー · 紙コラージュの街が質問する" width="320"></a><br><a href="../../README_ja.md#case-96"><b>紙コラージュの街が質問する</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-22</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="プレビュー · Blender バックルームショートフィルム" width="320"></a><br><a href="../../README_ja.md#case-97"><b>Blender バックルームショートフィルム</b></a><br><a href="https://x.com/duncantrussell">@duncantrussell</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="プレビュー · 完全にコードでレンダリングされた短編物語" width="320"></a><br><a href="../../README_ja.md#case-98"><b>完全にコードでレンダリングされた短編物語</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="プレビュー · ピアノを弾く生き物と黒猫" width="320"></a><br><a href="../../README_ja.md#case-99"><b>ピアノを弾く生き物と黒猫</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-25</td><td width="50%" valign="top"><a href="https://x.com/imjustnewatai/status/2106081142143168580"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="プレビュー · 人類の進歩と今後の30年" width="320"></a><br><a href="../../README_ja.md#case-100"><b>人類の進歩と今後の30年</b></a><br><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 2026-10-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="プレビュー · クレヨンで描く恐竜の歴史" width="320"></a><br><a href="../../README_ja.md#case-101"><b>クレヨンで描く恐竜の歴史</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-28</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2117987052419428576"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="プレビュー · エージェント チームが作成した 83 秒の短編アニメーション" width="320"></a><br><a href="../../README_ja.md#case-102"><b>エージェント チームが作成した 83 秒の短編アニメーション</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-04</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="プレビュー · Python で書かれたキツネと紙の鳥と音" width="320"></a><br><a href="../../README_ja.md#case-103"><b>Python で書かれたキツネと紙の鳥と音</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-02</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2105884276864782557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="プレビュー · 想像上の顔抱き事件" width="320"></a><br><a href="../../README_ja.md#case-104"><b>想像上の顔抱き事件</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-10-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/seeconvm/status/2119052317227987018"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="プレビュー · 巨大ロボットが隕石をキャッチ" width="320"></a><br><a href="../../README_ja.md#case-105"><b>巨大ロボットが隕石をキャッチ</b></a><br><a href="https://x.com/seeconvm">@seeconvm</a> · 2026-11-07</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2117700681867903169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="プレビュー · 1 つの HTML レンダラでの 42 秒のアニメーション" width="320"></a><br><a href="../../README_ja.md#case-106"><b>1 つの HTML レンダラでの 42 秒のアニメーション</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-03</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/devteamdrew/status/2118008142403649662"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="プレビュー · JavaScript および Python と組み合わせたショート" width="320"></a><br><a href="../../README_ja.md#case-107"><b>JavaScript および Python と組み合わせたショート</b></a><br><a href="https://x.com/devteamdrew">@devteamdrew</a> · 2026-11-04</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2121001440470577157"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="プレビュー · 2 分間の短編 Three.js に 8 つの世界" width="320"></a><br><a href="../../README_ja.md#case-108"><b>2 分間の短編 Three.js に 8 つの世界</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-12</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ziwenxu_/status/2105983571848741045"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="プレビュー · コードでレンダリングされた文明の歴史" width="320"></a><br><a href="../../README_ja.md#case-109"><b>コードでレンダリングされた文明の歴史</b></a><br><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · 2026-10-02</td><td width="50%" valign="top"><a href="https://x.com/DeryaTR_/status/2119974354260013293"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="プレビュー · 映画のような科学史" width="320"></a><br><a href="../../README_ja.md#case-110"><b>映画のような科学史</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2026-11-10</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/anstapnever/status/2119772039037014524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="プレビュー · Three.js でレンダリングされたアニメ スタイルのアクション" width="320"></a><br><a href="../../README_ja.md#case-111"><b>Three.js でレンダリングされたアニメ スタイルのアクション</b></a><br><a href="https://x.com/anstapnever">@anstapnever</a> · 2026-11-09</td><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2117666378174050352"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="プレビュー · 時計じかけの鳥が動き出す" width="320"></a><br><a href="../../README_ja.md#case-112"><b>時計じかけの鳥が動き出す</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-03</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/blueemi99/status/2106041578204655748"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="プレビュー · プロシージャルシーンにおける人類の歴史" width="320"></a><br><a href="../../README_ja.md#case-113"><b>プロシージャルシーンにおける人類の歴史</b></a><br><a href="https://x.com/blueemi99">@blueemi99</a> · 2026-10-02</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2119918834841010320"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="プレビュー · ボンベイのバザールで 6 発のショット" width="320"></a><br><a href="../../README_ja.md#case-114"><b>ボンベイのバザールで 6 発のショット</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2117717189059026969"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="プレビュー · スティックフィギュアショートのインパクトフレーム" width="320"></a><br><a href="../../README_ja.md#case-115"><b>スティックフィギュアショートのインパクトフレーム</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-03</td><td width="50%" valign="top"><a href="https://x.com/kloss_xyz/status/2119910613828980846"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="プレビュー · 個別の計画と実行によるクロードショート" width="320"></a><br><a href="../../README_ja.md#case-116"><b>個別の計画と実行によるクロードショート</b></a><br><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="プレビュー · Blender を使用して、廃墟都市の最終列車の短編映画を作成します" width="320"></a><br><a href="../../README_ja.md#case-117"><b>Blender を使用して、廃墟都市の最終列車の短編映画を作成します</b></a><br><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/Firisis_/status/2096389164279214456"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="プレビュー · 日本旅行の写真を Remotion ビデオに整理" width="320"></a><br><a href="../../README_ja.md#case-118"><b>日本旅行の写真を Remotion ビデオに整理</b></a><br><a href="https://x.com/Firisis_">@Firisis_</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/thomas_guilcher/status/2095845691373351276"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="プレビュー · ブルターニュのストリート シーンの短編映画" width="320"></a><br><a href="../../README_ja.md#case-119"><b>ブルターニュのストリート シーンの短編映画</b></a><br><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125253343480275008"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="プレビュー · Three.js のティーライド" width="320"></a><br><a href="../../README_ja.md#case-120"><b>Three.js のティーライド</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125331978891461023"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="プレビュー · コードレンダリングされた短編アニメ" width="320"></a><br><a href="../../README_ja.md#case-121"><b>コードレンダリングされた短編アニメ</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td><td width="50%" valign="top"><a href="https://x.com/LeeLinAI123/status/2125362983278682164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="プレビュー · ボクセルで表現されたニューヨークの 4 世紀" width="320"></a><br><a href="../../README_ja.md#case-122"><b>ボクセルで表現されたニューヨークの 4 世紀</b></a><br><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 2026-11-24</td></tr>
-</table>
+| ケース | 種別 |
+| --- | --- |
+| [JavaScript におけるショウジョウバエの生活](#case-23) | Demo |
+| [紙コラージュの街が質問する](#case-24) | Demo |
+| [Blender バックルームショートフィルム](#case-25) | Demo |
+| [完全にコードでレンダリングされた短編物語](#case-26) | Demo |
+| [ピアノを弾く生き物と黒猫](#case-27) | Demo |
+| [人類の進歩と今後の30年](#case-120) | Demo |
+| [クレヨンで描く恐竜の歴史](#case-121) | Demo |
+| [エージェント チームが作成した 83 秒の短編アニメーション](#case-122) | Demo |
+| [Python で書かれたキツネと紙の鳥と音](#case-123) | Demo |
+| [想像上の顔抱き事件](#case-124) | Demo |
+| [巨大ロボットが隕石をキャッチ](#case-125) | Demo |
+| [1 つの HTML レンダラでの 42 秒のアニメーション](#case-126) | Demo |
+| [JavaScript および Python と組み合わせたショート](#case-127) | Demo |
+| [2 分間の短編 Three.js に 8 つの世界](#case-128) | Demo |
+| [コードでレンダリングされた文明の歴史](#case-129) | Demo |
+| [映画のような科学史](#case-130) | Demo |
+| [Three.js でレンダリングされたアニメ スタイルのアクション](#case-131) | Demo |
+| [時計じかけの鳥が動き出す](#case-132) | Demo |
+| [プロシージャルシーンにおける人類の歴史](#case-133) | Demo |
+| [ボンベイのバザールで 6 発のショット](#case-134) | Demo |
+| [スティックフィギュアショートのインパクトフレーム](#case-135) | Demo |
+| [個別の計画と実行によるクロードショート](#case-136) | Demo |
+| [Blender を使用して、廃墟都市の最終列車の短編映画を作成します](#case-137) | Demo |
+| [日本旅行の写真を Remotion ビデオに整理](#case-138) | Demo |
+| [ブルターニュのストリート シーンの短編映画](#case-139) | Demo |
+| [Three.js のティーライド](#case-140) | Demo |
+| [コードレンダリングされた短編アニメ](#case-141) | Demo |
+| [ボクセルで表現されたニューヨークの 4 世紀](#case-142) | Demo |
+
+<a id="case-23"></a>
+### ケース 23: [JavaScript におけるショウジョウバエの生活](https://x.com/kevin_t_ngo/status/2099858454043349342) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**プリント風の加工を施したショートパンツです。**
+
+著者は Opus 5 の功績を認め、各フレームは JavaScript で描かれたと述べています.
+
+<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="プレビュー · JavaScript におけるショウジョウバエの生活" width="520"></a>
+
+- 報告されたモデル · Opus 5
+- ソースメトリクスのスナップショット (2026-11-09) · 6,837 の「いいね！」
+
+Type: Demo | Date: 2026-09-15
+
+---
+
+<a id="case-24"></a>
+### ケース 24: [紙コラージュの街が質問する](https://x.com/kevin_t_ngo/status/2102437977435893771) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**この短編では JavaScript を使用して切り紙の町をアニメーション化します。**
+
+少女の質問が、他の登場人物の要求とは一線を画す物語を作り上げる.
+
+<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="プレビュー · 紙コラージュの街が質問する" width="520"></a>
+
+- 報告されたモデル · Opus 5.5
+- ソースメトリクスのスナップショット (2026-11-09) · 6,186 の「いいね！」
+
+Type: Demo | Date: 2026-09-22
+
+---
+
+<a id="case-25"></a>
+### ケース 25: [Blender バックルームショートフィルム](https://x.com/duncantrussell/status/2096003511104508411) (投稿者 [@duncantrussell](https://x.com/duncantrussell))
+
+**Blender バックルームの短編映画。**
+
+シーンの作成、VHS エフェクト、サウンドエフェクト。プロンプトは5つくらい。作成に 30 分、エクスポートに 20 分。著者は明らかに Blender 用にレンダリングしています。 Vincent ビデオ モデルの直接出力ではありません.
+
+<a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="プレビュー · Blender バックルームショートフィルム" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 5,143 の「いいね！」, 2,158,261 再生数
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-26"></a>
+### ケース 26: [完全にコードでレンダリングされた短編物語](https://x.com/chetaslua/status/2117169796290916732) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**作成者は写真を Fable 5.5 に帰属させ、単一のプロンプトを報告します。**
+
+ソースは、他の実行でそれが再現されることを証明していません.
+
+<a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="プレビュー · 完全にコードでレンダリングされた短編物語" width="520"></a>
+
+- 報告されたモデル · Fable 5.5, Fable 5.1, Opus 5.5
+- ソースメトリクスのスナップショット (2026-11-02) · 3,692 の「いいね！」, 406,661 再生数
+
+Type: Demo | Date: 2026-11-02
+
+---
+
+<a id="case-27"></a>
+### ケース 27: [ピアノを弾く生き物と黒猫](https://x.com/kevin_t_ngo/status/2103482164193165711) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**作成者は、ピアノ トラックの作曲に Opus 5.5 をクレジットし、アニメーションの描画に JavaScript を使用しています.**
+
+<a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="プレビュー · ピアノを弾く生き物と黒猫" width="520"></a>
+
+- 報告されたモデル · Opus 5.5
+- ソースメトリクスのスナップショット (2026-11-09) · 3,110 の「いいね！」
+
+Type: Demo | Date: 2026-09-25
+
+---
+
+<a id="case-120"></a>
+### ケース 120: [人類の進歩と今後の30年](https://x.com/imjustnewatai/status/2106081142143168580) (投稿者 [@imjustnewatai](https://x.com/imjustnewatai))
+
+**ソースには、作者によると 1 つの概要から作成されたオリジナルのスコアを含む 3 分間のアニメーション映画が示されています.**
+
+<a href="https://x.com/imjustnewatai/status/2106081142143168580"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="プレビュー · 人類の進歩と今後の30年" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- ソースメトリクスのスナップショット (2026-10-03) · 1,717 の「いいね！」, 111,654 再生数
+
+**プロンプト:**
+
+```
+a video of all human progress, then 30 years into the future
+```
+
+[プロンプト](../../prompts/ctv-0533.md)
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-121"></a>
+### ケース 121: [クレヨンで描く恐竜の歴史](https://x.com/kevin_t_ngo/status/2104638743634391408) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**作成者は、Sonnet 5.5 がこの映画のアニメーション フレームを JavaScript で 1 分以内に描画したと言っています.**
+
+<a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="プレビュー · クレヨンで描く恐竜の歴史" width="520"></a>
+
+- 報告されたモデル · Sonnet 5.5
+- ソースメトリクスのスナップショット (2026-11-09) · 1,572 の「いいね！」
+
+Type: Demo | Date: 2026-09-28
+
+---
+
+<a id="case-122"></a>
+### ケース 122: [エージェント チームが作成した 83 秒の短編アニメーション](https://x.com/0xMovez/status/2117987052419428576) (投稿者 [@0xMovez](https://x.com/0xMovez))
+
+**著者は、8 つのチームによる並行作業とコードレンダリングの結果まで約 3 時間の作業を報告しています.**
+
+<a href="https://x.com/0xMovez/status/2117987052419428576"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="プレビュー · エージェント チームが作成した 83 秒の短編アニメーション" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-11-14) · 985 の「いいね！」, 87,349 再生数
+
+Type: Demo | Date: 2026-11-04
+
+---
+
+<a id="case-123"></a>
+### ケース 123: [Python で書かれたキツネと紙の鳥と音](https://x.com/chetaslua/status/2117224839010459987) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**著者は、66 秒の短編の Python の画像、スコア、エフェクトを生成したのは Fable 5.5 であると認めています.**
+
+<a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="プレビュー · Python で書かれたキツネと紙の鳥と音" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- スタック · Python
+- アセット · 音楽とサウンド (python)
+- ソースメトリクスのスナップショット (2026-11-02) · 945 の「いいね！」, 65,584 再生数
+
+Type: Demo | Date: 2026-11-02
+
+---
+
+<a id="case-124"></a>
+### ケース 124: [想像上の顔抱き事件](https://x.com/chetaslua/status/2105884276864782557) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**ソースはコードを識別し、ビジュアル パイプラインとして Blender を識別し、音声オーディオには イレブンラボが提供されます.**
+
+<a href="https://x.com/chetaslua/status/2105884276864782557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="プレビュー · 想像上の顔抱き事件" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-10-03) · 941 の「いいね！」, 65,500 再生数
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-125"></a>
+### ケース 125: [巨大ロボットが隕石をキャッチ](https://x.com/seeconvm/status/2119052317227987018) (投稿者 [@seeconvm](https://x.com/seeconvm))
+
+**作成者はコードのみの短編を報告し、制作を 6 つのエージェント チームに分割することについて説明しています.**
+
+<a href="https://x.com/seeconvm/status/2119052317227987018"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="プレビュー · 巨大ロボットが隕石をキャッチ" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- ソースメトリクスのスナップショット (2026-11-14) · 722 の「いいね！」, 54,349 再生数
+
+Type: Demo | Date: 2026-11-07
+
+---
+
+<a id="case-126"></a>
+### ケース 126: [1 つの HTML レンダラでの 42 秒のアニメーション](https://x.com/0xMovez/status/2117700681867903169) (投稿者 [@0xMovez](https://x.com/0xMovez))
+
+**Three.js 短編では、作成者によると、コードでレンダリングされたフレームと合成サウンドが使用されています.**
+
+<a href="https://x.com/0xMovez/status/2117700681867903169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="プレビュー · 1 つの HTML レンダラでの 42 秒のアニメーション" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-11-14) · 703 の「いいね！」, 181,933 再生数
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-127"></a>
+### ケース 127: [JavaScript および Python と組み合わせたショート](https://x.com/devteamdrew/status/2118008142403649662) (投稿者 [@devteamdrew](https://x.com/devteamdrew))
+
+**作成者はコード生成フレームと複数のエージェント チームにわたる 19 時間の制作を報告します.**
+
+<a href="https://x.com/devteamdrew/status/2118008142403649662"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="プレビュー · JavaScript および Python と組み合わせたショート" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- スタック · Python
+- ソースメトリクスのスナップショット (2026-11-14) · 611 の「いいね！」, 44,982 再生数
+
+Type: Demo | Date: 2026-11-04
+
+---
+
+<a id="case-128"></a>
+### ケース 128: [2 分間の短編 Three.js に 8 つの世界](https://x.com/0xMovez/status/2121001440470577157) (投稿者 [@0xMovez](https://x.com/0xMovez))
+
+**作成者は、Three.js で作成されたビジュアルを使用して、16 ショットと約 3,000 のレンダリング フレームを報告しました.**
+
+<a href="https://x.com/0xMovez/status/2121001440470577157"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="プレビュー · 2 分間の短編 Three.js に 8 つの世界" width="520"></a>
+
+- 報告されたモデル · Fable 5.2
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-11-13) · 547 の「いいね！」, 46,143 再生数
+
+Type: Demo | Date: 2026-11-12
+
+---
+
+<a id="case-129"></a>
+### ケース 129: [コードでレンダリングされた文明の歴史](https://x.com/ziwenxu_/status/2105983571848741045) (投稿者 [@ziwenxu_](https://x.com/ziwenxu_))
+
+**このビデオでは、初期文明から現在までの 1 つのストーリーを簡潔にまとめています。**
+
+著者はフレームごとにコードを使用してレポートします.
+
+<a href="https://x.com/ziwenxu_/status/2105983571848741045"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="プレビュー · コードでレンダリングされた文明の歴史" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- ソースメトリクスのスナップショット (2026-10-03) · 387 の「いいね！」, 36,782 再生数
+
+**プロンプト:**
+
+```
+Show civilization from day one to now. Go all out.
+```
+
+[プロンプト](../../prompts/ctv-0541.md)
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-130"></a>
+### ケース 130: [映画のような科学史](https://x.com/DeryaTR_/status/2119974354260013293) (投稿者 [@DeryaTR_](https://x.com/DeryaTR_))
+
+**3D 映画は、初期の歴史から推測的な未来までの科学的発見をたどります.**
+
+<a href="https://x.com/DeryaTR_/status/2119974354260013293"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="プレビュー · 映画のような科学史" width="520"></a>
+
+- 報告されたモデル · Fable 5.2
+- ソースメトリクスのスナップショット (2026-11-10) · 281 の「いいね！」, 16,740 再生数
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-131"></a>
+### ケース 131: [Three.js でレンダリングされたアニメ スタイルのアクション](https://x.com/anstapnever/status/2119772039037014524) (投稿者 [@anstapnever](https://x.com/anstapnever))
+
+**著者は、ソース イメージを生成せずに Three.js で構築された 78 秒のアニメーション シーケンスについて説明しています.**
+
+<a href="https://x.com/anstapnever/status/2119772039037014524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="プレビュー · Three.js でレンダリングされたアニメ スタイルのアクション" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- スタック · Three.js, After Effects
+- ソースメトリクスのスナップショット (2026-11-14) · 251 の「いいね！」, 15,961 再生数
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-132"></a>
+### ケース 132: [時計じかけの鳥が動き出す](https://x.com/camperaigg/status/2117666378174050352) (投稿者 [@camperaigg](https://x.com/camperaigg))
+
+**著者は、Claude Code にシーン アート、アニメーション、音楽を組み合わせた 60 秒の短編を依頼したと報告しています.**
+
+<a href="https://x.com/camperaigg/status/2117666378174050352"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="プレビュー · 時計じかけの鳥が動き出す" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- ソースメトリクスのスナップショット (2026-11-14) · 241 の「いいね！」, 14,794 再生数
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-133"></a>
+### ケース 133: [プロシージャルシーンにおける人類の歴史](https://x.com/blueemi99/status/2106041578204655748) (投稿者 [@blueemi99](https://x.com/blueemi99))
+
+**作成者は、コードでモデルとアニメーション シーンを約 1 時間かけて生成したと報告しています.**
+
+<a href="https://x.com/blueemi99/status/2106041578204655748"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="プレビュー · プロシージャルシーンにおける人類の歴史" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- ソースメトリクスのスナップショット (2026-10-03) · 235 の「いいね！」, 14,308 再生数
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-134"></a>
+### ケース 134: [ボンベイのバザールで 6 発のショット](https://x.com/higgsfield_ai/status/2119918834841010320) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**クリエイターは Three.js でバザールを描画し、その結果を 21.5 秒のフィルムにカットしたと報告しています.**
+
+<a href="https://x.com/higgsfield_ai/status/2119918834841010320"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="プレビュー · ボンベイのバザールで 6 発のショット" width="520"></a>
+
+- 報告されたモデル · Fable 5.2
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-11-10) · 187 の「いいね！」, 13,771 再生数
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-135"></a>
+### ケース 135: [スティックフィギュアショートのインパクトフレーム](https://x.com/camperaigg/status/2117717189059026969) (投稿者 [@camperaigg](https://x.com/camperaigg))
+
+**モーション スタディでは、様式化された決闘中に突然のアクセント フレームが使用されます。**
+
+ソースには初期アニメーションの概要が含まれています.
+
+<a href="https://x.com/camperaigg/status/2117717189059026969"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="プレビュー · スティックフィギュアショートのインパクトフレーム" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- ソースメトリクスのスナップショット (2026-11-14) · 165 の「いいね！」, 12,821 再生数
+
+**プロンプト:**
+
+```
+Make me a video of 2 stickman fighting, anime style.
+```
+
+[プロンプト](../../prompts/ctv-0492.md)
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-136"></a>
+### ケース 136: [個別の計画と実行によるクロードショート](https://x.com/kloss_xyz/status/2119910613828980846) (投稿者 [@kloss_xyz](https://x.com/kloss_xyz))
+
+**著者は概要に Fable 5.2、プロダクションに Opus 5.5、ビジュアルに Blender と Python を使用しました.**
+
+<a href="https://x.com/kloss_xyz/status/2119910613828980846"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="プレビュー · 個別の計画と実行によるクロードショート" width="520"></a>
+
+- 報告されたモデル · Fable 5.2, Opus 5.5
+- スタック · Blender, Python
+- ソースメトリクスのスナップショット (2026-11-10) · 54 の「いいね！」, 3,780 再生数
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-137"></a>
+### ケース 137: [Blender を使用して、廃墟都市の最終列車の短編映画を作成します](https://x.com/pankajkumar_dev/status/2096523790884987199) (投稿者 [@pankajkumar_dev](https://x.com/pankajkumar_dev))
+
+**メンテナンス列車の短編フィルムと、雨、霧、ブルータリズム建築の Blender シーン。**
+
+廃墟の街を走る列車のアイデアを提供し、モデリング、マテリアル、照明、環境、写真撮影はモデルに任せる.
+
+<a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="プレビュー · Blender を使用して、廃墟都市の最終列車の短編映画を作成します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 30 の「いいね！」, 16,291 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-138"></a>
+### ケース 138: [日本旅行の写真を Remotion ビデオに整理](https://x.com/Firisis_/status/2096389164279214456) (投稿者 [@Firisis_](https://x.com/Firisis_))
+
+**地図、タイトル、イラスト、トランジション、サウンドトラックを含む旅行ビデオ。**
+
+ Astra は、写真を選別し、補足ビデオとロイヤリティフリーの音楽を入手し、物語を計画してコピーを書き、アニメーションの地図とキャラクターを描画し、Remotion アニメーションを使用して編集し、次のようにエクスポートします.
+
+<a href="https://x.com/Firisis_/status/2096389164279214456"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="プレビュー · 日本旅行の写真を Remotion ビデオに整理" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Remotion
+- ソースメトリクスのスナップショット (2026-09-06) · 12 の「いいね！」, 1,144 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-139"></a>
+### ケース 139: [ブルターニュのストリート シーンの短編映画](https://x.com/thomas_guilcher/status/2095845691373351276) (投稿者 [@thomas_guilcher](https://x.com/thomas_guilcher))
+
+**ブルターニュのストリートシーンの短編映画。**
+
+ユーザーは参照とフィードバックを提供します。 Astra はアセットを検索し、Blender シーンを構築し、レンダリングし、編集します。ユーザーからのフィードバックと外部アセットがあります。資材ゼロ・労力ゼロとは言えない.
+
+<a href="https://x.com/thomas_guilcher/status/2095845691373351276"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="プレビュー · ブルターニュのストリート シーンの短編映画" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-140"></a>
+### ケース 140: [Three.js のティーライド](https://x.com/chetaslua/status/2125253343480275008) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**作成者はクリップを Three.js に帰属させ、外部アセットを報告しません.**
+
+<a href="https://x.com/chetaslua/status/2125253343480275008"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="プレビュー · Three.js のティーライド" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-141"></a>
+### ケース 141: [コードレンダリングされた短編アニメ](https://x.com/chetaslua/status/2125331978891461023) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**純粋なコード。**
+
+外部アセットは使用されません。音楽、歌、ビジュアル: すべてはコードです.
+
+<a href="https://x.com/chetaslua/status/2125331978891461023"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="プレビュー · コードレンダリングされた短編アニメ" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-142"></a>
+### ケース 142: [ボクセルで表現されたニューヨークの 4 世紀](https://x.com/LeeLinAI123/status/2125362983278682164) (投稿者 [@LeeLinAI123](https://x.com/LeeLinAI123))
+
+**クリエイターは、30秒のコードレンダータイムラインで約158,000キューブを使用していると報告しています.**
+
+<a href="https://x.com/LeeLinAI123/status/2125362983278682164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="プレビュー · ボクセルで表現されたニューヨークの 4 世紀" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---

@@ -4,9 +4,127 @@
 
 [Запуск фильмов и промо-продуктов](01-launch-promo.md) · [Репозитории и разработчики продуктов видео](02-dev-product.md) · [Объяснения и туториалы](03-explainer.md) · [Анимация данных и отчетов](04-data-report.md) · [Генеративное искусство и графики движения](05-generative-motion.md) · [Короткометражные рассказы с кодовой визуализацией 3D-рендеринг](06-code-film.md) · [и Blender](07-3d-render.md) · [Ремейки рекламы и стиля Код](08-remake.md) · [плюс сгенерированные активы](09-code-plus-ai-assets.md) · [То же краткое сравнение моделей](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="Кадр из видео · LilyPond синхронизирована с сонатой" width="320"></a><br><a href="../../README_ru.md#case-40"><b>LilyPond синхронизирована с сонатой</b></a><br><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 2026-11-09</td><td width="50%" valign="top"><a href="https://x.com/higgsfield/status/2097121609723351206"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="Кадр из видео · Создает анимацию слияния двойных черных дыр на основе данных LIGO." width="320"></a><br><a href="../../README_ru.md#case-41"><b>Создает анимацию слияния двойных черных дыр на основе данных LIGO.</b></a><br><a href="https://x.com/higgsfield">@higgsfield</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Gonnector/status/2096064375870333249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="Кадр из видео · Партитура для хоровой практики по такту" width="320"></a><br><a href="../../README_ru.md#case-42"><b>Партитура для хоровой практики по такту</b></a><br><a href="https://x.com/Gonnector">@Gonnector</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/Acoramaa/status/2096862948601819410"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="Кадр из видео · Создайте концептуальную сцену центра обработки данных с искусственным интеллектом с оборудованием и превосходной анимацией." width="320"></a><br><a href="../../README_ru.md#case-43"><b>Создайте концептуальную сцену центра обработки данных с искусственным интеллектом с оборудованием и превосходной анимацией.</b></a><br><a href="https://x.com/Acoramaa">@Acoramaa</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/gavinpurcell/status/2108932593911816392"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="Кадр из видео · Век киножанров в движении" width="320"></a><br><a href="../../README_ru.md#case-44"><b>Век киножанров в движении</b></a><br><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 2026-10-10</td><td width="50%" valign="top"><a href="https://x.com/mhmazur/status/2096563272665211268"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0108-1-aeb1e9d0eda2a9a3.webp" alt="Кадр из видео · Фонарики, анимированные по партитуре концерта" width="320"></a><br><a href="../../README_ru.md#case-45"><b>Фонарики, анимированные по партитуре концерта</b></a><br><a href="https://x.com/mhmazur">@mhmazur</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/masafumi/status/2097662568265555973"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp" alt="Кадр из видео · Кухонная сцена USD в Direct3D 12 рендере" width="320"></a><br><a href="../../README_ru.md#case-46"><b>Кухонная сцена USD в Direct3D 12 рендере</b></a><br><a href="https://x.com/masafumi">@masafumi</a> · 2026-09-09</td></tr>
-</table>
+| Пример | Тип |
+| --- | --- |
+| [LilyPond синхронизирована с сонатой](#case-13) | Demo |
+| [Создает анимацию слияния двойных черных дыр на основе данных LIGO.](#case-14) | Demo |
+| [Партитура для хоровой практики по такту](#case-15) | Demo |
+| [Создайте концептуальную сцену центра обработки данных с искусственным интеллектом с оборудованием и превосходной анимацией.](#case-16) | Demo |
+| [Век киножанров в движении](#case-17) | Demo |
+| [Фонарики, анимированные по партитуре концерта](#case-75) | Demo |
+| [Кухонная сцена USD в Direct3D 12 рендере](#case-76) | Demo |
+
+<a id="case-13"></a>
+### Пример 13: [LilyPond синхронизирована с сонатой](https://x.com/imjustnewatai/status/2119919644836347926) (автор [@imjustnewatai](https://x.com/imjustnewatai))
+
+**Видео следует за партитурой, написанной в LilyPond, а музыкальные ноты на экране взяты из этого файла партитуры.**
+
+<a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="Кадр из видео · LilyPond синхронизирована с сонатой" width="520"></a>
+
+- Опубликованные модели · Fable 5.2
+- Источник метрики snapshot (2026-11-10) · 308 Любим, 25,820 взгляды
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-14"></a>
+### Пример 14: [Создает анимацию слияния двойных черных дыр на основе данных LIGO.](https://x.com/higgsfield/status/2097121609723351206) (автор [@higgsfield](https://x.com/higgsfield))
+
+**содержит 360-кадровую анимацию слияния черных дыр с привязкой к земному масштабу.**
+
+Astra использовала данные о слиянии LIGO 2015 года для обработки физики и написания сценария Blender, который был визуализирован Хиггсфилдом. Платформа демонстрирует процесс слияния двойных черных дыр и сравнение в земном масштабе.
+
+<a href="https://x.com/higgsfield/status/2097121609723351206"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="Кадр из видео · Создает анимацию слияния двойных черных дыр на основе данных LIGO." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · Blender
+- Источник метрики snapshot (2026-09-09) · 139 Любим, 11,677 взгляды
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-15"></a>
+### Пример 15: [Партитура для хоровой практики по такту](https://x.com/Gonnector/status/2096064375870333249) (автор [@Gonnector](https://x.com/Gonnector))
+
+**Рабочий процесс превращает ноты в редактируемые музыкальные данные и выделяет каждый такт партитуры во время воспроизведения репетиционной дорожки.**
+
+<a href="https://x.com/Gonnector/status/2096064375870333249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="Кадр из видео · Партитура для хоровой практики по такту" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Источник метрики snapshot (2026-09-06) · 92 Любим, 9,752 взгляды
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-16"></a>
+### Пример 16: [Создайте концептуальную сцену центра обработки данных с искусственным интеллектом с оборудованием и превосходной анимацией.](https://x.com/Acoramaa/status/2096862948601819410) (автор [@Acoramaa](https://x.com/Acoramaa))
+
+**Редактируемая сцена .blend с 24 стойками, охлаждением, резервным питанием, воздуховодами, коробами и операционными коридорами.**
+
+Используйте Astra, чтобы повторить сцену Blender и создать 16-секундный кадр поднимающейся крыши и вращающихся вентиляторов. У автора есть редактируемая визуализация концепции, с помощью которой можно в дальнейшем корректировать стойки,.
+
+<a href="https://x.com/Acoramaa/status/2096862948601819410"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="Кадр из видео · Создайте концептуальную сцену центра обработки данных с искусственным интеллектом с оборудованием и превосходной анимацией." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · Blender
+- Источник метрики snapshot (2026-09-08) · 77 Любим, 3,512 взгляды
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-17"></a>
+### Пример 17: [Век киножанров в движении](https://x.com/gavinpurcell/status/2108932593911816392) (автор [@gavinpurcell](https://x.com/gavinpurcell))
+
+**Создатель использует Claude Motion и Opus 5.5, чтобы превратить обзор жанров фильмов с течением времени в анимированные диаграммы.**
+
+<a href="https://x.com/gavinpurcell/status/2108932593911816392"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="Кадр из видео · Век киножанров в движении" width="520"></a>
+
+- Опубликованные модели · Opus 5.5, Claude Motion
+- Инструменты · Claude Motion
+
+Type: Demo | Date: 2026-10-10
+
+---
+
+<a id="case-75"></a>
+### Пример 75: [Фонарики, анимированные по партитуре концерта](https://x.com/mhmazur/status/2096563272665211268) (автор [@mhmazur](https://x.com/mhmazur))
+
+**Python сопоставляет события с движением фонаря и воды.**
+
+Pillow и NumPy генерируют кадры, а FFmpeg их собирает.
+
+<a href="https://x.com/mhmazur/status/2096563272665211268"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0108-1-aeb1e9d0eda2a9a3.webp" alt="Кадр из видео · Фонарики, анимированные по партитуре концерта" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · Python, FFmpeg
+- Источник метрики snapshot (2026-09-08) · 49 Любим, 15,036 взгляды
+
+**Промпт:**
+
+```
+compose a concerto
+```
+
+[Промпт](../../prompts/ctv-0108.md)
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-76"></a>
+### Пример 76: [Кухонная сцена USD в Direct3D 12 рендере](https://x.com/masafumi/status/2097662568265555973) (автор [@masafumi](https://x.com/masafumi))
+
+**Источник демонстрирует путь, отслеживающий общественный USD Kitchen Set с рабочим потоком Direct3D 12 и записывает сцену в режиме реального времени.**
+
+<a href="https://x.com/masafumi/status/2097662568265555973"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp" alt="Кадр из видео · Кухонная сцена USD в Direct3D 12 рендере" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Источник метрики snapshot (2026-09-10) · 17 Любим, 924 взгляды
+
+Type: Demo | Date: 2026-09-09
+
+---

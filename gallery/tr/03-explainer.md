@@ -4,9 +4,139 @@
 
 [Lansman filmleri ve ürün tanıtımları](01-launch-promo.md) · [Depo ve geliştirici ürün videoları](02-dev-product.md) · [Açıklayıcılar ve öğreticiler](03-explainer.md) · [Veri ve rapor animasyonu](04-data-report.md) · [Üretken sanat ve hareketli grafikler](05-generative-motion.md) · [Kodla işlenmiş anlatım kısaları](06-code-film.md) · [3D ve Blender görselleri](07-3d-render.md) · [Reklam ve stil yeniden yapımları](08-remake.md) · [Kodu artı oluşturulan varlıklar](09-code-plus-ai-assets.md) · [Aynı kısa model karşılaştırmaları](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/koumei_ai5566/status/2108319598735130977"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="Önizleme · Bir makale iki animasyonlu açıklayıcıya dönüştü" width="320"></a><br><a href="../../README_tr.md#case-32"><b>Bir makale iki animasyonlu açıklayıcıya dönüştü</b></a><br><a href="https://x.com/koumei_ai5566">@koumei_ai5566</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/OpenDesignHQ/status/2111440345032790310"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="Önizleme · Animasyonlu OpenDesign API açıklayıcısı" width="320"></a><br><a href="../../README_tr.md#case-33"><b>Animasyonlu OpenDesign API açıklayıcısı</b></a><br><a href="https://x.com/tuturetom">@tuturetom</a> · 2026-10-17</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="Önizleme · Canvas dinamik görselleri ve TTS anlatımı" width="320"></a><br><a href="../../README_tr.md#case-34"><b>Canvas dinamik görselleri ve TTS anlatımı</b></a><br><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · 2026-10-14</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2097054300614856823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="Önizleme · Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi" width="320"></a><br><a href="../../README_tr.md#case-35"><b>Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Aprilzz423/status/2108527288610590728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="Önizleme · İstemden yanıta yedi adım" width="320"></a><br><a href="../../README_tr.md#case-36"><b>İstemden yanıta yedi adım</b></a><br><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · 2026-10-09</td><td width="50%" valign="top"><a href="https://x.com/akira_papa_IT/status/2096918149350457778"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0148-1-frame-f7815aa99548d962.webp" alt="Önizleme · Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun" width="320"></a><br><a href="../../README_tr.md#case-37"><b>Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun</b></a><br><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/akira_papa_IT/status/2096939041354658303"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0152-1-08de6c909cef550e.webp" alt="Önizleme · Beş kuvvet antrenmanı üç boyutlu açıklama videosu" width="320"></a><br><a href="../../README_tr.md#case-38"><b>Beş kuvvet antrenmanı üç boyutlu açıklama videosu</b></a><br><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · 2026-09-07</td><td width="50%" valign="top"><a href="https://x.com/wshuyi/status/2096393490439749875"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0077-1-66e7c7ae2dc700ed.webp" alt="Önizleme · Sentezlenmiş anlatımla Excalidraw açıklayıcı" width="320"></a><br><a href="../../README_tr.md#case-39"><b>Sentezlenmiş anlatımla Excalidraw açıklayıcı</b></a><br><a href="https://x.com/wshuyi">@wshuyi</a> · 2026-09-06</td></tr>
-</table>
+| Örnek | Tür |
+| --- | --- |
+| [Bir makale iki animasyonlu açıklayıcıya dönüştü](#case-8) | Tutorial |
+| [Animasyonlu OpenDesign API açıklayıcısı](#case-9) | Tutorial |
+| [Canvas dinamik görselleri ve TTS anlatımı](#case-10) | Tutorial |
+| [Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi](#case-11) | Tutorial |
+| [İstemden yanıta yedi adım](#case-12) | Tutorial |
+| [Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun](#case-72) | Tutorial |
+| [Beş kuvvet antrenmanı üç boyutlu açıklama videosu](#case-73) | Tutorial |
+| [Sentezlenmiş anlatımla Excalidraw açıklayıcı](#case-74) | Tutorial |
+
+<a id="case-8"></a>
+### Örnek 8: [Bir makale iki animasyonlu açıklayıcıya dönüştü](https://x.com/koumei_ai5566/status/2108319598735130977) (yazan [@koumei_ai5566](https://x.com/koumei_ai5566))
+
+**Yazar aynı makaleyi kullanarak Claude Motion'den dışa aktarılan MP4 açıklayıcıları ile Claude Code artı HyperFrames iş akışını karşılaştırıyor.**
+
+<a href="https://x.com/koumei_ai5566/status/2108319598735130977"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="Önizleme · Bir makale iki animasyonlu açıklayıcıya dönüştü" width="520"></a>
+
+- Araçlar · HyperFrames
+
+Type: Tutorial | Date: 2026-10-08
+
+---
+
+<a id="case-9"></a>
+### Örnek 9: [Animasyonlu OpenDesign API açıklayıcısı](https://x.com/tuturetom/status/2111442747999789204) (yazan [@tuturetom](https://x.com/tuturetom))
+
+**Yazar, bir aracı entegrasyonunu açıklamak için OpenDesign'ın Hareket Tasarımı iş akışında DeepSeek V4.1 Flash'ı kullandı.**
+
+Görüntüler OpenDesign projesine atfediliyor.
+
+<a href="https://x.com/OpenDesignHQ/status/2111440345032790310"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="Önizleme · Animasyonlu OpenDesign API açıklayıcısı" width="520"></a>
+
+- Bildirilen modeller · Opus 5.5, DeepSeek V4.1 Flash
+- Kaynak metriklerinin anlık görüntüsü (2026-10-18) · 469 beğeniler, 34,659 görüntülemeler
+
+Type: Tutorial | Date: 2026-10-17
+
+---
+
+<a id="case-10"></a>
+### Örnek 10: [Canvas dinamik görselleri ve TTS anlatımı](https://x.com/Majin_AppSheet/status/2110160290088382522) (yazan [@Majin_AppSheet](https://x.com/Majin_AppSheet))
+
+**Video Örnekleme Gözlemi Dördüncü nesil Canvas, hareket efektlerini ve dijital grafikleri sunar.**
+
+Anlatım yazar tarafından imzalanmıştır 2.5 FlashTTS. Gemini Canvas ve Gemini TTS 2.5 Flash'ın belirli parametreleri ve tam adımları orijinal metne tabidir. Bilinmeyen parçalar.
+
+<a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="Önizleme · Canvas dinamik görselleri ve TTS anlatımı" width="520"></a>
+
+- Bildirilen modeller · Gemini 4
+- Araçlar · Canvas
+- Varlıklar · Ses (Gemini TTS)
+- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 228 beğeniler, 23,718 görüntülemeler
+
+Type: Tutorial | Date: 2026-10-14
+
+---
+
+<a id="case-11"></a>
+### Örnek 11: [Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi](https://x.com/higgsfield_ai/status/2097054300614856823) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Öğreticiler, proje dosyaları ve yeniden kullanılabilir ön ayarlar.**
+
+Astra animasyonlu fontlar, ifade yazma, anlatım oluşturma ve düzenleme.
+
+<a href="https://x.com/higgsfield_ai/status/2097054300614856823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="Önizleme · Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · After Effects
+- Kaynak metriklerinin anlık görüntüsü (2026-09-09) · 115 beğeniler, 12,529 görüntülemeler
+
+Type: Tutorial | Date: 2026-09-07
+
+---
+
+<a id="case-12"></a>
+### Örnek 12: [İstemden yanıta yedi adım](https://x.com/Aprilzz423/status/2108527288610590728) (yazan [@Aprilzz423](https://x.com/Aprilzz423))
+
+**Yazar, gönderilen istem ile yanıt arasındaki aşamaları canlandırmak için Claude Motion ile ISO-GLOW becerisini kullandı.**
+
+<a href="https://x.com/Aprilzz423/status/2108527288610590728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="Önizleme · İstemden yanıta yedi adım" width="520"></a>
+
+- Bildirilen modeller · Claude Motion
+- Araçlar · Claude Motion
+
+Type: Tutorial | Date: 2026-10-09
+
+---
+
+<a id="case-72"></a>
+### Örnek 72: [Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun](https://x.com/akira_papa_IT/status/2096918149350457778) (yazan [@akira_papa_IT](https://x.com/akira_papa_IT))
+
+**, ısıtma konumunu ve lehim teli ile havyanın çıkarılma sırasını gösteren üç boyutlu bir eğitim videosudur.**
+
+Astra ve Three.js, yazarın kendi klonlanmış sesiyle çalışma gösterimlerini derler ve yeniden kullanılabilir öğretim talimatları sağlar. Yazar görsel açıklamalar gösteriyor.
+
+<a href="https://x.com/akira_papa_IT/status/2096918149350457778"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0148-1-frame-f7815aa99548d962.webp" alt="Önizleme · Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 45 beğeniler, 4,916 görüntülemeler
+
+Type: Tutorial | Date: 2026-09-07
+
+---
+
+<a id="case-73"></a>
+### Örnek 73: [Beş kuvvet antrenmanı üç boyutlu açıklama videosu](https://x.com/akira_papa_IT/status/2096939041354658303) (yazan [@akira_papa_IT](https://x.com/akira_papa_IT))
+
+**Kamera hareketi, hedef kas yanıp sönmesi, insan figürü, klon dublaj ve BGM içeren video.**
+
+Blender MCP, Python ve video sentezi. Ayakkabıların, kolların, tutuşun ve kalıplamanın çoklu düzeltme turları.
+
+<a href="https://x.com/akira_papa_IT/status/2096939041354658303"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0152-1-08de6c909cef550e.webp" alt="Önizleme · Beş kuvvet antrenmanı üç boyutlu açıklama videosu" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender, Python
+- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 31 beğeniler, 5,334 görüntülemeler
+
+Type: Tutorial | Date: 2026-09-07
+
+---
+
+<a id="case-74"></a>
+### Örnek 74: [Sentezlenmiş anlatımla Excalidraw açıklayıcı](https://x.com/wshuyi/status/2096393490439749875) (yazan [@wshuyi](https://x.com/wshuyi))
+
+**Yazar, araştırma, Excalidraw işlemleri, kayıt, ses sentezi ve birleştirmeyi kapsayan bir iş akışını anlatıyor ve ardından bunu bir beceri olarak paketliyor.**
+
+<a href="https://x.com/wshuyi/status/2096393490439749875"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0077-1-66e7c7ae2dc700ed.webp" alt="Önizleme · Sentezlenmiş anlatımla Excalidraw açıklayıcı" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 12 beğeniler, 5,533 görüntülemeler
+
+Type: Tutorial | Date: 2026-09-06
+
+---

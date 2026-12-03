@@ -4,9 +4,127 @@
 
 [映画と製品プロモーションの発売](01-launch-promo.md) · [リポジトリと開発者製品のビデオ](02-dev-product.md) · [説明とチュートリアル](03-explainer.md) · [データとレポートのアニメーション](04-data-report.md) · [ジェネレーティブ アートとモーション グラフィックス](05-generative-motion.md) · [コードレンダリングされた物語短編](06-code-film.md) · [3D および Blender レンダリング](07-3d-render.md) · [広告とスタイルのリメイク](08-remake.md) · [コードと生成されたアセット](09-code-plus-ai-assets.md) · [同じ概要モデルの比較](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="プレビュー · LilyPond ソナタに同期した記譜法" width="320"></a><br><a href="../../README_ja.md#case-40"><b>LilyPond ソナタに同期した記譜法</b></a><br><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 2026-11-09</td><td width="50%" valign="top"><a href="https://x.com/higgsfield/status/2097121609723351206"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="プレビュー · LIGO データに基づいてダブル ブラック ホール合体アニメーションを生成します" width="320"></a><br><a href="../../README_ja.md#case-41"><b>LIGO データに基づいてダブル ブラック ホール合体アニメーションを生成します</b></a><br><a href="https://x.com/higgsfield">@higgsfield</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Gonnector/status/2096064375870333249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="プレビュー · 小節ごとの合唱練習スコア" width="320"></a><br><a href="../../README_ja.md#case-42"><b>小節ごとの合唱練習スコア</b></a><br><a href="https://x.com/Gonnector">@Gonnector</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/Acoramaa/status/2096862948601819410"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="プレビュー · 機器とトッピングアニメーションを備えた AI データセンターのコンセプト シーンを構築する" width="320"></a><br><a href="../../README_ja.md#case-43"><b>機器とトッピングアニメーションを備えた AI データセンターのコンセプト シーンを構築する</b></a><br><a href="https://x.com/Acoramaa">@Acoramaa</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/gavinpurcell/status/2108932593911816392"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="プレビュー · 映画ジャンルの動きの世紀" width="320"></a><br><a href="../../README_ja.md#case-44"><b>映画ジャンルの動きの世紀</b></a><br><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · 2026-10-10</td><td width="50%" valign="top"><a href="https://x.com/mhmazur/status/2096563272665211268"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0108-1-aeb1e9d0eda2a9a3.webp" alt="プレビュー · 協奏曲のスコアからアニメーション化されたランタン" width="320"></a><br><a href="../../README_ja.md#case-45"><b>協奏曲のスコアからアニメーション化されたランタン</b></a><br><a href="https://x.com/mhmazur">@mhmazur</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/masafumi/status/2097662568265555973"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp" alt="プレビュー · ディレクト3D12のキッチンシーン" width="320"></a><br><a href="../../README_ja.md#case-46"><b>ディレクト3D12のキッチンシーン</b></a><br><a href="https://x.com/masafumi">@masafumi</a> · 2026-09-09</td></tr>
-</table>
+| ケース | 種別 |
+| --- | --- |
+| [LilyPond ソナタに同期した記譜法](#case-13) | Demo |
+| [LIGO データに基づいてダブル ブラック ホール合体アニメーションを生成します](#case-14) | Demo |
+| [小節ごとの合唱練習スコア](#case-15) | Demo |
+| [機器とトッピングアニメーションを備えた AI データセンターのコンセプト シーンを構築する](#case-16) | Demo |
+| [映画ジャンルの動きの世紀](#case-17) | Demo |
+| [協奏曲のスコアからアニメーション化されたランタン](#case-75) | Demo |
+| [ディレクト3D12のキッチンシーン](#case-76) | Demo |
+
+<a id="case-13"></a>
+### ケース 13: [LilyPond ソナタに同期した記譜法](https://x.com/imjustnewatai/status/2119919644836347926) (投稿者 [@imjustnewatai](https://x.com/imjustnewatai))
+
+**ビデオは LilyPond で書かれたスコアに従っており、画面上の音符はそのスコア ファイルから派生しています.**
+
+<a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="プレビュー · LilyPond ソナタに同期した記譜法" width="520"></a>
+
+- 報告されたモデル · Fable 5.2
+- ソースメトリクスのスナップショット (2026-11-10) · 308 の「いいね！」, 25,820 再生数
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-14"></a>
+### ケース 14: [LIGO データに基づいてダブル ブラック ホール合体アニメーションを生成します](https://x.com/higgsfield/status/2097121609723351206) (投稿者 [@higgsfield](https://x.com/higgsfield))
+
+**には、地球スケールを参照した 360 フレームのブラック ホール マージ アニメーションが含まれています。**
+
+アストラは、2015 年の LIGO 合併データを使用して物理学を処理し、ヒッグスフィールドによってレンダリングされた Blender スクリプトを作成しました。プラットフォームはダブルブラックホール合体プロセスと地球規模の比較を示します.
+
+<a href="https://x.com/higgsfield/status/2097121609723351206"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="プレビュー · LIGO データに基づいてダブル ブラック ホール合体アニメーションを生成します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 139 の「いいね！」, 11,677 再生数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-15"></a>
+### ケース 15: [小節ごとの合唱練習スコア](https://x.com/Gonnector/status/2096064375870333249) (投稿者 [@Gonnector](https://x.com/Gonnector))
+
+**ワークフローは音符を編集可能な音楽データに変換し、リハーサル トラックの再生時に各スコア小節を強調表示します.**
+
+<a href="https://x.com/Gonnector/status/2096064375870333249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="プレビュー · 小節ごとの合唱練習スコア" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- ソースメトリクスのスナップショット (2026-09-06) · 92 の「いいね！」, 9,752 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-16"></a>
+### ケース 16: [機器とトッピングアニメーションを備えた AI データセンターのコンセプト シーンを構築する](https://x.com/Acoramaa/status/2096862948601819410) (投稿者 [@Acoramaa](https://x.com/Acoramaa))
+
+**24 ラック、冷却、バックアップ電源、ダクト、トランキング、および運用廊下を含む編集可能な .blend シーン。**
+
+ Astra を使用して Blender シーンを反復処理し、屋根が上昇しファンが回転する 16 秒のショットを作成します。著者は、ラックを調整し続けることができる編集可能なコンセプトの視覚化を持っています.
+
+<a href="https://x.com/Acoramaa/status/2096862948601819410"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="プレビュー · 機器とトッピングアニメーションを備えた AI データセンターのコンセプト シーンを構築する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 77 の「いいね！」, 3,512 再生数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-17"></a>
+### ケース 17: [映画ジャンルの動きの世紀](https://x.com/gavinpurcell/status/2108932593911816392) (投稿者 [@gavinpurcell](https://x.com/gavinpurcell))
+
+**作成者は Claude Motion と Opus 5.5 を使用して、長期にわたる映画ジャンルの調査をアニメーション チャートに変換します.**
+
+<a href="https://x.com/gavinpurcell/status/2108932593911816392"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="プレビュー · 映画ジャンルの動きの世紀" width="520"></a>
+
+- 報告されたモデル · Opus 5.5, Claude Motion
+- スタック · Claude Motion
+
+Type: Demo | Date: 2026-10-10
+
+---
+
+<a id="case-75"></a>
+### ケース 75: [協奏曲のスコアからアニメーション化されたランタン](https://x.com/mhmazur/status/2096563272665211268) (投稿者 [@mhmazur](https://x.com/mhmazur))
+
+**Python は、スコア イベントをランタンと水の動きにマッピングします。**
+
+ Pillow と NumPy がフレームを生成し、FFmpeg がそれらを組み立てます.
+
+<a href="https://x.com/mhmazur/status/2096563272665211268"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0108-1-aeb1e9d0eda2a9a3.webp" alt="プレビュー · 協奏曲のスコアからアニメーション化されたランタン" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Python, FFmpeg
+- ソースメトリクスのスナップショット (2026-09-08) · 49 の「いいね！」, 15,036 再生数
+
+**プロンプト:**
+
+```
+compose a concerto
+```
+
+[プロンプト](../../prompts/ctv-0108.md)
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-76"></a>
+### ケース 76: [ディレクト3D12のキッチンシーン](https://x.com/masafumi/status/2097662568265555973) (投稿者 [@masafumi](https://x.com/masafumi))
+
+**ソースは、公開USDキッチンセットをDirect3D12のワークフローで追跡し、リアルタイムのシーンを記録する道を示しています.**
+
+<a href="https://x.com/masafumi/status/2097662568265555973"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp" alt="プレビュー · ディレクト3D12のキッチンシーン" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- ソースメトリクスのスナップショット (2026-09-10) · 17 の「いいね！」, 924 再生数
+
+Type: Demo | Date: 2026-09-09
+
+---

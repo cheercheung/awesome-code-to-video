@@ -4,11 +4,192 @@
 
 [Films de lancement et promotions de produits](01-launch-promo.md) · [Vidéos sur les produits du référentiel et des développeurs](02-dev-product.md) · [Explicatifs et tutoriels](03-explainer.md) · [Animation de données et de rapports](04-data-report.md) · [Art génératif et animation graphique](05-generative-motion.md) · [Short narratif rendu par code Rendus](06-code-film.md) · [3D et Blender](07-3d-render.md) · [Remakes publicitaires et de style](08-remake.md) · [Code plus actifs générés](09-code-plus-ai-assets.md) · [Comparaisons de modèles en même temps](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2109753969685983672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="Aperçu · Une animation tendance reconstruite avec du code" width="320"></a><br><a href="../../README_fr.md#case-170"><b>Une animation tendance reconstruite avec du code</b></a><br><a href="https://x.com/alexandr_wang">@alexandr_wang</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096306588978196786"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="Aperçu · Reconstruction du mouvement de référence After Effects" width="320"></a><br><a href="../../README_fr.md#case-171"><b>Reconstruction du mouvement de référence After Effects</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/rionaifantasy/status/2096163579925770671"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="Aperçu · Une photo de dortoir devient une vidéo de pièce en boucle" width="320"></a><br><a href="../../README_fr.md#case-172"><b>Une photo de dortoir devient une vidéo de pièce en boucle</b></a><br><a href="https://x.com/rionaifantasy">@rionaifantasy</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/makwanatejas170/status/2097021022574883036"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt="Aperçu · utilise Remotion pour reproduire le style vidéo de Devin Jatho" width="320"></a><br><a href="../../README_fr.md#case-173"><b>utilise Remotion pour reproduire le style vidéo de Devin Jatho</b></a><br><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/rewind02/status/2108325561508434397"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="Aperçu · Adaptation d&#x27;une modification enregistrée en référence de mouvement" width="320"></a><br><a href="../../README_fr.md#case-174"><b>Adaptation d&#x27;une modification enregistrée en référence de mouvement</b></a><br><a href="https://x.com/rewind02">@rewind02</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/369Serena/status/2096238284351447502"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0046-1-52079a55ab2784a9.webp" alt="Aperçu · utilise Codex et Remotion pour reproduire l&#x27;animation du thème DJ" width="320"></a><br><a href="../../README_fr.md#case-175"><b>utilise Codex et Remotion pour reproduire l&#x27;animation du thème DJ</b></a><br><a href="https://x.com/369Serena">@369Serena</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096543590159880342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0098-1-cccbb6ef124de2dd.webp" alt="Aperçu · Reconstruire l&#x27;animation modifiable de la vidéo publiée sur Canvas" width="320"></a><br><a href="../../README_fr.md#case-176"><b>Reconstruire l&#x27;animation modifiable de la vidéo publiée sur Canvas</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/WaterrrMiao/status/2096240164138004729"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0048-1-frame-d96ccc6978a945f9.webp" alt="Aperçu · Reconstruction d&#x27;Astra dans la vidéo de sortie de HyperFrames" width="320"></a><br><a href="../../README_fr.md#case-177"><b>Reconstruction d&#x27;Astra dans la vidéo de sortie de HyperFrames</b></a><br><a href="https://x.com/WaterrrMiao">@WaterrrMiao</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chatcutapp/status/2096925943575330908"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0151-1-b123771568aa2eb7.webp" alt="Aperçu · Reproduire la publicité iPhone 17 Pro plan par plan et fournir une chronologie modifiable" width="320"></a><br><a href="../../README_fr.md#case-178"><b>Reproduire la publicité iPhone 17 Pro plan par plan et fournir une chronologie modifiable</b></a><br><a href="https://x.com/chatcutapp">@chatcutapp</a> · 2026-09-07</td><td width="50%" valign="top"><a href="https://x.com/anstapnever/status/2119082173387137034"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0478-1-frame-c79af28acdecc5ae.webp" alt="Aperçu · Une référence d&#x27;anime reconstruite en court métrage Three.js" width="320"></a><br><a href="../../README_fr.md#case-179"><b>Une référence d&#x27;anime reconstruite en court métrage Three.js</b></a><br><a href="https://x.com/anstapnever">@anstapnever</a> · 2026-11-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Inmerson/status/2107090731630244285"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0267-1-2949fc522b8cd3cb.webp" alt="Aperçu · Reconstruction du code de l&#x27;animation de référence" width="320"></a><br><a href="../../README_fr.md#case-180"><b>Reconstruction du code de l&#x27;animation de référence</b></a><br><a href="https://x.com/Inmerson">@Inmerson</a> · 2026-10-05</td></tr>
-</table>
+| Cas | Type |
+| --- | --- |
+| [Une animation tendance reconstruite avec du code](#case-33) | Demo |
+| [Reconstruction du mouvement de référence After Effects](#case-34) | Demo |
+| [Une photo de dortoir devient une vidéo de pièce en boucle](#case-35) | Demo |
+| [utilise Remotion pour reproduire le style vidéo de Devin Jatho](#case-36) | Demo |
+| [Adaptation d'une modification enregistrée en référence de mouvement](#case-37) | Demo |
+| [utilise Codex et Remotion pour reproduire l'animation du thème DJ](#case-185) | Demo |
+| [Reconstruire l'animation modifiable de la vidéo publiée sur Canvas](#case-186) | Demo |
+| [Reconstruction d'Astra dans la vidéo de sortie de HyperFrames](#case-187) | Demo |
+| [Reproduire la publicité iPhone 17 Pro plan par plan et fournir une chronologie modifiable](#case-188) | Demo |
+| [Une référence d'anime reconstruite en court métrage Three.js](#case-189) | Demo |
+| [Reconstruction du code de l'animation de référence](#case-190) | Demo |
+
+<a id="case-33"></a>
+### Cas 33: [Une animation tendance reconstruite avec du code](https://x.com/alexandr_wang/status/2109904717027627374) (par [@alexandr_wang](https://x.com/alexandr_wang))
+
+**La republication attribue à Muse Wonder un remake de code.**
+
+La séquence liée et son compte de publication d'origine sont enregistrés indépendamment.
+
+<a href="https://x.com/chetaslua/status/2109753969685983672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="Aperçu · Une animation tendance reconstruite avec du code" width="520"></a>
+
+- Modèles signalés · Muse Wonder
+- Instantané des métriques sources (2026-10-14) · 477 aime, 60,858 vues
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-34"></a>
+### Cas 34: [Reconstruction du mouvement de référence After Effects](https://x.com/higgsfield_ai/status/2096306588978196786) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Génère des compositions modifiables et autonomes avec des arrière-plans transparents basés sur le timing vidéo de référence.**
+
+Analysez le mouvement et le timing de la vidéo, puis créez des compositions élément par élément.
+
+<a href="https://x.com/higgsfield_ai/status/2096306588978196786"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="Aperçu · Reconstruction du mouvement de référence After Effects" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · After Effects
+- Instantané des métriques sources (2026-09-06) · 325 aime, 25,126 vues
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-35"></a>
+### Cas 35: [Une photo de dortoir devient une vidéo de pièce en boucle](https://x.com/rionaifantasy/status/2096163579925770671) (par [@rionaifantasy](https://x.com/rionaifantasy))
+
+**Le créateur a utilisé des photos comme références, a construit la pièce avec Three.js et Blender et a exporté une vidéo d'affichage séparée.**
+
+<a href="https://x.com/rionaifantasy/status/2096163579925770671"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="Aperçu · Une photo de dortoir devient une vidéo de pièce en boucle" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · Three.js, Blender
+- Instantané des métriques sources (2026-09-06) · 125 aime, 29,191 vues
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-36"></a>
+### Cas 36: [utilise Remotion pour reproduire le style vidéo de Devin Jatho](https://x.com/makwanatejas170/status/2097021022574883036) (par [@makwanatejas170](https://x.com/makwanatejas170))
+
+**Reproduction de style vidéo générée avec quelques astuces.**
+
+L'auteur dit qu'il est proche de la référence mais pas encore parfait.
+
+<a href="https://x.com/makwanatejas170/status/2097021022574883036"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt="Aperçu · utilise Remotion pour reproduire le style vidéo de Devin Jatho" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · Remotion
+- Instantané des métriques sources (2026-09-09) · 94 aime, 9,306 vues
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-37"></a>
+### Cas 37: [Adaptation d'une modification enregistrée en référence de mouvement](https://x.com/rewind02/status/2108325561508434397) (par [@rewind02](https://x.com/rewind02))
+
+**Le créateur présente Claude Motion et Katana en tant que workflow de conception de mouvements basé sur des références.**
+
+<a href="https://x.com/rewind02/status/2108325561508434397"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="Aperçu · Adaptation d&#x27;une modification enregistrée en référence de mouvement" width="520"></a>
+
+- Modèles signalés · Claude Motion
+- Outils · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-185"></a>
+### Cas 185: [utilise Codex et Remotion pour reproduire l'animation du thème DJ](https://x.com/369Serena/status/2096238284351447502) (par [@369Serena](https://x.com/369Serena))
+
+**Animation vidéo sur le thème DJ.**
+
+Astra combine Codex et Remotion pour citer les animations de produits Apple d'autres auteurs comme référence de méthode. L'auteur rapporte pendant 5 minutes.
+
+<a href="https://x.com/369Serena/status/2096238284351447502"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0046-1-52079a55ab2784a9.webp" alt="Aperçu · utilise Codex et Remotion pour reproduire l&#x27;animation du thème DJ" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · Remotion
+- Instantané des métriques sources (2026-09-06) · 65 aime, 6,901 vues
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-186"></a>
+### Cas 186: [Reconstruire l'animation modifiable de la vidéo publiée sur Canvas](https://x.com/higgsfield_ai/status/2096543590159880342) (par [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Animation et composition modifiables composées de matériaux générés par Higgsfield.**
+
+<a href="https://x.com/higgsfield_ai/status/2096543590159880342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0098-1-cccbb6ef124de2dd.webp" alt="Aperçu · Reconstruire l&#x27;animation modifiable de la vidéo publiée sur Canvas" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · Canvas, After Effects
+- Instantané des métriques sources (2026-09-08) · 65 aime, 26,251 vues
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-187"></a>
+### Cas 187: [Reconstruction d'Astra dans la vidéo de sortie de HyperFrames](https://x.com/WaterrrMiao/status/2096240164138004729) (par [@WaterrrMiao](https://x.com/WaterrrMiao))
+
+**HTML publiant une vidéo pouvant être éditée en aperçu.**
+
+Astra combiné avec HyperFrames pour refaire la vidéo de publication officielle inspirée de vedu boi.
+
+<a href="https://x.com/WaterrrMiao/status/2096240164138004729"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0048-1-frame-d96ccc6978a945f9.webp" alt="Aperçu · Reconstruction d&#x27;Astra dans la vidéo de sortie de HyperFrames" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · HyperFrames
+- Instantané des métriques sources (2026-09-06) · 55 aime, 6,327 vues
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-188"></a>
+### Cas 188: [Reproduire la publicité iPhone 17 Pro plan par plan et fournir une chronologie modifiable](https://x.com/chatcutapp/status/2096925943575330908) (par [@chatcutapp](https://x.com/chatcutapp))
+
+**Reconstruction publicitaire pour iPhone 17 Pro comprenant modélisation 3D, animation, effets de mouvement et musique.**
+
+Astra crée la scène 3D Blender avec le code de la référence publicitaire, puis entre dans ChatCut pour terminer le montage, les effets de mouvement et la musique. La plateforme démontre le processus de reconstruction publicitaire sans.
+
+<a href="https://x.com/chatcutapp/status/2096925943575330908"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0151-1-b123771568aa2eb7.webp" alt="Aperçu · Reproduire la publicité iPhone 17 Pro plan par plan et fournir une chronologie modifiable" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · Blender
+- Instantané des métriques sources (2026-09-08) · 52 aime, 3,425 vues
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-189"></a>
+### Cas 189: [Une référence d'anime reconstruite en court métrage Three.js](https://x.com/anstapnever/status/2119082173387137034) (par [@anstapnever](https://x.com/anstapnever))
+
+**La source décrit une reconstruction de code de 77 secondes et indique que la génération d'images n'a pas été utilisée.**
+
+<a href="https://x.com/anstapnever/status/2119082173387137034"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0478-1-frame-c79af28acdecc5ae.webp" alt="Aperçu · Une référence d&#x27;anime reconstruite en court métrage Three.js" width="520"></a>
+
+- Modèles signalés · Fable 5.5
+- Outils · Three.js
+- Instantané des métriques sources (2026-11-14) · 52 aime, 4,598 vues
+
+Type: Demo | Date: 2026-11-07
+
+---
+
+<a id="case-190"></a>
+### Cas 190: [Reconstruction du code de l'animation de référence](https://x.com/Inmerson/status/2107090731630244285) (par [@Inmerson](https://x.com/Inmerson))
+
+**Échantillonnage d'une animation reconstituée visible de champignons et de petites créatures.**
+
+Le deuxième paragraphe est l'animation de référence originale.
+
+<a href="https://x.com/Inmerson/status/2107090731630244285"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0267-1-2949fc522b8cd3cb.webp" alt="Aperçu · Reconstruction du code de l&#x27;animation de référence" width="520"></a>
+
+- Modèles signalés · Gemini 4
+- Instantané des métriques sources (2026-10-06) · 22 aime, 2,477 vues
+
+Type: Demo | Date: 2026-10-05
+
+---

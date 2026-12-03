@@ -4,26 +4,744 @@
 
 [映画と製品プロモーションの発売](01-launch-promo.md) · [リポジトリと開発者製品のビデオ](02-dev-product.md) · [説明とチュートリアル](03-explainer.md) · [データとレポートのアニメーション](04-data-report.md) · [ジェネレーティブ アートとモーション グラフィックス](05-generative-motion.md) · [コードレンダリングされた物語短編](06-code-film.md) · [3D および Blender レンダリング](07-3d-render.md) · [広告とスタイルのリメイク](08-remake.md) · [コードと生成されたアセット](09-code-plus-ai-assets.md) · [同じ概要モデルの比較](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/EXM7777/status/2097713112250253528"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="プレビュー · GPT-6 Astra を使用して、長編 AI 広告ビデオ自動化プロセスを構築する" width="320"></a><br><a href="../../README_ja.md#case-181"><b>GPT-6 Astra を使用して、長編 AI 広告ビデオ自動化プロセスを構築する</b></a><br><a href="https://x.com/EXM7777">@EXM7777</a> · 2026-09-09</td><td width="50%" valign="top"><a href="https://x.com/ailker/status/2096686034691952874"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="プレビュー · Blender シーンは H3 Max レンダリングに変換されます" width="320"></a><br><a href="../../README_ja.md#case-182"><b>Blender シーンは H3 Max レンダリングに変換されます</b></a><br><a href="https://x.com/ailker">@ailker</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096342420543660277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="プレビュー · キャラクターコンセプトからリギング、アニメーションまでマルチツール制作" width="320"></a><br><a href="../../README_ja.md#case-183"><b>キャラクターコンセプトからリギング、アニメーションまでマルチツール制作</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/AmControo/status/2096985316607291672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="プレビュー · パスベースの予測がCAPCUTで終了" width="320"></a><br><a href="../../README_ja.md#case-184"><b>パスベースの予測がCAPCUTで終了</b></a><br><a href="https://x.com/AmControo">@AmControo</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/mattworkman/status/2114825275167175105"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="プレビュー · ロードスターのプリビズとジェネレーティブ フィニッシング" width="320"></a><br><a href="../../README_ja.md#case-185"><b>ロードスターのプリビズとジェネレーティブ フィニッシング</b></a><br><a href="https://x.com/mattworkman">@mattworkman</a> · 2026-10-26</td><td width="50%" valign="top"><a href="https://x.com/JSFILMZ0412/status/2096577565695598727"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0113-1-e69bedb65bec9f5b.webp" alt="プレビュー · 3D キャニオン車プレビューを使用した Seedance フッテージの制約" width="320"></a><br><a href="../../README_ja.md#case-186"><b>3D キャニオン車プレビューを使用した Seedance フッテージの制約</b></a><br><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/karankendre/status/2097035475899064618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0175-1-e09646d1ff588c7e.webp" alt="プレビュー · 古代インド王国の 3D 世界をビデオに変換" width="320"></a><br><a href="../../README_ja.md#case-187"><b>古代インド王国の 3D 世界をビデオに変換</b></a><br><a href="https://x.com/karankendre">@karankendre</a> · 2026-09-07</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096088339548115037"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0019-1-a5dd3ad70048fad5.webp" alt="プレビュー · コード化されたピラミッドがギザの最後のショットを導く" width="320"></a><br><a href="../../README_ja.md#case-188"><b>コード化されたピラミッドがギザの最後のショットを導く</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/nrqa__/status/2097365909858082950"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0214-1-f6d4a9ca18b8a146.webp" alt="プレビュー · Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ" width="320"></a><br><a href="../../README_ja.md#case-189"><b>Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ</b></a><br><a href="https://x.com/nrqa__">@nrqa__</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/wavespeed_ai/status/2097000693194170429"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0163-1-62f51bea54474b4d.webp" alt="プレビュー · WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します" width="320"></a><br><a href="../../README_ja.md#case-190"><b>WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します</b></a><br><a href="https://x.com/wavespeed_ai">@wavespeed_ai</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Parul_Gautam7/status/2097358081336410559"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0213-1-9ca96773bb44179a.webp" alt="プレビュー · Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします" width="320"></a><br><a href="../../README_ja.md#case-191"><b>Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします</b></a><br><a href="https://x.com/Parul_Gautam7">@Parul_Gautam7</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/invideoOfficial/status/2108294359854489728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0631-1-frame-1b5c795f630ed3da.webp" alt="プレビュー · コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション" width="320"></a><br><a href="../../README_ja.md#case-192"><b>コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション</b></a><br><a href="https://x.com/invideoOfficial">@invideoOfficial</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/KanaWorks_AI/status/2097308830627733974"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0205-1-8076a4711d0c1dac.webp" alt="プレビュー · GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します" width="320"></a><br><a href="../../README_ja.md#case-193"><b>GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します</b></a><br><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/RealDavidIsrael/status/2097028838249079149"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0170-1-23bc7c7d3ceb38ac.webp" alt="プレビュー · ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較" width="320"></a><br><a href="../../README_ja.md#case-194"><b>ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較</b></a><br><a href="https://x.com/RealDavidIsrael">@RealDavidIsrael</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/atulkumarzz/status/2096631667188457630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0118-1-411aea633323c9c1.webp" alt="プレビュー · は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。" width="320"></a><br><a href="../../README_ja.md#case-195"><b>は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。</b></a><br><a href="https://x.com/atulkumarzz">@atulkumarzz</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/higgsfield/status/2097126175458181151"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0189-1-289f168d9bb928fe.webp" alt="プレビュー · 人体の化学の層を通過する 30 秒のビデオを作成します" width="320"></a><br><a href="../../README_ja.md#case-196"><b>人体の化学の層を通過する 30 秒のビデオを作成します</b></a><br><a href="https://x.com/higgsfield">@higgsfield</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/KanaWorks_AI/status/2097190860685500769"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0196-1-3c446f6231049e83.webp" alt="プレビュー · 化石データから翼竜を復元してアニメーション化する" width="320"></a><br><a href="../../README_ja.md#case-197"><b>化石データから翼竜を復元してアニメーション化する</b></a><br><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/Marco_Exito/status/2097379633255854482"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0226-1-77e3a37567544403.webp" alt="プレビュー · Astra が AI 映画制作における宇宙計画を推進" width="320"></a><br><a href="../../README_ja.md#case-198"><b>Astra が AI 映画制作における宇宙計画を推進</b></a><br><a href="https://x.com/Marco_Exito">@Marco_Exito</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Nozelcode/status/2097006404582457627"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0165-1-a5b68addc62ca0e8.webp" alt="プレビュー · ドリーミナのラフモデルをフルビデオチャレンジでテストする" width="320"></a><br><a href="../../README_ja.md#case-199"><b>ドリーミナのラフモデルをフルビデオチャレンジでテストする</b></a><br><a href="https://x.com/Nozelcode">@Nozelcode</a> · 2026-09-07</td><td width="50%" valign="top"><a href="https://x.com/riyazmd774/status/2097347162636218630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0209-1-e46b0112667936db.webp" alt="プレビュー · GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成" width="320"></a><br><a href="../../README_ja.md#case-200"><b>GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成</b></a><br><a href="https://x.com/riyazmd774">@riyazmd774</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Div_pradeep/status/2097355403172749353"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0210-1-7ac3eada13fd9327.webp" alt="プレビュー · Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー" width="320"></a><br><a href="../../README_ja.md#case-201"><b>Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー</b></a><br><a href="https://x.com/Div_pradeep">@Div_pradeep</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/YuanA41755085/status/2096828107512787243"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0138-1-a78b5438c22711ac.webp" alt="プレビュー · ビデオ生成における粗いモデル アクションの制約をテストします" width="320"></a><br><a href="../../README_ja.md#case-202"><b>ビデオ生成における粗いモデル アクションの制約をテストします</b></a><br><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/AIWarper/status/2108742919607972053"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0600-1-c6a37c467d0f5b49.webp" alt="プレビュー · DaVinci Resolveで合成された透明なモーショングラフィックス" width="320"></a><br><a href="../../README_ja.md#case-203"><b>DaVinci Resolveで合成された透明なモーショングラフィックス</b></a><br><a href="https://x.com/AIWarper">@AIWarper</a> · 2026-10-10</td><td width="50%" valign="top"><a href="https://x.com/TopviewAIhq/status/2096239357586010498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0047-1-349aef2dac607d94.webp" alt="プレビュー · はBlenderの大まかなレイアウトからシネマレンズへと進化" width="320"></a><br><a href="../../README_ja.md#case-204"><b>はBlenderの大まかなレイアウトからシネマレンズへと進化</b></a><br><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/rewind02/status/2097318867777224824"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0207-1-e533ccb940ffacd4.webp" alt="プレビュー · Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築" width="320"></a><br><a href="../../README_ja.md#case-205"><b>Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築</b></a><br><a href="https://x.com/rewind02">@rewind02</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/gokayfem/status/2097388624178250123"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0230-1-56b23d6b6faec8af.webp" alt="プレビュー · Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング" width="320"></a><br><a href="../../README_ja.md#case-206"><b>Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング</b></a><br><a href="https://x.com/gokayfem">@gokayfem</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/TopviewAIhq/status/2096252019329716464"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0050-1-82c08b9844249920.webp" alt="プレビュー · 西部劇のジオメトリをムービークリップにします Blender" width="320"></a><br><a href="../../README_ja.md#case-207"><b>西部劇のジオメトリをムービークリップにします Blender</b></a><br><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096352124754104618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0067-1-426379ea73564beb.webp" alt="プレビュー · 絵コンテから編集までアニメーション殺陣" width="320"></a><br><a href="../../README_ja.md#case-208"><b>絵コンテから編集までアニメーション殺陣</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Itx_amelia1/status/2097368252951458030"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0220-1-89ce734a7bd22d6c.webp" alt="プレビュー · Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング" width="320"></a><br><a href="../../README_ja.md#case-209"><b>Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング</b></a><br><a href="https://x.com/Itx_amelia1">@Itx_amelia1</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/Jackson_00jk/status/2097368601972154755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0221-1-6bfa2f432754e77c.webp" alt="プレビュー · Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング" width="320"></a><br><a href="../../README_ja.md#case-210"><b>Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング</b></a><br><a href="https://x.com/Jackson_00jk">@Jackson_00jk</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/socialwithaayan/status/2097357944149155908"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0212-1-17650aaaa0b019a6.webp" alt="プレビュー · Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。" width="320"></a><br><a href="../../README_ja.md#case-211"><b>Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。</b></a><br><a href="https://x.com/socialwithaayan">@socialwithaayan</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/Hacknaut/status/2097366918474924180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0217-1-d0c3122bc9326c49.webp" alt="プレビュー · Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー" width="320"></a><br><a href="../../README_ja.md#case-212"><b>Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー</b></a><br><a href="https://x.com/Hacknaut">@Hacknaut</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Deevid_AI/status/2095919830423498910"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0004-1-4bfcd5420962bef2.webp" alt="プレビュー · Blender グレーモデルから映画のような映像へ" width="320"></a><br><a href="../../README_ja.md#case-213"><b>Blender グレーモデルから映画のような映像へ</b></a><br><a href="https://x.com/Deevid_AI">@Deevid_AI</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/JSFILMZ0412/status/2097701958400323722"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0251-1-89454729168140a8.webp" alt="プレビュー · Astra を使用した Blender の戦闘シーンのプリビズ化" width="320"></a><br><a href="../../README_ja.md#case-214"><b>Astra を使用した Blender の戦闘シーンのプリビズ化</b></a><br><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · 2026-09-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/jerrod_lew/status/2096344802371703116"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0066-1-40455708459ce699.webp" alt="プレビュー · Blender アニメーションから素晴らしいビデオへ" width="320"></a><br><a href="../../README_ja.md#case-215"><b>Blender アニメーションから素晴らしいビデオへ</b></a><br><a href="https://x.com/jerrod_lew">@jerrod_lew</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/heytafsirul/status/2096628093209510143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0116-1-4a9ee8be66e352ed.webp" alt="プレビュー · Dreamina ラフ モデル レンダリング パイプラインをテスト" width="320"></a><br><a href="../../README_ja.md#case-216"><b>Dreamina ラフ モデル レンダリング パイプラインをテスト</b></a><br><a href="https://x.com/heytafsirul">@heytafsirul</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ayniikapoor/status/2097366179639927081"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0215-1-7da7f1be7bb4329f.webp" alt="プレビュー · Blender ジオメトリから Dreamina フィルム レンダリングへ" width="320"></a><br><a href="../../README_ja.md#case-217"><b>Blender ジオメトリから Dreamina フィルム レンダリングへ</b></a><br><a href="https://x.com/ayniikapoor">@ayniikapoor</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/PixVerse/status/2097716985077576159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0255-1-689f428c16dfef31.webp" alt="プレビュー · は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します" width="320"></a><br><a href="../../README_ja.md#case-218"><b>は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します</b></a><br><a href="https://x.com/PixVerse">@PixVerse</a> · 2026-09-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Chengzilhy/status/2097842854467117446"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0260-1-a209bfcda84f1a5b.webp" alt="プレビュー · Blender を使用して空間とレンズをプリセットし、ビデオを生成します" width="320"></a><br><a href="../../README_ja.md#case-219"><b>Blender を使用して空間とレンズをプリセットし、ビデオを生成します</b></a><br><a href="https://x.com/Chengzilhy">@Chengzilhy</a> · 2026-09-10</td><td width="50%" valign="top"><a href="https://x.com/nicekate8888/status/2096280438717448531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0054-1-4976037f7d2801c3.webp" alt="プレビュー · 桃園をモデル化し、編集中に 30 秒の短編映画を完成させました" width="320"></a><br><a href="../../README_ja.md#case-220"><b>桃園をモデル化し、編集中に 30 秒の短編映画を完成させました</b></a><br><a href="https://x.com/nicekate8888">@nicekate8888</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/opener_ai/status/2097480803605418307"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0247-1-8ff05316828ceb5c.webp" alt="プレビュー · は Astra を使用して Blender ビデオ レンズ モーション設計を支援します" width="320"></a><br><a href="../../README_ja.md#case-221"><b>は Astra を使用して Blender ビデオ レンズ モーション設計を支援します</b></a><br><a href="https://x.com/opener_ai">@opener_ai</a> · 2026-09-09</td></tr>
-</table>
+| ケース | 種別 |
+| --- | --- |
+| [GPT-6 Astra を使用して、長編 AI 広告ビデオ自動化プロセスを構築する](#case-38) | Integration |
+| [Blender シーンは H3 Max レンダリングに変換されます](#case-39) | Integration |
+| [キャラクターコンセプトからリギング、アニメーションまでマルチツール制作](#case-40) | Integration |
+| [パスベースの予測がCAPCUTで終了](#case-41) | Integration |
+| [ロードスターのプリビズとジェネレーティブ フィニッシング](#case-42) | Integration |
+| [3D キャニオン車プレビューを使用した Seedance フッテージの制約](#case-191) | Integration |
+| [古代インド王国の 3D 世界をビデオに変換](#case-192) | Integration |
+| [コード化されたピラミッドがギザの最後のショットを導く](#case-193) | Integration |
+| [Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ](#case-194) | Integration |
+| [WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します](#case-195) | Integration |
+| [Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします](#case-196) | Integration |
+| [コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション](#case-197) | Integration |
+| [GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します](#case-198) | Integration |
+| [ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較](#case-199) | Integration |
+| [は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。](#case-200) | Integration |
+| [人体の化学の層を通過する 30 秒のビデオを作成します](#case-201) | Integration |
+| [化石データから翼竜を復元してアニメーション化する](#case-202) | Integration |
+| [Astra が AI 映画制作における宇宙計画を推進](#case-203) | Integration |
+| [ドリーミナのラフモデルをフルビデオチャレンジでテストする](#case-204) | Integration |
+| [GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成](#case-205) | Integration |
+| [Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー](#case-206) | Integration |
+| [ビデオ生成における粗いモデル アクションの制約をテストします](#case-207) | Integration |
+| [DaVinci Resolveで合成された透明なモーショングラフィックス](#case-208) | Integration |
+| [はBlenderの大まかなレイアウトからシネマレンズへと進化](#case-209) | Integration |
+| [Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築](#case-210) | Integration |
+| [Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング](#case-211) | Integration |
+| [西部劇のジオメトリをムービークリップにします Blender](#case-212) | Integration |
+| [絵コンテから編集までアニメーション殺陣](#case-213) | Integration |
+| [Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング](#case-214) | Integration |
+| [Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング](#case-215) | Integration |
+| [Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。](#case-216) | Integration |
+| [Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー](#case-217) | Integration |
+| [Blender グレーモデルから映画のような映像へ](#case-218) | Integration |
+| [Astra を使用した Blender の戦闘シーンのプリビズ化](#case-219) | Integration |
+| [Blender アニメーションから素晴らしいビデオへ](#case-220) | Integration |
+| [Dreamina ラフ モデル レンダリング パイプラインをテスト](#case-221) | Integration |
+| [Blender ジオメトリから Dreamina フィルム レンダリングへ](#case-222) | Integration |
+| [は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します](#case-223) | Integration |
+| [Blender を使用して空間とレンズをプリセットし、ビデオを生成します](#case-224) | Integration |
+| [桃園をモデル化し、編集中に 30 秒の短編映画を完成させました](#case-225) | Integration |
+| [は Astra を使用して Blender ビデオ レンズ モーション設計を支援します](#case-226) | Integration |
+
+<a id="case-38"></a>
+### ケース 38: [GPT-6 Astra を使用して、長編 AI 広告ビデオ自動化プロセスを構築する](https://x.com/EXM7777/status/2097713112250253528) (投稿者 [@EXM7777](https://x.com/EXM7777))
+
+**5 分を超える長編広告ビデオ、4K 60fps、複数のアスペクト比をサポートします。**
+
+ Astra は、Codex で広告リサーチ、スクリプト、シーン マッピングを整理し、画像、ビデオ、音楽モデルを呼び出してコンテンツを生成します。長編広告動画の生成プロセスを確立.
+
+<a href="https://x.com/EXM7777/status/2097713112250253528"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="プレビュー · GPT-6 Astra を使用して、長編 AI 広告ビデオ自動化プロセスを構築する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- ソースメトリクスのスナップショット (2026-09-10) · 710 の「いいね！」, 71,359 再生数
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-39"></a>
+### ケース 39: [Blender シーンは H3 Max レンダリングに変換されます](https://x.com/ailker/status/2096686034691952874) (投稿者 [@ailker](https://x.com/ailker))
+
+**30 秒のシーン ビデオの新しいレンダリング バージョン。**
+
+アストラとパティナがシーンをセットアップしました。 Blender固定ショット。 H3 Max はアニメーション レンダリングに従いました。著者は、30秒が30秒の映画を生んだと言っています。 5000 倍の比較は、実際の測定ではなく、推定された M4 レンダリングに基づいています.
+
+<a href="https://x.com/ailker/status/2096686034691952874"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="プレビュー · Blender シーンは H3 Max レンダリングに変換されます" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 687 の「いいね！」, 53,636 再生数
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-40"></a>
+### ケース 40: [キャラクターコンセプトからリギング、アニメーションまでマルチツール制作](https://x.com/higgsfield_ai/status/2096342420543660277) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**には、トポロジ、UV、バインディング、漫画アニメーションへのアクセスなどのキャラクター制作プロセスが含まれています。**
+
+コンセプトとテクスチャを 3D Blender に変換 ビデオ生成に入る前にトポロジー、UV、バインディングを完了し、手戻りをチェック.
+
+<a href="https://x.com/higgsfield_ai/status/2096342420543660277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="プレビュー · キャラクターコンセプトからリギング、アニメーションまでマルチツール制作" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · 画像 (Soul)
+- ソースメトリクスのスナップショット (2026-09-06) · 617 の「いいね！」, 40,102 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-41"></a>
+### ケース 41: [パスベースの予測がCAPCUTで終了](https://x.com/AmControo/status/2096985316607291672) (投稿者 [@AmControo](https://x.com/AmControo))
+
+**ソースは、視聴ポートでカメラとキャラクターの動きを確立し、その後セダンスでリリースし、キャプチャットで終了することを説明します.**
+
+<a href="https://x.com/AmControo/status/2096985316607291672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="プレビュー · パスベースの予測がCAPCUTで終了" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- ソースメトリクスのスナップショット (2026-09-08) · 536 の「いいね！」, 42,365 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-42"></a>
+### ケース 42: [ロードスターのプリビズとジェネレーティブ フィニッシング](https://x.com/mattworkman/status/2114825275167175105) (投稿者 [@mattworkman](https://x.com/mattworkman))
+
+**ワークフローは、Blender の車とカメラの移動を使用して、Seedance での画像からビデオへの仕上げをガイドします.**
+
+<a href="https://x.com/mattworkman/status/2114825275167175105"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="プレビュー · ロードスターのプリビズとジェネレーティブ フィニッシング" width="520"></a>
+
+- 報告されたモデル · GPT-6.1 Terra
+- スタック · Blender
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-10-27) · 518 の「いいね！」, 51,071 再生数
+
+Type: Integration | Date: 2026-10-26
+
+---
+
+<a id="case-191"></a>
+### ケース 191: [3D キャニオン車プレビューを使用した Seedance フッテージの制約](https://x.com/JSFILMZ0412/status/2096577565695598727) (投稿者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+
+**峡谷と車のアニメーションのプレイブラストと Seedance ビデオ プロセス。**
+
+ Astra は、Blender で峡谷の車のアニメーションを生成し、レンズ モーション リファレンスをエクスポートして、画像リファレンスとともに Seedance2.5 に送信します.
+
+<a href="https://x.com/JSFILMZ0412/status/2096577565695598727"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0113-1-e69bedb65bec9f5b.webp" alt="プレビュー · 3D キャニオン車プレビューを使用した Seedance フッテージの制約" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-08) · 428 の「いいね！」, 32,211 再生数
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-192"></a>
+### ケース 192: [古代インド王国の 3D 世界をビデオに変換](https://x.com/karankendre/status/2097035475899064618) (投稿者 [@karankendre](https://x.com/karankendre))
+
+**Three.js 古代インド王国と Seedance のリドロー比較。**
+
+著者は Astra を使用して Three.js ワールドを構築し、画面記録を Seedance2.5 に送信します.
+
+<a href="https://x.com/karankendre/status/2097035475899064618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0175-1-e09646d1ff588c7e.webp" alt="プレビュー · 古代インド王国の 3D 世界をビデオに変換" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Three.js
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-09) · 395 の「いいね！」, 17,830 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-193"></a>
+### ケース 193: [コード化されたピラミッドがギザの最後のショットを導く](https://x.com/higgsfield_ai/status/2096088339548115037) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**GPT-6 Astraはグレートピラミッドシーンの地理を提供し、Seedance 2.5は最終画像を提供します.**
+
+<a href="https://x.com/higgsfield_ai/status/2096088339548115037"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0019-1-a5dd3ad70048fad5.webp" alt="プレビュー · コード化されたピラミッドがギザの最後のショットを導く" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-06) · 367 の「いいね！」, 33,214 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-194"></a>
+### ケース 194: [Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ](https://x.com/nrqa__/status/2097365909858082950) (投稿者 [@nrqa__](https://x.com/nrqa__))
+
+**ショットとレイアウトがロックされた最終レンダリングされたビデオ。**
+
+ Astra エンコードされたジオメトリは、Blender および Clay Renderer プラグインを介して Dreamina に渡され、Seedance 2.5 によってレンダリングされます.
+
+<a href="https://x.com/nrqa__/status/2097365909858082950"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0214-1-f6d4a9ca18b8a146.webp" alt="プレビュー · Blender ジオメトリから Dreamina ビデオ レンダリング プロセスへ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 270 の「いいね！」, 142,299 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-195"></a>
+### ケース 195: [WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します](https://x.com/wavespeed_ai/status/2097000693194170429) (投稿者 [@wavespeed_ai](https://x.com/wavespeed_ai))
+
+**Astraはシーンを作成しカメラを制御した後、Seedance2.5のビデオプロセスを呼び出します.**
+
+<a href="https://x.com/wavespeed_ai/status/2097000693194170429"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0163-1-62f51bea54474b4d.webp" alt="プレビュー · WaveSpeed MCP を介して Blender ディレクターと Seedance フィルムを接続します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-09) · 269 の「いいね！」, 15,842 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-196"></a>
+### ケース 196: [Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします](https://x.com/Parul_Gautam7/status/2097358081336410559) (投稿者 [@Parul_Gautam7](https://x.com/Parul_Gautam7))
+
+**Dreamina によって生成された最終ビデオ映像。**
+
+複雑なジオメトリのエンコーディングは Astra によって処理されます。モデルはBlenderとClay Renderer Pluginを介してDreaminaに入力されました。 Seedance によるレンダリング.
+
+<a href="https://x.com/Parul_Gautam7/status/2097358081336410559"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0213-1-9ca96773bb44179a.webp" alt="プレビュー · Astra と Dreamina を使用して幾何学的モデルを完成したフィルムにレンダリングします" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 213 の「いいね！」, 42,636 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-197"></a>
+### ケース 197: [コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション](https://x.com/invideoOfficial/status/2108294359854489728) (投稿者 [@invideoOfficial](https://x.com/invideoOfficial))
+
+**デモでは、グラフィックスに Claude Motion を使用し、追加のビジュアル アセットに Invideo MCP を使用します.**
+
+<a href="https://x.com/invideoOfficial/status/2108294359854489728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0631-1-frame-1b5c795f630ed3da.webp" alt="プレビュー · コード化されたグラフィックスと生成されたショットを含む Invideo プロモーション" width="520"></a>
+
+- 報告されたモデル · Claude Motion
+- スタック · Claude Motion
+
+Type: Integration | Date: 2026-10-08
+
+---
+
+<a id="case-198"></a>
+### ケース 198: [GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します](https://x.com/KanaWorks_AI/status/2097308830627733974) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+
+**東京市の 3 次元シーン、飛行機とヘリコプターの衝突シーン、および Seedance 2.5 ビデオの結果。**
+
+ GPT-6 Astra と Blender を組み合わせて 3D コンテンツを作成し、それをビデオ用に Seedance 2.5 に渡します。元の投稿では、3D 制作には約 2 時間かかったと記載されており、.
+
+<a href="https://x.com/KanaWorks_AI/status/2097308830627733974"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0205-1-8076a4711d0c1dac.webp" alt="プレビュー · GPT-6 Astra と Blender を使用して東京の街並みシーンと航空衝突シーンを作成します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 209 の「いいね！」, 50,719 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-199"></a>
+### ケース 199: [ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較](https://x.com/RealDavidIsrael/status/2097028838249079149) (投稿者 [@RealDavidIsrael](https://x.com/RealDavidIsrael))
+
+**文字プレビューとブロック代替の Seedance 効果の比較。**
+
+ Astra は Blender でプレビューされました。細い文字は硬い動きにつながります。代わりにブロックを使用して画像の外観参照を一致させます.
+
+<a href="https://x.com/RealDavidIsrael/status/2097028838249079149"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0170-1-23bc7c7d3ceb38ac.webp" alt="プレビュー · ライブブロードキャスト中の詳細モデルとブロックビデオプレビューの比較" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance worse)
+- ソースメトリクスのスナップショット (2026-09-09) · 196 の「いいね！」, 14,119 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-200"></a>
+### ケース 200: [は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。](https://x.com/atulkumarzz/status/2096631667188457630) (投稿者 [@atulkumarzz](https://x.com/atulkumarzz))
+
+**湾曲した建物の白いフォルムがヤシ林の環境と対照的.**
+
+<a href="https://x.com/atulkumarzz/status/2096631667188457630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0118-1-411aea633323c9c1.webp" alt="プレビュー · は、湾曲した建物の白いモデルをココナッツの木立の建物にレンダリングします。" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-08) · 192 の「いいね！」, 134,212 再生数
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-201"></a>
+### ケース 201: [人体の化学の層を通過する 30 秒のビデオを作成します](https://x.com/higgsfield/status/2097126175458181151) (投稿者 [@higgsfield](https://x.com/higgsfield))
+
+**亜原子粒子から原子、分子、化合物までのフライスルー デモンストレーション。**
+
+ Astra が Blender プレビューを作成し、Higgsfield が最終レンダリングと並べて比較を完了しました.
+
+<a href="https://x.com/higgsfield/status/2097126175458181151"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0189-1-289f168d9bb928fe.webp" alt="プレビュー · 人体の化学の層を通過する 30 秒のビデオを作成します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 121 の「いいね！」, 9,645 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-202"></a>
+### ケース 202: [化石データから翼竜を復元してアニメーション化する](https://x.com/KanaWorks_AI/status/2097190860685500769) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+
+**翼竜の頭蓋骨の 3D モデル、体型復元およびアニメーション ビデオ。**
+
+研究論文、博物館資料、化石標本。頭蓋骨の形状とプロポーションを分析した後、Blender MCP を使用して 3D 復元し、生物学的な形状とビデオを再生成します.
+
+<a href="https://x.com/KanaWorks_AI/status/2097190860685500769"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0196-1-3c446f6231049e83.webp" alt="プレビュー · 化石データから翼竜を復元してアニメーション化する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-09) · 120 の「いいね！」, 52,826 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-203"></a>
+### ケース 203: [Astra が AI 映画制作における宇宙計画を推進](https://x.com/Marco_Exito/status/2097379633255854482) (投稿者 [@Marco_Exito](https://x.com/Marco_Exito))
+
+**Seedance 2.5 でレンダリングされ、CapCut PC で処理されたビデオ映像。**
+
+ Astra はシーンのジオメトリをエンコードし、構成を維持します。 Blender にインポートし、Clay Renderer プラグインを介してワンクリックで Dreamina に転送します。 Seedance 2.5 または 2.0 は、最終的なビジュアル レンダリングを担当します.
+
+<a href="https://x.com/Marco_Exito/status/2097379633255854482"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0226-1-77e3a37567544403.webp" alt="プレビュー · Astra が AI 映画制作における宇宙計画を推進" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-10) · 117 の「いいね！」, 45,274 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-204"></a>
+### ケース 204: [ドリーミナのラフモデルをフルビデオチャレンジでテストする](https://x.com/Nozelcode/status/2097006404582457627) (投稿者 [@Nozelcode](https://x.com/Nozelcode))
+
+**カメラのレイアウトを維持したラフモデルとSeedanceフィルムのデモンストレーション。**
+
+著者はその課題について説明します。 Astra コード ジオメトリ、Blender モデリング、および ClayRenderer は DreaminaSeedance2.5 に引き継がれます.
+
+<a href="https://x.com/Nozelcode/status/2097006404582457627"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0165-1-a5b68addc62ca0e8.webp" alt="プレビュー · ドリーミナのラフモデルをフルビデオチャレンジでテストする" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-09) · 100 の「いいね！」, 6,038 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-205"></a>
+### ケース 205: [GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成](https://x.com/riyazmd774/status/2097347162636218630) (投稿者 [@riyazmd774](https://x.com/riyazmd774))
+
+**Seedance 2.5 でレンダリングされた完成したビデオ。**
+
+ Astra がジオメトリを書き、 Blender がシーンを生成しました。 Clay Renderer Plugin がモデルを転送し、 Seedance 2.5 で最終的なビジュアル スタイルを追加しました。コードから 3D シーン、完成したビデオまでのワークフローを形成する.
+
+<a href="https://x.com/riyazmd774/status/2097347162636218630"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0209-1-e46b0112667936db.webp" alt="プレビュー · GPT-6 Astra Dreamina を使用してジオメトリを書き込み、Blender で 3D ビデオを生成" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-09) · 100 の「いいね！」, 51,099 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-206"></a>
+### ケース 206: [Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー](https://x.com/Div_pradeep/status/2097355403172749353) (投稿者 [@Div_pradeep](https://x.com/Div_pradeep))
+
+**コード化されたジオメトリの Astra 生成、Blender シーンのセットアップから Seedance 2.5 での最終レンダリングまでのビデオ制作プロセス.**
+
+<a href="https://x.com/Div_pradeep/status/2097355403172749353"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0210-1-7ac3eada13fd9327.webp" alt="プレビュー · Seedance ビデオ レンダリング用の Blender ジオメトリを生成するための GPT-6 Astra 空間ワークフロー" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 95 の「いいね！」, 55,904 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-207"></a>
+### ケース 207: [ビデオ生成における粗いモデル アクションの制約をテストします](https://x.com/YuanA41755085/status/2096828107512787243) (投稿者 [@YuanA41755085](https://x.com/YuanA41755085))
+
+**Tripo3D モデル、Astra Blender 修正、および Seedance 世代で構成されるアクション ビデオ テスト。**
+
+モデルは最初に Tripo3D で生成され、次に Astra によって Blender で修正され、最後にビデオが Seedance で生成されます。著者は、完成した映画は以前と比べて改善されていると感じています.
+
+<a href="https://x.com/YuanA41755085/status/2096828107512787243"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0138-1-a78b5438c22711ac.webp" alt="プレビュー · ビデオ生成における粗いモデル アクションの制約をテストします" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 94 の「いいね！」, 16,467 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-208"></a>
+### ケース 208: [DaVinci Resolveで合成された透明なモーショングラフィックス](https://x.com/AIWarper/status/2108742919607972053) (投稿者 [@AIWarper](https://x.com/AIWarper))
+
+**著者はシーン ブロックアウトと Seedance を使用してレポートし、その後、透明エフェクト レイヤーに Claude Motion を使用します.**
+
+<a href="https://x.com/AIWarper/status/2108742919607972053"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0600-1-c6a37c467d0f5b49.webp" alt="プレビュー · DaVinci Resolveで合成された透明なモーショングラフィックス" width="520"></a>
+
+- 報告されたモデル · Opus 5.5, Claude Motion
+- スタック · Claude Motion
+
+Type: Integration | Date: 2026-10-10
+
+---
+
+<a id="case-209"></a>
+### ケース 209: [はBlenderの大まかなレイアウトからシネマレンズへと進化](https://x.com/TopviewAIhq/status/2096239357586010498) (投稿者 [@TopviewAIhq](https://x.com/TopviewAIhq))
+
+**ラフシーンからモデリング、カメラの動き、最終的なビデオまで。**
+
+ Topview プラットフォームはプロセス全体を Astra と呼びます.
+
+<a href="https://x.com/TopviewAIhq/status/2096239357586010498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0047-1-349aef2dac607d94.webp" alt="プレビュー · はBlenderの大まかなレイアウトからシネマレンズへと進化" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 68 の「いいね！」, 4,989 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-210"></a>
+### ケース 210: [Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築](https://x.com/rewind02/status/2097318867777224824) (投稿者 [@rewind02](https://x.com/rewind02))
+
+**キャラクターのリギング、ライティング、手続きの詳細を含む 3D シーンとプレイブラスト。**
+
+まず基本的なジオメトリでシーンのブロックアウトを実行し、次にキャラクター リギングとインバース キネマティクスを追加し、プレイブラストをレンダリングしてショットを確認し、最後に詳細なショットの説明を生成して Seedance 2.5 に渡します.
+
+<a href="https://x.com/rewind02/status/2097318867777224824"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0207-1-e533ccb940ffacd4.webp" alt="プレビュー · Blender とビデオ生成パイプラインを通じて手続き型 3D シーンを構築" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 57 の「いいね！」, 1,729 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-211"></a>
+### ケース 211: [Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング](https://x.com/gokayfem/status/2097388624178250123) (投稿者 [@gokayfem](https://x.com/gokayfem))
+
+**3 シーン、4 スタイルの 15 秒の 1080p ビデオ映像。**
+
+ 1分以内にレンダリングされました.
+
+<a href="https://x.com/gokayfem/status/2097388624178250123"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0230-1-56b23d6b6faec8af.webp" alt="プレビュー · Blender でのマルチシーンおよびマルチスタイルのビデオ クリップのレンダリング" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (H3 Max)
+- ソースメトリクスのスナップショット (2026-09-10) · 44 の「いいね！」, 2,216 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-212"></a>
+### ケース 212: [西部劇のジオメトリをムービークリップにします Blender](https://x.com/TopviewAIhq/status/2096252019329716464) (投稿者 [@TopviewAIhq](https://x.com/TopviewAIhq))
+
+**は西部劇のシーンを編集し、ショット シーケンスを完成させることができます。**
+
+ Astra が Topview で古典的な西部劇のシーンを再構築しましょう.
+
+<a href="https://x.com/TopviewAIhq/status/2096252019329716464"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0050-1-82c08b9844249920.webp" alt="プレビュー · 西部劇のジオメトリをムービークリップにします Blender" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 41 の「いいね！」, 1,922 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-213"></a>
+### ケース 213: [絵コンテから編集までアニメーション殺陣](https://x.com/higgsfield_ai/status/2096352124754104618) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**キャラクターとシーンの連続性を維持したアニメ剣術短編映画。**
+
+簡単な説明を Blender プレビューに転送し、映像に再生成して編集しました.
+
+<a href="https://x.com/higgsfield_ai/status/2096352124754104618"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0067-1-426379ea73564beb.webp" alt="プレビュー · 絵コンテから編集までアニメーション殺陣" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-06) · 38 の「いいね！」, 7,169 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-214"></a>
+### ケース 214: [Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング](https://x.com/Itx_amelia1/status/2097368252951458030) (投稿者 [@Itx_amelia1](https://x.com/Itx_amelia1))
+
+**Dreamina での最終ビデオ レンダリング。**
+
+ Astra エンコードされたジオメトリ Blender で構築されたクレイ モデルは、Dreamina Seedance 2.5 の Clay Renderer プラグインを介してレンダリングされました。著者によれば、レンダリングのコストは昼食代よりも低いとのこと.
+
+<a href="https://x.com/Itx_amelia1/status/2097368252951458030"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0220-1-89ce734a7bd22d6c.webp" alt="プレビュー · Astra エンコードされたジオメトリと Blender 経由でビデオにレンダリング" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 37 の「いいね！」, 16,023 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-215"></a>
+### ケース 215: [Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング](https://x.com/Jackson_00jk/status/2097368601972154755) (投稿者 [@Jackson_00jk](https://x.com/Jackson_00jk))
+
+**Dreamina によって生成された最終レンダリング画像またはビデオ.**
+
+<a href="https://x.com/Jackson_00jk/status/2097368601972154755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0221-1-6bfa2f432754e77c.webp" alt="プレビュー · Astra エンコードされたジオメトリと Blender および Dreamina でレンダリング" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.0, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 37 の「いいね！」, 13,584 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-216"></a>
+### ケース 216: [Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。](https://x.com/socialwithaayan/status/2097357944149155908) (投稿者 [@socialwithaayan](https://x.com/socialwithaayan))
+
+**Blender ジオメトリ モデルに基づいて生成された最終ビデオ映像。**
+
+ Astra によって作成されたジオメトリが Blender にインポートされ、Clay Renderer プラグインを介して Dreamina に送信され、Seedance 2.5 によってレンダリングされました。レンズとレイアウトはロックされたまま Seedance 2.5 は視覚効果を追加します.
+
+<a href="https://x.com/socialwithaayan/status/2097357944149155908"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0212-1-17650aaaa0b019a6.webp" alt="プレビュー · Astra と Dreamina を使用して、Blender ホワイト モデルを完成したフィルムにレンダリングします。" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 35 の「いいね！」, 33,948 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-217"></a>
+### ケース 217: [Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー](https://x.com/Hacknaut/status/2097366918474924180) (投稿者 [@Hacknaut](https://x.com/Hacknaut))
+
+**Blender クレイモデルと Dreamina Seedance 2.5 の最終レンダリング ビデオ。**
+
+ Astra エンコードされたジオメトリ Blender で構築されたシーンは、Clay Renderer プラグインを介して Dreamina に渡され、Seedance 2.5 によってレンダリングされました。著者は、レンダリングコストは昼食よりも低いと主張しています.
+
+<a href="https://x.com/Hacknaut/status/2097366918474924180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0217-1-d0c3122bc9326c49.webp" alt="プレビュー · Astra 幾何学モデリングと Seedance ビデオ レンダリング ワークフロー" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 34 の「いいね！」, 1,594 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-218"></a>
+### ケース 218: [Blender グレーモデルから映画のような映像へ](https://x.com/Deevid_AI/status/2095919830423498910) (投稿者 [@Deevid_AI](https://x.com/Deevid_AI))
+
+**Blender グレーモデル映画のような映像へ。**
+
+ Deevid は、Astra がプロンプト Blender ホワイト モデル AI 最終ビデオを生成するプロセスを明らかにしました。ルート投稿はアストラの即時的な役割を明確にしただけで、すべての段階を独立して完了したことを証明していませんでした.
+
+<a href="https://x.com/Deevid_AI/status/2095919830423498910"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0004-1-4bfcd5420962bef2.webp" alt="プレビュー · Blender グレーモデルから映画のような映像へ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 33 の「いいね！」, 2,428 再生数
+
+Type: Integration | Date: 2026-09-04
+
+---
+
+<a id="case-219"></a>
+### ケース 219: [Astra を使用した Blender の戦闘シーンのプリビズ化](https://x.com/JSFILMZ0412/status/2097701958400323722) (投稿者 [@JSFILMZ0412](https://x.com/JSFILMZ0412))
+
+**Blender の戦闘シーンの空間プレビューと Seedance の実写スタイルのビデオ。**
+
+ Astra を使用して Blender でスペース レイアウトとレンズ プレビューを完了し、それを Seedance に渡してビデオを生成します.
+
+<a href="https://x.com/JSFILMZ0412/status/2097701958400323722"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0251-1-89454729168140a8.webp" alt="プレビュー · Astra を使用した Blender の戦闘シーンのプリビズ化" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 33 の「いいね！」, 2,399 再生数
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-220"></a>
+### ケース 220: [Blender アニメーションから素晴らしいビデオへ](https://x.com/jerrod_lew/status/2096344802371703116) (投稿者 [@jerrod_lew](https://x.com/jerrod_lew))
+
+**Blender Magnific によって後処理された 3D シーンとキーフレーム MP4。**
+
+ Astra モデリングとキーフレームのエクスポートとビデオ ツールへの引き渡し.
+
+<a href="https://x.com/jerrod_lew/status/2096344802371703116"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0066-1-40455708459ce699.webp" alt="プレビュー · Blender アニメーションから素晴らしいビデオへ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (H3)
+- ソースメトリクスのスナップショット (2026-09-06) · 31 の「いいね！」, 1,680 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-221"></a>
+### ケース 221: [Dreamina ラフ モデル レンダリング パイプラインをテスト](https://x.com/heytafsirul/status/2096628093209510143) (投稿者 [@heytafsirul](https://x.com/heytafsirul))
+
+**BlenderのラフモデルをDreamina経由で動画出力しました。**
+
+ Astra で書かれたジオメトリ Blender は、Clay Renderer プラグインを介してレンダリングするために Dreamina Seedance2.5 に引き渡されました.
+
+<a href="https://x.com/heytafsirul/status/2096628093209510143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0116-1-4a9ee8be66e352ed.webp" alt="プレビュー · Dreamina ラフ モデル レンダリング パイプラインをテスト" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-08) · 27 の「いいね！」, 14,253 再生数
+
+Type: Integration | Date: 2026-09-06
+
+---
+
+<a id="case-222"></a>
+### ケース 222: [Blender ジオメトリから Dreamina フィルム レンダリングへ](https://x.com/ayniikapoor/status/2097366179639927081) (投稿者 [@ayniikapoor](https://x.com/ayniikapoor))
+
+**フッテージとレイアウトがロックされたビデオが完成しました。**
+
+ Astra エンコードされたジオメトリは Blender および Clay Renderer プラグイン経由で Dreamina に送信されます Seedance によってレンダリングされた視覚効果.
+
+<a href="https://x.com/ayniikapoor/status/2097366179639927081"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0215-1-7da7f1be7bb4329f.webp" alt="プレビュー · Blender ジオメトリから Dreamina フィルム レンダリングへ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Dreamina, Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 25 の「いいね！」, 12,267 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-223"></a>
+### ケース 223: [は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します](https://x.com/PixVerse/status/2097716985077576159) (投稿者 [@PixVerse](https://x.com/PixVerse))
+
+**ライト、スクリーン、5 人の猫パフォーマーによるネオン コンサート ビデオ.**
+
+<a href="https://x.com/PixVerse/status/2097716985077576159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0255-1-689f428c16dfef31.webp" alt="プレビュー · は Blender ブロックアウトを Five Cats ネオン コンサート ビデオに変換します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (PixVerse)
+- ソースメトリクスのスナップショット (2026-09-10) · 21 の「いいね！」, 932 再生数
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-224"></a>
+### ケース 224: [Blender を使用して空間とレンズをプリセットし、ビデオを生成します](https://x.com/Chengzilhy/status/2097842854467117446) (投稿者 [@Chengzilhy](https://x.com/Chengzilhy))
+
+**Blender によって生成された 3D モジュールと Seedance 2.5 によって生成されたビデオ。**
+
+ GPT-6 Astra が Blender を呼び出して 3D シーンとショット プレビューを作成し、その結果を Seedance 2.5 に渡してビデオを生成します。著者は、一世代で安定した膜が得られると主張しており、.
+
+<a href="https://x.com/Chengzilhy/status/2097842854467117446"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0260-1-a209bfcda84f1a5b.webp" alt="プレビュー · Blender を使用して空間とレンズをプリセットし、ビデオを生成します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-09-10) · 17 の「いいね！」, 746 再生数
+
+Type: Integration | Date: 2026-09-10
+
+---
+
+<a id="case-225"></a>
+### ケース 225: [桃園をモデル化し、編集中に 30 秒の短編映画を完成させました](https://x.com/nicekate8888/status/2096280438717448531) (投稿者 [@nicekate8888](https://x.com/nicekate8888))
+
+**Blender シーン、1 分間のレンズ移動と 30 秒の微編集。**
+
+ Astra Medium Fast は、MiniMax サウンドトラックと呼ばれる 6 ラウンドのモデリングを実行し、編集を操作してショットを再配置し、速度を変更し、字幕カバーを追加しました。全プロセスにかかる時間はコミュニケーションを含めて約 110 分です.
+
+<a href="https://x.com/nicekate8888/status/2096280438717448531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0054-1-4976037f7d2801c3.webp" alt="プレビュー · 桃園をモデル化し、編集中に 30 秒の短編映画を完成させました" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 16 の「いいね！」, 29,326 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-226"></a>
+### ケース 226: [は Astra を使用して Blender ビデオ レンズ モーション設計を支援します](https://x.com/opener_ai/status/2097480803605418307) (投稿者 [@opener_ai](https://x.com/opener_ai))
+
+**レンズの動きとカメラのパスを参考に使用します。**
+
+アセットを Hedra にインポートし、Seedance 2.5 を使用してレンダリングしました。結果として得られるレンズの動きは荒いですが、便利で細かく調整されており、ビデオの動きのデザインによく適していると著者は感じています.
+
+<a href="https://x.com/opener_ai/status/2097480803605418307"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0247-1-8ff05316828ceb5c.webp" alt="プレビュー · は Astra を使用して Blender ビデオ レンズ モーション設計を支援します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-10) · 13 の「いいね！」, 962 再生数
+
+Type: Integration | Date: 2026-09-09
+
+---

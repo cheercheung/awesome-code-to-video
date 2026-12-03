@@ -2,8 +2,8 @@
 
 Prompts below are published verbatim from the linked original posts. Some workflows also require the reference files named by the author.
 
-- [A product interface pulled apart in 3D](ctv-0622.md)
 - [Visual changelog for three repository features](ctv-0618.md)
+- [A product interface pulled apart in 3D](ctv-0622.md)
 - [Lanterns animated from a concerto score](ctv-0108.md)
 - [JavaScript New York skyline drawing](ctv-0269.md)
 - [45 seconds dynamic graphics and public prompt words](ctv-0346.md)

@@ -4,19 +4,479 @@
 
 [Lansman filmleri ve ürün tanıtımları](01-launch-promo.md) · [Depo ve geliştirici ürün videoları](02-dev-product.md) · [Açıklayıcılar ve öğreticiler](03-explainer.md) · [Veri ve rapor animasyonu](04-data-report.md) · [Üretken sanat ve hareketli grafikler](05-generative-motion.md) · [Kodla işlenmiş anlatım kısaları](06-code-film.md) · [3D ve Blender görselleri](07-3d-render.md) · [Reklam ve stil yeniden yapımları](08-remake.md) · [Kodu artı oluşturulan varlıklar](09-code-plus-ai-assets.md) · [Aynı kısa model karşılaştırmaları](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="Önizleme · JavaScript&#x27;de bir meyve sineğinin hayatı" width="320"></a><br><a href="../../README_tr.md#case-95"><b>JavaScript&#x27;de bir meyve sineğinin hayatı</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-15</td><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="Önizleme · Kağıttan kolaj kasabası bir soru soruyor" width="320"></a><br><a href="../../README_tr.md#case-96"><b>Kağıttan kolaj kasabası bir soru soruyor</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-22</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Önizleme · Blender Arka oda kısa filmi" width="320"></a><br><a href="../../README_tr.md#case-97"><b>Blender Arka oda kısa filmi</b></a><br><a href="https://x.com/duncantrussell">@duncantrussell</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="Önizleme · Tamamen kodla oluşturulmuş kısa bir anlatım" width="320"></a><br><a href="../../README_tr.md#case-98"><b>Tamamen kodla oluşturulmuş kısa bir anlatım</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="Önizleme · Piyano çalan bir yaratık ve kara bir kedi" width="320"></a><br><a href="../../README_tr.md#case-99"><b>Piyano çalan bir yaratık ve kara bir kedi</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-25</td><td width="50%" valign="top"><a href="https://x.com/imjustnewatai/status/2106081142143168580"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="Önizleme · İnsanlığın ilerlemesi ve önümüzdeki 30 yıl" width="320"></a><br><a href="../../README_tr.md#case-100"><b>İnsanlığın ilerlemesi ve önümüzdeki 30 yıl</b></a><br><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 2026-10-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="Önizleme · Dinozorların pastel boya tarihi" width="320"></a><br><a href="../../README_tr.md#case-101"><b>Dinozorların pastel boya tarihi</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-28</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2117987052419428576"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="Önizleme · Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon" width="320"></a><br><a href="../../README_tr.md#case-102"><b>Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-04</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="Önizleme · Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses" width="320"></a><br><a href="../../README_tr.md#case-103"><b>Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-02</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2105884276864782557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="Önizleme · Hayali bir Sarılma Yüzü olayı" width="320"></a><br><a href="../../README_tr.md#case-104"><b>Hayali bir Sarılma Yüzü olayı</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-10-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/seeconvm/status/2119052317227987018"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="Önizleme · Dev bir robot meteor yakalıyor" width="320"></a><br><a href="../../README_tr.md#case-105"><b>Dev bir robot meteor yakalıyor</b></a><br><a href="https://x.com/seeconvm">@seeconvm</a> · 2026-11-07</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2117700681867903169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="Önizleme · Bir HTML oluşturucuda 42 saniyelik animasyon" width="320"></a><br><a href="../../README_tr.md#case-106"><b>Bir HTML oluşturucuda 42 saniyelik animasyon</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-03</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/devteamdrew/status/2118008142403649662"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="Önizleme · JavaScript ve Python ile birleştirilmiş kısa bir model" width="320"></a><br><a href="../../README_tr.md#case-107"><b>JavaScript ve Python ile birleştirilmiş kısa bir model</b></a><br><a href="https://x.com/devteamdrew">@devteamdrew</a> · 2026-11-04</td><td width="50%" valign="top"><a href="https://x.com/0xMovez/status/2121001440470577157"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="Önizleme · İki dakikalık kısa Three.js&#x27;de sekiz dünya" width="320"></a><br><a href="../../README_tr.md#case-108"><b>İki dakikalık kısa Three.js&#x27;de sekiz dünya</b></a><br><a href="https://x.com/0xMovez">@0xMovez</a> · 2026-11-12</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ziwenxu_/status/2105983571848741045"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="Önizleme · Kodla işlenmiş bir medeniyet tarihi" width="320"></a><br><a href="../../README_tr.md#case-109"><b>Kodla işlenmiş bir medeniyet tarihi</b></a><br><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · 2026-10-02</td><td width="50%" valign="top"><a href="https://x.com/DeryaTR_/status/2119974354260013293"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="Önizleme · Bilimin sinematik tarihi" width="320"></a><br><a href="../../README_tr.md#case-110"><b>Bilimin sinematik tarihi</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2026-11-10</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/anstapnever/status/2119772039037014524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="Önizleme · Three.js&#x27;de oluşturulan anime tarzı aksiyon" width="320"></a><br><a href="../../README_tr.md#case-111"><b>Three.js&#x27;de oluşturulan anime tarzı aksiyon</b></a><br><a href="https://x.com/anstapnever">@anstapnever</a> · 2026-11-09</td><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2117666378174050352"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="Önizleme · Otomatik bir kuş hayat buluyor" width="320"></a><br><a href="../../README_tr.md#case-112"><b>Otomatik bir kuş hayat buluyor</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-03</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/blueemi99/status/2106041578204655748"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="Önizleme · Prosedürel sahnelerde insanlık tarihi" width="320"></a><br><a href="../../README_tr.md#case-113"><b>Prosedürel sahnelerde insanlık tarihi</b></a><br><a href="https://x.com/blueemi99">@blueemi99</a> · 2026-10-02</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2119918834841010320"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="Önizleme · Bombay pazarında altı çekim" width="320"></a><br><a href="../../README_tr.md#case-114"><b>Bombay pazarında altı çekim</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2117717189059026969"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="Önizleme · Çubuk figürlü kısa darbe çerçeveleri" width="320"></a><br><a href="../../README_tr.md#case-115"><b>Çubuk figürlü kısa darbe çerçeveleri</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-03</td><td width="50%" valign="top"><a href="https://x.com/kloss_xyz/status/2119910613828980846"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="Önizleme · Ayrı planlama ve uygulamayla pençe kısa" width="320"></a><br><a href="../../README_tr.md#case-116"><b>Ayrı planlama ve uygulamayla pençe kısa</b></a><br><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="Önizleme · Terkedilmiş Şehirdeki Son Tren&#x27;in kısa filmini oluşturmak için Blender&#x27;yi kullanın" width="320"></a><br><a href="../../README_tr.md#case-117"><b>Terkedilmiş Şehirdeki Son Tren&#x27;in kısa filmini oluşturmak için Blender&#x27;yi kullanın</b></a><br><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/Firisis_/status/2096389164279214456"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="Önizleme · Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin" width="320"></a><br><a href="../../README_tr.md#case-118"><b>Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin</b></a><br><a href="https://x.com/Firisis_">@Firisis_</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/thomas_guilcher/status/2095845691373351276"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="Önizleme · Brittany sokak sahnesi kısa filmi" width="320"></a><br><a href="../../README_tr.md#case-119"><b>Brittany sokak sahnesi kısa filmi</b></a><br><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · 2026-09-04</td><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125253343480275008"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="Önizleme · Three.js&#x27;de Çay Gezisi" width="320"></a><br><a href="../../README_tr.md#case-120"><b>Three.js&#x27;de Çay Gezisi</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125331978891461023"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="Önizleme · Kodla oluşturulmuş kısa anime" width="320"></a><br><a href="../../README_tr.md#case-121"><b>Kodla oluşturulmuş kısa anime</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td><td width="50%" valign="top"><a href="https://x.com/LeeLinAI123/status/2125362983278682164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="Önizleme · Voksellerle New York&#x27;un dört yüzyılı" width="320"></a><br><a href="../../README_tr.md#case-122"><b>Voksellerle New York&#x27;un dört yüzyılı</b></a><br><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 2026-11-24</td></tr>
-</table>
+| Örnek | Tür |
+| --- | --- |
+| [JavaScript'de bir meyve sineğinin hayatı](#case-23) | Demo |
+| [Kağıttan kolaj kasabası bir soru soruyor](#case-24) | Demo |
+| [Blender Arka oda kısa filmi](#case-25) | Demo |
+| [Tamamen kodla oluşturulmuş kısa bir anlatım](#case-26) | Demo |
+| [Piyano çalan bir yaratık ve kara bir kedi](#case-27) | Demo |
+| [İnsanlığın ilerlemesi ve önümüzdeki 30 yıl](#case-120) | Demo |
+| [Dinozorların pastel boya tarihi](#case-121) | Demo |
+| [Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon](#case-122) | Demo |
+| [Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses](#case-123) | Demo |
+| [Hayali bir Sarılma Yüzü olayı](#case-124) | Demo |
+| [Dev bir robot meteor yakalıyor](#case-125) | Demo |
+| [Bir HTML oluşturucuda 42 saniyelik animasyon](#case-126) | Demo |
+| [JavaScript ve Python ile birleştirilmiş kısa bir model](#case-127) | Demo |
+| [İki dakikalık kısa Three.js'de sekiz dünya](#case-128) | Demo |
+| [Kodla işlenmiş bir medeniyet tarihi](#case-129) | Demo |
+| [Bilimin sinematik tarihi](#case-130) | Demo |
+| [Three.js'de oluşturulan anime tarzı aksiyon](#case-131) | Demo |
+| [Otomatik bir kuş hayat buluyor](#case-132) | Demo |
+| [Prosedürel sahnelerde insanlık tarihi](#case-133) | Demo |
+| [Bombay pazarında altı çekim](#case-134) | Demo |
+| [Çubuk figürlü kısa darbe çerçeveleri](#case-135) | Demo |
+| [Ayrı planlama ve uygulamayla pençe kısa](#case-136) | Demo |
+| [Terkedilmiş Şehirdeki Son Tren'in kısa filmini oluşturmak için Blender'yi kullanın](#case-137) | Demo |
+| [Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin](#case-138) | Demo |
+| [Brittany sokak sahnesi kısa filmi](#case-139) | Demo |
+| [Three.js'de Çay Gezisi](#case-140) | Demo |
+| [Kodla oluşturulmuş kısa anime](#case-141) | Demo |
+| [Voksellerle New York'un dört yüzyılı](#case-142) | Demo |
+
+<a id="case-23"></a>
+### Örnek 23: [JavaScript'de bir meyve sineğinin hayatı](https://x.com/kevin_t_ngo/status/2099858454043349342) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**Kısa filmde baskı benzeri bir işlem kullanılıyor.**
+
+Yazar Opus 5'e atıfta bulunuyor ve her karenin JavaScript'de çizildiğini söylüyor.
+
+<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="Önizleme · JavaScript&#x27;de bir meyve sineğinin hayatı" width="520"></a>
+
+- Bildirilen modeller · Opus 5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 6,837 beğeniler
+
+Type: Demo | Date: 2026-09-15
+
+---
+
+<a id="case-24"></a>
+### Örnek 24: [Kağıttan kolaj kasabası bir soru soruyor](https://x.com/kevin_t_ngo/status/2102437977435893771) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**Kısa film, kağıttan kesilmiş bir kasabayı canlandırmak için JavaScript'yi kullanıyor.**
+
+Bir kızın sorusu hikayeyi diğer karakterlerin isteklerinden ayırır.
+
+<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="Önizleme · Kağıttan kolaj kasabası bir soru soruyor" width="520"></a>
+
+- Bildirilen modeller · Opus 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 6,186 beğeniler
+
+Type: Demo | Date: 2026-09-22
+
+---
+
+<a id="case-25"></a>
+### Örnek 25: [Blender Arka oda kısa filmi](https://x.com/duncantrussell/status/2096003511104508411) (yazan [@duncantrussell](https://x.com/duncantrussell))
+
+**Blender Arka oda kısa filmi.**
+
+Sahne oluşturma, VHS efektleri, ses efektleri. Yaklaşık 5 istem. Üretimi 30 dakika, ihracatı 20 dakika. Yazar açıkça Blender için render alıyor. Vincent video modelinin doğrudan bir çıktısı değildir.
+
+<a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Önizleme · Blender Arka oda kısa filmi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender
+- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 5,143 beğeniler, 2,158,261 görüntülemeler
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-26"></a>
+### Örnek 26: [Tamamen kodla oluşturulmuş kısa bir anlatım](https://x.com/chetaslua/status/2117169796290916732) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**Oluşturucu, resimleri Fable 5.5 ile ilişkilendirir ve tek bir istemi bildirir.**
+
+Kaynak, diğer çalıştırmaların onu yeniden ürettiğini kanıtlamıyor.
+
+<a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="Önizleme · Tamamen kodla oluşturulmuş kısa bir anlatım" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5, Fable 5.1, Opus 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-02) · 3,692 beğeniler, 406,661 görüntülemeler
+
+Type: Demo | Date: 2026-11-02
+
+---
+
+<a id="case-27"></a>
+### Örnek 27: [Piyano çalan bir yaratık ve kara bir kedi](https://x.com/kevin_t_ngo/status/2103482164193165711) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**Yaratıcı, piyano parçasını besteleme konusunda Opus 5.5'ye güvenir ve animasyonu çizmek için JavaScript'yi kullanır.**
+
+<a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="Önizleme · Piyano çalan bir yaratık ve kara bir kedi" width="520"></a>
+
+- Bildirilen modeller · Opus 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 3,110 beğeniler
+
+Type: Demo | Date: 2026-09-25
+
+---
+
+<a id="case-120"></a>
+### Örnek 120: [İnsanlığın ilerlemesi ve önümüzdeki 30 yıl](https://x.com/imjustnewatai/status/2106081142143168580) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
+
+**Kaynak, yazarına göre tek bir brifingden yapılmış, orijinal müzikli üç dakikalık bir animasyon filmi gösteriyor.**
+
+<a href="https://x.com/imjustnewatai/status/2106081142143168580"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="Önizleme · İnsanlığın ilerlemesi ve önümüzdeki 30 yıl" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-10-03) · 1,717 beğeniler, 111,654 görüntülemeler
+
+**İstem:**
+
+```
+a video of all human progress, then 30 years into the future
+```
+
+[İstem](../../prompts/ctv-0533.md)
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-121"></a>
+### Örnek 121: [Dinozorların pastel boya tarihi](https://x.com/kevin_t_ngo/status/2104638743634391408) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**Yaratıcı, Sonnet 5.5'in bu film için animasyonlu kareleri JavaScript'de bir dakikadan kısa sürede çizdiğini söylüyor.**
+
+<a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="Önizleme · Dinozorların pastel boya tarihi" width="520"></a>
+
+- Bildirilen modeller · Sonnet 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 1,572 beğeniler
+
+Type: Demo | Date: 2026-09-28
+
+---
+
+<a id="case-122"></a>
+### Örnek 122: [Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon](https://x.com/0xMovez/status/2117987052419428576) (yazan [@0xMovez](https://x.com/0xMovez))
+
+**Yazar, sekiz ekibin paralel çalışmasını ve kabaca üç saat süren, kodla oluşturulmuş bir sonucu rapor ediyor.**
+
+<a href="https://x.com/0xMovez/status/2117987052419428576"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="Önizleme · Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 985 beğeniler, 87,349 görüntülemeler
+
+Type: Demo | Date: 2026-11-04
+
+---
+
+<a id="case-123"></a>
+### Örnek 123: [Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses](https://x.com/chetaslua/status/2117224839010459987) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**Yazar, 66 saniyelik kısa bir süre için Python'deki resimleri, müzikleri ve efektleri oluşturma konusunda Fable 5.5'ye teşekkür eder.**
+
+<a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="Önizleme · Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Araçlar · Python
+- Varlıklar · Müzik ve ses (python)
+- Kaynak metriklerinin anlık görüntüsü (2026-11-02) · 945 beğeniler, 65,584 görüntülemeler
+
+Type: Demo | Date: 2026-11-02
+
+---
+
+<a id="case-124"></a>
+### Örnek 124: [Hayali bir Sarılma Yüzü olayı](https://x.com/chetaslua/status/2105884276864782557) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**Kaynak, kodu ve Blender'yi görsel iletişim hattı olarak tanımlar ve sözlü ses için ElevenLabs sağlanır.**
+
+<a href="https://x.com/chetaslua/status/2105884276864782557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="Önizleme · Hayali bir Sarılma Yüzü olayı" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Araçlar · Blender
+- Kaynak metriklerinin anlık görüntüsü (2026-10-03) · 941 beğeniler, 65,500 görüntülemeler
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-125"></a>
+### Örnek 125: [Dev bir robot meteor yakalıyor](https://x.com/seeconvm/status/2119052317227987018) (yazan [@seeconvm](https://x.com/seeconvm))
+
+**İçerik oluşturucu yalnızca koddan oluşan kısa bir video yayınlıyor ve prodüksiyonun altı temsilci ekibine bölündüğünü anlatıyor.**
+
+<a href="https://x.com/seeconvm/status/2119052317227987018"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="Önizleme · Dev bir robot meteor yakalıyor" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 722 beğeniler, 54,349 görüntülemeler
+
+Type: Demo | Date: 2026-11-07
+
+---
+
+<a id="case-126"></a>
+### Örnek 126: [Bir HTML oluşturucuda 42 saniyelik animasyon](https://x.com/0xMovez/status/2117700681867903169) (yazan [@0xMovez](https://x.com/0xMovez))
+
+**Three.js kısa filmi, yaratıcısına göre kodla oluşturulan kareleri ve sentezlenmiş sesi kullanıyor.**
+
+<a href="https://x.com/0xMovez/status/2117700681867903169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="Önizleme · Bir HTML oluşturucuda 42 saniyelik animasyon" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 703 beğeniler, 181,933 görüntülemeler
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-127"></a>
+### Örnek 127: [JavaScript ve Python ile birleştirilmiş kısa bir model](https://x.com/devteamdrew/status/2118008142403649662) (yazan [@devteamdrew](https://x.com/devteamdrew))
+
+**İçerik oluşturucu, kod tarafından oluşturulan çerçeveleri ve birden fazla temsilci ekibinde 19 saatlik prodüksiyonu rapor ediyor.**
+
+<a href="https://x.com/devteamdrew/status/2118008142403649662"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="Önizleme · JavaScript ve Python ile birleştirilmiş kısa bir model" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Araçlar · Python
+- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 611 beğeniler, 44,982 görüntülemeler
+
+Type: Demo | Date: 2026-11-04
+
+---
+
+<a id="case-128"></a>
+### Örnek 128: [İki dakikalık kısa Three.js'de sekiz dünya](https://x.com/0xMovez/status/2121001440470577157) (yazan [@0xMovez](https://x.com/0xMovez))
+
+**Yaratıcı, görsellerin Three.js'de yapıldığı 16 çekim ve kabaca 3.000 işlenmiş kare bildiriyor.**
+
+<a href="https://x.com/0xMovez/status/2121001440470577157"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="Önizleme · İki dakikalık kısa Three.js&#x27;de sekiz dünya" width="520"></a>
+
+- Bildirilen modeller · Fable 5.2
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-11-13) · 547 beğeniler, 46,143 görüntülemeler
+
+Type: Demo | Date: 2026-11-12
+
+---
+
+<a id="case-129"></a>
+### Örnek 129: [Kodla işlenmiş bir medeniyet tarihi](https://x.com/ziwenxu_/status/2105983571848741045) (yazan [@ziwenxu_](https://x.com/ziwenxu_))
+
+**Video, erken uygarlıktan günümüze kadar olan kısa bir hikayeyi ele alıyor.**
+
+Yazar her kare için kod kullanıldığını bildiriyor.
+
+<a href="https://x.com/ziwenxu_/status/2105983571848741045"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="Önizleme · Kodla işlenmiş bir medeniyet tarihi" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-10-03) · 387 beğeniler, 36,782 görüntülemeler
+
+**İstem:**
+
+```
+Show civilization from day one to now. Go all out.
+```
+
+[İstem](../../prompts/ctv-0541.md)
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-130"></a>
+### Örnek 130: [Bilimin sinematik tarihi](https://x.com/DeryaTR_/status/2119974354260013293) (yazan [@DeryaTR_](https://x.com/DeryaTR_))
+
+**3D film, bilimsel keşifleri erken tarihten spekülatif bir geleceğe kadar takip ediyor.**
+
+<a href="https://x.com/DeryaTR_/status/2119974354260013293"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="Önizleme · Bilimin sinematik tarihi" width="520"></a>
+
+- Bildirilen modeller · Fable 5.2
+- Kaynak metriklerinin anlık görüntüsü (2026-11-10) · 281 beğeniler, 16,740 görüntülemeler
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-131"></a>
+### Örnek 131: [Three.js'de oluşturulan anime tarzı aksiyon](https://x.com/anstapnever/status/2119772039037014524) (yazan [@anstapnever](https://x.com/anstapnever))
+
+**Yazar, kaynak görüntü oluşturma olmadan Three.js ile oluşturulmuş 78 saniyelik bir animasyon dizisini anlatıyor.**
+
+<a href="https://x.com/anstapnever/status/2119772039037014524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="Önizleme · Three.js&#x27;de oluşturulan anime tarzı aksiyon" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Araçlar · Three.js, After Effects
+- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 251 beğeniler, 15,961 görüntülemeler
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-132"></a>
+### Örnek 132: [Otomatik bir kuş hayat buluyor](https://x.com/camperaigg/status/2117666378174050352) (yazan [@camperaigg](https://x.com/camperaigg))
+
+**Yazar, Claude Code'den sahne sanatı, animasyon ve müziği birleştiren 60 saniyelik bir kısa film istediğini bildiriyor.**
+
+<a href="https://x.com/camperaigg/status/2117666378174050352"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="Önizleme · Otomatik bir kuş hayat buluyor" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 241 beğeniler, 14,794 görüntülemeler
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-133"></a>
+### Örnek 133: [Prosedürel sahnelerde insanlık tarihi](https://x.com/blueemi99/status/2106041578204655748) (yazan [@blueemi99](https://x.com/blueemi99))
+
+**İçerik oluşturucu, modelleri ve animasyonlu sahneleri kod halinde yaklaşık bir saatten fazla oluşturduğunu bildiriyor.**
+
+<a href="https://x.com/blueemi99/status/2106041578204655748"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="Önizleme · Prosedürel sahnelerde insanlık tarihi" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-10-03) · 235 beğeniler, 14,308 görüntülemeler
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-134"></a>
+### Örnek 134: [Bombay pazarında altı çekim](https://x.com/higgsfield_ai/status/2119918834841010320) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Yaratıcı, çarşıyı Three.js'de çizdiğini ve sonucu 21,5 saniyelik bir filme dönüştürdüğünü bildiriyor.**
+
+<a href="https://x.com/higgsfield_ai/status/2119918834841010320"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="Önizleme · Bombay pazarında altı çekim" width="520"></a>
+
+- Bildirilen modeller · Fable 5.2
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-11-10) · 187 beğeniler, 13,771 görüntülemeler
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-135"></a>
+### Örnek 135: [Çubuk figürlü kısa darbe çerçeveleri](https://x.com/camperaigg/status/2117717189059026969) (yazan [@camperaigg](https://x.com/camperaigg))
+
+**Hareket etüdü, stilize bir düello sırasında ani vurgu çerçeveleri kullanır.**
+
+Kaynak, ilk animasyon özetini içerir.
+
+<a href="https://x.com/camperaigg/status/2117717189059026969"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="Önizleme · Çubuk figürlü kısa darbe çerçeveleri" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 165 beğeniler, 12,821 görüntülemeler
+
+**İstem:**
+
+```
+Make me a video of 2 stickman fighting, anime style.
+```
+
+[İstem](../../prompts/ctv-0492.md)
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-136"></a>
+### Örnek 136: [Ayrı planlama ve uygulamayla pençe kısa](https://x.com/kloss_xyz/status/2119910613828980846) (yazan [@kloss_xyz](https://x.com/kloss_xyz))
+
+**Yazar, özet için Fable 5.2'yi, prodüksiyon için Opus 5.5'yi ve görseller için Python ile Blender'yi kullandı.**
+
+<a href="https://x.com/kloss_xyz/status/2119910613828980846"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="Önizleme · Ayrı planlama ve uygulamayla pençe kısa" width="520"></a>
+
+- Bildirilen modeller · Fable 5.2, Opus 5.5
+- Araçlar · Blender, Python
+- Kaynak metriklerinin anlık görüntüsü (2026-11-10) · 54 beğeniler, 3,780 görüntülemeler
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-137"></a>
+### Örnek 137: [Terkedilmiş Şehirdeki Son Tren'in kısa filmini oluşturmak için Blender'yi kullanın](https://x.com/pankajkumar_dev/status/2096523790884987199) (yazan [@pankajkumar_dev](https://x.com/pankajkumar_dev))
+
+**Bakım treni kısa filmi ve yağmur, sis ve Brutalist mimaride Blender sahnesi.**
+
+Terk edilmiş bir şehirde seyahat eden bir tren fikrinin sağlanması, modelin modelleme, malzeme, ışıklandırma, çevre ve fotoğraf işleri yapmasına izin verilmesi.
+
+<a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="Önizleme · Terkedilmiş Şehirdeki Son Tren&#x27;in kısa filmini oluşturmak için Blender&#x27;yi kullanın" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender
+- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 30 beğeniler, 16,291 görüntülemeler
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-138"></a>
+### Örnek 138: [Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin](https://x.com/Firisis_/status/2096389164279214456) (yazan [@Firisis_](https://x.com/Firisis_))
+
+**Haritalar, başlıklar, resimler, geçişler ve müzikleri içeren bir seyahat videosu.**
+
+Astra fotoğrafları görüntüler, ek videolar ve telifsiz müzik elde eder, anlatımları planlar ve kopyalar yazar, animasyonlu haritalar ve karakterler çizer ve ardından Remotion animasyonunu, ihtiyaca göre düzenlemek ve dışa aktarmak için kullanır.
+
+<a href="https://x.com/Firisis_/status/2096389164279214456"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="Önizleme · Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Remotion
+- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 12 beğeniler, 1,144 görüntülemeler
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-139"></a>
+### Örnek 139: [Brittany sokak sahnesi kısa filmi](https://x.com/thomas_guilcher/status/2095845691373351276) (yazan [@thomas_guilcher](https://x.com/thomas_guilcher))
+
+**Brittany sokak sahnesi kısa filmi.**
+
+Kullanıcılar referans verir ve geri bildirimde bulunur. Astra varlıkları bulur, Blender sahneleri oluşturur, oluşturur ve düzenler. Kullanıcı geri bildirimleri ve dış varlıklar vardır. Sıfır malzeme ve sıfır işçilik olduğu söylenemez.
+
+<a href="https://x.com/thomas_guilcher/status/2095845691373351276"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="Önizleme · Brittany sokak sahnesi kısa filmi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-140"></a>
+### Örnek 140: [Three.js'de Çay Gezisi](https://x.com/chetaslua/status/2125253343480275008) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**İçerik oluşturucu, klibi Three.js ile ilişkilendiriyor ve hiçbir harici varlık bildirmiyor.**
+
+<a href="https://x.com/chetaslua/status/2125253343480275008"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="Önizleme · Three.js&#x27;de Çay Gezisi" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-141"></a>
+### Örnek 141: [Kodla oluşturulmuş kısa anime](https://x.com/chetaslua/status/2125331978891461023) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**Saf kod, harici varlık kullanılmaz.**
+
+Müzik, şarkı, görseller: her şey koddur.
+
+<a href="https://x.com/chetaslua/status/2125331978891461023"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="Önizleme · Kodla oluşturulmuş kısa anime" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-142"></a>
+### Örnek 142: [Voksellerle New York'un dört yüzyılı](https://x.com/LeeLinAI123/status/2125362983278682164) (yazan [@LeeLinAI123](https://x.com/LeeLinAI123))
+
+**Yaratıcının 30 saniye kodlu bir zaman çizgisinde yaklaşık 158.000 kubik kullanıldığını bildirdi.**
+
+<a href="https://x.com/LeeLinAI123/status/2125362983278682164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="Önizleme · Voksellerle New York&#x27;un dört yüzyılı" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---

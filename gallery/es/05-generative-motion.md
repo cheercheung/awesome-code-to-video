@@ -4,29 +4,836 @@
 
 [Lanzamiento de películas y promociones de productos.](01-launch-promo.md) · [Vídeos de productos para desarrolladores y repositorios](02-dev-product.md) · [Explicadores y tutoriales](03-explainer.md) · [Animación de datos e informes.](04-data-report.md) · [Arte generativo y gráficos en movimiento.](05-generative-motion.md) · [Cortometrajes narrativos renderizados con código Renders](06-code-film.md) · [3D y Blender](07-3d-render.md) · [Remakes de anuncios y estilos Código](08-remake.md) · [más activos generados](09-code-plus-ai-assets.md) · [Comparaciones breves del mismo modelo](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="Vista previa · medusa, faro y anillo con estampado de puntos" width="320"></a><br><a href="../../README_es.md#case-47"><b>medusa, faro y anillo con estampado de puntos</b></a><br><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · 2026-09-14</td><td width="50%" valign="top"><a href="https://x.com/kickingkeys/status/2110037855452180633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="Vista previa · Portafolio de pintura de códigos" width="320"></a><br><a href="../../README_es.md#case-48"><b>Portafolio de pintura de códigos</b></a><br><a href="https://x.com/kickingkeys">@kickingkeys</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Voxyz_ai/status/2109690569563746755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="Vista previa · Un gato animado a través de doce estilos de arte" width="320"></a><br><a href="../../README_es.md#case-49"><b>Un gato animado a través de doce estilos de arte</b></a><br><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · 2026-10-12</td><td width="50%" valign="top"><a href="https://x.com/ann_nnng/status/2091753971761430717"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="Vista previa · Pintura de partículas con controles de animación visibles" width="320"></a><br><a href="../../README_es.md#case-50"><b>Pintura de partículas con controles de animación visibles</b></a><br><a href="https://x.com/ann_nnng">@ann_nnng</a> · 2026-08-24</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/strawhatsu4/status/2102457111787745405"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="Vista previa · Paso a paso del dibujo lineal a la pintura al óleo de un paisaje marino" width="320"></a><br><a href="../../README_es.md#case-51"><b>Paso a paso del dibujo lineal a la pintura al óleo de un paisaje marino</b></a><br><a href="https://x.com/strawhatsu4">@strawhatsu4</a> · 2026-09-22</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108378429737628038"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0610-1-2f175b0c08301a0c.webp" alt="Vista previa · Gráficos en movimiento editables renderizados píxel a píxel" width="320"></a><br><a href="../../README_es.md#case-52"><b>Gráficos en movimiento editables renderizados píxel a píxel</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/adilinthewild/status/2108311819660177652"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0628-1-63ff20ac2c5c5fec.webp" alt="Vista previa · Una secuencia de Katana escrita en código" width="320"></a><br><a href="../../README_es.md#case-53"><b>Una secuencia de Katana escrita en código</b></a><br><a href="https://x.com/adilinthewild">@adilinthewild</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/Google/status/2121004369617485896"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0633-1-frame-ea4281a557186167.webp" alt="Vista previa · Un paisaje en movimiento pintado por Géminis" width="320"></a><br><a href="../../README_es.md#case-54"><b>Un paisaje en movimiento pintado por Géminis</b></a><br><a href="https://x.com/Google">@Google</a> · 2026-11-12</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2109896242704912818"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0269-1-f56f0de1d22ef89c.webp" alt="Vista previa · JavaScript Dibujo del horizonte de Nueva York" width="320"></a><br><a href="../../README_es.md#case-55"><b>JavaScript Dibujo del horizonte de Nueva York</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/notjazii/status/2110104441760403923"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0296-1-frame-2a8a74a0b98955e7.webp" alt="Vista previa · Imagen de referencia de Devin transferida a Frieren SVG" width="320"></a><br><a href="../../README_es.md#case-56"><b>Imagen de referencia de Devin transferida a Frieren SVG</b></a><br><a href="https://x.com/notjazii">@notjazii</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108372803464692139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0611-1-a223f21261667630.webp" alt="Vista previa · Un estudio del movimiento de Katana después de un largo recorrido" width="320"></a><br><a href="../../README_es.md#case-57"><b>Un estudio del movimiento de Katana después de un largo recorrido</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-09</td><td width="50%" valign="top"><a href="https://x.com/notjazii/status/2117221957104239010"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0506-1-frame-c64db2fe7ba8495f.webp" alt="Vista previa · Estudio de movimiento abstracto a partir de un informe abierto" width="320"></a><br><a href="../../README_es.md#case-58"><b>Estudio de movimiento abstracto a partir de un informe abierto</b></a><br><a href="https://x.com/notjazii">@notjazii</a> · 2026-11-02</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/notjazii/status/2117972258090357164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0490-1-frame-04e21ca1edafe863.webp" alt="Vista previa · Un ciclo de vida contado como una animación de árbol" width="320"></a><br><a href="../../README_es.md#case-59"><b>Un ciclo de vida contado como una animación de árbol</b></a><br><a href="https://x.com/notjazii">@notjazii</a> · 2026-11-04</td><td width="50%" valign="top"><a href="https://x.com/DeryaTR_/status/2096000334418038940"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="Vista previa · Animación Pelícano SVG" width="320"></a><br><a href="../../README_es.md#case-60"><b>Animación Pelícano SVG</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2026-09-04</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Saccc_c/status/2105985484472377531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0540-1-10bafc0ace6114a5.webp" alt="Vista previa · Estudio de diseño de movimiento en un solo momento" width="320"></a><br><a href="../../README_es.md#case-61"><b>Estudio de diseño de movimiento en un solo momento</b></a><br><a href="https://x.com/Saccc_c">@Saccc_c</a> · 2026-10-02</td><td width="50%" valign="top"><a href="https://x.com/IamEmily2050/status/2111381391246320012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0346-1-e630cc4227f6dc1a.webp" alt="Vista previa · Gráficos dinámicos de 45 segundos y palabras de aviso público" width="320"></a><br><a href="../../README_es.md#case-62"><b>Gráficos dinámicos de 45 segundos y palabras de aviso público</b></a><br><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · 2026-10-17</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2119981510199808368"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0567-1-02634d9e0b69a0a0.webp" alt="Vista previa · Imágenes pintadas con códigos con pequeños acentos animados" width="320"></a><br><a href="../../README_es.md#case-63"><b>Imágenes pintadas con códigos con pequeños acentos animados</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-10</td><td width="50%" valign="top"><a href="https://x.com/HarshithLucky3/status/2110250886706712728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0317-1-frame-72cbce89a9c8829e.webp" alt="Vista previa · para SVG" width="320"></a><br><a href="../../README_es.md#case-64"><b>para SVG</b></a><br><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 2026-10-14</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108423513480876234"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0606-1-1525aa3cfae97924.webp" alt="Vista previa · Gráficos en movimiento tridimensionales en Katana" width="320"></a><br><a href="../../README_es.md#case-65"><b>Gráficos en movimiento tridimensionales en Katana</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-09</td><td width="50%" valign="top"><a href="https://x.com/icreatelife/status/2096261585249370516"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0052-1-105ea631878bf415.webp" alt="Vista previa · Genera efectos especiales y gráficos en movimiento en After Effects" width="320"></a><br><a href="../../README_es.md#case-66"><b>Genera efectos especiales y gráficos en movimiento en After Effects</b></a><br><a href="https://x.com/icreatelife">@icreatelife</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/_philschmid/status/2110064538569560107"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0292-1-058e1fad33e3f96f.webp" alt="Vista previa · Foto de Manhattan para codificar pintura al óleo" width="320"></a><br><a href="../../README_es.md#case-67"><b>Foto de Manhattan para codificar pintura al óleo</b></a><br><a href="https://x.com/_philschmid">@_philschmid</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/HarshithLucky3/status/2110050746700116479"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0283-1-76c33e60a4977aba.webp" alt="Vista previa · SVG Animación de sátira de preferencia de modelo" width="320"></a><br><a href="../../README_es.md#case-68"><b>SVG Animación de sátira de preferencia de modelo</b></a><br><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/kickingkeys/status/2119945841997672698"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0576-1-frame-fef06fd2132ff0db.webp" alt="Vista previa · Pintura animada y audio sintetizado." width="320"></a><br><a href="../../README_es.md#case-69"><b>Pintura animada y audio sintetizado.</b></a><br><a href="https://x.com/kickingkeys">@kickingkeys</a> · 2026-11-10</td><td width="50%" valign="top"><a href="https://x.com/abhinavflac/status/2117693193429139965"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0494-1-275184f836c04572.webp" alt="Vista previa · Isla pixel art con fuegos artificiales" width="320"></a><br><a href="../../README_es.md#case-70"><b>Isla pixel art con fuegos artificiales</b></a><br><a href="https://x.com/abhinavflac">@abhinavflac</a> · 2026-11-03</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/omarsar0/status/2096692234196283511"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0128-1-17b8973343cbc637.webp" alt="Vista previa · Escena animada de Viaje a un agujero negro" width="320"></a><br><a href="../../README_es.md#case-71"><b>Escena animada de Viaje a un agujero negro</b></a><br><a href="https://x.com/omarsar0">@omarsar0</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108318576470089979"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0625-1-frame-5b8b9fb58f656eff.webp" alt="Vista previa · Ajuste de una secuencia de movimiento basada en código" width="320"></a><br><a href="../../README_es.md#case-72"><b>Ajuste de una secuencia de movimiento basada en código</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/marmaduke091/status/2116301812907258341"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="Vista previa · Un pelícano ciclista dibujado como SVG" width="320"></a><br><a href="../../README_es.md#case-73"><b>Un pelícano ciclista dibujado como SVG</b></a><br><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · 2026-10-31</td><td width="50%" valign="top"><a href="https://x.com/drewfallon12/status/2108335303102537835"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0617-1-845471099ed9e019.webp" alt="Vista previa · Corto de animación realizado en Claude Motion" width="320"></a><br><a href="../../README_es.md#case-74"><b>Corto de animación realizado en Claude Motion</b></a><br><a href="https://x.com/drewfallon12">@drewfallon12</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ishuagra02/status/2105779174921359470"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0558-1-frame-998ddb72f67c3944.webp" alt="Vista previa · Movimiento de Nintendo Switch en SVG" width="320"></a><br><a href="../../README_es.md#case-75"><b>Movimiento de Nintendo Switch en SVG</b></a><br><a href="https://x.com/ishuagra02">@ishuagra02</a> · 2026-10-01</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108318230574227524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0626-1-8a989422a1f96f69.webp" alt="Vista previa · Un gráfico en movimiento con fotogramas editables." width="320"></a><br><a href="../../README_es.md#case-76"><b>Un gráfico en movimiento con fotogramas editables.</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2108346535499227448"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0614-1-07d15d780b51c9d3.webp" alt="Vista previa · Generación y edición en una línea de tiempo" width="320"></a><br><a href="../../README_es.md#case-77"><b>Generación y edición en una línea de tiempo</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-10-08</td><td width="50%" valign="top"><a href="https://x.com/leo114119/status/2113228446398877911"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="Vista previa · Pelícano ciclista con panel de control en pantalla" width="320"></a><br><a href="../../README_es.md#case-78"><b>Pelícano ciclista con panel de control en pantalla</b></a><br><a href="https://x.com/leo114119">@leo114119</a> · 2026-10-22</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/mirochill/status/2106431107516514517"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0266-1-520cbc847bc6e19c.webp" alt="Vista previa · SVG" width="320"></a><br><a href="../../README_es.md#case-79"><b>SVG</b></a><br><a href="https://x.com/mirochill">@mirochill</a> · 2026-10-03</td><td width="50%" valign="top"><a href="https://x.com/DanielZambrini/status/2115937907479363856"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0399-1-8e905c8cf6259777.webp" alt="Vista previa · Animación programada con Gemini Carbon y Flash" width="320"></a><br><a href="../../README_es.md#case-80"><b>Animación programada con Gemini Carbon y Flash</b></a><br><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · 2026-10-30</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="Vista previa · Devin SVG Paseo Pelícano" width="320"></a><br><a href="../../README_es.md#case-81"><b>Devin SVG Paseo Pelícano</b></a><br><a href="https://x.com/LiuweijiaVip">@LiuweijiaVip</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/berryxia/status/2110153188192248026"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="Vista previa · SVG Prueba clásica Pelican" width="320"></a><br><a href="../../README_es.md#case-82"><b>SVG Prueba clásica Pelican</b></a><br><a href="https://x.com/berryxia">@berryxia</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/GKev1n/status/2110346623847170289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="Vista previa · La animación de Pelican pasa por alto la prueba de selección de herramientas para SVG" width="320"></a><br><a href="../../README_es.md#case-83"><b>La animación de Pelican pasa por alto la prueba de selección de herramientas para SVG</b></a><br><a href="https://x.com/GKev1n">@GKev1n</a> · 2026-10-14</td><td width="50%" valign="top"><a href="https://x.com/ai_ai_ailover/status/2096175723614703738"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0034-1-33c7f042e9c80b5c.webp" alt="Vista previa · Cuatro fotos codificadas para generar vídeos de escenas." width="320"></a><br><a href="../../README_es.md#case-84"><b>Cuatro fotos codificadas para generar vídeos de escenas.</b></a><br><a href="https://x.com/ai_ai_ailover">@ai_ai_ailover</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/SahilPanhotra/status/2110703103679115541"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0335-1-frame-c67e99699a540493.webp" alt="Vista previa · HyperFrames Respuesta de apilamiento de texto de quince segundos con efecto dinámico" width="320"></a><br><a href="../../README_es.md#case-85"><b>HyperFrames Respuesta de apilamiento de texto de quince segundos con efecto dinámico</b></a><br><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · 2026-10-15</td><td width="50%" valign="top"><a href="https://x.com/dashiAIxz/status/2097152855526576253"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0193-1-5eaca9aaf0889873.webp" alt="Vista previa · Astra crea una animación de máquina de estado Rive mediante el uso de computadora" width="320"></a><br><a href="../../README_es.md#case-86"><b>Astra crea una animación de máquina de estado Rive mediante el uso de computadora</b></a><br><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/procesor_x/status/2110056817728369054"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="Vista previa · SVG Animación pelícano sin JS" width="320"></a><br><a href="../../README_es.md#case-87"><b>SVG Animación pelícano sin JS</b></a><br><a href="https://x.com/procesor_x">@procesor_x</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/AdamHoltererer/status/2110039082764280146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0272-1-f4bd50e0cd80914a.webp" alt="Vista previa · Daisy Bell SVG Espectro" width="320"></a><br><a href="../../README_es.md#case-88"><b>Daisy Bell SVG Espectro</b></a><br><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Skoorbkaz/status/2096390330597736853"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0075-1-857fa79d655d5472.webp" alt="Vista previa · Utilice código para generar autorretratos dinámicos binarios y ASCII" width="320"></a><br><a href="../../README_es.md#case-89"><b>Utilice código para generar autorretratos dinámicos binarios y ASCII</b></a><br><a href="https://x.com/Skoorbkaz">@Skoorbkaz</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/0xArtix/status/2096359972724527171"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0068-1-492852a4eeb04362.webp" alt="Vista previa · Animación de composición geométrica dinámica de siete capas." width="320"></a><br><a href="../../README_es.md#case-90"><b>Animación de composición geométrica dinámica de siete capas.</b></a><br><a href="https://x.com/0xArtix">@0xArtix</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/simonw/status/2094938927727804684"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="Vista previa · Generación y animación Pelican SVG El archivo" width="320"></a><br><a href="../../README_es.md#case-91"><b>Generación y animación Pelican SVG El archivo</b></a><br><a href="https://x.com/simonw">@simonw</a> · 2026-09-02</td><td width="50%" valign="top"><a href="https://x.com/lemomo_ai/status/2125250592243155013"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0647-1-frame-405b0097e6b3ac4d.webp" alt="Vista previa · Una máquina de caligrafía en movimiento" width="320"></a><br><a href="../../README_es.md#case-92"><b>Una máquina de caligrafía en movimiento</b></a><br><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · 2026-11-24</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/notjazii/status/2125517704031621562"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0655-1-7979b48a671fcaff.webp" alt="Vista previa · Animación musical de un solo archivo Animación musical" width="320"></a><br><a href="../../README_es.md#case-93"><b>Animación musical de un solo archivo Animación musical</b></a><br><a href="https://x.com/notjazii">@notjazii</a> · 2026-11-25</td><td width="50%" valign="top"><a href="https://x.com/GKev1n/status/2125159991808061883"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0657-1-frame-5cbbe7d899088334.webp" alt="Vista previa · Una prueba de animación de una vaca corriendo" width="320"></a><br><a href="../../README_es.md#case-94"><b>Una prueba de animación de una vaca corriendo</b></a><br><a href="https://x.com/GKev1n">@GKev1n</a> · 2026-11-24</td></tr>
-</table>
+| Caso | Tipo |
+| --- | --- |
+| [medusa, faro y anillo con estampado de puntos](#case-18) | Demo |
+| [Portafolio de pintura de códigos](#case-19) | Demo |
+| [Un gato animado a través de doce estilos de arte](#case-20) | Demo |
+| [Pintura de partículas con controles de animación visibles](#case-21) | Demo |
+| [Paso a paso del dibujo lineal a la pintura al óleo de un paisaje marino](#case-22) | Demo |
+| [Gráficos en movimiento editables renderizados píxel a píxel](#case-77) | Demo |
+| [Una secuencia de Katana escrita en código](#case-78) | Demo |
+| [Un paisaje en movimiento pintado por Géminis](#case-79) | Demo |
+| [JavaScript Dibujo del horizonte de Nueva York](#case-80) | Demo |
+| [Imagen de referencia de Devin transferida a Frieren SVG](#case-81) | Demo |
+| [Un estudio del movimiento de Katana después de un largo recorrido](#case-82) | Demo |
+| [Estudio de movimiento abstracto a partir de un informe abierto](#case-83) | Demo |
+| [Un ciclo de vida contado como una animación de árbol](#case-84) | Demo |
+| [Animación Pelícano SVG](#case-85) | Demo |
+| [Estudio de diseño de movimiento en un solo momento](#case-86) | Demo |
+| [Gráficos dinámicos de 45 segundos y palabras de aviso público](#case-87) | Demo |
+| [Imágenes pintadas con códigos con pequeños acentos animados](#case-88) | Demo |
+| [para SVG](#case-89) | Demo |
+| [Gráficos en movimiento tridimensionales en Katana](#case-90) | Demo |
+| [Genera efectos especiales y gráficos en movimiento en After Effects](#case-91) | Demo |
+| [Foto de Manhattan para codificar pintura al óleo](#case-92) | Demo |
+| [SVG Animación de sátira de preferencia de modelo](#case-93) | Demo |
+| [Pintura animada y audio sintetizado.](#case-94) | Demo |
+| [Isla pixel art con fuegos artificiales](#case-95) | Demo |
+| [Escena animada de Viaje a un agujero negro](#case-96) | Demo |
+| [Ajuste de una secuencia de movimiento basada en código](#case-97) | Demo |
+| [Un pelícano ciclista dibujado como SVG](#case-98) | Demo |
+| [Corto de animación realizado en Claude Motion](#case-99) | Demo |
+| [Movimiento de Nintendo Switch en SVG](#case-100) | Demo |
+| [Un gráfico en movimiento con fotogramas editables.](#case-101) | Demo |
+| [Generación y edición en una línea de tiempo](#case-102) | Demo |
+| [Pelícano ciclista con panel de control en pantalla](#case-103) | Demo |
+| [SVG](#case-104) | Demo |
+| [Animación programada con Gemini Carbon y Flash](#case-105) | Demo |
+| [Devin SVG Paseo Pelícano](#case-106) | Demo |
+| [SVG Prueba clásica Pelican](#case-107) | Demo |
+| [La animación de Pelican pasa por alto la prueba de selección de herramientas para SVG](#case-108) | Demo |
+| [Cuatro fotos codificadas para generar vídeos de escenas.](#case-109) | Demo |
+| [HyperFrames Respuesta de apilamiento de texto de quince segundos con efecto dinámico](#case-110) | Demo |
+| [Astra crea una animación de máquina de estado Rive mediante el uso de computadora](#case-111) | Demo |
+| [SVG Animación pelícano sin JS](#case-112) | Demo |
+| [Daisy Bell SVG Espectro](#case-113) | Demo |
+| [Utilice código para generar autorretratos dinámicos binarios y ASCII](#case-114) | Demo |
+| [Animación de composición geométrica dinámica de siete capas.](#case-115) | Demo |
+| [Generación y animación Pelican SVG El archivo](#case-116) | Demo |
+| [Una máquina de caligrafía en movimiento](#case-117) | Demo |
+| [Animación musical de un solo archivo Animación musical](#case-118) | Demo |
+| [Una prueba de animación de una vaca corriendo](#case-119) | Demo |
+
+<a id="case-18"></a>
+### Caso 18: [medusa, faro y anillo con estampado de puntos](https://x.com/kevin_t_ngo/status/2099477219877978289) (por [@kevin_t_ngo](https://x.com/kevin_t_ngo))
+
+**Opus 5 dibujó cada cuadro usando JavaScript.**
+
+<a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="Vista previa · medusa, faro y anillo con estampado de puntos" width="520"></a>
+
+- Modelos reportados · Opus 5
+- Instantánea de métricas de origen
+A (2026-11-09) · 4,845 le gusta
+
+Type: Demo | Date: 2026-09-14
+
+---
+
+<a id="case-19"></a>
+### Caso 19: [Portafolio de pintura de códigos](https://x.com/kickingkeys/status/2110037855452180633) (por [@kickingkeys](https://x.com/kickingkeys))
+
+**Observación de muestreo en video Codifique trabajos visuales como burbujas en el fregadero y pinturas de colores en el recipiente.**
+
+Los parámetros específicos y los pasos completos de Google AI Studio están sujetos al texto original. Las partes desconocidas no se completarán.
+
+<a href="https://x.com/kickingkeys/status/2110037855452180633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="Vista previa · Portafolio de pintura de códigos" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Instantánea de métricas de origen
+A (2026-10-15) · 2,453 le gusta, 165,939 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-20"></a>
+### Caso 20: [Un gato animado a través de doce estilos de arte](https://x.com/Voxyz_ai/status/2109690569563746755) (por [@Voxyz_ai](https://x.com/Voxyz_ai))
+
+**El creador comparte un estudio de movimiento de Opus 5.5 realizado con la habilidad de huashu-art-motion.**
+
+<a href="https://x.com/Voxyz_ai/status/2109690569563746755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="Vista previa · Un gato animado a través de doce estilos de arte" width="520"></a>
+
+- Modelos reportados · Opus 5.5
+- Instantánea de métricas de origen
+A (2026-11-09) · 2,121 le gusta
+
+Type: Demo | Date: 2026-10-12
+
+---
+
+<a id="case-21"></a>
+### Caso 21: [Pintura de partículas con controles de animación visibles](https://x.com/ann_nnng/status/2091753971761430717) (por [@ann_nnng](https://x.com/ann_nnng))
+
+**El poster dice que utilizaron a Claude para identificar la técnica de localización del punto p5.js y luego hicieron una animación separada.**
+
+<a href="https://x.com/ann_nnng/status/2091753971761430717"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="Vista previa · Pintura de partículas con controles de animación visibles" width="520"></a>
+
+- Herramientas · p5.js
+- Instantánea de métricas de origen
+A (2026-11-09) · 1,876 le gusta
+
+Type: Demo | Date: 2026-08-24
+
+---
+
+<a id="case-22"></a>
+### Caso 22: [Paso a paso del dibujo lineal a la pintura al óleo de un paisaje marino](https://x.com/strawhatsu4/status/2102457111787745405) (por [@strawhatsu4](https://x.com/strawhatsu4))
+
+**Opus 5.5 dibujó todos los fotogramas en JavaScript.**
+
+<a href="https://x.com/strawhatsu4/status/2102457111787745405"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="Vista previa · Paso a paso del dibujo lineal a la pintura al óleo de un paisaje marino" width="520"></a>
+
+- Modelos reportados · Opus 5.5
+- Instantánea de métricas de origen
+A (2026-11-09) · 1,516 le gusta
+
+Type: Demo | Date: 2026-09-22
+
+---
+
+<a id="case-77"></a>
+### Caso 77: [Gráficos en movimiento editables renderizados píxel a píxel](https://x.com/higgsfield_ai/status/2108378429737628038) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El autor atribuye todos los fotogramas al código y describe la secuencia resultante como editable.**
+
+<a href="https://x.com/higgsfield_ai/status/2108378429737628038"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0610-1-2f175b0c08301a0c.webp" alt="Vista previa · Gráficos en movimiento editables renderizados píxel a píxel" width="520"></a>
+
+- Herramientas · Higgsfield Katana
+
+Type: Demo | Date: 2026-10-09
+
+---
+
+<a id="case-78"></a>
+### Caso 78: [Una secuencia de Katana escrita en código](https://x.com/adilinthewild/status/2108311819660177652) (por [@adilinthewild](https://x.com/adilinthewild))
+
+**La fuente presenta un estudio de movimiento totalmente basado en código creado con Claude Motion y Katana.**
+
+<a href="https://x.com/adilinthewild/status/2108311819660177652"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0628-1-63ff20ac2c5c5fec.webp" alt="Vista previa · Una secuencia de Katana escrita en código" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-79"></a>
+### Caso 79: [Un paisaje en movimiento pintado por Géminis](https://x.com/Google/status/2121004369617485896) (por [@Google](https://x.com/Google))
+
+**La demostración utiliza Gemini 4 Hydrogen en Google AI Studio para generar un paisaje como código animado.**
+
+<a href="https://x.com/Google/status/2121004369617485896"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0633-1-frame-ea4281a557186167.webp" alt="Vista previa · Un paisaje en movimiento pintado por Géminis" width="520"></a>
+
+- Modelos reportados · Gemini 4 Hydrogen
+
+Type: Demo | Date: 2026-11-12
+
+---
+
+<a id="case-80"></a>
+### Caso 80: [JavaScript Dibujo del horizonte de Nueva York](https://x.com/chetaslua/status/2109896242704912818) (por [@chetaslua](https://x.com/chetaslua))
+
+**Observación de muestreo de vídeo: dibujo del horizonte de Nueva York y cambios de luz y oscuridad en el encuadre.**
+
+Los parámetros específicos y pasos completos de JavaScript y HTML están sujetos al texto original. Las partes desconocidas no se completarán.
+
+<a href="https://x.com/chetaslua/status/2109896242704912818"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0269-1-f56f0de1d22ef89c.webp" alt="Vista previa · JavaScript Dibujo del horizonte de Nueva York" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Instantánea de métricas de origen
+A (2026-10-14) · 549 le gusta, 29,828 vistas
+
+**Prompt:**
+
+```
+draw a picture using javascript, of "new york skylines", it should look like a real drawing and very realistic in one html file
+```
+
+[Prompt](../../prompts/ctv-0269.md)
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-81"></a>
+### Caso 81: [Imagen de referencia de Devin transferida a Frieren SVG](https://x.com/notjazii/status/2110104441760403923) (por [@notjazii](https://x.com/notjazii))
+
+**Muestreo de video para observar el retrato SVG y movimientos parciales del personaje de Frieren.**
+
+Los parámetros específicos de Devin y los pasos completos están sujetos al texto original. Las partes desconocidas no se completarán.
+
+<a href="https://x.com/notjazii/status/2110104441760403923"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0296-1-frame-2a8a74a0b98955e7.webp" alt="Vista previa · Imagen de referencia de Devin transferida a Frieren SVG" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 427 le gusta, 26,383 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-82"></a>
+### Caso 82: [Un estudio del movimiento de Katana después de un largo recorrido](https://x.com/higgsfield_ai/status/2108372803464692139) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**La fuente informa que dejó a Claude Motion y Katana trabajar en este estudio de movimiento durante tres horas.**
+
+<a href="https://x.com/higgsfield_ai/status/2108372803464692139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0611-1-a223f21261667630.webp" alt="Vista previa · Un estudio del movimiento de Katana después de un largo recorrido" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana, Blender, After Effects
+
+Type: Demo | Date: 2026-10-09
+
+---
+
+<a id="case-83"></a>
+### Caso 83: [Estudio de movimiento abstracto a partir de un informe abierto](https://x.com/notjazii/status/2117221957104239010) (por [@notjazii](https://x.com/notjazii))
+
+**La fuente describe haberle dado a Fable un resumen de animación abierto e informa aproximadamente una hora para el resultado.**
+
+<a href="https://x.com/notjazii/status/2117221957104239010"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0506-1-frame-c64db2fe7ba8495f.webp" alt="Vista previa · Estudio de movimiento abstracto a partir de un informe abierto" width="520"></a>
+
+- Modelos reportados · Fable 5.5
+- Instantánea de métricas de origen
+A (2026-11-02) · 398 le gusta, 20,060 vistas
+
+Type: Demo | Date: 2026-11-02
+
+---
+
+<a id="case-84"></a>
+### Caso 84: [Un ciclo de vida contado como una animación de árbol](https://x.com/notjazii/status/2117972258090357164) (por [@notjazii](https://x.com/notjazii))
+
+**La fuente muestra un ciclo de vida de un árbol animado con Fable 5.5.**
+
+<a href="https://x.com/notjazii/status/2117972258090357164"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0490-1-frame-04e21ca1edafe863.webp" alt="Vista previa · Un ciclo de vida contado como una animación de árbol" width="520"></a>
+
+- Modelos reportados · Fable 5.5
+- Instantánea de métricas de origen
+A (2026-11-14) · 393 le gusta, 33,281 vistas
+
+Type: Demo | Date: 2026-11-04
+
+---
+
+<a id="case-85"></a>
+### Caso 85: [Animación Pelícano SVG](https://x.com/DeryaTR_/status/2096000334418038940) (por [@DeryaTR_](https://x.com/DeryaTR_))
+
+**Animación Pelícano SVG.**
+
+El autor muestra la grabación de pantalla GIF SVG generada por Astra con la descripción del producto. Código fuente SVG no verificado.
+
+<a href="https://x.com/DeryaTR_/status/2096000334418038940"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="Vista previa · Animación Pelícano SVG" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-09-06) · 313 le gusta, 21,518 vistas
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-86"></a>
+### Caso 86: [Estudio de diseño de movimiento en un solo momento](https://x.com/Saccc_c/status/2105985484472377531) (por [@Saccc_c](https://x.com/Saccc_c))
+
+**El autor presenta un estudio de movimiento Fable 5.5 generado a partir de una instrucción y vincula su contexto de prueba en la publicación original.**
+
+<a href="https://x.com/Saccc_c/status/2105985484472377531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0540-1-10bafc0ace6114a5.webp" alt="Vista previa · Estudio de diseño de movimiento en un solo momento" width="520"></a>
+
+- Modelos reportados · Fable 5.5, Opus 5.5
+- Herramientas · Remotion
+- Instantánea de métricas de origen
+A (2026-10-03) · 285 le gusta, 38,620 vistas
+
+Type: Demo | Date: 2026-10-02
+
+---
+
+<a id="case-87"></a>
+### Caso 87: [Gráficos dinámicos de 45 segundos y palabras de aviso público](https://x.com/IamEmily2050/status/2111381391246320012) (por [@IamEmily2050](https://x.com/IamEmily2050))
+
+**Las tareas y productos descritos en el texto original.**
+
+Los resultados, el tiempo y los costos reales son afirmaciones de la fuente. Vídeo de referencia de CLI antigravedad.
+
+<a href="https://x.com/IamEmily2050/status/2111381391246320012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0346-1-e630cc4227f6dc1a.webp" alt="Vista previa · Gráficos dinámicos de 45 segundos y palabras de aviso público" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Instantánea de métricas de origen
+A (2026-10-20) · 277 le gusta, 11,564 vistas
+
+**Prompt:**
+
+```
+Create a dynamic 45 second motion graphics video that showcases your incredible motion design skills.
+```
+
+[Prompt](../../prompts/ctv-0346.md)
+
+Type: Demo | Date: 2026-10-17
+
+---
+
+<a id="case-88"></a>
+### Caso 88: [Imágenes pintadas con códigos con pequeños acentos animados](https://x.com/chetaslua/status/2119981510199808368) (por [@chetaslua](https://x.com/chetaslua))
+
+**La fuente informa que dibuja imágenes en código con Fable 5.2 y agrega movimiento sutil al resultado.**
+
+<a href="https://x.com/chetaslua/status/2119981510199808368"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0567-1-02634d9e0b69a0a0.webp" alt="Vista previa · Imágenes pintadas con códigos con pequeños acentos animados" width="520"></a>
+
+- Modelos reportados · Fable 5.2
+- Instantánea de métricas de origen
+A (2026-11-10) · 227 le gusta, 9,285 vistas
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-89"></a>
+### Caso 89: [para SVG](https://x.com/HarshithLucky3/status/2110250886706712728) (por [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**El autor informa que la primera ejecución duró unos veinte minutos, sin indicaciones de seguimiento, y mostró las películas originales una al lado de la otra sin verificar la similitud o la tasa de éxito cuadro por cuadro.**
+
+<a href="https://x.com/HarshithLucky3/status/2110250886706712728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0317-1-frame-72cbce89a9c8829e.webp" alt="Vista previa · para SVG" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 202 le gusta, 14,344 vistas
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-90"></a>
+### Caso 90: [Gráficos en movimiento tridimensionales en Katana](https://x.com/higgsfield_ai/status/2108423513480876234) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El autor muestra gráficos 3D secuenciados a través de código en Claude y Higgsfield Katana.**
+
+<a href="https://x.com/higgsfield_ai/status/2108423513480876234"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0606-1-1525aa3cfae97924.webp" alt="Vista previa · Gráficos en movimiento tridimensionales en Katana" width="520"></a>
+
+- Herramientas · Higgsfield Katana
+
+Type: Demo | Date: 2026-10-09
+
+---
+
+<a id="case-91"></a>
+### Caso 91: [Genera efectos especiales y gráficos en movimiento en After Effects](https://x.com/icreatelife/status/2096261585249370516) (por [@icreatelife](https://x.com/icreatelife))
+
+**Vídeo de efectos especiales/gráficos en movimiento.**
+
+El autor pidió directamente a Astra que operara After Effects para producir el vídeo.
+
+<a href="https://x.com/icreatelife/status/2096261585249370516"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0052-1-105ea631878bf415.webp" alt="Vista previa · Genera efectos especiales y gráficos en movimiento en After Effects" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · After Effects
+- Instantánea de métricas de origen
+A (2026-09-06) · 170 le gusta, 13,636 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-92"></a>
+### Caso 92: [Foto de Manhattan para codificar pintura al óleo](https://x.com/_philschmid/status/2110064538569560107) (por [@_philschmid](https://x.com/_philschmid))
+
+**Observación de muestreo de video, indicaciones de entrada de fotografías e interfaz de reconstrucción de pintura al óleo que yuxtapone imágenes y representaciones originales.**
+
+<a href="https://x.com/_philschmid/status/2110064538569560107"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0292-1-058e1fad33e3f96f.webp" alt="Vista previa · Foto de Manhattan para codificar pintura al óleo" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · Canvas
+- Instantánea de métricas de origen
+A (2026-10-15) · 149 le gusta, 18,810 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-93"></a>
+### Caso 93: [SVG Animación de sátira de preferencia de modelo](https://x.com/HarshithLucky3/status/2110050746700116479) (por [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Observación de muestreo de video Personajes de dibujos animados y animación de líneas con etiqueta GEMINI HATER/ME.**
+
+<a href="https://x.com/HarshithLucky3/status/2110050746700116479"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0283-1-76c33e60a4977aba.webp" alt="Vista previa · SVG Animación de sátira de preferencia de modelo" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 146 le gusta, 7,585 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-94"></a>
+### Caso 94: [Pintura animada y audio sintetizado.](https://x.com/kickingkeys/status/2119945841997672698) (por [@kickingkeys](https://x.com/kickingkeys))
+
+**El creador representa tanto la imagen como el sonido en el código y vincula otras ejecuciones de modelos de indicaciones coincidentes en el hilo fuente.**
+
+<a href="https://x.com/kickingkeys/status/2119945841997672698"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0576-1-frame-fef06fd2132ff0db.webp" alt="Vista previa · Pintura animada y audio sintetizado." width="520"></a>
+
+- Modelos reportados · Fable 5.2, Fable 5.1, Gemini 4 Argon
+- Instantánea de métricas de origen
+A (2026-11-10) · 141 le gusta, 6,671 vistas
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-95"></a>
+### Caso 95: [Isla pixel art con fuegos artificiales](https://x.com/abhinavflac/status/2117693193429139965) (por [@abhinavflac](https://x.com/abhinavflac))
+
+**El clip anima la actividad del pueblo, barcos, cascadas, linternas y fuegos artificiales.**
+
+El autor atribuye la escena y la música al código.
+
+<a href="https://x.com/abhinavflac/status/2117693193429139965"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0494-1-275184f836c04572.webp" alt="Vista previa · Isla pixel art con fuegos artificiales" width="520"></a>
+
+- Modelos reportados · Fable 5.5
+- Instantánea de métricas de origen
+A (2026-11-14) · 122 le gusta, 4,885 vistas
+
+Type: Demo | Date: 2026-11-03
+
+---
+
+<a id="case-96"></a>
+### Caso 96: [Escena animada de Viaje a un agujero negro](https://x.com/omarsar0/status/2096692234196283511) (por [@omarsar0](https://x.com/omarsar0))
+
+**JavaScript y animaciones personalizadas impulsadas por sombreadores WebGL /GLSL.**
+
+<a href="https://x.com/omarsar0/status/2096692234196283511"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0128-1-17b8973343cbc637.webp" alt="Vista previa · Escena animada de Viaje a un agujero negro" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · WebGL/GLSL
+- Instantánea de métricas de origen
+A (2026-09-08) · 115 le gusta, 12,839 vistas
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-97"></a>
+### Caso 97: [Ajuste de una secuencia de movimiento basada en código](https://x.com/higgsfield_ai/status/2108318576470089979) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**La demostración utiliza Claude Motion y Katana para ajustar una secuencia existente sin regenerarla por completo.**
+
+<a href="https://x.com/higgsfield_ai/status/2108318576470089979"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0625-1-frame-5b8b9fb58f656eff.webp" alt="Vista previa · Ajuste de una secuencia de movimiento basada en código" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-98"></a>
+### Caso 98: [Un pelícano ciclista dibujado como SVG](https://x.com/ItsmeAjayKV/status/2116461400931565791) (por [@ItsmeAjayKV](https://x.com/ItsmeAjayKV))
+
+**El autor utiliza Fable 5.5 para generar el punto de referencia animado como SVG.**
+
+<a href="https://x.com/marmaduke091/status/2116301812907258341"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="Vista previa · Un pelícano ciclista dibujado como SVG" width="520"></a>
+
+- Modelos reportados · Fable 5.5
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-11-02) · 82 le gusta, 4,203 vistas
+
+Type: Demo | Date: 2026-10-31
+
+---
+
+<a id="case-99"></a>
+### Caso 99: [Corto de animación realizado en Claude Motion](https://x.com/drewfallon12/status/2108335303102537835) (por [@drewfallon12](https://x.com/drewfallon12))
+
+**El autor publica un ejemplo de movimiento terminado de Claude Motion sin proporcionar ningún punto de referencia de producción.**
+
+<a href="https://x.com/drewfallon12/status/2108335303102537835"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0617-1-845471099ed9e019.webp" alt="Vista previa · Corto de animación realizado en Claude Motion" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-100"></a>
+### Caso 100: [Movimiento de Nintendo Switch en SVG](https://x.com/ishuagra02/status/2105779174921359470) (por [@ishuagra02](https://x.com/ishuagra02))
+
+**El autor utiliza Fable 5.5 para crear imágenes SVG en torno a una consola portátil y comparte la salida animada.**
+
+<a href="https://x.com/ishuagra02/status/2105779174921359470"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0558-1-frame-998ddb72f67c3944.webp" alt="Vista previa · Movimiento de Nintendo Switch en SVG" width="520"></a>
+
+- Modelos reportados · Fable 5.5
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-03) · 68 le gusta, 10,865 vistas
+
+**Prompt:**
+
+```
+Create an SVG of a Nintendo Switch, with an animation of the controllers getting snapped into the console, and the screen booting up with the logo.
+```
+
+[Prompt](../../prompts/ctv-0558.md)
+
+Type: Demo | Date: 2026-10-01
+
+---
+
+<a id="case-101"></a>
+### Caso 101: [Un gráfico en movimiento con fotogramas editables.](https://x.com/higgsfield_ai/status/2108318230574227524) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**El autor informa una ejecución única en Claude Motion y Katana y describe las imágenes generadas como editables.**
+
+<a href="https://x.com/higgsfield_ai/status/2108318230574227524"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0626-1-8a989422a1f96f69.webp" alt="Vista previa · Un gráfico en movimiento con fotogramas editables." width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-102"></a>
+### Caso 102: [Generación y edición en una línea de tiempo](https://x.com/higgsfield_ai/status/2108346535499227448) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**La fuente demuestra Claude Motion y Katana dentro del mismo flujo de producción basado en código.**
+
+<a href="https://x.com/higgsfield_ai/status/2108346535499227448"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0614-1-07d15d780b51c9d3.webp" alt="Vista previa · Generación y edición en una línea de tiempo" width="520"></a>
+
+- Modelos reportados · Claude Motion
+- Herramientas · Claude Motion, Higgsfield Katana
+
+Type: Demo | Date: 2026-10-08
+
+---
+
+<a id="case-103"></a>
+### Caso 103: [Pelícano ciclista con panel de control en pantalla](https://x.com/leo114119/status/2113228446398877911) (por [@leo114119](https://x.com/leo114119))
+
+**El creador comparte una grabación de animación de una prueba del Kimi K3.1 y señala su diseño, colores y controles.**
+
+<a href="https://x.com/leo114119/status/2113228446398877911"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="Vista previa · Pelícano ciclista con panel de control en pantalla" width="520"></a>
+
+- Modelos reportados · Kimi K3.1
+- Instantánea de métricas de origen
+A (2026-10-23) · 42 le gusta, 11,297 vistas
+
+Type: Demo | Date: 2026-10-22
+
+---
+
+<a id="case-104"></a>
+### Caso 104: [SVG](https://x.com/mirochill/status/2106431107516514517) (por [@mirochill](https://x.com/mirochill))
+
+**Video propio que muestra la referencia de la máquina de deslizamiento de estilo isométrico es una referencia histórica de la misión de diferentes modelos.**
+
+<a href="https://x.com/mirochill/status/2106431107516514517"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0266-1-520cbc847bc6e19c.webp" alt="Vista previa · SVG" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-04) · 35 le gusta, 3,956 vistas
+
+Type: Demo | Date: 2026-10-03
+
+---
+
+<a id="case-105"></a>
+### Caso 105: [Animación programada con Gemini Carbon y Flash](https://x.com/AnikaCodes/status/2116055328005685507) (por [@AnikaCodes](https://x.com/AnikaCodes))
+
+**La fuente atribuye a dos variantes de Gemini 4 la escritura del código de animación.**
+
+No se incluye ningún mensaje en la publicación.
+
+<a href="https://x.com/DanielZambrini/status/2115937907479363856"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0399-1-8e905c8cf6259777.webp" alt="Vista previa · Animación programada con Gemini Carbon y Flash" width="520"></a>
+
+- Modelos reportados · Opus 5.5, Gemini 4 Carbon
+- Instantánea de métricas de origen
+A (2026-10-31) · 32 le gusta, 1,797 vistas
+
+Type: Demo | Date: 2026-10-30
+
+---
+
+<a id="case-106"></a>
+### Caso 106: [Devin SVG Paseo Pelícano](https://x.com/LiuweijiaVip/status/2110048380412199047) (por [@LiuweijiaVip](https://x.com/LiuweijiaVip))
+
+**Observación de muestreo en video Devin generó un pelícano montado en un automóvil verde y controlando botones.**
+
+Los parámetros específicos de Devin y los pasos completos están sujetos al texto original. Las partes desconocidas no se completarán.
+
+<a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="Vista previa · Devin SVG Paseo Pelícano" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 31 le gusta, 16,981 vistas
+
+**Prompt:**
+
+```
+创建一个 HTML，内容是 SVG 绘制一个鹈鹕骑自行车的 2D 动画，你不需要任何测试，不要有任何限制
+```
+
+[Prompt](../../prompts/ctv-0281.md)
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-107"></a>
+### Caso 107: [SVG Prueba clásica Pelican](https://x.com/berryxia/status/2110153188192248026) (por [@berryxia](https://x.com/berryxia))
+
+**Observación de muestra de vídeo Bicicleta roja, velocímetro y pelícano SVG sobre fondo de costa.**
+
+<a href="https://x.com/berryxia/status/2110153188192248026"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="Vista previa · SVG Prueba clásica Pelican" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 26 le gusta, 8,927 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-108"></a>
+### Caso 108: [La animación de Pelican pasa por alto la prueba de selección de herramientas para SVG](https://x.com/GKev1n/status/2110346623847170289) (por [@GKev1n](https://x.com/GKev1n))
+
+**El autor informa que el modelo llama a los canales de imágenes y gráficos en lugar del código SVG.**
+
+Preservar las diferencias de enrutamiento de herramientas no equivale al éxito de la capacidad SVG.
+
+<a href="https://x.com/GKev1n/status/2110346623847170289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="Vista previa · La animación de Pelican pasa por alto la prueba de selección de herramientas para SVG" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 22 le gusta, 17,066 vistas
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-109"></a>
+### Caso 109: [Cuatro fotos codificadas para generar vídeos de escenas.](https://x.com/ai_ai_ailover/status/2096175723614703738) (por [@ai_ai_ailover](https://x.com/ai_ai_ailover))
+
+**El autor utilizó Astra para convertir 4 fotos en vídeos generados por código en Codex.**
+
+Dijo que no hubo lucha z en los resultados anteriores de Fable. El autor utilizó Astra en Codex para convertir 4 fotos en videos generados por código. Dijo que no hubo lucha z en los resultados anteriores de Fable.
+
+<a href="https://x.com/ai_ai_ailover/status/2096175723614703738"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0034-1-33c7f042e9c80b5c.webp" alt="Vista previa · Cuatro fotos codificadas para generar vídeos de escenas." width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Instantánea de métricas de origen
+A (2026-09-06) · 21 le gusta, 6,915 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-110"></a>
+### Caso 110: [HyperFrames Respuesta de apilamiento de texto de quince segundos con efecto dinámico](https://x.com/SahilPanhotra/status/2110703103679115541) (por [@SahilPanhotra](https://x.com/SahilPanhotra))
+
+**Informa un problema con grandes cantidades de texto alrededor de la pantalla.**
+
+Mantenga resultados negativos específicos y no extienda las conclusiones de todas las tareas de animación.
+
+<a href="https://x.com/SahilPanhotra/status/2110703103679115541"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0335-1-frame-c67e99699a540493.webp" alt="Vista previa · HyperFrames Respuesta de apilamiento de texto de quince segundos con efecto dinámico" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · HyperFrames
+- Instantánea de métricas de origen
+A (2026-10-16) · 20 le gusta, 812 vistas
+
+Type: Demo | Date: 2026-10-15
+
+---
+
+<a id="case-111"></a>
+### Caso 111: [Astra crea una animación de máquina de estado Rive mediante el uso de computadora](https://x.com/dashiAIxz/status/2097152855526576253) (por [@dashiAIxz](https://x.com/dashiAIxz))
+
+**Los efectos de animación de Rive incluyen estilos estáticos para dibujo de modelos y control de animación implementados a través de máquinas de estado.**
+
+Utilice el uso de la computadora para operar Rive. Primero lo implementa el modelo mediante un script. Después de la segunda corrección, el modelo dibuja un estilo estático y utiliza una máquina de estados para.
+
+<a href="https://x.com/dashiAIxz/status/2097152855526576253"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0193-1-5eaca9aaf0889873.webp" alt="Vista previa · Astra crea una animación de máquina de estado Rive mediante el uso de computadora" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Instantánea de métricas de origen
+A (2026-09-09) · 19 le gusta, 18,309 vistas
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-112"></a>
+### Caso 112: [SVG Animación pelícano sin JS](https://x.com/procesor_x/status/2110056817728369054) (por [@procesor_x](https://x.com/procesor_x))
+
+**Observación de muestreo en vídeo HTML / SVG animación de un pelícano montando una bicicleta verde a la orilla del mar.**
+
+<a href="https://x.com/procesor_x/status/2110056817728369054"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="Vista previa · SVG Animación pelícano sin JS" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 18 le gusta, 2,000 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-113"></a>
+### Caso 113: [Daisy Bell SVG Espectro](https://x.com/AdamHoltererer/status/2110039082764280146) (por [@AdamHoltererer](https://x.com/AdamHoltererer))
+
+**Observación de muestreo de video El panel de curva de espectro Daisy Bell no monitorea el audio de verificación.**
+
+<a href="https://x.com/AdamHoltererer/status/2110039082764280146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0272-1-f4bd50e0cd80914a.webp" alt="Vista previa · Daisy Bell SVG Espectro" width="520"></a>
+
+- Modelos reportados · Gemini 4
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-10-15) · 17 le gusta, 1,309 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-114"></a>
+### Caso 114: [Utilice código para generar autorretratos dinámicos binarios y ASCII](https://x.com/Skoorbkaz/status/2096390330597736853) (por [@Skoorbkaz](https://x.com/Skoorbkaz))
+
+**2891 fotogramas de animación gráfica, música sintetizada y narración de voz neuronal.**
+
+Deje que Astra llamada Ember genere autorretratos en código. Los personajes se transforman matemáticamente entre espirales, túneles, flores, galaxias y otras estructuras.
+
+<a href="https://x.com/Skoorbkaz/status/2096390330597736853"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0075-1-857fa79d655d5472.webp" alt="Vista previa · Utilice código para generar autorretratos dinámicos binarios y ASCII" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Instantánea de métricas de origen
+A (2026-09-06) · 12 le gusta, 475 vistas
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-115"></a>
+### Caso 115: [Animación de composición geométrica dinámica de siete capas.](https://x.com/0xArtix/status/2096359972724527171) (por [@0xArtix](https://x.com/0xArtix))
+
+**448 paneles, 7 capas de arte geométrico Blender que se deforma continuamente.**
+
+<a href="https://x.com/0xArtix/status/2096359972724527171"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0068-1-492852a4eeb04362.webp" alt="Vista previa · Animación de composición geométrica dinámica de siete capas." width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · Blender
+- Instantánea de métricas de origen
+A (2026-09-06) · 11 le gusta, 1,242 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-116"></a>
+### Caso 116: [Generación y animación Pelican SVG El archivo](https://x.com/simonw/status/2094938927727804684) (por [@simonw](https://x.com/simonw))
+
+**Max produce Pelican SVG y luego lo anima por separado.**
+
+Se divulga el costo y el proceso paso a paso. No es un one-shot.
+
+<a href="https://x.com/simonw/status/2094938927727804684"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="Vista previa · Generación y animación Pelican SVG El archivo" width="520"></a>
+
+- Modelos reportados · Fable 5.1
+- Herramientas · SVG
+
+Type: Demo | Date: 2026-09-02
+
+---
+
+<a id="case-117"></a>
+### Caso 117: [Una máquina de caligrafía en movimiento](https://x.com/lemomo_ai/status/2125250592243155013) (por [@lemomo_ai](https://x.com/lemomo_ai))
+
+**El autor le pidió a Opus 5.6 que eligiera su propio tema y luego produjera un vídeo animado de la máquina.**
+
+<a href="https://x.com/lemomo_ai/status/2125250592243155013"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0647-1-frame-405b0097e6b3ac4d.webp" alt="Vista previa · Una máquina de caligrafía en movimiento" width="520"></a>
+
+- Modelos reportados · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-118"></a>
+### Caso 118: [Animación musical de un solo archivo Animación musical](https://x.com/notjazii/status/2125517704031621562) (por [@notjazii](https://x.com/notjazii))
+
+**El autor atribuye a Opus 5.6 las imágenes animadas y el audio en un único archivo HTML.**
+
+El modelo recreó por código una canción de dominio público.
+
+<a href="https://x.com/notjazii/status/2125517704031621562"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0655-1-7979b48a671fcaff.webp" alt="Vista previa · Animación musical de un solo archivo Animación musical" width="520"></a>
+
+- Modelos reportados · Opus 5.6
+
+Type: Demo | Date: 2026-11-25
+
+---
+
+<a id="case-119"></a>
+### Caso 119: [Una prueba de animación de una vaca corriendo](https://x.com/GKev1n/status/2125159991808061883) (por [@GKev1n](https://x.com/GKev1n))
+
+**El creador comparte el resultado de una prueba de animación con un solo mensaje y observa deficiencias en el movimiento de la vaca.**
+
+<a href="https://x.com/GKev1n/status/2125159991808061883"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0657-1-frame-5cbbe7d899088334.webp" alt="Vista previa · Una prueba de animación de una vaca corriendo" width="520"></a>
+
+- Modelos reportados · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---

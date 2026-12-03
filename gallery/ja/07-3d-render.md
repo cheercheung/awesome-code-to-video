@@ -4,29 +4,815 @@
 
 [映画と製品プロモーションの発売](01-launch-promo.md) · [リポジトリと開発者製品のビデオ](02-dev-product.md) · [説明とチュートリアル](03-explainer.md) · [データとレポートのアニメーション](04-data-report.md) · [ジェネレーティブ アートとモーション グラフィックス](05-generative-motion.md) · [コードレンダリングされた物語短編](06-code-film.md) · [3D および Blender レンダリング](07-3d-render.md) · [広告とスタイルのリメイク](08-remake.md) · [コードと生成されたアセット](09-code-plus-ai-assets.md) · [同じ概要モデルの比較](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/sundarpichai/status/2110059840957768027"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="プレビュー · ピクセルCADが爆発したビデオ映画に変身" width="320"></a><br><a href="../../README_ja.md#case-123"><b>ピクセルCADが爆発したビデオ映画に変身</b></a><br><a href="https://x.com/sundarpichai">@sundarpichai</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/everettfish0408/status/2096765359282061544"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="プレビュー · 3D レーザーカード作成をスキルとしてパッケージ化" width="320"></a><br><a href="../../README_ja.md#case-124"><b>3D レーザーカード作成をスキルとしてパッケージ化</b></a><br><a href="https://x.com/everettfish0408">@everettfish0408</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2119052253982306393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="プレビュー · ライトバルトでカメラを走る" width="320"></a><br><a href="../../README_ja.md#case-125"><b>ライトバルトでカメラを走る</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-07</td><td width="50%" valign="top"><a href="https://x.com/ammaar/status/2110057926799073462"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="プレビュー · 携帯電話制御アルゴンテニス" width="320"></a><br><a href="../../README_ja.md#case-126"><b>携帯電話制御アルゴンテニス</b></a><br><a href="https://x.com/ammaar">@ammaar</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Google/status/2110525636884259180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="プレビュー · 自家製レンダリング パイプラインを備えた純粋な Python デイライト ライブラリ" width="320"></a><br><a href="../../README_ja.md#case-127"><b>自家製レンダリング パイプラインを備えた純粋な Python デイライト ライブラリ</b></a><br><a href="https://x.com/Google">@Google</a> · 2026-10-15</td><td width="50%" valign="top"><a href="https://x.com/xikhar/status/2119966147328299284"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0572-1-frame-15c8444f8c1b02f4.webp" alt="プレビュー · Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました" width="320"></a><br><a href="../../README_ja.md#case-128"><b>Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました</b></a><br><a href="https://x.com/xikhar">@xikhar</a> · 2026-11-10</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Saccc_c/status/2097225315089256814"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0198-1-f498743f6ce6ab2c.webp" alt="プレビュー · ブレンダーで再建された夏宮殿パビリオ" width="320"></a><br><a href="../../README_ja.md#case-129"><b>ブレンダーで再建された夏宮殿パビリオ</b></a><br><a href="https://x.com/Saccc_c">@Saccc_c</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/nemumusitocha/status/2095989696094720158"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0008-1-55c9b6aa5c7a3ddb.webp" alt="プレビュー · Blender 城とビデオ" width="320"></a><br><a href="../../README_ja.md#case-130"><b>Blender 城とビデオ</b></a><br><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · 2026-09-04</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/crystalsssup/status/2113698280991580577"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0460-1-db3d880cd20d51a9.webp" alt="プレビュー · ランダムなチャンジ空港シーン" width="320"></a><br><a href="../../README_ja.md#case-131"><b>ランダムなチャンジ空港シーン</b></a><br><a href="https://x.com/crystalsssup">@crystalsssup</a> · 2026-10-23</td><td width="50%" valign="top"><a href="https://x.com/superalesha/status/2111411889217651196"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0378-1-c5d033f3a72efa4d.webp" alt="プレビュー · Blender および Three.js で構築されたショート" width="320"></a><br><a href="../../README_ja.md#case-132"><b>Blender および Three.js で構築されたショート</b></a><br><a href="https://x.com/superalesha">@superalesha</a> · 2026-10-17</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/dkundel/status/2096297005924729240"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0058-1-7e4d79331854a374.webp" alt="プレビュー · Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする" width="320"></a><br><a href="../../README_ja.md#case-133"><b>Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする</b></a><br><a href="https://x.com/dkundel">@dkundel</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/senthilnayagam/status/2096543077917986823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0097-1-27e72ae341618536.webp" alt="プレビュー · Blender を使用したタージ マハル シーンのレンダリング" width="320"></a><br><a href="../../README_ja.md#case-134"><b>Blender を使用したタージ マハル シーンのレンダリング</b></a><br><a href="https://x.com/senthilnayagam">@senthilnayagam</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield/status/2097116143022669928"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0187-1-1ba2c4c0dd9418e7.webp" alt="プレビュー · 22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建" width="320"></a><br><a href="../../README_ja.md#case-135"><b>22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建</b></a><br><a href="https://x.com/higgsfield">@higgsfield</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/superalesha/status/2111807210976379052"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0371-1-1cd8ab6bdaeacec6.webp" alt="プレビュー · Blender の 32 秒のロケット シーン" width="320"></a><br><a href="../../README_ja.md#case-136"><b>Blender の 32 秒のロケット シーン</b></a><br><a href="https://x.com/superalesha">@superalesha</a> · 2026-10-18</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/DeryaTR_/status/2110166300622471434"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0311-1-3e8a694c61906a85.webp" alt="プレビュー · フュージョン Blender エンタープライズ宇宙船" width="320"></a><br><a href="../../README_ja.md#case-137"><b>フュージョン Blender エンタープライズ宇宙船</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2026-10-14</td><td width="50%" valign="top"><a href="https://x.com/mrblackstudio/status/2097082023990960277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0183-1-9837208486b0e798.webp" alt="プレビュー · 写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します" width="320"></a><br><a href="../../README_ja.md#case-138"><b>写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します</b></a><br><a href="https://x.com/mrblackstudio">@mrblackstudio</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/henry19840301/status/2097588270171660321"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0244-1-frame-2b92ba3783383ffe.webp" alt="プレビュー · GPT-6 Astra を使用してビデオを Three.js シーンに再構築します" width="320"></a><br><a href="../../README_ja.md#case-139"><b>GPT-6 Astra を使用してビデオを Three.js シーンに再構築します</b></a><br><a href="https://x.com/henry19840301">@henry19840301</a> · 2026-09-09</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2119918248955392431"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0588-1-2ab7c41978b2e79e.webp" alt="プレビュー · Blender でのプロシージャル航空機アセンブリ" width="320"></a><br><a href="../../README_ja.md#case-140"><b>Blender でのプロシージャル航空機アセンブリ</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/IsekaiBardGuild/status/2096526691674054700"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0095-1-12cf5d3d6f1d3c90.webp" alt="プレビュー · ビデオのキャラクターと環境を Blender アニメーションに再構築します" width="320"></a><br><a href="../../README_ja.md#case-141"><b>ビデオのキャラクターと環境を Blender アニメーションに再構築します</b></a><br><a href="https://x.com/IsekaiBardGuild">@IsekaiBardGuild</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/YuanA41755085/status/2096632198539710721"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0119-1-ae44df89a5255947.webp" alt="プレビュー · ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します" width="320"></a><br><a href="../../README_ja.md#case-142"><b>ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します</b></a><br><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/KanaWorks_AI/status/2097153139795468365"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0194-1-397de0c45141e21f.webp" alt="プレビュー · Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します" width="320"></a><br><a href="../../README_ja.md#case-143"><b>Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します</b></a><br><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/hanghuang_/status/2121361932456427644"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0565-1-frame-4bfef5e38e11b3b8.webp" alt="プレビュー · ゲーム エンジンを使用しないオープンワールド シティ トレーラー" width="320"></a><br><a href="../../README_ja.md#case-144"><b>ゲーム エンジンを使用しないオープンワールド シティ トレーラー</b></a><br><a href="https://x.com/hanghuang_">@hanghuang_</a> · 2026-11-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/op7418/status/2096077414157922681"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0017-1-082f81adee6d2074.webp" alt="プレビュー · ドーナツモデリングとフロスティング落下表示アニメーション" width="320"></a><br><a href="../../README_ja.md#case-145"><b>ドーナツモデリングとフロスティング落下表示アニメーション</b></a><br><a href="https://x.com/op7418">@op7418</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/blueemi99/status/2096206007193976876"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0043-1-e8c43f4a323addd5.webp" alt="プレビュー · MacBook Pro モデルを生成し、Blender でビデオを作成する" width="320"></a><br><a href="../../README_ja.md#case-146"><b>MacBook Pro モデルを生成し、Blender でビデオを作成する</b></a><br><a href="https://x.com/blueemi99">@blueemi99</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/abhinavflac/status/2110052226844791094"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0286-1-frame-8e453f7dbea9ceec.webp" alt="プレビュー · シングル Python ブラック ホール レンダリング" width="320"></a><br><a href="../../README_ja.md#case-147"><b>シングル Python ブラック ホール レンダリング</b></a><br><a href="https://x.com/abhinavflac">@abhinavflac</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/benedictk__/status/2097004822645837938"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0164-1-bff35ccff8387989.webp" alt="プレビュー · 歴史的データに基づくウィーンのシュテファン大聖堂の再建" width="320"></a><br><a href="../../README_ja.md#case-148"><b>歴史的データに基づくウィーンのシュテファン大聖堂の再建</b></a><br><a href="https://x.com/benedictk__">@benedictk__</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/aicreataro/status/2110148938636611865"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0306-1-7c71a2c93105f80b.webp" alt="プレビュー · Blender Python 音声付きアニメーション" width="320"></a><br><a href="../../README_ja.md#case-149"><b>Blender Python 音声付きアニメーション</b></a><br><a href="https://x.com/aicreataro">@aicreataro</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2097029957130272784"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0172-1-f33daa96a89d518f.webp" alt="プレビュー · ブラック ホール モデルと映画のようなフライバイ" width="320"></a><br><a href="../../README_ja.md#case-150"><b>ブラック ホール モデルと映画のようなフライバイ</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/majidmanzarpour/status/2096133339329536249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0026-1-01c5cf857254ed30.webp" alt="プレビュー · T-rex モデルのバインドとアニメーション" width="320"></a><br><a href="../../README_ja.md#case-151"><b>T-rex モデルのバインドとアニメーション</b></a><br><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/Ananth7e/status/2096159964247277835"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0030-1-frame-5be1b0b58c8294a8.webp" alt="プレビュー · Blender 海で座礁した船のアニメーション" width="320"></a><br><a href="../../README_ja.md#case-152"><b>Blender 海で座礁した船のアニメーション</b></a><br><a href="https://x.com/Ananth7e">@Ananth7e</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/andrestaltz/status/2096552362802315747"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0102-1-e97558c95a92ee0e.webp" alt="プレビュー · Centaur バインディングとアニメーションが失敗しました" width="320"></a><br><a href="../../README_ja.md#case-153"><b>Centaur バインディングとアニメーションが失敗しました</b></a><br><a href="https://x.com/andrestaltz">@andrestaltz</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096441158465683634"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0084-1-edcab769e9a001a0.webp" alt="プレビュー · 1025 個の分解部品で 3D カメラを構築する" width="320"></a><br><a href="../../README_ja.md#case-154"><b>1025 個の分解部品で 3D カメラを構築する</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ashen_one/status/2110192210964521388"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0312-1-f405267ed6613abc.webp" alt="プレビュー · トライポ Blender 飛龍プロセス" width="320"></a><br><a href="../../README_ja.md#case-155"><b>トライポ Blender 飛龍プロセス</b></a><br><a href="https://x.com/ashen_one">@ashen_one</a> · 2026-10-14</td><td width="50%" valign="top"><a href="https://x.com/_satyam_ai/status/2110097633922662752"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0295-1-b44af98b6281e3ec.webp" alt="プレビュー · ミキサー Blender 宇宙ステーション" width="320"></a><br><a href="../../README_ja.md#case-156"><b>ミキサー Blender 宇宙ステーション</b></a><br><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Yuupapa_free/status/2096432585111216201"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0083-1-623a64ef7eb9bd37.webp" alt="プレビュー · Blender を使用して学校内を走る象のアニメーションを作成します" width="320"></a><br><a href="../../README_ja.md#case-157"><b>Blender を使用して学校内を走る象のアニメーションを作成します</b></a><br><a href="https://x.com/Yuupapa_free">@Yuupapa_free</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/harrisonitsme/status/2096143359505269079"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0029-1-ff32ca6d786bf6e2.webp" alt="プレビュー · コーヒー ショップの写真から Blender ローミングへ" width="320"></a><br><a href="../../README_ja.md#case-158"><b>コーヒー ショップの写真から Blender ローミングへ</b></a><br><a href="https://x.com/harrisonitsme">@harrisonitsme</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Asteri_eth/status/2096667808494989579"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0126-1-dcb4b9a0b239fcae.webp" alt="プレビュー · は、基本メッシュからリグバットまでの Blender プロセスを示しています" width="320"></a><br><a href="../../README_ja.md#case-159"><b>は、基本メッシュからリグバットまでの Blender プロセスを示しています</b></a><br><a href="https://x.com/Asteri_eth">@Asteri_eth</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/taiga_aii/status/2096856029657268545"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0140-1-313dd2faeccdba83.webp" alt="プレビュー · 大河キャラクターイラストを3D動画化し、制作過程を記録" width="320"></a><br><a href="../../README_ja.md#case-160"><b>大河キャラクターイラストを3D動画化し、制作過程を記録</b></a><br><a href="https://x.com/taiga_aii">@taiga_aii</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/aiclass_g2/status/2096432472695418931"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0082-1-41562f8493c67ffc.webp" alt="プレビュー · Blender で Strandbeest スタイルの機械式歩行構造を構築する" width="320"></a><br><a href="../../README_ja.md#case-161"><b>Blender で Strandbeest スタイルの機械式歩行構造を構築する</b></a><br><a href="https://x.com/aiclass_g2">@aiclass_g2</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/renoiseai/status/2097250512030892290"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0199-1-ad74ccbb36d26d4b.webp" alt="プレビュー · レノイズと組み合わせた3Dシーンとサウンドトラック" width="320"></a><br><a href="../../README_ja.md#case-162"><b>レノイズと組み合わせた3Dシーンとサウンドトラック</b></a><br><a href="https://x.com/renoiseai">@renoiseai</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/SoyKokii/status/2097451599119749543"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0234-1-fd407aa030bb4880.webp" alt="プレビュー · 写真から踊れる3Dキャラクターを作成" width="320"></a><br><a href="../../README_ja.md#case-163"><b>写真から踊れる3Dキャラクターを作成</b></a><br><a href="https://x.com/SoyKokii">@SoyKokii</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/alexalbert__/status/2094860187743986169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0349-1-5bfaf5bcc403379e.webp" alt="プレビュー · 敷地写真からハウスツアービデオまで" width="320"></a><br><a href="../../README_ja.md#case-164"><b>敷地写真からハウスツアービデオまで</b></a><br><a href="https://x.com/alexalbert__">@alexalbert__</a> · 2026-09-01</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125226204764733481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0643-1-2204379e384df358.webp" alt="プレビュー · 雲上のフェニックス" width="320"></a><br><a href="../../README_ja.md#case-165"><b>雲上のフェニックス</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td><td width="50%" valign="top"><a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0646-1-818faba5c4c9ee96.webp" alt="プレビュー · Python 天文台アニメーション" width="320"></a><br><a href="../../README_ja.md#case-166"><b>Python 天文台アニメーション</b></a><br><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 2026-11-25</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/lucian__03/status/2125364841858953393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0648-1-frame-7bb4f4f26dd8ddbb.webp" alt="プレビュー · 機械式時計の分解アニメーション" width="320"></a><br><a href="../../README_ja.md#case-167"><b>機械式時計の分解アニメーション</b></a><br><a href="https://x.com/lucian__03">@lucian__03</a> · 2026-11-24</td><td width="50%" valign="top"><a href="https://x.com/Mr_Salio/status/2125255537122046339"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0650-1-f55769422a504d40.webp" alt="プレビュー · 氷山のシーン" width="320"></a><br><a href="../../README_ja.md#case-168"><b>氷山のシーン</b></a><br><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 2026-11-24</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0654-1-fb8563d836efa196.webp" alt="プレビュー · 時計の中の小さな世界" width="320"></a><br><a href="../../README_ja.md#case-169"><b>時計の中の小さな世界</b></a><br><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2026-11-24</td></tr>
-</table>
+| ケース | 種別 |
+| --- | --- |
+| [ピクセルCADが爆発したビデオ映画に変身](#case-28) | Demo |
+| [3D レーザーカード作成をスキルとしてパッケージ化](#case-29) | Demo |
+| [ライトバルトでカメラを走る](#case-30) | Demo |
+| [携帯電話制御アルゴンテニス](#case-31) | Demo |
+| [自家製レンダリング パイプラインを備えた純粋な Python デイライト ライブラリ](#case-32) | Demo |
+| [Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました](#case-143) | Demo |
+| [ブレンダーで再建された夏宮殿パビリオ](#case-144) | Demo |
+| [Blender 城とビデオ](#case-145) | Demo |
+| [ランダムなチャンジ空港シーン](#case-146) | Demo |
+| [Blender および Three.js で構築されたショート](#case-147) | Demo |
+| [Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする](#case-148) | Demo |
+| [Blender を使用したタージ マハル シーンのレンダリング](#case-149) | Demo |
+| [22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建](#case-150) | Demo |
+| [Blender の 32 秒のロケット シーン](#case-151) | Demo |
+| [フュージョン Blender エンタープライズ宇宙船](#case-152) | Demo |
+| [写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します](#case-153) | Demo |
+| [GPT-6 Astra を使用してビデオを Three.js シーンに再構築します](#case-154) | Demo |
+| [Blender でのプロシージャル航空機アセンブリ](#case-155) | Demo |
+| [ビデオのキャラクターと環境を Blender アニメーションに再構築します](#case-156) | Demo |
+| [ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します](#case-157) | Demo |
+| [Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します](#case-158) | Demo |
+| [ゲーム エンジンを使用しないオープンワールド シティ トレーラー](#case-159) | Demo |
+| [ドーナツモデリングとフロスティング落下表示アニメーション](#case-160) | Demo |
+| [MacBook Pro モデルを生成し、Blender でビデオを作成する](#case-161) | Demo |
+| [シングル Python ブラック ホール レンダリング](#case-162) | Demo |
+| [歴史的データに基づくウィーンのシュテファン大聖堂の再建](#case-163) | Demo |
+| [Blender Python 音声付きアニメーション](#case-164) | Demo |
+| [ブラック ホール モデルと映画のようなフライバイ](#case-165) | Demo |
+| [T-rex モデルのバインドとアニメーション](#case-166) | Demo |
+| [Blender 海で座礁した船のアニメーション](#case-167) | Demo |
+| [Centaur バインディングとアニメーションが失敗しました](#case-168) | Demo |
+| [1025 個の分解部品で 3D カメラを構築する](#case-169) | Demo |
+| [トライポ Blender 飛龍プロセス](#case-170) | Demo |
+| [ミキサー Blender 宇宙ステーション](#case-171) | Demo |
+| [Blender を使用して学校内を走る象のアニメーションを作成します](#case-172) | Demo |
+| [コーヒー ショップの写真から Blender ローミングへ](#case-173) | Demo |
+| [は、基本メッシュからリグバットまでの Blender プロセスを示しています](#case-174) | Demo |
+| [大河キャラクターイラストを3D動画化し、制作過程を記録](#case-175) | Demo |
+| [Blender で Strandbeest スタイルの機械式歩行構造を構築する](#case-176) | Demo |
+| [レノイズと組み合わせた3Dシーンとサウンドトラック](#case-177) | Demo |
+| [写真から踊れる3Dキャラクターを作成](#case-178) | Demo |
+| [敷地写真からハウスツアービデオまで](#case-179) | Demo |
+| [雲上のフェニックス](#case-180) | Demo |
+| [Python 天文台アニメーション](#case-181) | Demo |
+| [機械式時計の分解アニメーション](#case-182) | Demo |
+| [氷山のシーン](#case-183) | Demo |
+| [時計の中の小さな世界](#case-184) | Demo |
+
+<a id="case-28"></a>
+### ケース 28: [ピクセルCADが爆発したビデオ映画に変身](https://x.com/sundarpichai/status/2110059840957768027) (投稿者 [@sundarpichai](https://x.com/sundarpichai))
+
+**ソースは、原料ピクセルCADから始まり、アニメーションセットアップ、カメラコレオグラフィー、照明、オーディオのためのGemini 4 Argonを使用することを説明しています.**
+
+<a href="https://x.com/sundarpichai/status/2110059840957768027"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="プレビュー · ピクセルCADが爆発したビデオ映画に変身" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-10-15) · 6,945 の「いいね！」, 408,549 再生数
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-29"></a>
+### ケース 29: [3D レーザーカード作成をスキルとしてパッケージ化](https://x.com/everettfish0408/status/2096765359282061544) (投稿者 [@everettfish0408](https://x.com/everettfish0408))
+
+**は、現実世界や漫画の画像をサポートするホログラフィック視差カード作成ツールです。**
+
+画像、視差、レーザー、星の点滅を解体するプロセスが holo-card-studio にカプセル化されています.
+
+<a href="https://x.com/everettfish0408/status/2096765359282061544"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="プレビュー · 3D レーザーカード作成をスキルとしてパッケージ化" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 2,924 の「いいね！」, 277,447 再生数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-30"></a>
+### ケース 30: [ライトバルトでカメラを走る](https://x.com/camperaigg/status/2119052253982306393) (投稿者 [@camperaigg](https://x.com/camperaigg))
+
+**著者はクロード・コードで嵐のシミュレーションを記述し、182分と1757分を報告しています.**
+
+<a href="https://x.com/camperaigg/status/2119052253982306393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="プレビュー · ライトバルトでカメラを走る" width="520"></a>
+
+- 報告されたモデル · Fable 5.5
+- ソースメトリクスのスナップショット (2026-11-14) · 2,198 の「いいね！」, 108,554 再生数
+
+Type: Demo | Date: 2026-11-07
+
+---
+
+<a id="case-31"></a>
+### ケース 31: [携帯電話制御アルゴンテニス](https://x.com/ammaar/status/2110057926799073462) (投稿者 [@ammaar](https://x.com/ammaar))
+
+**ビデオ サンプリング観察: 携帯電話を持って大画面のテニス ゲームと QR コードの接続手順を制御する実際の人物。**
+
+ Three.js の特定のパラメータと完全な手順は、原文の影響を受けます。不明な部分は埋められません.
+
+<a href="https://x.com/ammaar/status/2110057926799073462"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="プレビュー · 携帯電話制御アルゴンテニス" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-10-15) · 1,495 の「いいね！」, 133,148 再生数
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-32"></a>
+### ケース 32: [自家製レンダリング パイプラインを備えた純粋な Python デイライト ライブラリ](https://x.com/Google/status/2110525636884259180) (投稿者 [@Google](https://x.com/Google))
+
+**Googleによると、このモデルは自家製のレイトレーシング、ビデオとオーディオのミキシングツールを作成し、Gemini 3.8 TTSとLyria 3.5の助けを借りてライブラリ紹介ビデオを完成させるために使用されたとのこと.**
+
+<a href="https://x.com/Google/status/2110525636884259180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="プレビュー · 自家製レンダリング パイプラインを備えた純粋な Python デイライト ライブラリ" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Python
+- アセット · 音楽とサウンド (Python)
+- ソースメトリクスのスナップショット (2026-10-15) · 1,362 の「いいね！」, 177,102 再生数
+
+Type: Demo | Date: 2026-10-15
+
+---
+
+<a id="case-143"></a>
+### ケース 143: [Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました](https://x.com/xikhar/status/2119966147328299284) (投稿者 [@xikhar](https://x.com/xikhar))
+
+**Fable 5.2 は、Blender にブガッティ トゥールビヨンを構築しました。**
+
+内部を含むすべてのパーツをモデリングし、映画のようなレンダリングを行いました.
+
+<a href="https://x.com/xikhar/status/2119966147328299284"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0572-1-frame-15c8444f8c1b02f4.webp" alt="プレビュー · Fable 5.2 は Blender でブガッティ トゥールビヨンを構築しました" width="520"></a>
+
+- 報告されたモデル · Fable 5.2
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-11-10) · 1,251 の「いいね！」, 118,802 再生数
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-144"></a>
+### ケース 144: [ブレンダーで再建された夏宮殿パビリオ](https://x.com/Saccc_c/status/2097225315089256814) (投稿者 [@Saccc_c](https://x.com/Saccc_c))
+
+**ソースはパビリオンをモデル化した後、別々のデモ映画を投稿し、アストラとブレンダーを信用する.**
+
+<a href="https://x.com/Saccc_c/status/2097225315089256814"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0198-1-f498743f6ce6ab2c.webp" alt="プレビュー · ブレンダーで再建された夏宮殿パビリオ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 1,055 の「いいね！」, 127,580 再生数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-145"></a>
+### ケース 145: [Blender 城とビデオ](https://x.com/nemumusitocha/status/2095989696094720158) (投稿者 [@nemumusitocha](https://x.com/nemumusitocha))
+
+**Blender 城とビデオ。**
+
+著者はBlender MCPを使用しており、ビデオを含めて1時間かかると主張しています。引用された古い城はオーパスであり、アストラの結果には含まれていません.
+
+<a href="https://x.com/nemumusitocha/status/2095989696094720158"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0008-1-55c9b6aa5c7a3ddb.webp" alt="プレビュー · Blender 城とビデオ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 740 の「いいね！」, 88,909 再生数
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-146"></a>
+### ケース 146: [ランダムなチャンジ空港シーン](https://x.com/crystalsssup/status/2113698280991580577) (投稿者 [@crystalsssup](https://x.com/crystalsssup))
+
+**著者は、Kimi K3.1 ProとBlenderを資産を構築し、空港のシーンを収集し、撮影し、録音するためにクレジットします.**
+
+<a href="https://x.com/crystalsssup/status/2113698280991580577"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0460-1-db3d880cd20d51a9.webp" alt="プレビュー · ランダムなチャンジ空港シーン" width="520"></a>
+
+- 報告されたモデル · Kimi K3.1
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-10-25) · 579 の「いいね！」, 29,367 再生数
+
+Type: Demo | Date: 2026-10-23
+
+---
+
+<a id="case-147"></a>
+### ケース 147: [Blender および Three.js で構築されたショート](https://x.com/superalesha/status/2111411889217651196) (投稿者 [@superalesha](https://x.com/superalesha))
+
+**作成者は、Blender および Three.js ビデオ ワークフローで DeepSeek V4.1 Flash をデモンストレーションします。**
+
+比較コメントは主観的なものです.
+
+<a href="https://x.com/superalesha/status/2111411889217651196"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0378-1-c5d033f3a72efa4d.webp" alt="プレビュー · Blender および Three.js で構築されたショート" width="520"></a>
+
+- 報告されたモデル · DeepSeek V4.1 Flash
+- スタック · Three.js, Blender
+- ソースメトリクスのスナップショット (2026-10-18) · 560 の「いいね！」, 20,502 再生数
+
+Type: Demo | Date: 2026-10-17
+
+---
+
+<a id="case-148"></a>
+### ケース 148: [Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする](https://x.com/dkundel/status/2096297005924729240) (投稿者 [@dkundel](https://x.com/dkundel))
+
+**レンガのデザイン、部品リスト、および 4K デモ。**
+
+ Bricklink Studio を使用して Astra でデザインし、Blender でレンダリング.
+
+<a href="https://x.com/dkundel/status/2096297005924729240"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0058-1-7e4d79331854a374.webp" alt="プレビュー · Bricklink Studio を使用してレンガをデザインし、4K ビデオをレンダリングする" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 436 の「いいね！」, 72,245 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-149"></a>
+### ケース 149: [Blender を使用したタージ マハル シーンのレンダリング](https://x.com/senthilnayagam/status/2096543077917986823) (投稿者 [@senthilnayagam](https://x.com/senthilnayagam))
+
+**タージマハル Blender レンダリング ビデオ.**
+
+<a href="https://x.com/senthilnayagam/status/2096543077917986823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0097-1-27e72ae341618536.webp" alt="プレビュー · Blender を使用したタージ マハル シーンのレンダリング" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 329 の「いいね！」, 43,389 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-150"></a>
+### ケース 150: [22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建](https://x.com/higgsfield/status/2097116143022669928) (投稿者 [@higgsfield](https://x.com/higgsfield))
+
+**ノートルダム大聖堂のモデルとアニメーション。**
+
+ Astra は、Higgsfield プラグインを使用してブロックごとにモデル化およびアニメーション化しました。プラットフォームは 22874 ブロックを使用してレポートします.
+
+<a href="https://x.com/higgsfield/status/2097116143022669928"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0187-1-1ba2c4c0dd9418e7.webp" alt="プレビュー · 22,874 個のビルディング ブロックを使用してノートルダム大聖堂を再建" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 322 の「いいね！」, 17,854 再生数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-151"></a>
+### ケース 151: [Blender の 32 秒のロケット シーン](https://x.com/superalesha/status/2111807210976379052) (投稿者 [@superalesha](https://x.com/superalesha))
+
+**ソースは、16 時間のレンダリングと追加のプレビュー作業を含む、プロンプトからクリップまで 1 日あたりのレポートを作成します.**
+
+<a href="https://x.com/superalesha/status/2111807210976379052"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0371-1-1cd8ab6bdaeacec6.webp" alt="プレビュー · Blender の 32 秒のロケット シーン" width="520"></a>
+
+- 報告されたモデル · DeepSeek V4.1 Flash
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-10-19) · 280 の「いいね！」, 15,079 再生数
+
+Type: Demo | Date: 2026-10-18
+
+---
+
+<a id="case-152"></a>
+### ケース 152: [フュージョン Blender エンタープライズ宇宙船](https://x.com/DeryaTR_/status/2110166300622471434) (投稿者 [@DeryaTR_](https://x.com/DeryaTR_))
+
+**ビデオサンプリング観測 星空のエンタープライズ宇宙船模型。**
+
+モデリング方法や合成されたテーマ音楽は作者の指示に従っているだけです。 Autodesk Fusion、Blender 、および Python の特定のパラメータと完全な手順は、原文の影響を受けます。不明.
+
+<a href="https://x.com/DeryaTR_/status/2110166300622471434"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0311-1-3e8a694c61906a85.webp" alt="プレビュー · フュージョン Blender エンタープライズ宇宙船" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Blender, Python
+- アセット · 音楽とサウンド (python, Python)
+- ソースメトリクスのスナップショット (2026-10-15) · 260 の「いいね！」, 16,986 再生数
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-153"></a>
+### ケース 153: [写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します](https://x.com/mrblackstudio/status/2097082023990960277) (投稿者 [@mrblackstudio](https://x.com/mrblackstudio))
+
+**Blender モデルと OP-XY シンセサイザーのアニメーション シーン。**
+
+ MCP Blender によって制御される Astra に 6 枚の写真と 1 つの参考ビデオを提供します。著者は再構成されたモデルとアニメーション シーンを示しています.
+
+<a href="https://x.com/mrblackstudio/status/2097082023990960277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0183-1-9837208486b0e798.webp" alt="プレビュー · 写真とビデオに基づいて Blender で OP-XY を再構築してアニメーション化します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 218 の「いいね！」, 8,643 再生数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-154"></a>
+### ケース 154: [GPT-6 Astra を使用してビデオを Three.js シーンに再構築します](https://x.com/henry19840301/status/2097588270171660321) (投稿者 [@henry19840301](https://x.com/henry19840301))
+
+**Three.js の再構築結果 (ジオメトリ、マテリアル、ライト、モーションを含む).**
+
+<a href="https://x.com/henry19840301/status/2097588270171660321"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0244-1-frame-2b92ba3783383ffe.webp" alt="プレビュー · GPT-6 Astra を使用してビデオを Three.js シーンに再構築します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-09-10) · 166 の「いいね！」, 11,281 再生数
+
+Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-155"></a>
+### ケース 155: [Blender でのプロシージャル航空機アセンブリ](https://x.com/higgsfield_ai/status/2119918248955392431) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**作成者はコードでアセンブリをモデリングすることを報告し、部品在庫とフィルム概要の関係を説明します.**
+
+<a href="https://x.com/higgsfield_ai/status/2119918248955392431"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0588-1-2ab7c41978b2e79e.webp" alt="プレビュー · Blender でのプロシージャル航空機アセンブリ" width="520"></a>
+
+- 報告されたモデル · Fable 5.2
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-11-10) · 149 の「いいね！」, 10,281 再生数
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-156"></a>
+### ケース 156: [ビデオのキャラクターと環境を Blender アニメーションに再構築します](https://x.com/IsekaiBardGuild/status/2096526691674054700) (投稿者 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+
+**環境モデル、3 つのビュー、バインディング文字とビデオ再生。**
+
+ Astra は 3 つのビューを抽出して環境を構築します。 Tripo はキャラクターを生成します。アストラが拘束してあのシーンを再現.
+
+<a href="https://x.com/IsekaiBardGuild/status/2096526691674054700"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0095-1-12cf5d3d6f1d3c90.webp" alt="プレビュー · ビデオのキャラクターと環境を Blender アニメーションに再構築します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 129 の「いいね！」, 17,760 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-157"></a>
+### ケース 157: [ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します](https://x.com/YuanA41755085/status/2096632198539710721) (投稿者 [@YuanA41755085](https://x.com/YuanA41755085))
+
+**は、15 秒間の 5 ショットのサスペンス クリップで、下降門を渡る 2 人の人物を中心としたダイナミックな白いモデルです。**
+
+アストラはBlenderを操作してダイナミックなホワイトモデルを形成します。ビデオ生成では、男性と女性のキャラクターメイク写真とシーンスタイル図を組み合わせて動きを制御し、.
+
+<a href="https://x.com/YuanA41755085/status/2096632198539710721"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0119-1-ae44df89a5255947.webp" alt="プレビュー · ダイナミックな白いモデルを使用して、サスペンス短編映画「The Last Second」の 5 ショットのストーリーボードを制御します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 120 の「いいね！」, 19,991 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-158"></a>
+### ケース 158: [Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します](https://x.com/KanaWorks_AI/status/2097153139795468365) (投稿者 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+
+**レンダリングされたフラワー ショップの分解図アニメーションと編集可能な Blender 3D プロジェクト ファイル.**
+
+<a href="https://x.com/KanaWorks_AI/status/2097153139795468365"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0194-1-397de0c45141e21f.webp" alt="プレビュー · Blender MCP を使用してフラワーハウスの分解図アニメーションを作成します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 106 の「いいね！」, 3,716 再生数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-159"></a>
+### ケース 159: [ゲーム エンジンを使用しないオープンワールド シティ トレーラー](https://x.com/hanghuang_/status/2121361932456427644) (投稿者 [@hanghuang_](https://x.com/hanghuang_))
+
+**著者は、Blender でセット、キャラクター、車をコーディングし、4K トレーラーをレンダリングしたと報告しています.**
+
+<a href="https://x.com/hanghuang_/status/2121361932456427644"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0565-1-frame-4bfef5e38e11b3b8.webp" alt="プレビュー · ゲーム エンジンを使用しないオープンワールド シティ トレーラー" width="520"></a>
+
+- 報告されたモデル · Fable 5.2
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-11-14) · 87 の「いいね！」, 4,589 再生数
+
+Type: Demo | Date: 2026-11-13
+
+---
+
+<a id="case-160"></a>
+### ケース 160: [ドーナツモデリングとフロスティング落下表示アニメーション](https://x.com/op7418/status/2096077414157922681) (投稿者 [@op7418](https://x.com/op7418))
+
+**著者は、まず Astra を使用して Blender でドーナツ モデルを約 10 分間レンダリングし、次にビデオを見せて、霜が降りるアニメーションとカメラの動きを確認するように依頼しました。**
+
+著者はまず Astra を使用して Blender でドーナツ モデルを約 10 分間レンダリングし、その後ビデオを見せるように依頼しました.
+
+<a href="https://x.com/op7418/status/2096077414157922681"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0017-1-082f81adee6d2074.webp" alt="プレビュー · ドーナツモデリングとフロスティング落下表示アニメーション" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 86 の「いいね！」, 275,164 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-161"></a>
+### ケース 161: [MacBook Pro モデルを生成し、Blender でビデオを作成する](https://x.com/blueemi99/status/2096206007193976876) (投稿者 [@blueemi99](https://x.com/blueemi99))
+
+**MacBook Pro モデルとデモ フィルム。**
+
+著者はアストラにビデオのモデリングと生成を依頼しました.
+
+<a href="https://x.com/blueemi99/status/2096206007193976876"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0043-1-e8c43f4a323addd5.webp" alt="プレビュー · MacBook Pro モデルを生成し、Blender でビデオを作成する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 82 の「いいね！」, 4,573 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-162"></a>
+### ケース 162: [シングル Python ブラック ホール レンダリング](https://x.com/abhinavflac/status/2110052226844791094) (投稿者 [@abhinavflac](https://x.com/abhinavflac))
+
+**ブラックホールや降着輪、星空の変化をクローズアップして観察するビデオ。**
+
+ Python の特定のパラメータと完全な手順は、原文の影響を受けます。不明な部分は埋められません.
+
+<a href="https://x.com/abhinavflac/status/2110052226844791094"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0286-1-frame-8e453f7dbea9ceec.webp" alt="プレビュー · シングル Python ブラック ホール レンダリング" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Python
+- ソースメトリクスのスナップショット (2026-10-15) · 67 の「いいね！」, 3,099 再生数
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-163"></a>
+### ケース 163: [歴史的データに基づくウィーンのシュテファン大聖堂の再建](https://x.com/benedictk__/status/2097004822645837938) (投稿者 [@benedictk__](https://x.com/benedictk__))
+
+**Blender の資料に基づいて説教壇の 6 つの尖塔を配置したシーン。**
+
+アストラは写真とビデオから 1946 年の文書を探し始めました。 98 ページの 6 つの尖塔の説明はモデリング コードで引用されました.
+
+<a href="https://x.com/benedictk__/status/2097004822645837938"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0164-1-bff35ccff8387989.webp" alt="プレビュー · 歴史的データに基づくウィーンのシュテファン大聖堂の再建" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 65 の「いいね！」, 3,752 再生数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-164"></a>
+### ケース 164: [Blender Python 音声付きアニメーション](https://x.com/aicreataro/status/2110148938636611865) (投稿者 [@aicreataro](https://x.com/aicreataro))
+
+**ビデオサンプリング観察 抽象的な球と線のアニメーション Blender インターフェースの詳細はサンプルには表示されていません。**
+
+ Blender および Python の特定のパラメータと完全な手順は、原文の影響を受けます。不明な部分は埋められません.
+
+<a href="https://x.com/aicreataro/status/2110148938636611865"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0306-1-7c71a2c93105f80b.webp" alt="プレビュー · Blender Python 音声付きアニメーション" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Blender, Python
+- ソースメトリクスのスナップショット (2026-10-15) · 62 の「いいね！」, 3,833 再生数
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-165"></a>
+### ケース 165: [ブラック ホール モデルと映画のようなフライバイ](https://x.com/higgsfield_ai/status/2097029957130272784) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**ブラック ホール 3D シーンとヒッグスフィールド フィルム。**
+
+アストラは Blender モデルを構築し、ヒッグスフィールドはフィルム処理を完了しました.
+
+<a href="https://x.com/higgsfield_ai/status/2097029957130272784"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0172-1-f33daa96a89d518f.webp" alt="プレビュー · ブラック ホール モデルと映画のようなフライバイ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 59 の「いいね！」, 10,673 再生数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-166"></a>
+### ケース 166: [T-rex モデルのバインドとアニメーション](https://x.com/majidmanzarpour/status/2096133339329536249) (投稿者 [@majidmanzarpour](https://x.com/majidmanzarpour))
+
+**Tripo は、Astra によってリグおよびアニメーション化された T-Rex モデルを作成し、 Three.js を使用してレンダリングしました。**
+
+ Tripo によって作成された T-Rex モデルは、Astra によってリギングおよびアニメーション化され、Three.js を使用してレンダリングされました.
+
+<a href="https://x.com/majidmanzarpour/status/2096133339329536249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0026-1-01c5cf857254ed30.webp" alt="プレビュー · T-rex モデルのバインドとアニメーション" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-09-06) · 57 の「いいね！」, 2,533 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-167"></a>
+### ケース 167: [Blender 海で座礁した船のアニメーション](https://x.com/Ananth7e/status/2096159964247277835) (投稿者 [@Ananth7e](https://x.com/Ananth7e))
+
+**作者は、Medium ファイルで、Blender MCP モデリングとアニメーションを通じて海に座礁したアストラ船を生成するよう要求しました。**
+
+約40分かかりました。作者は、Medium ファイルで、 Blender MCP を通じてモデル化およびアニメーション化された、海に座礁した船、Astra を生成するようリクエストしました.
+
+<a href="https://x.com/Ananth7e/status/2096159964247277835"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0030-1-frame-5be1b0b58c8294a8.webp" alt="プレビュー · Blender 海で座礁した船のアニメーション" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 56 の「いいね！」, 2,614 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-168"></a>
+### ケース 168: [Centaur バインディングとアニメーションが失敗しました](https://x.com/andrestaltz/status/2096552362802315747) (投稿者 [@andrestaltz](https://x.com/andrestaltz))
+
+**アニメーションの試行がターゲット参照と一致しません。**
+
+ Astra High を使用して Blender 出力とリファレンス ビデオを並べる.
+
+<a href="https://x.com/andrestaltz/status/2096552362802315747"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0102-1-e97558c95a92ee0e.webp" alt="プレビュー · Centaur バインディングとアニメーションが失敗しました" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 53 の「いいね！」, 20,842 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-169"></a>
+### ケース 169: [1025 個の分解部品で 3D カメラを構築する](https://x.com/higgsfield_ai/status/2096441158465683634) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**は、カメラ アニメーション用に 1025 個のモデル化されたオブジェクトに分類できます。**
+
+ Higgsfield による Blender でのアストラのモデリングとアニメーション化.
+
+<a href="https://x.com/higgsfield_ai/status/2096441158465683634"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0084-1-edcab769e9a001a0.webp" alt="プレビュー · 1025 個の分解部品で 3D カメラを構築する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 48 の「いいね！」, 7,326 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-170"></a>
+### ケース 170: [トライポ Blender 飛龍プロセス](https://x.com/ashen_one/status/2110192210964521388) (投稿者 [@ashen_one](https://x.com/ashen_one))
+
+**ビデオサンプリング観察: 飛竜モデルの動き、翼、海岸。**
+
+ Tripo メッシュと Blender のアクションは作者の指示に従って連鎖します。 Tripo 3D ブラウザ コントロール、Blender MCP 。特定のパラメータと完全な手順は、元のテキストに準拠します。不明な部分は埋められません.
+
+<a href="https://x.com/ashen_one/status/2110192210964521388"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0312-1-f405267ed6613abc.webp" alt="プレビュー · トライポ Blender 飛龍プロセス" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-10-15) · 43 の「いいね！」, 4,253 再生数
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-171"></a>
+### ケース 171: [ミキサー Blender 宇宙ステーション](https://x.com/_satyam_ai/status/2110097633922662752) (投稿者 [@_satyam_ai](https://x.com/_satyam_ai))
+
+**地球上のリング状の宇宙ステーションとキャビンのビデオサンプリング観察。**
+
+ Mixar および Blender の特定のパラメーターと完全な手順は、原文の影響を受けます。不明な部分は埋められません.
+
+<a href="https://x.com/_satyam_ai/status/2110097633922662752"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0295-1-b44af98b6281e3ec.webp" alt="プレビュー · ミキサー Blender 宇宙ステーション" width="520"></a>
+
+- 報告されたモデル · Gemini 4
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-10-15) · 41 の「いいね！」, 2,550 再生数
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-172"></a>
+### ケース 172: [Blender を使用して学校内を走る象のアニメーションを作成します](https://x.com/Yuupapa_free/status/2096432585111216201) (投稿者 [@Yuupapa_free](https://x.com/Yuupapa_free))
+
+**15 秒の学校ランニング アニメーション。**
+
+アストラに、Blender を使用して学校内にランニング ピクトグラムを作成するコマンドを与えます。著者はグラフィックが 5.6 よりも優れていると考えています.
+
+<a href="https://x.com/Yuupapa_free/status/2096432585111216201"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0083-1-623a64ef7eb9bd37.webp" alt="プレビュー · Blender を使用して学校内を走る象のアニメーションを作成します" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 38 の「いいね！」, 6,621 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-173"></a>
+### ケース 173: [コーヒー ショップの写真から Blender ローミングへ](https://x.com/harrisonitsme/status/2096143359505269079) (投稿者 [@harrisonitsme](https://x.com/harrisonitsme))
+
+**著者はアストラコーヒーショップの写真を撮りました。**
+
+木製の天井、ライトストリップ、ロースター、棚、植物を再建しました。 15 秒の垂直画面ツアーと編集可能な Blender プロジェクトを生成しました。修復の程度はまだ改善する必要があることを認識しています。アストラ号の著者の写真.
+
+<a href="https://x.com/harrisonitsme/status/2096143359505269079"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0029-1-ff32ca6d786bf6e2.webp" alt="プレビュー · コーヒー ショップの写真から Blender ローミングへ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 29 の「いいね！」, 10,079 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-174"></a>
+### ケース 174: [は、基本メッシュからリグバットまでの Blender プロセスを示しています](https://x.com/Asteri_eth/status/2096667808494989579) (投稿者 [@Asteri_eth](https://x.com/Asteri_eth))
+
+**スカルプト、テクスチャリング、レンダリング、アニメーション化されたコウモリ。**
+
+情報筋によると、Astra はベース メッシュから連続 60 秒で完了したとのこと.
+
+<a href="https://x.com/Asteri_eth/status/2096667808494989579"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0126-1-dcb4b9a0b239fcae.webp" alt="プレビュー · は、基本メッシュからリグバットまでの Blender プロセスを示しています" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 28 の「いいね！」, 973 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-175"></a>
+### ケース 175: [大河キャラクターイラストを3D動画化し、制作過程を記録](https://x.com/taiga_aii/status/2096856029657268545) (投稿者 [@taiga_aii](https://x.com/taiga_aii))
+
+**は、大河キャラクターをベースにした Blender 3D ビデオの制作過程を録画し、字幕を編集したものです。**
+
+ Astra はコンピューターを使用して Blender を操作し、画面録画、編集、字幕を同時に必要とするキャラクター イラストを提供します。著者はこう言いました、.
+
+<a href="https://x.com/taiga_aii/status/2096856029657268545"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0140-1-313dd2faeccdba83.webp" alt="プレビュー · 大河キャラクターイラストを3D動画化し、制作過程を記録" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-08) · 28 の「いいね！」, 1,157 再生数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-176"></a>
+### ケース 176: [Blender で Strandbeest スタイルの機械式歩行構造を構築する](https://x.com/aiclass_g2/status/2096432472695418931) (投稿者 [@aiclass_g2](https://x.com/aiclass_g2))
+
+**テオ・ヤンセン・ストランドビーストをモデルにした3Dメカニカルアニメーション。**
+
+この構造を Blender で作成できるかどうか Astra に問い合わせて、デモンストレーションを受けてください.
+
+<a href="https://x.com/aiclass_g2/status/2096432472695418931"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0082-1-41562f8493c67ffc.webp" alt="プレビュー · Blender で Strandbeest スタイルの機械式歩行構造を構築する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-06) · 17 の「いいね！」, 3,951 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-177"></a>
+### ケース 177: [レノイズと組み合わせた3Dシーンとサウンドトラック](https://x.com/renoiseai/status/2097250512030892290) (投稿者 [@renoiseai](https://x.com/renoiseai))
+
+**ソースは、Astra、Blender、およびRenoiseコマンドラインワークフローを使用した短いテキストから作られたクリップを紹介しています.**
+
+<a href="https://x.com/renoiseai/status/2097250512030892290"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0199-1-ad74ccbb36d26d4b.webp" alt="プレビュー · レノイズと組み合わせた3Dシーンとサウンドトラック" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-09) · 16 の「いいね！」, 1,072 再生数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-178"></a>
+### ケース 178: [写真から踊れる3Dキャラクターを作成](https://x.com/SoyKokii/status/2097451599119749543) (投稿者 [@SoyKokii](https://x.com/SoyKokii))
+
+**動いたり、表情を変えたり、踊ったりできる3Dキャラクターモデル。**
+
+ Blender でキャラクターとリグを構築してアニメーション化する.
+
+<a href="https://x.com/SoyKokii/status/2097451599119749543"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0234-1-fd407aa030bb4880.webp" alt="プレビュー · 写真から踊れる3Dキャラクターを作成" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-09-10) · 14 の「いいね！」, 518 再生数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-179"></a>
+### ケース 179: [敷地写真からハウスツアービデオまで](https://x.com/alexalbert__/status/2094860187743986169) (投稿者 [@alexalbert__](https://x.com/alexalbert__))
+
+**チームによると、Fable 5.1 は土地の写真から始まり、家のデザインとレンダリングを行った後、コードを通じて映画のようなツアーを生成します。**
+
+具体的な工具や寸法精度は明らかにされていない.
+
+<a href="https://x.com/alexalbert__/status/2094860187743986169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0349-1-5bfaf5bcc403379e.webp" alt="プレビュー · 敷地写真からハウスツアービデオまで" width="520"></a>
+
+- 報告されたモデル · Fable 5.1
+
+Type: Demo | Date: 2026-09-01
+
+---
+
+<a id="case-180"></a>
+### ケース 180: [雲上のフェニックス](https://x.com/chetaslua/status/2125226204764733481) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**Opus 5.6 はこれを純粋なコードで作成しました。**
+
+教えてください、これはアニメに値しないのか、ビデオジェネレーションに値しないのか.
+
+<a href="https://x.com/chetaslua/status/2125226204764733481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0643-1-2204379e384df358.webp" alt="プレビュー · 雲上のフェニックス" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-181"></a>
+### ケース 181: [Python 天文台アニメーション](https://x.com/LeeLinAI123/status/2125403314221142191) (投稿者 [@LeeLinAI123](https://x.com/LeeLinAI123))
+
+**Claude Opus 5.6 は、これのすべてのフレームを Python で描画しました。**
+
+画像またはビデオモデルなし.
+
+<a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0646-1-818faba5c4c9ee96.webp" alt="プレビュー · Python 天文台アニメーション" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+- スタック · Python
+
+Type: Demo | Date: 2026-11-25
+
+---
+
+<a id="case-182"></a>
+### ケース 182: [機械式時計の分解アニメーション](https://x.com/lucian__03/status/2125364841858953393) (投稿者 [@lucian__03](https://x.com/lucian__03))
+
+**クリップは、スケルトン時計を分離して再組み立てし、ギアとスプリングを表示します。**
+
+レンダリングの詳細はソースアカウントに限定されます.
+
+<a href="https://x.com/lucian__03/status/2125364841858953393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0648-1-frame-7bb4f4f26dd8ddbb.webp" alt="プレビュー · 機械式時計の分解アニメーション" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-183"></a>
+### ケース 183: [氷山のシーン](https://x.com/Mr_Salio/status/2125255537122046339) (投稿者 [@Mr_Salio](https://x.com/Mr_Salio))
+
+**Opus 5.6 はビデオ世代を殺しています。**
+
+すべては純粋なコードであり、Opus 5.6 / Claude 次のモデルによって完全にスクラッチから構築されています。このままでは、今後数か月以内に、ビデオ生成モデルさえ必要なくなるかもしれません。すべてはコードから行われるでしょう.
+
+<a href="https://x.com/Mr_Salio/status/2125255537122046339"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0650-1-f55769422a504d40.webp" alt="プレビュー · 氷山のシーン" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-184"></a>
+### ケース 184: [時計の中の小さな世界](https://x.com/RezAIT00/status/2125285225769164985) (投稿者 [@RezAIT00](https://x.com/RezAIT00))
+
+**ソースは、Opus 5.6 でアニメーション化されたミニチュア時計のシーンを表示し、50 分間の実行をレポートします.**
+
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0654-1-fb8563d836efa196.webp" alt="プレビュー · 時計の中の小さな世界" width="520"></a>
+
+- 報告されたモデル · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---

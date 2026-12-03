@@ -7,6 +7,7 @@
   "media_policy": "representative-visual",
   "video_playback": "original-post",
   "localization_fallback": "block",
+  "content_placement": "full-category-galleries-with-readme-selection",
   "locales": [
     "en",
     "es",

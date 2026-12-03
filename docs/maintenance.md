@@ -1,6 +1,6 @@
 # Maintaining the collection
 
-[The case data](../data/cases.json) is the canonical public inventory. The CSV is a compact export, the eleven READMEs carry the same case sequence, and the galleries group the same cases by subject. New public case numbers are appended and existing numbers are kept stable.
+[The case data](../data/cases.json) is the canonical public inventory. The CSV is a compact export, the eleven READMEs carry the same featured case sequence, and each language offers the full case inventory grouped into category galleries. New public case numbers are appended and existing numbers are kept stable.
 
 ## Review a source
 
@@ -13,7 +13,7 @@
 
 ## Update the catalog
 
-Keep the numeric case anchor, the source-linked heading, a practical takeaway, evidence notes and the Type and Date line. Retain the English type value across translations. Match the Menu, locale headings, author link, gallery entry and optional prompt path with the case data. Update the source ID index and CSV when you add a case.
+Keep the numeric case anchor, the source-linked heading, a practical takeaway, evidence notes and the Type and Date line. Retain the English type value across translations. Match each gallery Menu, locale heading, author link and optional prompt path with the case data. Keep the featured selection in the same order across the README editions. Update the source ID index and CSV when you add a case.
 
 Use the canonical language order in the README badges. Translate titles and visible prose and preserve source URLs, media references, stable anchors, dates and exact prompt bytes.
 

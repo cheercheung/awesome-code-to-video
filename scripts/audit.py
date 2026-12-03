@@ -37,6 +37,9 @@ def check_inventory(data, rows):
     require(len({r["id"] for r in rows}) == len(rows), "Duplicate candidate identifier")
     require(len({r["source_post_id"] for r in rows}) == len(rows), "Duplicate source post")
     require(data["published_count"] == len(rows), "Published count differs from inventory")
+    featured = [row for row in rows if row["featured"]]
+    require(data["featured_count"] == len(featured) and featured == rows[:len(featured)],
+            "Featured inventory or numbering differs from the published catalog")
     require(data["categories"] == dict(Counter(row["category"] for row in rows)), "Category counts differ from inventory")
     for row in rows:
         post = POST.fullmatch(row["source_url"])
@@ -64,19 +67,34 @@ def check_inventory(data, rows):
         require(all(line[k] == str(row[k] or "") for k in line),
                 f'CSV differs from inventory on {row["id"]}')
 
-def check_readme(path, lang, rows, banner):
+def check_readme(path, lang, rows, banner, full_count):
     text = path.read_text()
     raw = FENCE.sub("", text)
-    numbers = [str(row["number"]) for row in rows]
     require(text.startswith('<div align="center">') and f'src="{banner}"' in text,
             f"{path.name}: shared centered banner missing")
     require(BADGES.findall(text) == README_FILES, f"{path.name}: language badge order")
     require("[!NOTE]" in text and text.index("[!NOTE]") < text.index('id="quick-start"') < text.index('id="case-1"'),
             f"{path.name}: overview and quick start order")
+    check_case_page(path, lang, rows)
+    require(f"**{full_count}**" in text[:text.index('id="quick-start"')]
+            and f"**{len(rows)}**" in text[:text.index('id="quick-start"')], f"{path.name}: overview counts")
+    end = raw[raw.index('id="acknowledge"'):]
+    credit = [line for line in end.splitlines() if line.startswith("[@")]
+    require(len(credit)==1, f"{path.name}: creator credit is not a single paragraph")
+    posted_creators = {r["author_handle"] for r in rows}
+    playback_creators = {"@"+POST.fullmatch(m["play_at"])[1] for r in rows for m in r["media"]
+                         if POST.fullmatch(m["play_at"])[1] != "i"}
+    expected_credits = Counter(posted_creators | playback_creators)
+    require(Counter(re.findall(r'\[(@[A-Za-z0-9_]+)\]', credit[0]))==expected_credits,
+            f"{path.name}: creator credit coverage")
+
+def check_case_page(path, lang, rows):
+    text = path.read_text()
+    raw = FENCE.sub("", text)
+    numbers = [str(row["number"]) for row in rows]
     markdown = list(CASE.finditer(raw))
     require([x[1] for x in markdown] == numbers, f"{path.name}: case IDs or source heading grammar")
     require(CASES_IN_MENU.findall(raw) == [(x[2],x[1]) for x in markdown], f"{path.name}: case Menu title or ID mismatch")
-    require(f"**{len(rows)}**" in text[:text.index('id="quick-start"')], f"{path.name}: overview count")
     for row,head in zip(rows,markdown):
         item=f'{path.name} Case {head[1]}'
         require(head.groups()[2:] == (row["source_url"], row["author_handle"], row["author_url"]), f"{item}: source and author")
@@ -92,24 +110,14 @@ def check_readme(path, lang, rows, banner):
                 f"{item}: original playback URLs differ from inventory")
     require(PROMPT_BYTES.findall(text) == [x["prompt_text"] for x in rows if x["prompt_text"]],
             f"{path.name}: prompt bytes or ordering changed")
-    end = raw[raw.index('id="acknowledge"'):]
-    credit = [line for line in end.splitlines() if line.startswith("[@")]
-    require(len(credit)==1, f"{path.name}: creator credit is not a single paragraph")
-    posted_creators = {r["author_handle"] for r in rows}
-    playback_creators = {"@"+POST.fullmatch(m["play_at"])[1] for r in rows for m in r["media"]
-                         if POST.fullmatch(m["play_at"])[1] != "i"}
-    expected_credits = Counter(posted_creators | playback_creators)
-    require(Counter(re.findall(r'\[(@[A-Za-z0-9_]+)\]', credit[0]))==expected_credits,
-            f"{path.name}: creator credit coverage")
 
 def check_gallery(lang, categories, rows):
     for category, count in categories.items():
         path = gallery_path(category,lang)
-        text = path.read_text()
-        group = [r for r in rows if r["category"]==category]
-        require(len(group)==count, f'{path}: invalid data count')
-        require(IMAGES.findall(text)==[row["media"][0]["preview_url"] for row in group],f'{path}: case preview coverage')
-        require(re.findall(r'#case-(\d+)"',text)==[str(row["number"]) for row in group],f'{path}: case anchor coverage')
+        group = [r for r in rows if r["category"] == category]
+        require(len(group) == count, f"{path}: invalid data count")
+        check_case_page(path, lang, group)
+
 
 def check_links(files):
     indices = {}
@@ -138,12 +146,13 @@ def main():
     presentation = json.loads((ROOT/"data/presentation.json").read_text())
     check_inventory(data,rows)
     require(set(p.name for p in ROOT.glob("README*.md")) == set(README_FILES), "Incorrect collection of README editions")
+    featured = [row for row in rows if row["featured"]]
     for lang,name in zip(LOCALES,README_FILES):
-        check_readme(ROOT/name,lang,rows,presentation["banner_url"])
+        check_readme(ROOT/name, lang, featured, presentation["banner_url"],len(rows))
         check_gallery(lang,data["categories"],rows)
     links = check_links(sorted(ROOT.rglob("*.md")))
     print(f'PASS: {len(rows)} source-linked cases, {len(LOCALES)} editions, '
-          f'{len(LOCALES)*len(data["categories"])} galleries, {links} internal references.')
+          f'{len(LOCALES)*len(data["categories"])} galleries, {len(featured)} featured cases and {links} internal references.')
 
 if __name__ == "__main__":
     main()

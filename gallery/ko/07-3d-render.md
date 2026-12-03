@@ -4,29 +4,785 @@
 
 [출시 영화 및 제품 프로모션](01-launch-promo.md) · [리포지토리 및 개발자 제품 비디오](02-dev-product.md) · [설명 및 튜토리얼](03-explainer.md) · [데이터 및 보고서 애니메이션](04-data-report.md) · [생성 예술 및 모션 그래픽](05-generative-motion.md) · [코드 렌더링 내러티브 쇼츠](06-code-film.md) · [3D 및 Blender 렌더링](07-3d-render.md) · [광고 및 스타일 리메이크](08-remake.md) · [코드 및 생성된 자산](09-code-plus-ai-assets.md) · [동일 간략한 모델 비교](arena.md)
 
-<table>
-<tr><td width="50%" valign="top"><a href="https://x.com/sundarpichai/status/2110059840957768027"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="미리보기 · Pixel CAD가 폭발한 비디오 영화로 변했습니다." width="320"></a><br><a href="../../README_ko.md#case-123"><b>Pixel CAD가 폭발한 비디오 영화로 변했습니다.</b></a><br><a href="https://x.com/sundarpichai">@sundarpichai</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/everettfish0408/status/2096765359282061544"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="미리보기 · 는 3D 레이저 카드 제작을 스킬로 패키지합니다." width="320"></a><br><a href="../../README_ko.md#case-124"><b>는 3D 레이저 카드 제작을 스킬로 패키지합니다.</b></a><br><a href="https://x.com/everettfish0408">@everettfish0408</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/camperaigg/status/2119052253982306393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="미리보기 · 카메라 타고 빛나는 볼트" width="320"></a><br><a href="../../README_ko.md#case-125"><b>카메라 타고 빛나는 볼트</b></a><br><a href="https://x.com/camperaigg">@camperaigg</a> · 2026-11-07</td><td width="50%" valign="top"><a href="https://x.com/ammaar/status/2110057926799073462"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="미리보기 · 휴대폰 제어 아르곤 테니스" width="320"></a><br><a href="../../README_ko.md#case-126"><b>휴대폰 제어 아르곤 테니스</b></a><br><a href="https://x.com/ammaar">@ammaar</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Google/status/2110525636884259180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="미리보기 · 순수 Python 일광 라이브러리" width="320"></a><br><a href="../../README_ko.md#case-127"><b>순수 Python 일광 라이브러리</b></a><br><a href="https://x.com/Google">@Google</a> · 2026-10-15</td><td width="50%" valign="top"><a href="https://x.com/xikhar/status/2119966147328299284"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0572-1-frame-15c8444f8c1b02f4.webp" alt="미리보기 · Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다." width="320"></a><br><a href="../../README_ko.md#case-128"><b>Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다.</b></a><br><a href="https://x.com/xikhar">@xikhar</a> · 2026-11-10</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Saccc_c/status/2097225315089256814"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0198-1-f498743f6ce6ab2c.webp" alt="미리보기 · 블렌더에서 새롭게 재건된 여름 궁전 파빌리오" width="320"></a><br><a href="../../README_ko.md#case-129"><b>블렌더에서 새롭게 재건된 여름 궁전 파빌리오</b></a><br><a href="https://x.com/Saccc_c">@Saccc_c</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/nemumusitocha/status/2095989696094720158"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0008-1-55c9b6aa5c7a3ddb.webp" alt="미리보기 · Blender 성 및 비디오" width="320"></a><br><a href="../../README_ko.md#case-130"><b>Blender 성 및 비디오</b></a><br><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · 2026-09-04</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/crystalsssup/status/2113698280991580577"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0460-1-db3d880cd20d51a9.webp" alt="미리보기 · Changi 공항의 렌더링 장면" width="320"></a><br><a href="../../README_ko.md#case-131"><b>Changi 공항의 렌더링 장면</b></a><br><a href="https://x.com/crystalsssup">@crystalsssup</a> · 2026-10-23</td><td width="50%" valign="top"><a href="https://x.com/superalesha/status/2111411889217651196"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0378-1-c5d033f3a72efa4d.webp" alt="미리보기 · Blender 및 Three.js로 제작된 Short" width="320"></a><br><a href="../../README_ko.md#case-132"><b>Blender 및 Three.js로 제작된 Short</b></a><br><a href="https://x.com/superalesha">@superalesha</a> · 2026-10-17</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/dkundel/status/2096297005924729240"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0058-1-7e4d79331854a374.webp" alt="미리보기 · Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링" width="320"></a><br><a href="../../README_ko.md#case-133"><b>Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링</b></a><br><a href="https://x.com/dkundel">@dkundel</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/senthilnayagam/status/2096543077917986823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0097-1-27e72ae341618536.webp" alt="미리보기 · Blender로 타지마할 장면 렌더링" width="320"></a><br><a href="../../README_ko.md#case-134"><b>Blender로 타지마할 장면 렌더링</b></a><br><a href="https://x.com/senthilnayagam">@senthilnayagam</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/higgsfield/status/2097116143022669928"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0187-1-1ba2c4c0dd9418e7.webp" alt="미리보기 · 22,874개의 빌딩 블록으로 노트르담 재건" width="320"></a><br><a href="../../README_ko.md#case-135"><b>22,874개의 빌딩 블록으로 노트르담 재건</b></a><br><a href="https://x.com/higgsfield">@higgsfield</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/superalesha/status/2111807210976379052"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0371-1-1cd8ab6bdaeacec6.webp" alt="미리보기 · Blender의 32초 로켓 장면" width="320"></a><br><a href="../../README_ko.md#case-136"><b>Blender의 32초 로켓 장면</b></a><br><a href="https://x.com/superalesha">@superalesha</a> · 2026-10-18</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/DeryaTR_/status/2110166300622471434"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0311-1-3e8a694c61906a85.webp" alt="미리보기 · Fusion Blender 기업용 우주선" width="320"></a><br><a href="../../README_ko.md#case-137"><b>Fusion Blender 기업용 우주선</b></a><br><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · 2026-10-14</td><td width="50%" valign="top"><a href="https://x.com/mrblackstudio/status/2097082023990960277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0183-1-9837208486b0e798.webp" alt="미리보기 · 사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다." width="320"></a><br><a href="../../README_ko.md#case-138"><b>사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다.</b></a><br><a href="https://x.com/mrblackstudio">@mrblackstudio</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/henry19840301/status/2097588270171660321"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0244-1-frame-2b92ba3783383ffe.webp" alt="미리보기 · GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한" width="320"></a><br><a href="../../README_ko.md#case-139"><b>GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한</b></a><br><a href="https://x.com/henry19840301">@henry19840301</a> · 2026-09-09</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2119918248955392431"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0588-1-2ab7c41978b2e79e.webp" alt="미리보기 · Blender의 절차적 항공기 조립" width="320"></a><br><a href="../../README_ko.md#case-140"><b>Blender의 절차적 항공기 조립</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-11-09</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/IsekaiBardGuild/status/2096526691674054700"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0095-1-12cf5d3d6f1d3c90.webp" alt="미리보기 · 비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다." width="320"></a><br><a href="../../README_ko.md#case-141"><b>비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다.</b></a><br><a href="https://x.com/IsekaiBardGuild">@IsekaiBardGuild</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/YuanA41755085/status/2096632198539710721"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0119-1-ae44df89a5255947.webp" alt="미리보기 · 역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어" width="320"></a><br><a href="../../README_ko.md#case-142"><b>역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어</b></a><br><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/KanaWorks_AI/status/2097153139795468365"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0194-1-397de0c45141e21f.webp" alt="미리보기 · Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다." width="320"></a><br><a href="../../README_ko.md#case-143"><b>Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다.</b></a><br><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/hanghuang_/status/2121361932456427644"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0565-1-frame-4bfef5e38e11b3b8.webp" alt="미리보기 · 게임 엔진이 없는 오픈 월드 도시 트레일러" width="320"></a><br><a href="../../README_ko.md#case-144"><b>게임 엔진이 없는 오픈 월드 도시 트레일러</b></a><br><a href="https://x.com/hanghuang_">@hanghuang_</a> · 2026-11-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/op7418/status/2096077414157922681"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0017-1-082f81adee6d2074.webp" alt="미리보기 · 도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션" width="320"></a><br><a href="../../README_ko.md#case-145"><b>도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션</b></a><br><a href="https://x.com/op7418">@op7418</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/blueemi99/status/2096206007193976876"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0043-1-e8c43f4a323addd5.webp" alt="미리보기 · MacBook Pro 모델 생성 및 Blender에서 비디오 생성" width="320"></a><br><a href="../../README_ko.md#case-146"><b>MacBook Pro 모델 생성 및 Blender에서 비디오 생성</b></a><br><a href="https://x.com/blueemi99">@blueemi99</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/abhinavflac/status/2110052226844791094"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0286-1-frame-8e453f7dbea9ceec.webp" alt="미리보기 · 단일 Python 블랙홀 렌더링" width="320"></a><br><a href="../../README_ko.md#case-147"><b>단일 Python 블랙홀 렌더링</b></a><br><a href="https://x.com/abhinavflac">@abhinavflac</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/benedictk__/status/2097004822645837938"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0164-1-bff35ccff8387989.webp" alt="미리보기 · 역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건" width="320"></a><br><a href="../../README_ko.md#case-148"><b>역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건</b></a><br><a href="https://x.com/benedictk__">@benedictk__</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/aicreataro/status/2110148938636611865"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0306-1-7c71a2c93105f80b.webp" alt="미리보기 · Blender Python 사운드가 포함된 애니메이션" width="320"></a><br><a href="../../README_ko.md#case-149"><b>Blender Python 사운드가 포함된 애니메이션</b></a><br><a href="https://x.com/aicreataro">@aicreataro</a> · 2026-10-13</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2097029957130272784"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0172-1-f33daa96a89d518f.webp" alt="미리보기 · 블랙홀 모델 및 영화적 저공비행" width="320"></a><br><a href="../../README_ko.md#case-150"><b>블랙홀 모델 및 영화적 저공비행</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/majidmanzarpour/status/2096133339329536249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0026-1-01c5cf857254ed30.webp" alt="미리보기 · T-rex 모델 바인딩 및 애니메이션" width="320"></a><br><a href="../../README_ko.md#case-151"><b>T-rex 모델 바인딩 및 애니메이션</b></a><br><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 2026-09-05</td><td width="50%" valign="top"><a href="https://x.com/Ananth7e/status/2096159964247277835"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0030-1-frame-5be1b0b58c8294a8.webp" alt="미리보기 · Blender 바다에 좌초된 선박의 애니메이션" width="320"></a><br><a href="../../README_ko.md#case-152"><b>Blender 바다에 좌초된 선박의 애니메이션</b></a><br><a href="https://x.com/Ananth7e">@Ananth7e</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/andrestaltz/status/2096552362802315747"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0102-1-e97558c95a92ee0e.webp" alt="미리보기 · Centaur 바인딩 및 애니메이션이 실패했습니다." width="320"></a><br><a href="../../README_ko.md#case-153"><b>Centaur 바인딩 및 애니메이션이 실패했습니다.</b></a><br><a href="https://x.com/andrestaltz">@andrestaltz</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/higgsfield_ai/status/2096441158465683634"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0084-1-edcab769e9a001a0.webp" alt="미리보기 · 1025개의 분해된 부품으로 3D 카메라 만들기" width="320"></a><br><a href="../../README_ko.md#case-154"><b>1025개의 분해된 부품으로 3D 카메라 만들기</b></a><br><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · 2026-09-06</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/ashen_one/status/2110192210964521388"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0312-1-f405267ed6613abc.webp" alt="미리보기 · 트리포 Blender 페이롱 프로세스" width="320"></a><br><a href="../../README_ko.md#case-155"><b>트리포 Blender 페이롱 프로세스</b></a><br><a href="https://x.com/ashen_one">@ashen_one</a> · 2026-10-14</td><td width="50%" valign="top"><a href="https://x.com/_satyam_ai/status/2110097633922662752"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0295-1-b44af98b6281e3ec.webp" alt="미리보기 · Mixar Blender 우주정거장" width="320"></a><br><a href="../../README_ko.md#case-156"><b>Mixar Blender 우주정거장</b></a><br><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · 2026-10-13</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Yuupapa_free/status/2096432585111216201"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0083-1-623a64ef7eb9bd37.webp" alt="미리보기 · Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다." width="320"></a><br><a href="../../README_ko.md#case-157"><b>Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다.</b></a><br><a href="https://x.com/Yuupapa_free">@Yuupapa_free</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/harrisonitsme/status/2096143359505269079"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0029-1-ff32ca6d786bf6e2.webp" alt="미리보기 · 커피숍 사진에서 Blender 로밍으로" width="320"></a><br><a href="../../README_ko.md#case-158"><b>커피숍 사진에서 Blender 로밍으로</b></a><br><a href="https://x.com/harrisonitsme">@harrisonitsme</a> · 2026-09-05</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/Asteri_eth/status/2096667808494989579"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0126-1-dcb4b9a0b239fcae.webp" alt="미리보기 · 는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다." width="320"></a><br><a href="../../README_ko.md#case-159"><b>는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다.</b></a><br><a href="https://x.com/Asteri_eth">@Asteri_eth</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/taiga_aii/status/2096856029657268545"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0140-1-313dd2faeccdba83.webp" alt="미리보기 · 타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다" width="320"></a><br><a href="../../README_ko.md#case-160"><b>타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다</b></a><br><a href="https://x.com/taiga_aii">@taiga_aii</a> · 2026-09-07</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/aiclass_g2/status/2096432472695418931"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0082-1-41562f8493c67ffc.webp" alt="미리보기 · Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축" width="320"></a><br><a href="../../README_ko.md#case-161"><b>Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축</b></a><br><a href="https://x.com/aiclass_g2">@aiclass_g2</a> · 2026-09-06</td><td width="50%" valign="top"><a href="https://x.com/renoiseai/status/2097250512030892290"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0199-1-ad74ccbb36d26d4b.webp" alt="미리보기 · Renoise와 함께 모인 3D 장면과 사운드 트랙" width="320"></a><br><a href="../../README_ko.md#case-162"><b>Renoise와 함께 모인 3D 장면과 사운드 트랙</b></a><br><a href="https://x.com/renoiseai">@renoiseai</a> · 2026-09-08</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/SoyKokii/status/2097451599119749543"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0234-1-fd407aa030bb4880.webp" alt="미리보기 · 사진에서 춤추는 3D 캐릭터 만들기" width="320"></a><br><a href="../../README_ko.md#case-163"><b>사진에서 춤추는 3D 캐릭터 만들기</b></a><br><a href="https://x.com/SoyKokii">@SoyKokii</a> · 2026-09-08</td><td width="50%" valign="top"><a href="https://x.com/alexalbert__/status/2094860187743986169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0349-1-5bfaf5bcc403379e.webp" alt="미리보기 · 부지 사진부터 하우스 투어 영상까지" width="320"></a><br><a href="../../README_ko.md#case-164"><b>부지 사진부터 하우스 투어 영상까지</b></a><br><a href="https://x.com/alexalbert__">@alexalbert__</a> · 2026-09-01</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/chetaslua/status/2125226204764733481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0643-1-2204379e384df358.webp" alt="미리보기 · 구름 위의 피닉스" width="320"></a><br><a href="../../README_ko.md#case-165"><b>구름 위의 피닉스</b></a><br><a href="https://x.com/chetaslua">@chetaslua</a> · 2026-11-24</td><td width="50%" valign="top"><a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0646-1-818faba5c4c9ee96.webp" alt="미리보기 · Python 전망대 애니메이션" width="320"></a><br><a href="../../README_ko.md#case-166"><b>Python 전망대 애니메이션</b></a><br><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · 2026-11-25</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/lucian__03/status/2125364841858953393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0648-1-frame-7bb4f4f26dd8ddbb.webp" alt="미리보기 · 폭발된 기계식 시계 애니메이션" width="320"></a><br><a href="../../README_ko.md#case-167"><b>폭발된 기계식 시계 애니메이션</b></a><br><a href="https://x.com/lucian__03">@lucian__03</a> · 2026-11-24</td><td width="50%" valign="top"><a href="https://x.com/Mr_Salio/status/2125255537122046339"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0650-1-f55769422a504d40.webp" alt="미리보기 · 얼음 산 현장" width="320"></a><br><a href="../../README_ko.md#case-168"><b>얼음 산 현장</b></a><br><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · 2026-11-24</td></tr>
-<tr><td width="50%" valign="top"><a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0654-1-fb8563d836efa196.webp" alt="미리보기 · 시계 속 미니어처 세계" width="320"></a><br><a href="../../README_ko.md#case-169"><b>시계 속 미니어처 세계</b></a><br><a href="https://x.com/RezAIT00">@RezAIT00</a> · 2026-11-24</td></tr>
-</table>
+| 사례 | 유형 |
+| --- | --- |
+| [Pixel CAD가 폭발한 비디오 영화로 변했습니다.](#case-28) | Demo |
+| [는 3D 레이저 카드 제작을 스킬로 패키지합니다.](#case-29) | Demo |
+| [카메라 타고 빛나는 볼트](#case-30) | Demo |
+| [휴대폰 제어 아르곤 테니스](#case-31) | Demo |
+| [순수 Python 일광 라이브러리](#case-32) | Demo |
+| [Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다.](#case-143) | Demo |
+| [블렌더에서 새롭게 재건된 여름 궁전 파빌리오](#case-144) | Demo |
+| [Blender 성 및 비디오](#case-145) | Demo |
+| [Changi 공항의 렌더링 장면](#case-146) | Demo |
+| [Blender 및 Three.js로 제작된 Short](#case-147) | Demo |
+| [Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링](#case-148) | Demo |
+| [Blender로 타지마할 장면 렌더링](#case-149) | Demo |
+| [22,874개의 빌딩 블록으로 노트르담 재건](#case-150) | Demo |
+| [Blender의 32초 로켓 장면](#case-151) | Demo |
+| [Fusion Blender 기업용 우주선](#case-152) | Demo |
+| [사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다.](#case-153) | Demo |
+| [GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한](#case-154) | Demo |
+| [Blender의 절차적 항공기 조립](#case-155) | Demo |
+| [비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다.](#case-156) | Demo |
+| [역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어](#case-157) | Demo |
+| [Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다.](#case-158) | Demo |
+| [게임 엔진이 없는 오픈 월드 도시 트레일러](#case-159) | Demo |
+| [도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션](#case-160) | Demo |
+| [MacBook Pro 모델 생성 및 Blender에서 비디오 생성](#case-161) | Demo |
+| [단일 Python 블랙홀 렌더링](#case-162) | Demo |
+| [역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건](#case-163) | Demo |
+| [Blender Python 사운드가 포함된 애니메이션](#case-164) | Demo |
+| [블랙홀 모델 및 영화적 저공비행](#case-165) | Demo |
+| [T-rex 모델 바인딩 및 애니메이션](#case-166) | Demo |
+| [Blender 바다에 좌초된 선박의 애니메이션](#case-167) | Demo |
+| [Centaur 바인딩 및 애니메이션이 실패했습니다.](#case-168) | Demo |
+| [1025개의 분해된 부품으로 3D 카메라 만들기](#case-169) | Demo |
+| [트리포 Blender 페이롱 프로세스](#case-170) | Demo |
+| [Mixar Blender 우주정거장](#case-171) | Demo |
+| [Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다.](#case-172) | Demo |
+| [커피숍 사진에서 Blender 로밍으로](#case-173) | Demo |
+| [는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다.](#case-174) | Demo |
+| [타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다](#case-175) | Demo |
+| [Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축](#case-176) | Demo |
+| [Renoise와 함께 모인 3D 장면과 사운드 트랙](#case-177) | Demo |
+| [사진에서 춤추는 3D 캐릭터 만들기](#case-178) | Demo |
+| [부지 사진부터 하우스 투어 영상까지](#case-179) | Demo |
+| [구름 위의 피닉스](#case-180) | Demo |
+| [Python 전망대 애니메이션](#case-181) | Demo |
+| [폭발된 기계식 시계 애니메이션](#case-182) | Demo |
+| [얼음 산 현장](#case-183) | Demo |
+| [시계 속 미니어처 세계](#case-184) | Demo |
+
+<a id="case-28"></a>
+### 사례 28: [Pixel CAD가 폭발한 비디오 영화로 변했습니다.](https://x.com/sundarpichai/status/2110059840957768027) (작성자 [@sundarpichai](https://x.com/sundarpichai))
+
+**출처는 원료 Pixel CAD에서 시작하여 애니메이션 컬렉션, 카메라 코레오그래피, 조명 및 오디오를 위해 Gemini 4 Argon을 사용합니다.**
+
+<a href="https://x.com/sundarpichai/status/2110059840957768027"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="미리보기 · Pixel CAD가 폭발한 비디오 영화로 변했습니다." width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-10-15) · 6,945 가 좋아요, 408,549 조회수
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-29"></a>
+### 사례 29: [는 3D 레이저 카드 제작을 스킬로 패키지합니다.](https://x.com/everettfish0408/status/2096765359282061544) (작성자 [@everettfish0408](https://x.com/everettfish0408))
+
+**는 실사 이미지나 만화 이미지를 지원하는 홀로그램 시차 카드 제작 툴입니다. 이미지, 시차, 레이저, 번쩍이는 별을 해체하는 과정을 홀로카드스튜디오에 담았습니다.**
+
+<a href="https://x.com/everettfish0408/status/2096765359282061544"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="미리보기 · 는 3D 레이저 카드 제작을 스킬로 패키지합니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-08) · 2,924 가 좋아요, 277,447 조회수
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-30"></a>
+### 사례 30: [카메라 타고 빛나는 볼트](https://x.com/camperaigg/status/2119052253982306393) (작성자 [@camperaigg](https://x.com/camperaigg))
+
+**저자는 클로드 코드에서 폭풍 시뮬레이션을 설명하고 장면에 대한 182 분과 US 17.57을 보고합니다.**
+
+<a href="https://x.com/camperaigg/status/2119052253982306393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="미리보기 · 카메라 타고 빛나는 볼트" width="520"></a>
+
+- 보고된 모델 · Fable 5.5
+- 소스 측정항목 스냅샷 (2026-11-14) · 2,198 가 좋아요, 108,554 조회수
+
+Type: Demo | Date: 2026-11-07
+
+---
+
+<a id="case-31"></a>
+### 사례 31: [휴대폰 제어 아르곤 테니스](https://x.com/ammaar/status/2110057926799073462) (작성자 [@ammaar](https://x.com/ammaar))
+
+**비디오 샘플링 관찰: 대형 화면 테니스 게임을 제어하기 위해 휴대폰을 들고 있는 실제 사람과 QR 코드 연결 지침.**
+
+Three.js의 특정 매개변수와 전체 단계는 원본 텍스트의 적용을 받습니다. 알 수 없는 부분은 채워지지 않습니다 직접 만든 렌더링 파이프라인을 갖춘.
+
+<a href="https://x.com/ammaar/status/2110057926799073462"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="미리보기 · 휴대폰 제어 아르곤 테니스" width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Three.js
+- 소스 측정항목 스냅샷 (2026-10-15) · 1,495 가 좋아요, 133,148 조회수
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-32"></a>
+### 사례 32: [순수 Python 일광 라이브러리](https://x.com/Google/status/2110525636884259180) (작성자 [@Google](https://x.com/Google))
+
+**Google은 이 모델이 수제 레이 트레이싱, 비디오 및 오디오 믹싱 도구를 작성하고 Gemini 3.8 TTS 및 Lyria 3.5의 도움으로 라이브러리 소개 비디오를 완성하는 데 사용되었다고 말했습니다.**
+
+<a href="https://x.com/Google/status/2110525636884259180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="미리보기 · 순수 Python 일광 라이브러리" width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Python
+- 자산 · 음악과 소리 (Python)
+- 소스 측정항목 스냅샷 (2026-10-15) · 1,362 가 좋아요, 177,102 조회수
+
+Type: Demo | Date: 2026-10-15
+
+---
+
+<a id="case-143"></a>
+### 사례 143: [Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다.](https://x.com/xikhar/status/2119966147328299284) (작성자 [@xikhar](https://x.com/xikhar))
+
+**Fable 5.2는 Blender에 부가티 뚜르비옹을 제작했습니다. 내부를 포함한 모든 부분을 모델링한 후 영화처럼 렌더링했습니다.**
+
+<a href="https://x.com/xikhar/status/2119966147328299284"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0572-1-frame-15c8444f8c1b02f4.webp" alt="미리보기 · Fable 5.2는 방금 Blender에 부가티 뚜르비옹을 만들었습니다." width="520"></a>
+
+- 보고된 모델 · Fable 5.2
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-11-10) · 1,251 가 좋아요, 118,802 조회수
+
+Type: Demo | Date: 2026-11-10
+
+---
+
+<a id="case-144"></a>
+### 사례 144: [블렌더에서 새롭게 재건된 여름 궁전 파빌리오](https://x.com/Saccc_c/status/2097225315089256814) (작성자 [@Saccc_c](https://x.com/Saccc_c))
+
+**출처는 깃발을 모델링 한 후 별도의 시연 영화를 게시하고 Astra와 Blender를 인증합니다.**
+
+<a href="https://x.com/Saccc_c/status/2097225315089256814"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0198-1-f498743f6ce6ab2c.webp" alt="미리보기 · 블렌더에서 새롭게 재건된 여름 궁전 파빌리오" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-09) · 1,055 가 좋아요, 127,580 조회수
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-145"></a>
+### 사례 145: [Blender 성 및 비디오](https://x.com/nemumusitocha/status/2095989696094720158) (작성자 [@nemumusitocha](https://x.com/nemumusitocha))
+
+**Blender 성 및 영상입니다. 작성자는 Blender MCP를 사용하고 있으며 영상 포함 1시간 정도 소요된다고 합니다. 인용된 오래된 성은 Opus이며 Astra 결과에 포함되지 않습니다.**
+
+<a href="https://x.com/nemumusitocha/status/2095989696094720158"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0008-1-55c9b6aa5c7a3ddb.webp" alt="미리보기 · Blender 성 및 비디오" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 740 가 좋아요, 88,909 조회수
+
+Type: Demo | Date: 2026-09-04
+
+---
+
+<a id="case-146"></a>
+### 사례 146: [Changi 공항의 렌더링 장면](https://x.com/crystalsssup/status/2113698280991580577) (작성자 [@crystalsssup](https://x.com/crystalsssup))
+
+**저자는 Kimi K3.1 Pro와 Blender를 공항 장면을 구축하고 수집하고 녹음하고 녹음하기 위해 자산을 구축합니다.**
+
+<a href="https://x.com/crystalsssup/status/2113698280991580577"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0460-1-db3d880cd20d51a9.webp" alt="미리보기 · Changi 공항의 렌더링 장면" width="520"></a>
+
+- 보고된 모델 · Kimi K3.1
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-10-25) · 579 가 좋아요, 29,367 조회수
+
+Type: Demo | Date: 2026-10-23
+
+---
+
+<a id="case-147"></a>
+### 사례 147: [Blender 및 Three.js로 제작된 Short](https://x.com/superalesha/status/2111411889217651196) (작성자 [@superalesha](https://x.com/superalesha))
+
+**제작자는 Blender 및 Three.js 비디오 워크플로에서 DeepSeek V4.1 플래시를 시연합니다. 비교댓글은 주관적입니다.**
+
+<a href="https://x.com/superalesha/status/2111411889217651196"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0378-1-c5d033f3a72efa4d.webp" alt="미리보기 · Blender 및 Three.js로 제작된 Short" width="520"></a>
+
+- 보고된 모델 · DeepSeek V4.1 Flash
+- 스택 · Three.js, Blender
+- 소스 측정항목 스냅샷 (2026-10-18) · 560 가 좋아요, 20,502 조회수
+
+Type: Demo | Date: 2026-10-17
+
+---
+
+<a id="case-148"></a>
+### 사례 148: [Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링](https://x.com/dkundel/status/2096297005924729240) (작성자 [@dkundel](https://x.com/dkundel))
+
+**브릭 디자인, 부품 목록 및 4K 데모.**
+
+Bricklink Studio를 사용하여 Astra에서 설계하고 Blender에서 렌더링.
+
+<a href="https://x.com/dkundel/status/2096297005924729240"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0058-1-7e4d79331854a374.webp" alt="미리보기 · Bricklink Studio를 사용하여 벽돌 디자인 및 4K 비디오 렌더링" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 436 가 좋아요, 72,245 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-149"></a>
+### 사례 149: [Blender로 타지마할 장면 렌더링](https://x.com/senthilnayagam/status/2096543077917986823) (작성자 [@senthilnayagam](https://x.com/senthilnayagam))
+
+**타지마할 Blender 렌더링 영상.**
+
+<a href="https://x.com/senthilnayagam/status/2096543077917986823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0097-1-27e72ae341618536.webp" alt="미리보기 · Blender로 타지마할 장면 렌더링" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-08) · 329 가 좋아요, 43,389 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-150"></a>
+### 사례 150: [22,874개의 빌딩 블록으로 노트르담 재건](https://x.com/higgsfield/status/2097116143022669928) (작성자 [@higgsfield](https://x.com/higgsfield))
+
+**노트르담 드 파리 모델 및 애니메이션.**
+
+Astra는 Higgsfield 플러그인의 도움으로 블록별로 모델링 및 애니메이션을 적용했습니다. 플랫폼은 22874개의 블록을 사용하여 보고합니다.
+
+<a href="https://x.com/higgsfield/status/2097116143022669928"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0187-1-1ba2c4c0dd9418e7.webp" alt="미리보기 · 22,874개의 빌딩 블록으로 노트르담 재건" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-09) · 322 가 좋아요, 17,854 조회수
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-151"></a>
+### 사례 151: [Blender의 32초 로켓 장면](https://x.com/superalesha/status/2111807210976379052) (작성자 [@superalesha](https://x.com/superalesha))
+
+**소스는 16시간의 렌더링 및 추가 미리보기 작업을 포함하여 프롬프트부터 클립까지 하루를 보고합니다.**
+
+<a href="https://x.com/superalesha/status/2111807210976379052"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0371-1-1cd8ab6bdaeacec6.webp" alt="미리보기 · Blender의 32초 로켓 장면" width="520"></a>
+
+- 보고된 모델 · DeepSeek V4.1 Flash
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-10-19) · 280 가 좋아요, 15,079 조회수
+
+Type: Demo | Date: 2026-10-18
+
+---
+
+<a id="case-152"></a>
+### 사례 152: [Fusion Blender 기업용 우주선](https://x.com/DeryaTR_/status/2110166300622471434) (작성자 [@DeryaTR_](https://x.com/DeryaTR_))
+
+**비디오 샘플링 관찰 별이 빛나는 하늘에 있는 엔터프라이즈 우주선 모델입니다. 모델링 방식과 합성된 테마음악은 작가의 지시에 따를 뿐입니다.**
+
+Autodesk Fusion, Blender 및 Python의 특정 매개변수 및 전체 단계는 원본 텍스트의 적용을 받습니다. 알 수 없음.
+
+<a href="https://x.com/DeryaTR_/status/2110166300622471434"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0311-1-3e8a694c61906a85.webp" alt="미리보기 · Fusion Blender 기업용 우주선" width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Blender, Python
+- 자산 · 음악과 소리 (python, Python)
+- 소스 측정항목 스냅샷 (2026-10-15) · 260 가 좋아요, 16,986 조회수
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-153"></a>
+### 사례 153: [사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다.](https://x.com/mrblackstudio/status/2097082023990960277) (작성자 [@mrblackstudio](https://x.com/mrblackstudio))
+
+**Blender 모델 및 OP-XY 신디사이저의 애니메이션 장면.**
+
+MCP Blender로 제어되는 Astra에 사진 6장과 참조 동영상 1개를 제공합니다. 작성자는 재구성된 모델과 애니메이션 장면을 보여줍니다.
+
+<a href="https://x.com/mrblackstudio/status/2097082023990960277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0183-1-9837208486b0e798.webp" alt="미리보기 · 사진과 비디오를 기반으로 Blender에서 OP-XY를 재구성하고 애니메이션합니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-09) · 218 가 좋아요, 8,643 조회수
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-154"></a>
+### 사례 154: [GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한](https://x.com/henry19840301/status/2097588270171660321) (작성자 [@henry19840301](https://x.com/henry19840301))
+
+**Three.js 재구성 결과.**
+
+<a href="https://x.com/henry19840301/status/2097588270171660321"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0244-1-frame-2b92ba3783383ffe.webp" alt="미리보기 · GPT-6 Astra를 사용하여 비디오를 Three.js 장면으로 재구성 기하학, 재료, 조명 및 모션을 포함한" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Three.js
+- 소스 측정항목 스냅샷 (2026-09-10) · 166 가 좋아요, 11,281 조회수
+
+Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-155"></a>
+### 사례 155: [Blender의 절차적 항공기 조립](https://x.com/higgsfield_ai/status/2119918248955392431) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**제작자는 코드로 어셈블리 모델링을 보고하고 부품 재고와 영화 개요 간의 관계를 설명합니다.**
+
+<a href="https://x.com/higgsfield_ai/status/2119918248955392431"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0588-1-2ab7c41978b2e79e.webp" alt="미리보기 · Blender의 절차적 항공기 조립" width="520"></a>
+
+- 보고된 모델 · Fable 5.2
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-11-10) · 149 가 좋아요, 10,281 조회수
+
+Type: Demo | Date: 2026-11-09
+
+---
+
+<a id="case-156"></a>
+### 사례 156: [비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다.](https://x.com/IsekaiBardGuild/status/2096526691674054700) (작성자 [@IsekaiBardGuild](https://x.com/IsekaiBardGuild))
+
+**환경 모델, 세 가지 보기, 바인딩 문자 및 비디오 재생.**
+
+Astra는 세 가지 뷰를 추출하고 환경을 구축합니다. Tripo는 캐릭터를 생성합니다. 아스트라는 장면을 바인딩하고 재현합니다.
+
+<a href="https://x.com/IsekaiBardGuild/status/2096526691674054700"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0095-1-12cf5d3d6f1d3c90.webp" alt="미리보기 · 비디오 캐릭터와 환경을 Blender 애니메이션으로 재구성합니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-08) · 129 가 좋아요, 17,760 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-157"></a>
+### 사례 157: [역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어](https://x.com/YuanA41755085/status/2096632198539710721) (작성자 [@YuanA41755085](https://x.com/YuanA41755085))
+
+**는 하강 게이트를 건너는 두 사람의 모습을 담은 15초짜리 5샷 서스펜스 클립과 역동적인 흰색 모델입니다.**
+
+Astra는 Blender를 작동하여 역동적인 흰색 모델을 형성합니다. 비디오 생성은 남성과 여성의 캐릭터 메이크업 사진과 장면 스타일 다이어그램을 결합하여 움직임을 제어하고,.
+
+<a href="https://x.com/YuanA41755085/status/2096632198539710721"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0119-1-ae44df89a5255947.webp" alt="미리보기 · 역동적인 흰색 모델을 사용하여 서스펜스 단편 영화 The Last Second의 5샷 스토리보드 제어" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-08) · 120 가 좋아요, 19,991 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-158"></a>
+### 사례 158: [Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다.](https://x.com/KanaWorks_AI/status/2097153139795468365) (작성자 [@KanaWorks_AI](https://x.com/KanaWorks_AI))
+
+**렌더링된 꽃집 분해도 애니메이션 및 편집 가능한 Blender 3D 프로젝트 파일.**
+
+<a href="https://x.com/KanaWorks_AI/status/2097153139795468365"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0194-1-397de0c45141e21f.webp" alt="미리보기 · Blender MCP를 사용하여 꽃집의 폭발 뷰 애니메이션을 생성합니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-09) · 106 가 좋아요, 3,716 조회수
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-159"></a>
+### 사례 159: [게임 엔진이 없는 오픈 월드 도시 트레일러](https://x.com/hanghuang_/status/2121361932456427644) (작성자 [@hanghuang_](https://x.com/hanghuang_))
+
+**저자는 Blender에서 세트, 캐릭터 및 자동차를 코딩한 후 4K 예고편을 렌더링했다고 보고합니다.**
+
+<a href="https://x.com/hanghuang_/status/2121361932456427644"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0565-1-frame-4bfef5e38e11b3b8.webp" alt="미리보기 · 게임 엔진이 없는 오픈 월드 도시 트레일러" width="520"></a>
+
+- 보고된 모델 · Fable 5.2
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-11-14) · 87 가 좋아요, 4,589 조회수
+
+Type: Demo | Date: 2026-11-13
+
+---
+
+<a id="case-160"></a>
+### 사례 160: [도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션](https://x.com/op7418/status/2096077414157922681) (작성자 [@op7418](https://x.com/op7418))
+
+**저자는 먼저 Astra를 사용하여 Blender에서 도넛 모델을 약 10분 동안 렌더링한 다음, 프로스팅 떨어지는 애니메이션과 카메라 움직임을 얻기 위해 비디오를 보여달라고 요청했습니다. 저자는 먼저 Astra를 사용하여 Blender에서 도넛 모델을 약 10분간 렌더링한 후 영상을 보여달라고 요청했습니다.**
+
+<a href="https://x.com/op7418/status/2096077414157922681"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0017-1-082f81adee6d2074.webp" alt="미리보기 · 도넛 모델링 및 설탕 프로스팅 떨어지는 디스플레이 애니메이션" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 86 가 좋아요, 275,164 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-161"></a>
+### 사례 161: [MacBook Pro 모델 생성 및 Blender에서 비디오 생성](https://x.com/blueemi99/status/2096206007193976876) (작성자 [@blueemi99](https://x.com/blueemi99))
+
+**MacBook Pro 모델 및 시연 영상. 저자는 Astra에게 비디오 모델링 및 생성을 요청했습니다.**
+
+<a href="https://x.com/blueemi99/status/2096206007193976876"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0043-1-e8c43f4a323addd5.webp" alt="미리보기 · MacBook Pro 모델 생성 및 Blender에서 비디오 생성" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 82 가 좋아요, 4,573 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-162"></a>
+### 사례 162: [단일 Python 블랙홀 렌더링](https://x.com/abhinavflac/status/2110052226844791094) (작성자 [@abhinavflac](https://x.com/abhinavflac))
+
+**블랙홀, 강착 고리 및 별이 빛나는 하늘의 클로즈업 변화에 대한 비디오 샘플링 관찰입니다.**
+
+Python의 특정 매개변수와 전체 단계는 원본 텍스트의 적용을 받습니다. 알 수 없는 부분은 채워지지 않습니다.
+
+<a href="https://x.com/abhinavflac/status/2110052226844791094"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0286-1-frame-8e453f7dbea9ceec.webp" alt="미리보기 · 단일 Python 블랙홀 렌더링" width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Python
+- 소스 측정항목 스냅샷 (2026-10-15) · 67 가 좋아요, 3,099 조회수
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-163"></a>
+### 사례 163: [역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건](https://x.com/benedictk__/status/2097004822645837938) (작성자 [@benedictk__](https://x.com/benedictk__))
+
+**문서를 바탕으로 강단의 첨탑 6개를 배치한 Blender 장면입니다. 아스트라는 1946년 문서를 찾기 위해 사진과 영상부터 시작했다. 98페이지의 6개 첨탑에 대한 설명이 모델링 코드에 인용되었습니다.**
+
+<a href="https://x.com/benedictk__/status/2097004822645837938"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0164-1-bff35ccff8387989.webp" alt="미리보기 · 역사적 데이터를 바탕으로 비엔나 성 슈테판 대성당 재건" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-09) · 65 가 좋아요, 3,752 조회수
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-164"></a>
+### 사례 164: [Blender Python 사운드가 포함된 애니메이션](https://x.com/aicreataro/status/2110148938636611865) (작성자 [@aicreataro](https://x.com/aicreataro))
+
+**비디오 샘플링 관찰 추상 구 및 선 애니메이션 Blender 인터페이스 세부 정보는 샘플에 표시되지 않습니다.**
+
+Blender 및 Python의 특정 매개변수와 전체 단계는 원본 텍스트의 적용을 받습니다. 알 수 없는 부분은 채워지지 않습니다.
+
+<a href="https://x.com/aicreataro/status/2110148938636611865"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0306-1-7c71a2c93105f80b.webp" alt="미리보기 · Blender Python 사운드가 포함된 애니메이션" width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Blender, Python
+- 소스 측정항목 스냅샷 (2026-10-15) · 62 가 좋아요, 3,833 조회수
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-165"></a>
+### 사례 165: [블랙홀 모델 및 영화적 저공비행](https://x.com/higgsfield_ai/status/2097029957130272784) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**블랙홀 3D 장면 및 힉스필드 필름.**
+
+Astra는 Blender 모델을 제작하고 Higgsfield는 필름 처리를 완료했습니다.
+
+<a href="https://x.com/higgsfield_ai/status/2097029957130272784"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0172-1-f33daa96a89d518f.webp" alt="미리보기 · 블랙홀 모델 및 영화적 저공비행" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-09) · 59 가 좋아요, 10,673 조회수
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-166"></a>
+### 사례 166: [T-rex 모델 바인딩 및 애니메이션](https://x.com/majidmanzarpour/status/2096133339329536249) (작성자 [@majidmanzarpour](https://x.com/majidmanzarpour))
+
+**Tripo는 Astra로 조작 및 애니메이션을 적용하고 Three.js를 사용하여 렌더링한 T-Rex 모델을 만들었습니다.**
+
+Tripo가 제작한 T-Rex 모델은 Astra가 조작하고 애니메이션을 적용했으며 Three.js를 사용하여 렌더링했습니다.
+
+<a href="https://x.com/majidmanzarpour/status/2096133339329536249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0026-1-01c5cf857254ed30.webp" alt="미리보기 · T-rex 모델 바인딩 및 애니메이션" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Three.js
+- 소스 측정항목 스냅샷 (2026-09-06) · 57 가 좋아요, 2,533 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-167"></a>
+### 사례 167: [Blender 바다에 좌초된 선박의 애니메이션](https://x.com/Ananth7e/status/2096159964247277835) (작성자 [@Ananth7e](https://x.com/Ananth7e))
+
+**작성자는 미디엄 파일에서 Blender MCP 모델링과 애니메이션을 통해 바다에 좌초된 아스트라 선박을 생성해 달라고 요청했습니다. 약 40분 정도 걸렸습니다. 저자는 Medium 파일에서 Blender MCP를 통해 모델링하고 애니메이션화한 바다에 좌초된 선박인 Astra를 생성해 달라고 요청했습니다.**
+
+<a href="https://x.com/Ananth7e/status/2096159964247277835"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0030-1-frame-5be1b0b58c8294a8.webp" alt="미리보기 · Blender 바다에 좌초된 선박의 애니메이션" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 56 가 좋아요, 2,614 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-168"></a>
+### 사례 168: [Centaur 바인딩 및 애니메이션이 실패했습니다.](https://x.com/andrestaltz/status/2096552362802315747) (작성자 [@andrestaltz](https://x.com/andrestaltz))
+
+**대상 참조와 일치하지 않는 애니메이션 시도입니다.**
+
+Astra High를 사용하여 Blender 출력을 참조 비디오와 병치.
+
+<a href="https://x.com/andrestaltz/status/2096552362802315747"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0102-1-e97558c95a92ee0e.webp" alt="미리보기 · Centaur 바인딩 및 애니메이션이 실패했습니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-08) · 53 가 좋아요, 20,842 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-169"></a>
+### 사례 169: [1025개의 분해된 부품으로 3D 카메라 만들기](https://x.com/higgsfield_ai/status/2096441158465683634) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**는 카메라 애니메이션을 위해 1025개의 모델링된 개체로 분류될 수 있습니다.**
+
+Higgsfield가 Blender로 모델링하고 애니메이션화한 Astra.
+
+<a href="https://x.com/higgsfield_ai/status/2096441158465683634"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0084-1-edcab769e9a001a0.webp" alt="미리보기 · 1025개의 분해된 부품으로 3D 카메라 만들기" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 48 가 좋아요, 7,326 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-170"></a>
+### 사례 170: [트리포 Blender 페이롱 프로세스](https://x.com/ashen_one/status/2110192210964521388) (작성자 [@ashen_one](https://x.com/ashen_one))
+
+**비디오 샘플링 관찰: 플라잉 드래곤 모델의 움직임, 날개 및 해안. 저자의 지시에 따른 트리포 메시와 Blender 액션 체인.**
+
+Tripo 3D 브라우저 컨트롤, Blender MCP . 특정 매개변수와 전체 단계는 원본 텍스트의 적용을 받습니다. 알 수 없는 부분은 채워지지 않습니다.
+
+<a href="https://x.com/ashen_one/status/2110192210964521388"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0312-1-f405267ed6613abc.webp" alt="미리보기 · 트리포 Blender 페이롱 프로세스" width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-10-15) · 43 가 좋아요, 4,253 조회수
+
+Type: Demo | Date: 2026-10-14
+
+---
+
+<a id="case-171"></a>
+### 사례 171: [Mixar Blender 우주정거장](https://x.com/_satyam_ai/status/2110097633922662752) (작성자 [@_satyam_ai](https://x.com/_satyam_ai))
+
+**지구 위의 고리 모양 우주 정거장과 객실의 비디오 샘플링 관찰.**
+
+Mixar 및 Blender의 특정 매개변수와 전체 단계는 원본 텍스트의 적용을 받습니다. 알 수 없는 부분은 채워지지 않습니다.
+
+<a href="https://x.com/_satyam_ai/status/2110097633922662752"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0295-1-b44af98b6281e3ec.webp" alt="미리보기 · Mixar Blender 우주정거장" width="520"></a>
+
+- 보고된 모델 · Gemini 4
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-10-15) · 41 가 좋아요, 2,550 조회수
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-172"></a>
+### 사례 172: [Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다.](https://x.com/Yuupapa_free/status/2096432585111216201) (작성자 [@Yuupapa_free](https://x.com/Yuupapa_free))
+
+**15초 학교 달리기 애니메이션.**
+
+Astra에게 Blender를 사용하여 학교에서 달리는 픽토그램을 만들라는 명령을 내리세요. 작성자는 그래픽이 5.6보다 좋다고 생각합니다.
+
+<a href="https://x.com/Yuupapa_free/status/2096432585111216201"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0083-1-623a64ef7eb9bd37.webp" alt="미리보기 · Blender를 사용하여 학교에서 달리는 코끼리 형상의 애니메이션을 만듭니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 38 가 좋아요, 6,621 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-173"></a>
+### 사례 173: [커피숍 사진에서 Blender 로밍으로](https://x.com/harrisonitsme/status/2096143359505269079) (작성자 [@harrisonitsme](https://x.com/harrisonitsme))
+
+**글쓴이가 아스트라 커피숍 사진을 찍었습니다. 목재 천장, 조명 스트립, 로스터, 선반 및 식물을 재건축했습니다. 15초 길이의 수직 스크린 투어와 편집 가능한 Blender 프로젝트를 생성했습니다. 복원 정도는 여전히 개선될 필요가 있음을 인정합니다. 작가의 Astra 사진.**
+
+<a href="https://x.com/harrisonitsme/status/2096143359505269079"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0029-1-ff32ca6d786bf6e2.webp" alt="미리보기 · 커피숍 사진에서 Blender 로밍으로" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 29 가 좋아요, 10,079 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-174"></a>
+### 사례 174: [는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다.](https://x.com/Asteri_eth/status/2096667808494989579) (작성자 [@Asteri_eth](https://x.com/Asteri_eth))
+
+**조각, 질감, 렌더링 및 애니메이션 박쥐. 소스에 따르면 Astra는 기본 메시에서 60초 연속으로 완료되었습니다.**
+
+<a href="https://x.com/Asteri_eth/status/2096667808494989579"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0126-1-dcb4b9a0b239fcae.webp" alt="미리보기 · 는 기본 메시부터 조작된 배트까지 Blender 프로세스를 보여줍니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-08) · 28 가 좋아요, 973 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-175"></a>
+### 사례 175: [타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다](https://x.com/taiga_aii/status/2096856029657268545) (작성자 [@taiga_aii](https://x.com/taiga_aii))
+
+**는 타이가 캐릭터를 기반으로 한 Blender 3D 영상 제작 과정과 자막을 편집한 화면 녹화입니다.**
+
+Astra가 컴퓨터 사용을 통해 Blender를 작동시켜 동시에 화면 녹화, 편집 및 자막이 필요한 캐릭터 일러스트레이션을 제공하도록 하십시오. 저자는 다음과 같이 말했습니다.
+
+<a href="https://x.com/taiga_aii/status/2096856029657268545"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0140-1-313dd2faeccdba83.webp" alt="미리보기 · 타이가 캐릭터 일러스트를 3D영상으로 제작하고 제작과정을 기록합니다" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-08) · 28 가 좋아요, 1,157 조회수
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-176"></a>
+### 사례 176: [Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축](https://x.com/aiclass_g2/status/2096432472695418931) (작성자 [@aiclass_g2](https://x.com/aiclass_g2))
+
+**Theo Jansen Strandbeest를 모델로 한 3D 기계 애니메이션입니다.**
+
+Blender에서 이 구조를 만들 수 있는지 Astra에게 문의하고 데모를 받으세요.
+
+<a href="https://x.com/aiclass_g2/status/2096432472695418931"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0082-1-41562f8493c67ffc.webp" alt="미리보기 · Blender에서 Strandbeest 스타일의 기계식 보행 구조 구축" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-06) · 17 가 좋아요, 3,951 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-177"></a>
+### 사례 177: [Renoise와 함께 모인 3D 장면과 사운드 트랙](https://x.com/renoiseai/status/2097250512030892290) (작성자 [@renoiseai](https://x.com/renoiseai))
+
+**출처는 Astra, Blender 및 Renoise 명령 라인 작업 흐름을 사용하여 텍스트 짧은에서 만든 클립을 소개합니다.**
+
+<a href="https://x.com/renoiseai/status/2097250512030892290"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0199-1-ad74ccbb36d26d4b.webp" alt="미리보기 · Renoise와 함께 모인 3D 장면과 사운드 트랙" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-09) · 16 가 좋아요, 1,072 조회수
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-178"></a>
+### 사례 178: [사진에서 춤추는 3D 캐릭터 만들기](https://x.com/SoyKokii/status/2097451599119749543) (작성자 [@SoyKokii](https://x.com/SoyKokii))
+
+**움직이고, 표정을 바꾸고, 춤을 출 수 있는 3D 캐릭터 모델입니다.**
+
+Blender에서 캐릭터와 리그를 구축하고 애니메이션화.
+
+<a href="https://x.com/SoyKokii/status/2097451599119749543"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0234-1-fd407aa030bb4880.webp" alt="미리보기 · 사진에서 춤추는 3D 캐릭터 만들기" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-09-10) · 14 가 좋아요, 518 조회수
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-179"></a>
+### 사례 179: [부지 사진부터 하우스 투어 영상까지](https://x.com/alexalbert__/status/2094860187743986169) (작성자 [@alexalbert__](https://x.com/alexalbert__))
+
+**팀은 Fable 5.1가 토지 사진에서 시작하여 집을 디자인하고 렌더링한 다음 코드를 통해 영화 투어를 생성한다고 말합니다. 특정 툴링 및 치수 정확도는 공개되지 않았습니다.**
+
+<a href="https://x.com/alexalbert__/status/2094860187743986169"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0349-1-5bfaf5bcc403379e.webp" alt="미리보기 · 부지 사진부터 하우스 투어 영상까지" width="520"></a>
+
+- 보고된 모델 · Fable 5.1
+
+Type: Demo | Date: 2026-09-01
+
+---
+
+<a id="case-180"></a>
+### 사례 180: [구름 위의 피닉스](https://x.com/chetaslua/status/2125226204764733481) (작성자 [@chetaslua](https://x.com/chetaslua))
+
+**Opus 5.6는 이것을 순수코드로 만들었습니다. 이제 이것이 애니메이션에 적합하지 않거나 비디오 생성에 적합하지 않은지 말해 보세요.**
+
+<a href="https://x.com/chetaslua/status/2125226204764733481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0643-1-2204379e384df358.webp" alt="미리보기 · 구름 위의 피닉스" width="520"></a>
+
+- 보고된 모델 · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-181"></a>
+### 사례 181: [Python 전망대 애니메이션](https://x.com/LeeLinAI123/status/2125403314221142191) (작성자 [@LeeLinAI123](https://x.com/LeeLinAI123))
+
+**Claude Opus 5.6는 이 모든 프레임을 Python에서 그렸습니다. 이미지 또는 동영상 모델 없음.**
+
+<a href="https://x.com/LeeLinAI123/status/2125403314221142191"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0646-1-818faba5c4c9ee96.webp" alt="미리보기 · Python 전망대 애니메이션" width="520"></a>
+
+- 보고된 모델 · Opus 5.6
+- 스택 · Python
+
+Type: Demo | Date: 2026-11-25
+
+---
+
+<a id="case-182"></a>
+### 사례 182: [폭발된 기계식 시계 애니메이션](https://x.com/lucian__03/status/2125364841858953393) (작성자 [@lucian__03](https://x.com/lucian__03))
+
+**클립은 골격 시계를 분리하고 재조립하여 기어와 스프링을 보여줍니다. 렌더링 세부정보는 원본 계정으로 제한됩니다.**
+
+<a href="https://x.com/lucian__03/status/2125364841858953393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0648-1-frame-7bb4f4f26dd8ddbb.webp" alt="미리보기 · 폭발된 기계식 시계 애니메이션" width="520"></a>
+
+- 보고된 모델 · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-183"></a>
+### 사례 183: [얼음 산 현장](https://x.com/Mr_Salio/status/2125255537122046339) (작성자 [@Mr_Salio](https://x.com/Mr_Salio))
+
+**Opus 5.6가 비디오 세대를 죽이고 있습니다. 모든 것은 Opus 5.6 / Claude 차기 모델에 의해 완전히 처음부터 구축된 순수 코드입니다. 이대로라면 앞으로 몇 달 안에 비디오 생성 모델이 필요하지 않을 수도 있습니다. 모든 것이 코드에서 나올 것입니다.**
+
+<a href="https://x.com/Mr_Salio/status/2125255537122046339"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0650-1-f55769422a504d40.webp" alt="미리보기 · 얼음 산 현장" width="520"></a>
+
+- 보고된 모델 · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-184"></a>
+### 사례 184: [시계 속 미니어처 세계](https://x.com/RezAIT00/status/2125285225769164985) (작성자 [@RezAIT00](https://x.com/RezAIT00))
+
+**소스는 Opus 5.6로 애니메이션된 미니어처 시계 장면을 제시하고 50분 실행을 보고합니다.**
+
+<a href="https://x.com/RezAIT00/status/2125285225769164985"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0654-1-fb8563d836efa196.webp" alt="미리보기 · 시계 속 미니어처 세계" width="520"></a>
+
+- 보고된 모델 · Opus 5.6
+
+Type: Demo | Date: 2026-11-24
+
+---
