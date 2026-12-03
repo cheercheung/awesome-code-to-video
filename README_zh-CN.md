@@ -1,20 +1,14 @@
 <div align="center">
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/banner-8df7aca6c5604c14.webp" alt="很棒的视频代码。用代码制作的电影、动态图形和工作流程" width="760">
+<a href="#menu"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/banner-6a521ee9ee712a19.webp" alt="很棒的视频代码。用代码制作的电影、动态图形和工作流程" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Gallery](https://img.shields.io/badge/Gallery-Code_to_Video-52668b)](#catalog)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Gallery](https://img.shields.io/badge/Gallery-Code_to_Video-9b331e)](docs/prompts.md)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
-<div align="center">
-<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" width="240" alt="JavaScript 中果蝇的生活"></a>
-<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" width="240" alt="纸拼贴小镇问一个问题"></a>
-<a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" width="240" alt="狐狸、纸鸟和用 Python 编写的声音"></a>
-</div>
-
-[浏览纯代码影片库](gallery/zh-CN/06-code-film.md)
+<a id="introduction"></a>
 
 ## 🍌 简介
 
@@ -22,872 +16,547 @@
 
 该集合涵盖以代码渲染的视觉效果、添加生成的音频、图像或镜头的工作流程，以及编码场景引导最终渲染的管道。
 
-## 📊 概览
-
-- **237** · 发布了十个类别的案例，包括相同的简短比较部分
-- **47** · 本页精选
-- 卡片链接到原始邮寄和邮寄帐户，包含封面、日期、技术说明以及验证后的逐字提示。
+**237** · 发布了十个类别的案例，包括相同的简短比较部分
 
 > [!NOTE]
 > 已检查源帖子及其视频附件。模型、时间、成本和生产声明均注明来源。这些案例没有重新运行，并且比较是观察性的。
 
-<a id="catalog"></a>
-
-[推出影片和产品宣传片](gallery/zh-CN/01-launch-promo.md) · [存储库和开发人员产品视频](gallery/zh-CN/02-dev-product.md) · [解释器和教程](gallery/zh-CN/03-explainer.md) · [数据和报告动画](gallery/zh-CN/04-data-report.md) · [生成艺术和动态图形](gallery/zh-CN/05-generative-motion.md) · [代码渲染叙事短片](gallery/zh-CN/06-code-film.md) · [3D 和 Blender 渲染](gallery/zh-CN/07-3d-render.md) · [广告和风格重制](gallery/zh-CN/08-remake.md) · [代码加上生成的资产](gallery/zh-CN/09-code-plus-ai-assets.md) · [相同型号简要比较](gallery/zh-CN/arena.md)
-
 <a id="quick-start"></a>
+
 ## ⚡ 快速上手
 
 打开类别库来扫描封面，然后按照标题找到来源。从与您想要制作的视频类型相匹配的案例开始。仅当来源发布提示时才使用提示，并在尝试工作流程之前检查依赖项和引用资产。
 
-[浏览已验证的提示](prompts/INDEX.md)
+[浏览已验证的提示](docs/prompts.md)
+
+[推出影片和产品宣传片](gallery/zh-CN/01-launch-promo.md) · [存储库和开发人员产品视频](gallery/zh-CN/02-dev-product.md) · [解释器和教程](gallery/zh-CN/03-explainer.md) · [数据和报告动画](gallery/zh-CN/04-data-report.md) · [生成艺术和动态图形](gallery/zh-CN/05-generative-motion.md) · [代码渲染叙事短片](gallery/zh-CN/06-code-film.md) · [3D 和 Blender 渲染](gallery/zh-CN/07-3d-render.md) · [广告和风格重制](gallery/zh-CN/08-remake.md) · [代码加上生成的资产](gallery/zh-CN/09-code-plus-ai-assets.md) · [相同型号简要比较](gallery/zh-CN/arena.md)
+
+<a id="news"></a>
+
+## 📰 更新
+
+- **2026 年 12 月 3 日:** 视频提示词画廊版式已上线。
+
+<a id="menu"></a>
 
 ## 📑 目录
 
-| 案例 | 分类 | 案例亮点 | 类型 |
-| --- | --- | --- | --- |
-| [品牌 Remotion 营销视频](#case-1) | 推出影片和产品宣传片 | 品牌 Remotion 营销视频。 | Demo |
-| [Remotion 发布视频的异常结果](#case-2) | 推出影片和产品宣传片 | 请求显示在视频的起始界面上，随后是纸上手绘马的动画. | Demo |
-| [Blender 中的 1990 年代玩具广告](#case-3) | 推出影片和产品宣传片 | 创建者报告使用 Python 制作复古广告动画并在 Blender 中渲染它. | Demo |
-| [HTML 重制机器时代风格发布视频](#case-4) | 推出影片和产品宣传片 | 作者在自己的 HyperFrames 线束上运行 Astra，并仅使用 HTML 将 a16z Machine Age 视频复制为模型发布。 | Demo |
-| [六行推出电影简短在HyperFrames](#case-5) | 推出影片和产品宣传片 | 创作者报告使用短片和参考片为HyperFrames推出,与ElevenLabs语音轨道. | Demo |
-| [三个存储库功能的可视化变更日志](#case-6) | 存储库和开发人员产品视频 | 作者提示 Claude Motion 工件选择并呈现存储库中的三个最新功能. | Demo |
-| [使用动感技巧制作 Atomik Growth 发布视频](#case-7) | 存储库和开发人员产品视频 | Atomik Growth发布了一段短视频。 | Demo |
-| [一篇文章变成两篇动画解说](#case-8) | 解释器和教程 | 作者使用同一篇文章比较了从 Claude Motion 导出的 MP4 解释器和 Claude Code 加 HyperFrames 工作流程. | Tutorial |
-| [动画 OpenDesign API 解释器](#case-9) | 解释器和教程 | 作者在 OpenDesign 的运动设计工作流程中使用 DeepSeek V4.1 Flash 来解释代理集成。 | Tutorial |
-| [Canvas 动态视觉效果和 TTS 旁白](#case-10) | 解释器和教程 | 视频采样观察第四代Canvas引入了运动效果和数字图表。 | Tutorial |
-| [自动创建After Effects字体动画教程](#case-11) | 解释器和教程 | 教程、项目文件和可重复使用的预设。 | Tutorial |
-| [从提示到回答的七个步骤](#case-12) | 解释器和教程 | 作者将 ISO-GLOW 技能与 Claude Motion 结合使用，对提交的提示和响应之间的阶段进行动画处理. | Tutorial |
-| [LilyPond 记谱与奏鸣曲同步](#case-13) | 数据和报告动画 | 该视频遵循用 LilyPond 编写的乐谱，屏幕上的音符源自该乐谱文件. | Demo |
-| [基于 LIGO 数据制作双黑洞合并动画](#case-14) | 数据和报告动画 | 包含一个具有地球尺度参考的 360 帧黑洞合并动画。 | Demo |
-| [合唱团练习乐谱](#case-15) | 数据和报告动画 | 工作流程将音符转换为可编辑的音乐数据，并在排练曲目播放时突出显示每个乐谱小节. | Demo |
-| [用设备和顶级动画构建AI数据中心概念场景](#case-16) | 数据和报告动画 | 可编辑的 .blend 场景，具有 24 个机架、冷却、备用电源、管道、线槽和操作走廊。 | Demo |
-| [一个世纪的动态电影类型](#case-17) | 数据和报告动画 | 创建者使用 Claude Motion 和 Opus 5.5 将电影类型随时间的调查转化为动画图表. | Demo |
-| [点印风格水母、灯塔、戒指](#case-18) | 生成艺术和动态图形 | Opus 5 使用 JavaScript 绘制每一帧. | Demo |
-| [代码绘画组合](#case-19) | 生成艺术和动态图形 | 视频采样观察 编码视觉作品，例如水槽中的气泡和碗中的彩色绘画。 | Demo |
-| [猫动画通过12种艺术风格](#case-20) | 生成艺术和动态图形 | 创作者分享了Opus 5.5动作研究,用huashu-art-motion技能进行. | Demo |
-| [粒子板与可见的动画控制](#case-21) | 生成艺术和动态图形 | 海报说,他们使用克劳德来识别p5.js点位置技术,然后制作了单独的滑板动画. | Demo |
-| [一步步从白描到油画海景](#case-22) | 生成艺术和动态图形 | Opus 5.5 绘制了 JavaScript 中的每一帧. | Demo |
-| [JavaScript 中果蝇的生活](#case-23) | 代码渲染叙事短片 | 短片采用类似印花的处理方式。 | Demo |
-| [纸拼贴小镇问一个问题](#case-24) | 代码渲染叙事短片 | 该短片使用 JavaScript 为剪纸小镇制作动画。 | Demo |
-| [Blender 密室短片](#case-25) | 代码渲染叙事短片 | Blender 幕后短片。 | Demo |
-| [完全用代码呈现的叙事短片](#case-26) | 代码渲染叙事短片 | 创建者将图片归因于 Fable 5.5 并报告单个提示。 | Demo |
-| [弹钢琴的生物和黑猫](#case-27) | 代码渲染叙事短片 | 创作者将钢琴曲归功于 Opus 5.5，并使用 JavaScript 绘制动画. | Demo |
-| [Pixel CAD 變成一部爆炸視頻電影](#case-28) | 3D 和 Blender 渲染 | 消息来源描述,从原料Pixel CAD开始,并使用Gemini 4 Argon为动画组合,摄像头编剧,照明和音频. | Demo |
-| [将 3D 激光卡制作包装为一项技能](#case-29) | 3D 和 Blender 渲染 | 是一款全息视差卡制作工具，支持现实生活或卡通图像。 | Demo |
-| [摄像头在灯泡上骑行](#case-30) | 3D 和 Blender 渲染 | 作者在克劳德代码中描述了一场风暴模拟,并报告了182分钟和1757美元的场景. | Demo |
-| [手机控制氩网球](#case-31) | 3D 和 Blender 渲染 | 视频采样观察：真人手持手机控制大屏网球比赛及二维码连接说明。 | Demo |
-| [纯 Python 日光库，带有自制渲染管道](#case-32) | 3D 和 Blender 渲染 | 谷歌表示，该模型用于编写自制光线追踪、视频和音频混合工具，并在 Gemini 3.8 TTS 和 Lyria 3.5 的帮助下完成库介绍视频. | Demo |
-| [用代码重建的流行动画](#case-33) | 广告和风格重制 | 该转发归功于 Muse Wonder 的代码重制。 | Demo |
-| [After Effects 参考运动重建](#case-34) | 广告和风格重制 | 根据参考视频时序生成具有透明背景的可编辑、独立的合成。 | Demo |
-| [宿舍照片变成循环房间视频](#case-35) | 广告和风格重制 | 创作者以照片为参考，用Three.js和Blender搭建了房间，并导出了单独的显示视频. | Demo |
-| [使用 Remotion 复制 Devin Jatho 的视频风格](#case-36) | 广告和风格重制 | 通过一些提示生成视频风格再现。 | Demo |
-| [将保存的编辑调整为运动参考](#case-37) | 广告和风格重制 | 创建者演示了 Claude Motion 和 Katana 作为参考驱动的运动设计工作流程. | Demo |
-| [使用GPT-6 Astra构建长篇AI广告视频自动化流程](#case-38) | 代码加上生成的资产 | 5分钟以上长篇广告视频，4K 60fps，支持多种宽高比。 | Integration |
-| [Blender场景转换为H3 Max渲染](#case-39) | 代码加上生成的资产 | 30 秒场景视频的新渲染版本。 | Integration |
-| [从角色概念到绑定和动画的多工具制作](#case-40) | 代码加上生成的资产 | 包括角色制作过程，包括拓扑、UV、绑定和获取卡通动画。 | Integration |
-| [基于路径的预测在CapCut完成](#case-41) | 代码加上生成的资产 | 消息来源描述了在视门中设置相机和字符的动作,然后在Seedance中播放,并在CapCut中完成. | Integration |
-| [Roadster 预览和生成整理](#case-42) | 代码加上生成的资产 | 该工作流程使用 Blender 汽车和摄像机移动来指导 Seedance 中的图像到视频完成. | Integration |
-| [单个 Three.js 文件在三个模型上测试](#case-43) | 相同型号简要比较 | 创作者在一个HTML和Three.js测试下比较了Kimi K3.1 Pro、Opus 5.5和GPT-6 Astra的动画输出. | Evaluation |
-| [兩個模型在BridgeBench lava燈上](#case-44) | 相同型号简要比较 | 来源比较从相同的简短的运动,并提供不同的运行时间和成本. | Evaluation |
-| [四个模特在自行车上动画一场电影](#case-45) | 相同型号简要比较 | 原创文章显示SVG自行车测试在Opus 5.5,Gemini 4 Argon,GPT-6.1 Sol和GPT-6 Astra. | Evaluation |
-| [四个模型在三维液体运动测试](#case-46) | 相同型号简要比较 | 创作者在四个模型中比较相同的滑动效果,使用 Three.js 与 WebGL. | Evaluation |
-| [Astra 和 Fable 在编码动画上进行了测试](#case-47) | 相同型号简要比较 | 创建者展示了两个浏览器代码动画，并对脚本和视觉细节进行了定性比较. | Evaluation |
+- [🍌 简介](#introduction)
+- [⚡ 快速上手](#quick-start)
+- [📰 更新](#news)
+- [📑 目录](#menu)
+- [🚀 推出影片和产品宣传片](#launch-promo) (29)
+- [🧑‍💻 存储库和开发人员产品视频](#dev-product) (2)
+- [📚 解释器和教程](#explainer) (8)
+- [📊 数据和报告动画](#data-report) (7)
+- [🎨 生成艺术和动态图形](#generative-motion) (48)
+- [🎬 代码渲染叙事短片](#code-film) (28)
+- [🧊 3D 和 Blender 渲染](#3d-render) (47)
+- [🔁 广告和风格重制](#remake) (11)
+- [🧩 代码加上生成的资产](#code-plus-ai-assets) (41)
+- [⚔️ 相同型号简要比较](#model-arena) (16)
+- [🔗 相关仓库](#related-repositories)
+- [🙏 致谢](#acknowledge)
 
-| 章节 | 用途 |
-| --- | --- |
-| [相关仓库](#related-repositories) | 查找有关动作工具、视频和翻拍的相邻集合 |
-| [快速上手](#quick-start) | 选择一个示例并检查其工作流程 |
-| [致谢](#acknowledge) | 阅读创作者名单并请求更正 |
+<a id="launch-promo"></a>
 
 ## 🚀 推出影片和产品宣传片
 
-[打开类别图库](gallery/zh-CN/01-launch-promo.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-1"></a><a href="prompts/zh-CN/ctv-0002.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="品牌 Remotion 营销视频" width="100%"></a><br><a href="https://x.com/bridgemindai/status/2095963477542056143"><b>品牌 Remotion 营销视频</b></a><br><sub><a href="https://x.com/bridgemindai">@bridgemindai</a> · <a href="prompts/zh-CN/ctv-0002.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-2"></a><a href="prompts/zh-CN/ctv-0264.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="Remotion 发布视频的异常结果" width="100%"></a><br><a href="https://x.com/ThomasKanze/status/2106049609072320803"><b>Remotion 发布视频的异常结果</b></a><br><sub><a href="https://x.com/ThomasKanze">@ThomasKanze</a> · <a href="prompts/zh-CN/ctv-0264.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-3"></a><a href="prompts/zh-CN/ctv-0570.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="Blender 中的 1990 年代玩具广告" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><b>Blender 中的 1990 年代玩具广告</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/zh-CN/ctv-0570.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-4"></a><a href="prompts/zh-CN/ctv-0025.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="HTML 重制机器时代风格发布视频" width="100%"></a><br><a href="https://x.com/liu8in/status/2096120563156779229"><b>HTML 重制机器时代风格发布视频</b></a><br><sub><a href="https://x.com/liu8in">@liu8in</a> · <a href="prompts/zh-CN/ctv-0025.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-5"></a><a href="prompts/zh-CN/ctv-0044.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="六行推出电影简短在HyperFrames" width="100%"></a><br><a href="https://x.com/athrix_codes/status/2096209514248958161"><b>六行推出电影简短在HyperFrames</b></a><br><sub><a href="https://x.com/athrix_codes">@athrix_codes</a> · <a href="prompts/zh-CN/ctv-0044.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="prompts/zh-CN/ctv-0627.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0627-1-frame-7efd07d77b6b18f5.webp" alt="代码渲染的汽车商业广告" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108312022429602298"><b>代码渲染的汽车商业广告</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0627.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="prompts/zh-CN/ctv-0630.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0630-1-739be855f4695d32.webp" alt="标题卡、信息图表和结束动画" width="100%"></a><br><a href="https://x.com/burkenstocks/status/2108297521114271997"><b>标题卡、信息图表和结束动画</b></a><br><sub><a href="https://x.com/burkenstocks">@burkenstocks</a> · <a href="prompts/zh-CN/ctv-0630.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="prompts/zh-CN/ctv-0027.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0027-1-c137519b747c9f21.webp" alt="一个HyperFrames推出与本地故事" width="100%"></a><br><a href="https://x.com/SuguruKun_ai/status/2096133389107769703"><b>一个HyperFrames推出与本地故事</b></a><br><sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · <a href="prompts/zh-CN/ctv-0027.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="prompts/zh-CN/ctv-0612.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0612-1-frame-af1e4e1060fd92ea.webp" alt="以代码为主导的发布影片" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108370085178138694"><b>以代码为主导的发布影片</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0612.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="prompts/zh-CN/ctv-0303.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0303-1-frame-5d3b325ad5380636.webp" alt="驱动材料 HyperFrames 拖车" width="100%"></a><br><a href="https://x.com/genevieve__h/status/2110133407351017847"><b>驱动材料 HyperFrames 拖车</b></a><br><sub><a href="https://x.com/genevieve__h">@genevieve__h</a> · <a href="prompts/zh-CN/ctv-0303.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="prompts/zh-CN/ctv-0464.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0464-1-fcee9b099efc5c96.webp" alt="Kimi K3.1 在 Three.js 中发布视频" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2113683399680700591"><b>Kimi K3.1 在 Three.js 中发布视频</b></a><br><sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · <a href="prompts/zh-CN/ctv-0464.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="prompts/zh-CN/ctv-0455.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0455-1-frame-0866f2e9c3a34c7c.webp" alt="受 Netflix 启发的品牌视频" width="100%"></a><br><a href="https://x.com/zentalksai/status/2113710465797009464"><b>受 Netflix 启发的品牌视频</b></a><br><sub><a href="https://x.com/zentalksai">@zentalksai</a> · <a href="prompts/zh-CN/ctv-0455.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="prompts/zh-CN/ctv-0615.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0615-1-e30be4094cad7358.webp" alt="在单个工作区中制作启动视频" width="100%"></a><br><a href="https://x.com/axultan/status/2108339788701126724"><b>在单个工作区中制作启动视频</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="prompts/zh-CN/ctv-0615.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="prompts/zh-CN/ctv-0613.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0613-1-frame-76c445a4992ddad7.webp" alt="从拍摄到完成的启动工作流程" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108362169163358365"><b>从拍摄到完成的启动工作流程</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0613.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="prompts/zh-CN/ctv-0062.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0062-1-6d375816effc3842.webp" alt="Blender 新闻节目开场动画" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096320620862841139"><b>Blender 新闻节目开场动画</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0062.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="prompts/zh-CN/ctv-0623.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0623-1-frame-65f2e25b41eac9b3.webp" alt="动画品牌吉祥物" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108322424492339297"><b>动画品牌吉祥物</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0623.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="prompts/zh-CN/ctv-0364.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0364-1-081278a44ab037ce.webp" alt="个人介绍和滚动媒体工具包" width="100%"></a><br><a href="https://x.com/chasen_liao/status/2114194687959740679"><b>个人介绍和滚动媒体工具包</b></a><br><sub><a href="https://x.com/chasen_liao">@chasen_liao</a> · <a href="prompts/zh-CN/ctv-0364.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="prompts/zh-CN/ctv-0622.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0622-1-8969b0f5eaa7c7cb.webp" alt="3D 分解的产品界面" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108324188100686223"><b>3D 分解的产品界面</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0622.md">提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="prompts/zh-CN/ctv-0616.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0616-1-8d9aa91869d7a5fb.webp" alt="完全用代码构建的产品广告" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108337982231228481"><b>完全用代码构建的产品广告</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0616.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="prompts/zh-CN/ctv-0315.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0315-1-frame-7476fa3e3de1131d.webp" alt="HyperFrames 发布视频" width="100%"></a><br><a href="https://x.com/hanifproduktif/status/2110182874913910978"><b>HyperFrames 发布视频</b></a><br><sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · <a href="prompts/zh-CN/ctv-0315.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="prompts/zh-CN/ctv-0318.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0318-1-96dd48f6dedb5721.webp" alt="Canvas智能手表广告及TTS流程" width="100%"></a><br><a href="https://x.com/Majin_AppSheet/status/2110267143912837215"><b>Canvas智能手表广告及TTS流程</b></a><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · <a href="prompts/zh-CN/ctv-0318.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="prompts/zh-CN/ctv-0450.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0450-1-frame-d9876a77fa6d259d.webp" alt="AntSeed 在 Three.js 中发布" width="100%"></a><br><a href="https://x.com/AntSeed/status/2113717837168566696"><b>AntSeed 在 Three.js 中发布</b></a><br><sub><a href="https://x.com/AntSeed">@AntSeed</a> · <a href="prompts/zh-CN/ctv-0450.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="prompts/zh-CN/ctv-0619.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0619-1-2e8ddeb31777fe73.webp" alt="用于促销的小故障排版" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108330828216565858"><b>用于促销的小故障排版</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0619.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="prompts/zh-CN/ctv-0049.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0049-1-27680ea742604902.webp" alt="在 Remotion 中创建 Tender Scout 广告" width="100%"></a><br><a href="https://x.com/Abdullah_Ops1/status/2096249736349024682"><b>在 Remotion 中创建 Tender Scout 广告</b></a><br><sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · <a href="prompts/zh-CN/ctv-0049.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="prompts/zh-CN/ctv-0608.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0608-1-69444db1287b76a0.webp" alt="动作设计师简介中的预告片" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108400820198985759"><b>动作设计师简介中的预告片</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0608.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="prompts/zh-CN/ctv-0459.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0459-1-8eea999f87f94344.webp" alt="Three.js 中的管弦乐预发布混音" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2113702615263359305"><b>Three.js 中的管弦乐预发布混音</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/zh-CN/ctv-0459.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="prompts/zh-CN/ctv-0051.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0051-1-frame-cd37190507632e43.webp" alt="为 AdCar TV 创建 30 到 60 秒的介绍视频" width="100%"></a><br><a href="https://x.com/d4m1n/status/2096258259459964963"><b>为 AdCar TV 创建 30 到 60 秒的介绍视频</b></a><br><sub><a href="https://x.com/d4m1n">@d4m1n</a> · <a href="prompts/zh-CN/ctv-0051.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="prompts/zh-CN/ctv-0109.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0109-1-d7e5c3d71d1bdf67.webp" alt="为 J-POP 3.0 书籍制作 3D 电子书广告" width="100%"></a><br><a href="https://x.com/TeKe0824/status/2096563405041889687"><b>为 J-POP 3.0 书籍制作 3D 电子书广告</b></a><br><sub><a href="https://x.com/TeKe0824">@TeKe0824</a> · <a href="prompts/zh-CN/ctv-0109.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="prompts/zh-CN/ctv-0016.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0016-1-frame-2c66710e1c1523a0.webp" alt="24秒太空主题发布庆祝短片" width="100%"></a><br><a href="https://x.com/takamasa045/status/2096068927415849406"><b>24秒太空主题发布庆祝短片</b></a><br><sub><a href="https://x.com/takamasa045">@takamasa045</a> · <a href="prompts/zh-CN/ctv-0016.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-1"></a>
-### 案例 1: [品牌 Remotion 营销视频](https://x.com/bridgemindai/status/2095963477542056143) (作者 [@bridgemindai](https://x.com/bridgemindai))
-
-**品牌 Remotion 营销视频。**
-
- BridgeMind 账户名 Python 平台自营演示生成的一次性配乐 没有独立审核配乐、项目验证或品牌验收.
-
-<a href="https://x.com/bridgemindai/status/2095963477542056143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="预览 · 品牌 Remotion 营销视频" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Remotion, Python
-- 资产 · 音乐和声音 (Python)
-- 源指标快照 (2026-09-06) · 1,212 喜欢, 57,055 浏览次数
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-2"></a>
-### 案例 2: [Remotion 发布视频的异常结果](https://x.com/ThomasKanze/status/2106049609072320803) (作者 [@ThomasKanze](https://x.com/ThomasKanze))
-
-**请求显示在视频的起始界面上，随后是纸上手绘马的动画.**
-
-<a href="https://x.com/ThomasKanze/status/2106049609072320803"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="预览 · Remotion 发布视频的异常结果" width="520"></a>
-
-- 报告型号 · Gemini 4
-- 技术栈 · Remotion
-- 源指标快照 (2026-10-04) · 1,080 喜欢, 121,047 浏览次数
-
-Type: Demo | Date: 2026-10-02
-
----
-
-<a id="case-3"></a>
-### 案例 3: [Blender 中的 1990 年代玩具广告](https://x.com/kevin_t_ngo/status/2119972124211454139) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**创建者报告使用 Python 制作复古广告动画并在 Blender 中渲染它.**
-
-<a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="预览 · Blender 中的 1990 年代玩具广告" width="520"></a>
-
-- 报告型号 · Fable 5.2
-- 技术栈 · Blender, Python
-- 源指标快照 (2026-11-10) · 756 喜欢, 28,717 浏览次数
-
-Type: Demo | Date: 2026-11-10
-
----
-
-<a id="case-4"></a>
-### 案例 4: [HTML 重制机器时代风格发布视频](https://x.com/liu8in/status/2096120563156779229) (作者 [@liu8in](https://x.com/liu8in))
-
-**作者在自己的 HyperFrames 线束上运行 Astra，并仅使用 HTML 将 a16z Machine Age 视频复制为模型发布。**
-
-作者在自己的 HyperFrames 线束上运行 Astra，并仅使用 HTML 将 a16z Machine Age 视频复制为模型发布.
-
-<a href="https://x.com/liu8in/status/2096120563156779229"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="预览 · HTML 重制机器时代风格发布视频" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · HyperFrames
-- 源指标快照 (2026-09-06) · 672 喜欢, 47,097 浏览次数
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-5"></a>
-### 案例 5: [六行推出电影简短在HyperFrames](https://x.com/athrix_codes/status/2096209514248958161) (作者 [@athrix_codes](https://x.com/athrix_codes))
-
-**创作者报告使用短片和参考片为HyperFrames推出,与ElevenLabs语音轨道.**
-
-<a href="https://x.com/athrix_codes/status/2096209514248958161"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="预览 · 六行推出电影简短在HyperFrames" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · HyperFrames
-- 资产 · 语音 (elevenLabs)
-- 源指标快照 (2026-09-06) · 556 喜欢, 30,462 浏览次数
-
-Type: Demo | Date: 2026-09-05
-
----
+<a id="dev-product"></a>
 
 ## 🧑‍💻 存储库和开发人员产品视频
 
-[打开类别图库](gallery/zh-CN/02-dev-product.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-6"></a><a href="prompts/zh-CN/ctv-0618.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0618-1-frame-4f6075a63f4d7594.webp" alt="三个存储库功能的可视化变更日志" width="100%"></a><br><a href="https://x.com/nateparrott/status/2108331084660592900"><b>三个存储库功能的可视化变更日志</b></a><br><sub><a href="https://x.com/nateparrott">@nateparrott</a> · <a href="prompts/zh-CN/ctv-0618.md">提示词</a></sub></td>
+<td width="33%" valign="top"><a id="case-7"></a><a href="prompts/zh-CN/ctv-0103.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp" alt="使用动感技巧制作 Atomik Growth 发布视频" width="100%"></a><br><a href="https://x.com/makwanatejas170/status/2096555742597988400"><b>使用动感技巧制作 Atomik Growth 发布视频</b></a><br><sub><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · <a href="prompts/zh-CN/ctv-0103.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-6"></a>
-### 案例 6: [三个存储库功能的可视化变更日志](https://x.com/nateparrott/status/2108331084660592900) (作者 [@nateparrott](https://x.com/nateparrott))
-
-**作者提示 Claude Motion 工件选择并呈现存储库中的三个最新功能.**
-
-<a href="https://x.com/nateparrott/status/2108331084660592900"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0618-1-frame-4f6075a63f4d7594.webp" alt="预览 · 三个存储库功能的可视化变更日志" width="520"></a>
-
-- 报告型号 · Claude Motion
-- 技术栈 · Claude Motion
-
-**提示词:**
-
-```
-make a visual changelog of the 3 newest features in this repo, using a Claude Motion artifact
-```
-
-[提示词](prompts/ctv-0618.md)
-
-Type: Demo | Date: 2026-10-08
-
----
-
-<a id="case-7"></a>
-### 案例 7: [使用动感技巧制作 Atomik Growth 发布视频](https://x.com/makwanatejas170/status/2096555742597988400) (作者 [@makwanatejas170](https://x.com/makwanatejas170))
-
-**Atomik Growth发布了一段短视频。**
-
- Astra 是利用作者在 HyperFrames 和 Remotion 工作流程中的运动风格技巧生成的.
-
-<a href="https://x.com/makwanatejas170/status/2096555742597988400"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp" alt="预览 · 使用动感技巧制作 Atomik Growth 发布视频" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Remotion, HyperFrames
-- 源指标快照 (2026-09-08) · 59 喜欢, 4,566 浏览次数
-
-Type: Demo | Date: 2026-09-06
-
----
+<a id="explainer"></a>
 
 ## 📚 解释器和教程
 
-[打开类别图库](gallery/zh-CN/03-explainer.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-8"></a><a href="prompts/zh-CN/ctv-0624.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="一篇文章变成两篇动画解说" width="100%"></a><br><a href="https://x.com/koumei_ai5566/status/2108319598735130977"><b>一篇文章变成两篇动画解说</b></a><br><sub><a href="https://x.com/koumei_ai5566">@koumei_ai5566</a> · <a href="prompts/zh-CN/ctv-0624.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-9"></a><a href="prompts/zh-CN/ctv-0377.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="动画 OpenDesign API 解释器" width="100%"></a><br><a href="https://x.com/tuturetom/status/2111442747999789204"><b>动画 OpenDesign API 解释器</b></a><br><sub><a href="https://x.com/tuturetom">@tuturetom</a> · <a href="prompts/zh-CN/ctv-0377.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-10"></a><a href="prompts/zh-CN/ctv-0310.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="Canvas 动态视觉效果和 TTS 旁白" width="100%"></a><br><a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><b>Canvas 动态视觉效果和 TTS 旁白</b></a><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · <a href="prompts/zh-CN/ctv-0310.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-11"></a><a href="prompts/zh-CN/ctv-0180.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="自动创建After Effects字体动画教程" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2097054300614856823"><b>自动创建After Effects字体动画教程</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0180.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-12"></a><a href="prompts/zh-CN/ctv-0603.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="从提示到回答的七个步骤" width="100%"></a><br><a href="https://x.com/Aprilzz423/status/2108527288610590728"><b>从提示到回答的七个步骤</b></a><br><sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · <a href="prompts/zh-CN/ctv-0603.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="prompts/zh-CN/ctv-0148.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0148-1-frame-f7815aa99548d962.webp" alt="创建带有克隆旁白的 3D 焊接教学视频" width="100%"></a><br><a href="https://x.com/akira_papa_IT/status/2096918149350457778"><b>创建带有克隆旁白的 3D 焊接教学视频</b></a><br><sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · <a href="prompts/zh-CN/ctv-0148.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="prompts/zh-CN/ctv-0152.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0152-1-08de6c909cef550e.webp" alt="五种力量训练三维讲解视频" width="100%"></a><br><a href="https://x.com/akira_papa_IT/status/2096939041354658303"><b>五种力量训练三维讲解视频</b></a><br><sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · <a href="prompts/zh-CN/ctv-0152.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="prompts/zh-CN/ctv-0077.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0077-1-66e7c7ae2dc700ed.webp" alt="Excalidraw 解释器与合成旁白" width="100%"></a><br><a href="https://x.com/wshuyi/status/2096393490439749875"><b>Excalidraw 解释器与合成旁白</b></a><br><sub><a href="https://x.com/wshuyi">@wshuyi</a> · <a href="prompts/zh-CN/ctv-0077.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-8"></a>
-### 案例 8: [一篇文章变成两篇动画解说](https://x.com/koumei_ai5566/status/2108319598735130977) (作者 [@koumei_ai5566](https://x.com/koumei_ai5566))
-
-**作者使用同一篇文章比较了从 Claude Motion 导出的 MP4 解释器和 Claude Code 加 HyperFrames 工作流程.**
-
-<a href="https://x.com/koumei_ai5566/status/2108319598735130977"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="预览 · 一篇文章变成两篇动画解说" width="520"></a>
-
-- 技术栈 · HyperFrames
-
-Type: Tutorial | Date: 2026-10-08
-
----
-
-<a id="case-9"></a>
-### 案例 9: [动画 OpenDesign API 解释器](https://x.com/tuturetom/status/2111442747999789204) (作者 [@tuturetom](https://x.com/tuturetom))
-
-**作者在 OpenDesign 的运动设计工作流程中使用 DeepSeek V4.1 Flash 来解释代理集成。**
-
-该片段来自 OpenDesign 项目.
-
-<a href="https://x.com/OpenDesignHQ/status/2111440345032790310"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="预览 · 动画 OpenDesign API 解释器" width="520"></a>
-
-- 报告型号 · Opus 5.5, DeepSeek V4.1 Flash
-- 源指标快照 (2026-10-18) · 469 喜欢, 34,659 浏览次数
-
-Type: Tutorial | Date: 2026-10-17
-
----
-
-<a id="case-10"></a>
-### 案例 10: [Canvas 动态视觉效果和 TTS 旁白](https://x.com/Majin_AppSheet/status/2110160290088382522) (作者 [@Majin_AppSheet](https://x.com/Majin_AppSheet))
-
-**视频采样观察第四代Canvas引入了运动效果和数字图表。**
-
-旁白由作者签名2.5 FlashTTS。 Gemini Canvas和Gemini TTS 2.5 Flash的具体参数和完整步骤以原文为准。未知部分不会.
-
-<a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="预览 · Canvas 动态视觉效果和 TTS 旁白" width="520"></a>
-
-- 报告型号 · Gemini 4
-- 技术栈 · Canvas
-- 资产 · 语音 (Gemini TTS)
-- 源指标快照 (2026-10-15) · 228 喜欢, 23,718 浏览次数
-
-Type: Tutorial | Date: 2026-10-14
-
----
-
-<a id="case-11"></a>
-### 案例 11: [自动创建After Effects字体动画教程](https://x.com/higgsfield_ai/status/2097054300614856823) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**教程、项目文件和可重复使用的预设。**
-
- Astra 动画字体、书写表达式、创建旁白和编辑.
-
-<a href="https://x.com/higgsfield_ai/status/2097054300614856823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="预览 · 自动创建After Effects字体动画教程" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · After Effects
-- 源指标快照 (2026-09-09) · 115 喜欢, 12,529 浏览次数
-
-Type: Tutorial | Date: 2026-09-07
-
----
-
-<a id="case-12"></a>
-### 案例 12: [从提示到回答的七个步骤](https://x.com/Aprilzz423/status/2108527288610590728) (作者 [@Aprilzz423](https://x.com/Aprilzz423))
-
-**作者将 ISO-GLOW 技能与 Claude Motion 结合使用，对提交的提示和响应之间的阶段进行动画处理.**
-
-<a href="https://x.com/Aprilzz423/status/2108527288610590728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="预览 · 从提示到回答的七个步骤" width="520"></a>
-
-- 报告型号 · Claude Motion
-- 技术栈 · Claude Motion
-
-Type: Tutorial | Date: 2026-10-09
-
----
+<a id="data-report"></a>
 
 ## 📊 数据和报告动画
 
-[打开类别图库](gallery/zh-CN/04-data-report.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-13"></a><a href="prompts/zh-CN/ctv-0583.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="LilyPond 记谱与奏鸣曲同步" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2119919644836347926"><b>LilyPond 记谱与奏鸣曲同步</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/zh-CN/ctv-0583.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-14"></a><a href="prompts/zh-CN/ctv-0188.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="基于 LIGO 数据制作双黑洞合并动画" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097121609723351206"><b>基于 LIGO 数据制作双黑洞合并动画</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/zh-CN/ctv-0188.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-15"></a><a href="prompts/zh-CN/ctv-0015.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="合唱团练习乐谱" width="100%"></a><br><a href="https://x.com/Gonnector/status/2096064375870333249"><b>合唱团练习乐谱</b></a><br><sub><a href="https://x.com/Gonnector">@Gonnector</a> · <a href="prompts/zh-CN/ctv-0015.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-16"></a><a href="prompts/zh-CN/ctv-0142.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="用设备和顶级动画构建AI数据中心概念场景" width="100%"></a><br><a href="https://x.com/Acoramaa/status/2096862948601819410"><b>用设备和顶级动画构建AI数据中心概念场景</b></a><br><sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · <a href="prompts/zh-CN/ctv-0142.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="prompts/zh-CN/ctv-0598.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="一个世纪的动态电影类型" width="100%"></a><br><a href="https://x.com/gavinpurcell/status/2108932593911816392"><b>一个世纪的动态电影类型</b></a><br><sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · <a href="prompts/zh-CN/ctv-0598.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="prompts/zh-CN/ctv-0108.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0108-1-aeb1e9d0eda2a9a3.webp" alt="协奏曲乐谱动画灯笼" width="100%"></a><br><a href="https://x.com/mhmazur/status/2096563272665211268"><b>协奏曲乐谱动画灯笼</b></a><br><sub><a href="https://x.com/mhmazur">@mhmazur</a> · <a href="prompts/zh-CN/ctv-0108.md">提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="prompts/zh-CN/ctv-0249.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp" alt="在 Direct3D 12 播放中使用 USD 厨房场景" width="100%"></a><br><a href="https://x.com/masafumi/status/2097662568265555973"><b>在 Direct3D 12 播放中使用 USD 厨房场景</b></a><br><sub><a href="https://x.com/masafumi">@masafumi</a> · <a href="prompts/zh-CN/ctv-0249.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-13"></a>
-### 案例 13: [LilyPond 记谱与奏鸣曲同步](https://x.com/imjustnewatai/status/2119919644836347926) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
-
-**该视频遵循用 LilyPond 编写的乐谱，屏幕上的音符源自该乐谱文件.**
-
-<a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="预览 · LilyPond 记谱与奏鸣曲同步" width="520"></a>
-
-- 报告型号 · Fable 5.2
-- 源指标快照 (2026-11-10) · 308 喜欢, 25,820 浏览次数
-
-Type: Demo | Date: 2026-11-09
-
----
-
-<a id="case-14"></a>
-### 案例 14: [基于 LIGO 数据制作双黑洞合并动画](https://x.com/higgsfield/status/2097121609723351206) (作者 [@higgsfield](https://x.com/higgsfield))
-
-**包含一个具有地球尺度参考的 360 帧黑洞合并动画。**
-
- Astra使用2015年LIGO合并数据来处理物理并编写Blender脚本，该脚本由Higgsfield渲染。平台展示双黑洞合并过程及地球尺度对比.
-
-<a href="https://x.com/higgsfield/status/2097121609723351206"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="预览 · 基于 LIGO 数据制作双黑洞合并动画" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Blender
-- 源指标快照 (2026-09-09) · 139 喜欢, 11,677 浏览次数
-
-Type: Demo | Date: 2026-09-08
-
----
-
-<a id="case-15"></a>
-### 案例 15: [合唱团练习乐谱](https://x.com/Gonnector/status/2096064375870333249) (作者 [@Gonnector](https://x.com/Gonnector))
-
-**工作流程将音符转换为可编辑的音乐数据，并在排练曲目播放时突出显示每个乐谱小节.**
-
-<a href="https://x.com/Gonnector/status/2096064375870333249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="预览 · 合唱团练习乐谱" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 源指标快照 (2026-09-06) · 92 喜欢, 9,752 浏览次数
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-16"></a>
-### 案例 16: [用设备和顶级动画构建AI数据中心概念场景](https://x.com/Acoramaa/status/2096862948601819410) (作者 [@Acoramaa](https://x.com/Acoramaa))
-
-**可编辑的 .blend 场景，具有 24 个机架、冷却、备用电源、管道、线槽和操作走廊。**
-
-使用 Astra 迭代 Blender 场景并创建屋顶升起和风扇旋转的 16 秒镜头。作者有一个可编辑的概念可视化，可以继续调整机架，.
-
-<a href="https://x.com/Acoramaa/status/2096862948601819410"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="预览 · 用设备和顶级动画构建AI数据中心概念场景" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Blender
-- 源指标快照 (2026-09-08) · 77 喜欢, 3,512 浏览次数
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-17"></a>
-### 案例 17: [一个世纪的动态电影类型](https://x.com/gavinpurcell/status/2108932593911816392) (作者 [@gavinpurcell](https://x.com/gavinpurcell))
-
-**创建者使用 Claude Motion 和 Opus 5.5 将电影类型随时间的调查转化为动画图表.**
-
-<a href="https://x.com/gavinpurcell/status/2108932593911816392"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="预览 · 一个世纪的动态电影类型" width="520"></a>
-
-- 报告型号 · Opus 5.5, Claude Motion
-- 技术栈 · Claude Motion
-
-Type: Demo | Date: 2026-10-10
-
----
+<a id="generative-motion"></a>
 
 ## 🎨 生成艺术和动态图形
 
-[打开类别图库](gallery/zh-CN/05-generative-motion.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-18"></a><a href="prompts/zh-CN/ctv-0662.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="点印风格水母、灯塔、戒指" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><b>点印风格水母、灯塔、戒指</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/zh-CN/ctv-0662.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-19"></a><a href="prompts/zh-CN/ctv-0271.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="代码绘画组合" width="100%"></a><br><a href="https://x.com/kickingkeys/status/2110037855452180633"><b>代码绘画组合</b></a><br><sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · <a href="prompts/zh-CN/ctv-0271.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="prompts/zh-CN/ctv-0665.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="猫动画通过12种艺术风格" width="100%"></a><br><a href="https://x.com/Voxyz_ai/status/2109690569563746755"><b>猫动画通过12种艺术风格</b></a><br><sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · <a href="prompts/zh-CN/ctv-0665.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-21"></a><a href="prompts/zh-CN/ctv-0666.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="粒子板与可见的动画控制" width="100%"></a><br><a href="https://x.com/ann_nnng/status/2091753971761430717"><b>粒子板与可见的动画控制</b></a><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · <a href="prompts/zh-CN/ctv-0666.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-22"></a><a href="prompts/zh-CN/ctv-0668.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="一步步从白描到油画海景" width="100%"></a><br><a href="https://x.com/strawhatsu4/status/2102457111787745405"><b>一步步从白描到油画海景</b></a><br><sub><a href="https://x.com/strawhatsu4">@strawhatsu4</a> · <a href="prompts/zh-CN/ctv-0668.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="prompts/zh-CN/ctv-0610.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0610-1-2f175b0c08301a0c.webp" alt="逐像素渲染的可编辑运动图形" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108378429737628038"><b>逐像素渲染的可编辑运动图形</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0610.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="prompts/zh-CN/ctv-0628.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0628-1-63ff20ac2c5c5fec.webp" alt="用代码编写的 Katana 序列" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2108311819660177652"><b>用代码编写的 Katana 序列</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="prompts/zh-CN/ctv-0628.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="prompts/zh-CN/ctv-0633.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0633-1-frame-ea4281a557186167.webp" alt="双子座画的动人风景" width="100%"></a><br><a href="https://x.com/Google/status/2121004369617485896"><b>双子座画的动人风景</b></a><br><sub><a href="https://x.com/Google">@Google</a> · <a href="prompts/zh-CN/ctv-0633.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="prompts/zh-CN/ctv-0269.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0269-1-f56f0de1d22ef89c.webp" alt="JavaScript 纽约天际线图" width="100%"></a><br><a href="https://x.com/chetaslua/status/2109896242704912818"><b>JavaScript 纽约天际线图</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0269.md">提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-81"></a><a href="prompts/zh-CN/ctv-0296.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0296-1-frame-2a8a74a0b98955e7.webp" alt="Devin 参考图像传输至 Frieren SVG" width="100%"></a><br><a href="https://x.com/notjazii/status/2110104441760403923"><b>Devin 参考图像传输至 Frieren SVG</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/zh-CN/ctv-0296.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-82"></a><a href="prompts/zh-CN/ctv-0611.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0611-1-a223f21261667630.webp" alt="长跑后的武士刀运动研究" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108372803464692139"><b>长跑后的武士刀运动研究</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0611.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="prompts/zh-CN/ctv-0506.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0506-1-frame-c64db2fe7ba8495f.webp" alt="公开简报中的抽象运动研究" width="100%"></a><br><a href="https://x.com/notjazii/status/2117221957104239010"><b>公开简报中的抽象运动研究</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/zh-CN/ctv-0506.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-84"></a><a href="prompts/zh-CN/ctv-0490.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0490-1-frame-04e21ca1edafe863.webp" alt="以树动画形式讲述的生命周期" width="100%"></a><br><a href="https://x.com/notjazii/status/2117972258090357164"><b>以树动画形式讲述的生命周期</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/zh-CN/ctv-0490.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="prompts/zh-CN/ctv-0009.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="鹈鹕 SVG 动画" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2096000334418038940"><b>鹈鹕 SVG 动画</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/zh-CN/ctv-0009.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-86"></a><a href="prompts/zh-CN/ctv-0540.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0540-1-10bafc0ace6114a5.webp" alt="一次性运动设计研究" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2105985484472377531"><b>一次性运动设计研究</b></a><br><sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · <a href="prompts/zh-CN/ctv-0540.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-87"></a><a href="prompts/zh-CN/ctv-0346.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0346-1-e630cc4227f6dc1a.webp" alt="45秒动态图形及公共提示词" width="100%"></a><br><a href="https://x.com/IamEmily2050/status/2111381391246320012"><b>45秒动态图形及公共提示词</b></a><br><sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <a href="prompts/zh-CN/ctv-0346.md">提示词</a></sub></td>
+<td width="33%" valign="top"><a id="case-88"></a><a href="prompts/zh-CN/ctv-0567.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0567-1-02634d9e0b69a0a0.webp" alt="带有小动画强调的代码绘制图像" width="100%"></a><br><a href="https://x.com/chetaslua/status/2119981510199808368"><b>带有小动画强调的代码绘制图像</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0567.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="prompts/zh-CN/ctv-0317.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0317-1-frame-72cbce89a9c8829e.webp" alt="SVG 的反重力 CLI 参考视频" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2110250886706712728"><b>SVG 的反重力 CLI 参考视频</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="prompts/zh-CN/ctv-0317.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="prompts/zh-CN/ctv-0606.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0606-1-1525aa3cfae97924.webp" alt="Katana 中的三维动态图形" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108423513480876234"><b>Katana 中的三维动态图形</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0606.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="prompts/zh-CN/ctv-0052.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0052-1-105ea631878bf415.webp" alt="在 After Effects 中生成特效和运动图形" width="100%"></a><br><a href="https://x.com/icreatelife/status/2096261585249370516"><b>在 After Effects 中生成特效和运动图形</b></a><br><sub><a href="https://x.com/icreatelife">@icreatelife</a> · <a href="prompts/zh-CN/ctv-0052.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="prompts/zh-CN/ctv-0292.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0292-1-058e1fad33e3f96f.webp" alt="曼哈顿照片编码油画" width="100%"></a><br><a href="https://x.com/_philschmid/status/2110064538569560107"><b>曼哈顿照片编码油画</b></a><br><sub><a href="https://x.com/_philschmid">@_philschmid</a> · <a href="prompts/zh-CN/ctv-0292.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="prompts/zh-CN/ctv-0283.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0283-1-76c33e60a4977aba.webp" alt="SVG 模型偏好讽刺动画" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2110050746700116479"><b>SVG 模型偏好讽刺动画</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="prompts/zh-CN/ctv-0283.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-94"></a><a href="prompts/zh-CN/ctv-0576.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0576-1-frame-fef06fd2132ff0db.webp" alt="动画绘画和合成音频" width="100%"></a><br><a href="https://x.com/kickingkeys/status/2119945841997672698"><b>动画绘画和合成音频</b></a><br><sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · <a href="prompts/zh-CN/ctv-0576.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="prompts/zh-CN/ctv-0494.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0494-1-275184f836c04572.webp" alt="像素艺术岛与烟花" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2117693193429139965"><b>像素艺术岛与烟花</b></a><br><sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · <a href="prompts/zh-CN/ctv-0494.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="prompts/zh-CN/ctv-0128.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0128-1-17b8973343cbc637.webp" alt="进入黑洞动画场景" width="100%"></a><br><a href="https://x.com/omarsar0/status/2096692234196283511"><b>进入黑洞动画场景</b></a><br><sub><a href="https://x.com/omarsar0">@omarsar0</a> · <a href="prompts/zh-CN/ctv-0128.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="prompts/zh-CN/ctv-0625.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0625-1-frame-5b8b9fb58f656eff.webp" alt="调整基于代码的运动序列" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108318576470089979"><b>调整基于代码的运动序列</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0625.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="prompts/zh-CN/ctv-0523.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="一只骑行鹈鹕，绘制为 SVG" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2116461400931565791"><b>一只骑行鹈鹕，绘制为 SVG</b></a><br><sub><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · <a href="prompts/zh-CN/ctv-0523.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-99"></a><a href="prompts/zh-CN/ctv-0617.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0617-1-845471099ed9e019.webp" alt="Claude Motion 制作的短动画" width="100%"></a><br><a href="https://x.com/drewfallon12/status/2108335303102537835"><b>Claude Motion 制作的短动画</b></a><br><sub><a href="https://x.com/drewfallon12">@drewfallon12</a> · <a href="prompts/zh-CN/ctv-0617.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="prompts/zh-CN/ctv-0558.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0558-1-frame-998ddb72f67c3944.webp" alt="SVG 中的任天堂 Switch 动作" width="100%"></a><br><a href="https://x.com/ishuagra02/status/2105779174921359470"><b>SVG 中的任天堂 Switch 动作</b></a><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · <a href="prompts/zh-CN/ctv-0558.md">提示词</a></sub></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="prompts/zh-CN/ctv-0626.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0626-1-8a989422a1f96f69.webp" alt="具有可编辑帧的动态图形" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108318230574227524"><b>具有可编辑帧的动态图形</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0626.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-102"></a><a href="prompts/zh-CN/ctv-0614.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0614-1-07d15d780b51c9d3.webp" alt="在一条时间线上生成和编辑" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108346535499227448"><b>在一条时间线上生成和编辑</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0614.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="prompts/zh-CN/ctv-0469.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="带屏幕控制面板的骑行鹈鹕" width="100%"></a><br><a href="https://x.com/leo114119/status/2113228446398877911"><b>带屏幕控制面板的骑行鹈鹕</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="prompts/zh-CN/ctv-0469.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-104"></a><a href="prompts/zh-CN/ctv-0266.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0266-1-520cbc847bc6e19c.webp" alt="SVG刷卡机性能测试" width="100%"></a><br><a href="https://x.com/mirochill/status/2106431107516514517"><b>SVG刷卡机性能测试</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="prompts/zh-CN/ctv-0266.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="prompts/zh-CN/ctv-0399.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0399-1-8e905c8cf6259777.webp" alt="使用 Gemini Carbon 和 Flash 编程的动画" width="100%"></a><br><a href="https://x.com/AnikaCodes/status/2116055328005685507"><b>使用 Gemini Carbon 和 Flash 编程的动画</b></a><br><sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · <a href="prompts/zh-CN/ctv-0399.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="prompts/zh-CN/ctv-0281.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="德文 SVG 鹈鹕骑行" width="100%"></a><br><a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><b>德文 SVG 鹈鹕骑行</b></a><br><sub><a href="https://x.com/LiuweijiaVip">@LiuweijiaVip</a> · <a href="prompts/zh-CN/ctv-0281.md">提示词</a></sub></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="prompts/zh-CN/ctv-0307.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="SVG 鹈鹕经典测试" width="100%"></a><br><a href="https://x.com/berryxia/status/2110153188192248026"><b>SVG 鹈鹕经典测试</b></a><br><sub><a href="https://x.com/berryxia">@berryxia</a> · <a href="prompts/zh-CN/ctv-0307.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="prompts/zh-CN/ctv-0324.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="Pelican 动画绕过 SVG 的工具选择测试" width="100%"></a><br><a href="https://x.com/GKev1n/status/2110346623847170289"><b>Pelican 动画绕过 SVG 的工具选择测试</b></a><br><sub><a href="https://x.com/GKev1n">@GKev1n</a> · <a href="prompts/zh-CN/ctv-0324.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="prompts/zh-CN/ctv-0034.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0034-1-33c7f042e9c80b5c.webp" alt="四张照片编码生成场景视频" width="100%"></a><br><a href="https://x.com/ai_ai_ailover/status/2096175723614703738"><b>四张照片编码生成场景视频</b></a><br><sub><a href="https://x.com/ai_ai_ailover">@ai_ai_ailover</a> · <a href="prompts/zh-CN/ctv-0034.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="prompts/zh-CN/ctv-0335.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0335-1-frame-c67e99699a540493.webp" alt="HyperFrames 十五秒文本堆叠反馈，带动态效果" width="100%"></a><br><a href="https://x.com/SahilPanhotra/status/2110703103679115541"><b>HyperFrames 十五秒文本堆叠反馈，带动态效果</b></a><br><sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <a href="prompts/zh-CN/ctv-0335.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="prompts/zh-CN/ctv-0193.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0193-1-5eaca9aaf0889873.webp" alt="Astra 通过计算机创建 Rive 状态机动画" width="100%"></a><br><a href="https://x.com/dashiAIxz/status/2097152855526576253"><b>Astra 通过计算机创建 Rive 状态机动画</b></a><br><sub><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · <a href="prompts/zh-CN/ctv-0193.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-112"></a><a href="prompts/zh-CN/ctv-0288.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="SVG 鹈鹕动画 无JS" width="100%"></a><br><a href="https://x.com/procesor_x/status/2110056817728369054"><b>SVG 鹈鹕动画 无JS</b></a><br><sub><a href="https://x.com/procesor_x">@procesor_x</a> · <a href="prompts/zh-CN/ctv-0288.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="prompts/zh-CN/ctv-0272.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0272-1-f4bd50e0cd80914a.webp" alt="雏菊贝尔 SVG 频谱" width="100%"></a><br><a href="https://x.com/AdamHoltererer/status/2110039082764280146"><b>雏菊贝尔 SVG 频谱</b></a><br><sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · <a href="prompts/zh-CN/ctv-0272.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="prompts/zh-CN/ctv-0075.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0075-1-857fa79d655d5472.webp" alt="使用代码生成 ASCII 和二进制动态自画像" width="100%"></a><br><a href="https://x.com/Skoorbkaz/status/2096390330597736853"><b>使用代码生成 ASCII 和二进制动态自画像</b></a><br><sub><a href="https://x.com/Skoorbkaz">@Skoorbkaz</a> · <a href="prompts/zh-CN/ctv-0075.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="prompts/zh-CN/ctv-0068.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0068-1-492852a4eeb04362.webp" alt="七层动态几何构图动画" width="100%"></a><br><a href="https://x.com/0xArtix/status/2096359972724527171"><b>七层动态几何构图动画</b></a><br><sub><a href="https://x.com/0xArtix">@0xArtix</a> · <a href="prompts/zh-CN/ctv-0068.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="prompts/zh-CN/ctv-0351.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="Pelican SVG 生成和动画" width="100%"></a><br><a href="https://x.com/simonw/status/2094938927727804684"><b>Pelican SVG 生成和动画</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="prompts/zh-CN/ctv-0351.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="prompts/zh-CN/ctv-0647.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0647-1-frame-405b0097e6b3ac4d.webp" alt="运动中的书法机" width="100%"></a><br><a href="https://x.com/lemomo_ai/status/2125250592243155013"><b>运动中的书法机</b></a><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · <a href="prompts/zh-CN/ctv-0647.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-118"></a><a href="prompts/zh-CN/ctv-0655.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0655-1-7979b48a671fcaff.webp" alt="单文件音乐动画" width="100%"></a><br><a href="https://x.com/notjazii/status/2125517704031621562"><b>单文件音乐动画</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/zh-CN/ctv-0655.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="prompts/zh-CN/ctv-0657.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0657-1-frame-5cbbe7d899088334.webp" alt="奔跑的牛动画测试" width="100%"></a><br><a href="https://x.com/GKev1n/status/2125159991808061883"><b>奔跑的牛动画测试</b></a><br><sub><a href="https://x.com/GKev1n">@GKev1n</a> · <a href="prompts/zh-CN/ctv-0657.md">案例</a></sub></td>
+</tr>
+</table>
 
-<a id="case-18"></a>
-### 案例 18: [点印风格水母、灯塔、戒指](https://x.com/kevin_t_ngo/status/2099477219877978289) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**Opus 5 使用 JavaScript 绘制每一帧.**
-
-<a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="预览 · 点印风格水母、灯塔、戒指" width="520"></a>
-
-- 报告型号 · Opus 5
-- 源指标快照 (2026-11-09) · 4,845 喜欢
-
-Type: Demo | Date: 2026-09-14
-
----
-
-<a id="case-19"></a>
-### 案例 19: [代码绘画组合](https://x.com/kickingkeys/status/2110037855452180633) (作者 [@kickingkeys](https://x.com/kickingkeys))
-
-**视频采样观察 编码视觉作品，例如水槽中的气泡和碗中的彩色绘画。**
-
- Google AI Studio的具体参数和完整步骤以原文为准。未知部分不会填写.
-
-<a href="https://x.com/kickingkeys/status/2110037855452180633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="预览 · 代码绘画组合" width="520"></a>
-
-- 报告型号 · Gemini 4
-- 源指标快照 (2026-10-15) · 2,453 喜欢, 165,939 浏览次数
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-20"></a>
-### 案例 20: [猫动画通过12种艺术风格](https://x.com/Voxyz_ai/status/2109690569563746755) (作者 [@Voxyz_ai](https://x.com/Voxyz_ai))
-
-**创作者分享了Opus 5.5动作研究,用huashu-art-motion技能进行.**
-
-<a href="https://x.com/Voxyz_ai/status/2109690569563746755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="预览 · 猫动画通过12种艺术风格" width="520"></a>
-
-- 报告型号 · Opus 5.5
-- 源指标快照 (2026-11-09) · 2,121 喜欢
-
-Type: Demo | Date: 2026-10-12
-
----
-
-<a id="case-21"></a>
-### 案例 21: [粒子板与可见的动画控制](https://x.com/ann_nnng/status/2091753971761430717) (作者 [@ann_nnng](https://x.com/ann_nnng))
-
-**海报说,他们使用克劳德来识别p5.js点位置技术,然后制作了单独的滑板动画.**
-
-<a href="https://x.com/ann_nnng/status/2091753971761430717"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="预览 · 粒子板与可见的动画控制" width="520"></a>
-
-- 技术栈 · p5.js
-- 源指标快照 (2026-11-09) · 1,876 喜欢
-
-Type: Demo | Date: 2026-08-24
-
----
-
-<a id="case-22"></a>
-### 案例 22: [一步步从白描到油画海景](https://x.com/strawhatsu4/status/2102457111787745405) (作者 [@strawhatsu4](https://x.com/strawhatsu4))
-
-**Opus 5.5 绘制了 JavaScript 中的每一帧.**
-
-<a href="https://x.com/strawhatsu4/status/2102457111787745405"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="预览 · 一步步从白描到油画海景" width="520"></a>
-
-- 报告型号 · Opus 5.5
-- 源指标快照 (2026-11-09) · 1,516 喜欢
-
-Type: Demo | Date: 2026-09-22
-
----
+<a id="code-film"></a>
 
 ## 🎬 代码渲染叙事短片
 
-[打开类别图库](gallery/zh-CN/06-code-film.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-23"></a><a href="prompts/zh-CN/ctv-0661.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="JavaScript 中果蝇的生活" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><b>JavaScript 中果蝇的生活</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/zh-CN/ctv-0661.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="prompts/zh-CN/ctv-0663.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="纸拼贴小镇问一个问题" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><b>纸拼贴小镇问一个问题</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/zh-CN/ctv-0663.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-25"></a><a href="prompts/zh-CN/ctv-0001.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Blender 密室短片" width="100%"></a><br><a href="https://x.com/duncantrussell/status/2096003511104508411"><b>Blender 密室短片</b></a><br><sub><a href="https://x.com/duncantrussell">@duncantrussell</a> · <a href="prompts/zh-CN/ctv-0001.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-26"></a><a href="prompts/zh-CN/ctv-0512.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="完全用代码呈现的叙事短片" width="100%"></a><br><a href="https://x.com/chetaslua/status/2117169796290916732"><b>完全用代码呈现的叙事短片</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0512.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="prompts/zh-CN/ctv-0664.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="弹钢琴的生物和黑猫" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><b>弹钢琴的生物和黑猫</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/zh-CN/ctv-0664.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-120"></a><a href="prompts/zh-CN/ctv-0533.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="人类进步与未来30年" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2106081142143168580"><b>人类进步与未来30年</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/zh-CN/ctv-0533.md">提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-121"></a><a href="prompts/zh-CN/ctv-0660.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="蜡笔恐龙史" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><b>蜡笔恐龙史</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/zh-CN/ctv-0660.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="prompts/zh-CN/ctv-0488.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="由特工团队制作的 83 秒动画短片" width="100%"></a><br><a href="https://x.com/0xMovez/status/2117987052419428576"><b>由特工团队制作的 83 秒动画短片</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/zh-CN/ctv-0488.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="prompts/zh-CN/ctv-0504.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="狐狸、纸鸟和用 Python 编写的声音" width="100%"></a><br><a href="https://x.com/chetaslua/status/2117224839010459987"><b>狐狸、纸鸟和用 Python 编写的声音</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0504.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-124"></a><a href="prompts/zh-CN/ctv-0547.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="想象中的抱脸事件" width="100%"></a><br><a href="https://x.com/chetaslua/status/2105884276864782557"><b>想象中的抱脸事件</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0547.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-125"></a><a href="prompts/zh-CN/ctv-0479.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="巨型机器人捕捉流星" width="100%"></a><br><a href="https://x.com/seeconvm/status/2119052317227987018"><b>巨型机器人捕捉流星</b></a><br><sub><a href="https://x.com/seeconvm">@seeconvm</a> · <a href="prompts/zh-CN/ctv-0479.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="prompts/zh-CN/ctv-0493.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="一个 HTML 渲染器中的 42 秒动画 据其创作者称，" width="100%"></a><br><a href="https://x.com/0xMovez/status/2117700681867903169"><b>一个 HTML 渲染器中的 42 秒动画 据其创作者称，</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/zh-CN/ctv-0493.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="prompts/zh-CN/ctv-0486.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="与 JavaScript 和 Python 组装而成的短型" width="100%"></a><br><a href="https://x.com/devteamdrew/status/2118008142403649662"><b>与 JavaScript 和 Python 组装而成的短型</b></a><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · <a href="prompts/zh-CN/ctv-0486.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="prompts/zh-CN/ctv-0566.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="两分钟的八个世界 Three.js 短片" width="100%"></a><br><a href="https://x.com/0xMovez/status/2121001440470577157"><b>两分钟的八个世界 Three.js 短片</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/zh-CN/ctv-0566.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="prompts/zh-CN/ctv-0541.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="代码渲染的文明史" width="100%"></a><br><a href="https://x.com/ziwenxu_/status/2105983571848741045"><b>代码渲染的文明史</b></a><br><sub><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · <a href="prompts/zh-CN/ctv-0541.md">提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-130"></a><a href="prompts/zh-CN/ctv-0568.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="电影科学史" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2119974354260013293"><b>电影科学史</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/zh-CN/ctv-0568.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="prompts/zh-CN/ctv-0474.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="在 Three.js 中渲染的动漫风格动作" width="100%"></a><br><a href="https://x.com/anstapnever/status/2119772039037014524"><b>在 Three.js 中渲染的动漫风格动作</b></a><br><sub><a href="https://x.com/anstapnever">@anstapnever</a> · <a href="prompts/zh-CN/ctv-0474.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="prompts/zh-CN/ctv-0496.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="一只发条鸟复活了" width="100%"></a><br><a href="https://x.com/camperaigg/status/2117666378174050352"><b>一只发条鸟复活了</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/zh-CN/ctv-0496.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-133"></a><a href="prompts/zh-CN/ctv-0536.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="程序场景中的人类历史" width="100%"></a><br><a href="https://x.com/blueemi99/status/2106041578204655748"><b>程序场景中的人类历史</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="prompts/zh-CN/ctv-0536.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-134"></a><a href="prompts/zh-CN/ctv-0586.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="孟买集市的六张照片" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2119918834841010320"><b>孟买集市的六张照片</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0586.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="prompts/zh-CN/ctv-0492.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="简笔画短裤中的冲击框架" width="100%"></a><br><a href="https://x.com/camperaigg/status/2117717189059026969"><b>简笔画短裤中的冲击框架</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/zh-CN/ctv-0492.md">提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-136"></a><a href="prompts/zh-CN/ctv-0594.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="Clawd 短裤，单独规划和执行" width="100%"></a><br><a href="https://x.com/kloss_xyz/status/2119910613828980846"><b>Clawd 短裤，单独规划和执行</b></a><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · <a href="prompts/zh-CN/ctv-0594.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-137"></a><a href="prompts/zh-CN/ctv-0094.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="使用Blender制作废弃城市末班车短片" width="100%"></a><br><a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><b>使用Blender制作废弃城市末班车短片</b></a><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · <a href="prompts/zh-CN/ctv-0094.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="prompts/zh-CN/ctv-0074.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="将日本旅行照片整理成Remotion视频" width="100%"></a><br><a href="https://x.com/Firisis_/status/2096389164279214456"><b>将日本旅行照片整理成Remotion视频</b></a><br><sub><a href="https://x.com/Firisis_">@Firisis_</a> · <a href="prompts/zh-CN/ctv-0074.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-139"></a><a href="prompts/zh-CN/ctv-0003.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="布列塔尼街景短片" width="100%"></a><br><a href="https://x.com/thomas_guilcher/status/2095845691373351276"><b>布列塔尼街景短片</b></a><br><sub><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · <a href="prompts/zh-CN/ctv-0003.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-140"></a><a href="prompts/zh-CN/ctv-0642.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="Three.js 的茶道之旅" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125253343480275008"><b>Three.js 的茶道之旅</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0642.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="prompts/zh-CN/ctv-0649.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="代码渲染动画短片" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125331978891461023"><b>代码渲染动画短片</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0649.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-142"></a><a href="prompts/zh-CN/ctv-0656.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="体素中的纽约四个世纪" width="100%"></a><br><a href="https://x.com/LeeLinAI123/status/2125362983278682164"><b>体素中的纽约四个世纪</b></a><br><sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · <a href="prompts/zh-CN/ctv-0656.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-23"></a>
-### 案例 23: [JavaScript 中果蝇的生活](https://x.com/kevin_t_ngo/status/2099858454043349342) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**短片采用类似印花的处理方式。**
-
-作者将作品归功于 Opus 5，并表示每一帧都是在 JavaScript 中绘制的.
-
-<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="预览 · JavaScript 中果蝇的生活" width="520"></a>
-
-- 报告型号 · Opus 5
-- 源指标快照 (2026-11-09) · 6,837 喜欢
-
-Type: Demo | Date: 2026-09-15
-
----
-
-<a id="case-24"></a>
-### 案例 24: [纸拼贴小镇问一个问题](https://x.com/kevin_t_ngo/status/2102437977435893771) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**该短片使用 JavaScript 为剪纸小镇制作动画。**
-
-一个女孩的问题使故事与其他角色的要求不同.
-
-<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="预览 · 纸拼贴小镇问一个问题" width="520"></a>
-
-- 报告型号 · Opus 5.5
-- 源指标快照 (2026-11-09) · 6,186 喜欢
-
-Type: Demo | Date: 2026-09-22
-
----
-
-<a id="case-25"></a>
-### 案例 25: [Blender 密室短片](https://x.com/duncantrussell/status/2096003511104508411) (作者 [@duncantrussell](https://x.com/duncantrussell))
-
-**Blender 幕后短片。**
-
-场景创建、VHS 效果、声音效果。大约有5个提示。 30分钟生产，20分钟出口。作者对Blender进行了清晰的渲染。它不是 Vincent 视频模型的直接输出.
-
-<a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="预览 · Blender 密室短片" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Blender
-- 源指标快照 (2026-09-06) · 5,143 喜欢, 2,158,261 浏览次数
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-26"></a>
-### 案例 26: [完全用代码呈现的叙事短片](https://x.com/chetaslua/status/2117169796290916732) (作者 [@chetaslua](https://x.com/chetaslua))
-
-**创建者将图片归因于 Fable 5.5 并报告单个提示。**
-
-来源并未证实其他运行会复制它.
-
-<a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="预览 · 完全用代码呈现的叙事短片" width="520"></a>
-
-- 报告型号 · Fable 5.5, Fable 5.1, Opus 5.5
-- 源指标快照 (2026-11-02) · 3,692 喜欢, 406,661 浏览次数
-
-Type: Demo | Date: 2026-11-02
-
----
-
-<a id="case-27"></a>
-### 案例 27: [弹钢琴的生物和黑猫](https://x.com/kevin_t_ngo/status/2103482164193165711) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**创作者将钢琴曲归功于 Opus 5.5，并使用 JavaScript 绘制动画.**
-
-<a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="预览 · 弹钢琴的生物和黑猫" width="520"></a>
-
-- 报告型号 · Opus 5.5
-- 源指标快照 (2026-11-09) · 3,110 喜欢
-
-Type: Demo | Date: 2026-09-25
-
----
+<a id="3d-render"></a>
 
 ## 🧊 3D 和 Blender 渲染
 
-[打开类别图库](gallery/zh-CN/07-3d-render.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="prompts/zh-CN/ctv-0291.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="Pixel CAD 變成一部爆炸視頻電影" width="100%"></a><br><a href="https://x.com/sundarpichai/status/2110059840957768027"><b>Pixel CAD 變成一部爆炸視頻電影</b></a><br><sub><a href="https://x.com/sundarpichai">@sundarpichai</a> · <a href="prompts/zh-CN/ctv-0291.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="prompts/zh-CN/ctv-0134.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="将 3D 激光卡制作包装为一项技能" width="100%"></a><br><a href="https://x.com/everettfish0408/status/2096765359282061544"><b>将 3D 激光卡制作包装为一项技能</b></a><br><sub><a href="https://x.com/everettfish0408">@everettfish0408</a> · <a href="prompts/zh-CN/ctv-0134.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-30"></a><a href="prompts/zh-CN/ctv-0480.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="摄像头在灯泡上骑行" width="100%"></a><br><a href="https://x.com/camperaigg/status/2119052253982306393"><b>摄像头在灯泡上骑行</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/zh-CN/ctv-0480.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-31"></a><a href="prompts/zh-CN/ctv-0289.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="手机控制氩网球" width="100%"></a><br><a href="https://x.com/ammaar/status/2110057926799073462"><b>手机控制氩网球</b></a><br><sub><a href="https://x.com/ammaar">@ammaar</a> · <a href="prompts/zh-CN/ctv-0289.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="prompts/zh-CN/ctv-0332.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="纯 Python 日光库，带有自制渲染管道" width="100%"></a><br><a href="https://x.com/Google/status/2110525636884259180"><b>纯 Python 日光库，带有自制渲染管道</b></a><br><sub><a href="https://x.com/Google">@Google</a> · <a href="prompts/zh-CN/ctv-0332.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="prompts/zh-CN/ctv-0572.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0572-1-frame-15c8444f8c1b02f4.webp" alt="Fable 5.2 刚刚在 Blender 中打造了布加迪陀飞轮" width="100%"></a><br><a href="https://x.com/xikhar/status/2119966147328299284"><b>Fable 5.2 刚刚在 Blender 中打造了布加迪陀飞轮</b></a><br><sub><a href="https://x.com/xikhar">@xikhar</a> · <a href="prompts/zh-CN/ctv-0572.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-144"></a><a href="prompts/zh-CN/ctv-0198.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0198-1-f498743f6ce6ab2c.webp" alt="夏季宫殿公园在布兰德重建" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2097225315089256814"><b>夏季宫殿公园在布兰德重建</b></a><br><sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · <a href="prompts/zh-CN/ctv-0198.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-145"></a><a href="prompts/zh-CN/ctv-0008.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0008-1-55c9b6aa5c7a3ddb.webp" alt="Blender 城堡和视频" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2095989696094720158"><b>Blender 城堡和视频</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="prompts/zh-CN/ctv-0008.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="prompts/zh-CN/ctv-0460.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0460-1-db3d880cd20d51a9.webp" alt="查吉机场景点" width="100%"></a><br><a href="https://x.com/crystalsssup/status/2113698280991580577"><b>查吉机场景点</b></a><br><sub><a href="https://x.com/crystalsssup">@crystalsssup</a> · <a href="prompts/zh-CN/ctv-0460.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-147"></a><a href="prompts/zh-CN/ctv-0378.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0378-1-c5d033f3a72efa4d.webp" alt="由 Blender 和 Three.js 构建的短路" width="100%"></a><br><a href="https://x.com/superalesha/status/2111411889217651196"><b>由 Blender 和 Three.js 构建的短路</b></a><br><sub><a href="https://x.com/superalesha">@superalesha</a> · <a href="prompts/zh-CN/ctv-0378.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-148"></a><a href="prompts/zh-CN/ctv-0058.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0058-1-7e4d79331854a374.webp" alt="使用 Bricklink Studio 设计积木并渲染 4K 视频" width="100%"></a><br><a href="https://x.com/dkundel/status/2096297005924729240"><b>使用 Bricklink Studio 设计积木并渲染 4K 视频</b></a><br><sub><a href="https://x.com/dkundel">@dkundel</a> · <a href="prompts/zh-CN/ctv-0058.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-149"></a><a href="prompts/zh-CN/ctv-0097.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0097-1-27e72ae341618536.webp" alt="使用 Blender 渲染泰姬陵场景" width="100%"></a><br><a href="https://x.com/senthilnayagam/status/2096543077917986823"><b>使用 Blender 渲染泰姬陵场景</b></a><br><sub><a href="https://x.com/senthilnayagam">@senthilnayagam</a> · <a href="prompts/zh-CN/ctv-0097.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-150"></a><a href="prompts/zh-CN/ctv-0187.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0187-1-1ba2c4c0dd9418e7.webp" alt="用 22,874 个积木重建巴黎圣母院" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097116143022669928"><b>用 22,874 个积木重建巴黎圣母院</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/zh-CN/ctv-0187.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-151"></a><a href="prompts/zh-CN/ctv-0371.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0371-1-1cd8ab6bdaeacec6.webp" alt="Blender 中的 32 秒火箭场景" width="100%"></a><br><a href="https://x.com/superalesha/status/2111807210976379052"><b>Blender 中的 32 秒火箭场景</b></a><br><sub><a href="https://x.com/superalesha">@superalesha</a> · <a href="prompts/zh-CN/ctv-0371.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-152"></a><a href="prompts/zh-CN/ctv-0311.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0311-1-3e8a694c61906a85.webp" alt="融合 Blender 企业飞船" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2110166300622471434"><b>融合 Blender 企业飞船</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/zh-CN/ctv-0311.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-153"></a><a href="prompts/zh-CN/ctv-0183.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0183-1-9837208486b0e798.webp" alt="根据照片和视频重建 Blender 中的 OP-XY 并为其制作动画" width="100%"></a><br><a href="https://x.com/mrblackstudio/status/2097082023990960277"><b>根据照片和视频重建 Blender 中的 OP-XY 并为其制作动画</b></a><br><sub><a href="https://x.com/mrblackstudio">@mrblackstudio</a> · <a href="prompts/zh-CN/ctv-0183.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-154"></a><a href="prompts/zh-CN/ctv-0244.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0244-1-frame-2b92ba3783383ffe.webp" alt="使用 GPT-6 Astra 将视频重建为 Three.js 场景" width="100%"></a><br><a href="https://x.com/henry19840301/status/2097588270171660321"><b>使用 GPT-6 Astra 将视频重建为 Three.js 场景</b></a><br><sub><a href="https://x.com/henry19840301">@henry19840301</a> · <a href="prompts/zh-CN/ctv-0244.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-155"></a><a href="prompts/zh-CN/ctv-0588.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0588-1-2ab7c41978b2e79e.webp" alt="Blender 中的程序飞机装配" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2119918248955392431"><b>Blender 中的程序飞机装配</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0588.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-156"></a><a href="prompts/zh-CN/ctv-0095.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0095-1-12cf5d3d6f1d3c90.webp" alt="将视频角色和环境重建为 Blender 动画" width="100%"></a><br><a href="https://x.com/IsekaiBardGuild/status/2096526691674054700"><b>将视频角色和环境重建为 Blender 动画</b></a><br><sub><a href="https://x.com/IsekaiBardGuild">@IsekaiBardGuild</a> · <a href="prompts/zh-CN/ctv-0095.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-157"></a><a href="prompts/zh-CN/ctv-0119.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0119-1-ae44df89a5255947.webp" alt="使用动感白模操控悬疑短片《最后一秒》五镜头分镜" width="100%"></a><br><a href="https://x.com/YuanA41755085/status/2096632198539710721"><b>使用动感白模操控悬疑短片《最后一秒》五镜头分镜</b></a><br><sub><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · <a href="prompts/zh-CN/ctv-0119.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-158"></a><a href="prompts/zh-CN/ctv-0194.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0194-1-397de0c45141e21f.webp" alt="使用Blender MCP制作花屋爆炸动画" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097153139795468365"><b>使用Blender MCP制作花屋爆炸动画</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/zh-CN/ctv-0194.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-159"></a><a href="prompts/zh-CN/ctv-0565.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0565-1-frame-4bfef5e38e11b3b8.webp" alt="没有游戏引擎的开放世界城市预告片" width="100%"></a><br><a href="https://x.com/hanghuang_/status/2121361932456427644"><b>没有游戏引擎的开放世界城市预告片</b></a><br><sub><a href="https://x.com/hanghuang_">@hanghuang_</a> · <a href="prompts/zh-CN/ctv-0565.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-160"></a><a href="prompts/zh-CN/ctv-0017.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0017-1-082f81adee6d2074.webp" alt="甜甜圈造型和糖霜掉落显示动画" width="100%"></a><br><a href="https://x.com/op7418/status/2096077414157922681"><b>甜甜圈造型和糖霜掉落显示动画</b></a><br><sub><a href="https://x.com/op7418">@op7418</a> · <a href="prompts/zh-CN/ctv-0017.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-161"></a><a href="prompts/zh-CN/ctv-0043.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0043-1-e8c43f4a323addd5.webp" alt="生成 MacBook Pro 模型并在 Blender 中创建视频" width="100%"></a><br><a href="https://x.com/blueemi99/status/2096206007193976876"><b>生成 MacBook Pro 模型并在 Blender 中创建视频</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="prompts/zh-CN/ctv-0043.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-162"></a><a href="prompts/zh-CN/ctv-0286.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0286-1-frame-8e453f7dbea9ceec.webp" alt="单Python黑洞渲染" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2110052226844791094"><b>单Python黑洞渲染</b></a><br><sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · <a href="prompts/zh-CN/ctv-0286.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-163"></a><a href="prompts/zh-CN/ctv-0164.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0164-1-bff35ccff8387989.webp" alt="根据历史资料重建维也纳圣斯蒂芬大教堂" width="100%"></a><br><a href="https://x.com/benedictk__/status/2097004822645837938"><b>根据历史资料重建维也纳圣斯蒂芬大教堂</b></a><br><sub><a href="https://x.com/benedictk__">@benedictk__</a> · <a href="prompts/zh-CN/ctv-0164.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-164"></a><a href="prompts/zh-CN/ctv-0306.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0306-1-7c71a2c93105f80b.webp" alt="Blender Python 动画有声" width="100%"></a><br><a href="https://x.com/aicreataro/status/2110148938636611865"><b>Blender Python 动画有声</b></a><br><sub><a href="https://x.com/aicreataro">@aicreataro</a> · <a href="prompts/zh-CN/ctv-0306.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-165"></a><a href="prompts/zh-CN/ctv-0172.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0172-1-f33daa96a89d518f.webp" alt="黑洞模型和电影飞越" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2097029957130272784"><b>黑洞模型和电影飞越</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0172.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-166"></a><a href="prompts/zh-CN/ctv-0026.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0026-1-01c5cf857254ed30.webp" alt="霸王龙模型绑定和动画" width="100%"></a><br><a href="https://x.com/majidmanzarpour/status/2096133339329536249"><b>霸王龙模型绑定和动画</b></a><br><sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · <a href="prompts/zh-CN/ctv-0026.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-167"></a><a href="prompts/zh-CN/ctv-0030.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0030-1-frame-5be1b0b58c8294a8.webp" alt="Blender 一艘搁浅在海上的船的动画" width="100%"></a><br><a href="https://x.com/Ananth7e/status/2096159964247277835"><b>Blender 一艘搁浅在海上的船的动画</b></a><br><sub><a href="https://x.com/Ananth7e">@Ananth7e</a> · <a href="prompts/zh-CN/ctv-0030.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-168"></a><a href="prompts/zh-CN/ctv-0102.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0102-1-e97558c95a92ee0e.webp" alt="半人马座绑定和动画失败" width="100%"></a><br><a href="https://x.com/andrestaltz/status/2096552362802315747"><b>半人马座绑定和动画失败</b></a><br><sub><a href="https://x.com/andrestaltz">@andrestaltz</a> · <a href="prompts/zh-CN/ctv-0102.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-169"></a><a href="prompts/zh-CN/ctv-0084.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0084-1-edcab769e9a001a0.webp" alt="用 1025 个拆解零件搭建 3D 相机" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096441158465683634"><b>用 1025 个拆解零件搭建 3D 相机</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0084.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-170"></a><a href="prompts/zh-CN/ctv-0312.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0312-1-f405267ed6613abc.webp" alt="三宝 Blender 飞龙工艺" width="100%"></a><br><a href="https://x.com/ashen_one/status/2110192210964521388"><b>三宝 Blender 飞龙工艺</b></a><br><sub><a href="https://x.com/ashen_one">@ashen_one</a> · <a href="prompts/zh-CN/ctv-0312.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-171"></a><a href="prompts/zh-CN/ctv-0295.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0295-1-b44af98b6281e3ec.webp" alt="Mixar Blender 空间站" width="100%"></a><br><a href="https://x.com/_satyam_ai/status/2110097633922662752"><b>Mixar Blender 空间站</b></a><br><sub><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · <a href="prompts/zh-CN/ctv-0295.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-172"></a><a href="prompts/zh-CN/ctv-0083.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0083-1-623a64ef7eb9bd37.webp" alt="使用Blender制作大象在学校奔跑的动画" width="100%"></a><br><a href="https://x.com/Yuupapa_free/status/2096432585111216201"><b>使用Blender制作大象在学校奔跑的动画</b></a><br><sub><a href="https://x.com/Yuupapa_free">@Yuupapa_free</a> · <a href="prompts/zh-CN/ctv-0083.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-173"></a><a href="prompts/zh-CN/ctv-0029.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0029-1-ff32ca6d786bf6e2.webp" alt="咖啡店拍照到Blender漫游" width="100%"></a><br><a href="https://x.com/harrisonitsme/status/2096143359505269079"><b>咖啡店拍照到Blender漫游</b></a><br><sub><a href="https://x.com/harrisonitsme">@harrisonitsme</a> · <a href="prompts/zh-CN/ctv-0029.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-174"></a><a href="prompts/zh-CN/ctv-0126.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0126-1-dcb4b9a0b239fcae.webp" alt="展示了 Blender 从基本网格到装配蝙蝠的过程" width="100%"></a><br><a href="https://x.com/Asteri_eth/status/2096667808494989579"><b>展示了 Blender 从基本网格到装配蝙蝠的过程</b></a><br><sub><a href="https://x.com/Asteri_eth">@Asteri_eth</a> · <a href="prompts/zh-CN/ctv-0126.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-175"></a><a href="prompts/zh-CN/ctv-0140.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0140-1-313dd2faeccdba83.webp" alt="将大河人物插画制作成3D视频并记录制作过程" width="100%"></a><br><a href="https://x.com/taiga_aii/status/2096856029657268545"><b>将大河人物插画制作成3D视频并记录制作过程</b></a><br><sub><a href="https://x.com/taiga_aii">@taiga_aii</a> · <a href="prompts/zh-CN/ctv-0140.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-176"></a><a href="prompts/zh-CN/ctv-0082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0082-1-41562f8493c67ffc.webp" alt="在Blender中构建Strandbeest风格的机械行走结构" width="100%"></a><br><a href="https://x.com/aiclass_g2/status/2096432472695418931"><b>在Blender中构建Strandbeest风格的机械行走结构</b></a><br><sub><a href="https://x.com/aiclass_g2">@aiclass_g2</a> · <a href="prompts/zh-CN/ctv-0082.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-177"></a><a href="prompts/zh-CN/ctv-0199.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0199-1-ad74ccbb36d26d4b.webp" alt="与Renoise相结合的3D场景和音频轨道" width="100%"></a><br><a href="https://x.com/renoiseai/status/2097250512030892290"><b>与Renoise相结合的3D场景和音频轨道</b></a><br><sub><a href="https://x.com/renoiseai">@renoiseai</a> · <a href="prompts/zh-CN/ctv-0199.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-178"></a><a href="prompts/zh-CN/ctv-0234.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0234-1-fd407aa030bb4880.webp" alt="从照片创建可跳舞的 3D 角色" width="100%"></a><br><a href="https://x.com/SoyKokii/status/2097451599119749543"><b>从照片创建可跳舞的 3D 角色</b></a><br><sub><a href="https://x.com/SoyKokii">@SoyKokii</a> · <a href="prompts/zh-CN/ctv-0234.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-179"></a><a href="prompts/zh-CN/ctv-0349.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0349-1-5bfaf5bcc403379e.webp" alt="从拍品照片到房屋参观视频" width="100%"></a><br><a href="https://x.com/alexalbert__/status/2094860187743986169"><b>从拍品照片到房屋参观视频</b></a><br><sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · <a href="prompts/zh-CN/ctv-0349.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-180"></a><a href="prompts/zh-CN/ctv-0643.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0643-1-2204379e384df358.webp" alt="云端之上的凤凰" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125226204764733481"><b>云端之上的凤凰</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/zh-CN/ctv-0643.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-181"></a><a href="prompts/zh-CN/ctv-0646.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0646-1-818faba5c4c9ee96.webp" alt="Python天文台动画" width="100%"></a><br><a href="https://x.com/LeeLinAI123/status/2125403314221142191"><b>Python天文台动画</b></a><br><sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · <a href="prompts/zh-CN/ctv-0646.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-182"></a><a href="prompts/zh-CN/ctv-0648.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0648-1-frame-7bb4f4f26dd8ddbb.webp" alt="爆炸机械手表动画" width="100%"></a><br><a href="https://x.com/lucian__03/status/2125364841858953393"><b>爆炸机械手表动画</b></a><br><sub><a href="https://x.com/lucian__03">@lucian__03</a> · <a href="prompts/zh-CN/ctv-0648.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-183"></a><a href="prompts/zh-CN/ctv-0650.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0650-1-f55769422a504d40.webp" alt="冰冷的山景" width="100%"></a><br><a href="https://x.com/Mr_Salio/status/2125255537122046339"><b>冰冷的山景</b></a><br><sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <a href="prompts/zh-CN/ctv-0650.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-184"></a><a href="prompts/zh-CN/ctv-0654.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0654-1-fb8563d836efa196.webp" alt="手表内的微型世界" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2125285225769164985"><b>手表内的微型世界</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="prompts/zh-CN/ctv-0654.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-28"></a>
-### 案例 28: [Pixel CAD 變成一部爆炸視頻電影](https://x.com/sundarpichai/status/2110059840957768027) (作者 [@sundarpichai](https://x.com/sundarpichai))
-
-**消息来源描述,从原料Pixel CAD开始,并使用Gemini 4 Argon为动画组合,摄像头编剧,照明和音频.**
-
-<a href="https://x.com/sundarpichai/status/2110059840957768027"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="预览 · Pixel CAD 變成一部爆炸視頻電影" width="520"></a>
-
-- 报告型号 · Gemini 4
-- 技术栈 · Blender
-- 源指标快照 (2026-10-15) · 6,945 喜欢, 408,549 浏览次数
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-29"></a>
-### 案例 29: [将 3D 激光卡制作包装为一项技能](https://x.com/everettfish0408/status/2096765359282061544) (作者 [@everettfish0408](https://x.com/everettfish0408))
-
-**是一款全息视差卡制作工具，支持现实生活或卡通图像。**
-
-将图像、视差、激光、闪烁星星的拆解过程封装到holo-card-studio中.
-
-<a href="https://x.com/everettfish0408/status/2096765359282061544"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="预览 · 将 3D 激光卡制作包装为一项技能" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Blender
-- 源指标快照 (2026-09-08) · 2,924 喜欢, 277,447 浏览次数
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-30"></a>
-### 案例 30: [摄像头在灯泡上骑行](https://x.com/camperaigg/status/2119052253982306393) (作者 [@camperaigg](https://x.com/camperaigg))
-
-**作者在克劳德代码中描述了一场风暴模拟,并报告了182分钟和1757美元的场景.**
-
-<a href="https://x.com/camperaigg/status/2119052253982306393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="预览 · 摄像头在灯泡上骑行" width="520"></a>
-
-- 报告型号 · Fable 5.5
-- 源指标快照 (2026-11-14) · 2,198 喜欢, 108,554 浏览次数
-
-Type: Demo | Date: 2026-11-07
-
----
-
-<a id="case-31"></a>
-### 案例 31: [手机控制氩网球](https://x.com/ammaar/status/2110057926799073462) (作者 [@ammaar](https://x.com/ammaar))
-
-**视频采样观察：真人手持手机控制大屏网球比赛及二维码连接说明。**
-
- Three.js的具体参数和完整步骤以原文为准。未知部分不会填写.
-
-<a href="https://x.com/ammaar/status/2110057926799073462"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="预览 · 手机控制氩网球" width="520"></a>
-
-- 报告型号 · Gemini 4
-- 技术栈 · Three.js
-- 源指标快照 (2026-10-15) · 1,495 喜欢, 133,148 浏览次数
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-32"></a>
-### 案例 32: [纯 Python 日光库，带有自制渲染管道](https://x.com/Google/status/2110525636884259180) (作者 [@Google](https://x.com/Google))
-
-**谷歌表示，该模型用于编写自制光线追踪、视频和音频混合工具，并在 Gemini 3.8 TTS 和 Lyria 3.5 的帮助下完成库介绍视频.**
-
-<a href="https://x.com/Google/status/2110525636884259180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="预览 · 纯 Python 日光库，带有自制渲染管道" width="520"></a>
-
-- 报告型号 · Gemini 4
-- 技术栈 · Python
-- 资产 · 音乐和声音 (Python)
-- 源指标快照 (2026-10-15) · 1,362 喜欢, 177,102 浏览次数
-
-Type: Demo | Date: 2026-10-15
-
----
+<a id="remake"></a>
 
 ## 🔁 广告和风格重制
 
-[打开类别图库](gallery/zh-CN/08-remake.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="prompts/zh-CN/ctv-0360.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="用代码重建的流行动画" width="100%"></a><br><a href="https://x.com/alexandr_wang/status/2109904717027627374"><b>用代码重建的流行动画</b></a><br><sub><a href="https://x.com/alexandr_wang">@alexandr_wang</a> · <a href="prompts/zh-CN/ctv-0360.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="prompts/zh-CN/ctv-0059.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="After Effects 参考运动重建" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096306588978196786"><b>After Effects 参考运动重建</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0059.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="prompts/zh-CN/ctv-0031.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="宿舍照片变成循环房间视频" width="100%"></a><br><a href="https://x.com/rionaifantasy/status/2096163579925770671"><b>宿舍照片变成循环房间视频</b></a><br><sub><a href="https://x.com/rionaifantasy">@rionaifantasy</a> · <a href="prompts/zh-CN/ctv-0031.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="prompts/zh-CN/ctv-0169.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt="使用 Remotion 复制 Devin Jatho 的视频风格" width="100%"></a><br><a href="https://x.com/makwanatejas170/status/2097021022574883036"><b>使用 Remotion 复制 Devin Jatho 的视频风格</b></a><br><sub><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · <a href="prompts/zh-CN/ctv-0169.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="prompts/zh-CN/ctv-0620.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="将保存的编辑调整为运动参考" width="100%"></a><br><a href="https://x.com/rewind02/status/2108325561508434397"><b>将保存的编辑调整为运动参考</b></a><br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/zh-CN/ctv-0620.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-185"></a><a href="prompts/zh-CN/ctv-0046.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0046-1-52079a55ab2784a9.webp" alt="使用Codex和Remotion重现DJ主题动画" width="100%"></a><br><a href="https://x.com/369Serena/status/2096238284351447502"><b>使用Codex和Remotion重现DJ主题动画</b></a><br><sub><a href="https://x.com/369Serena">@369Serena</a> · <a href="prompts/zh-CN/ctv-0046.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-186"></a><a href="prompts/zh-CN/ctv-0098.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0098-1-cccbb6ef124de2dd.webp" alt="重建Canvas发布视频的可编辑动画" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096543590159880342"><b>重建Canvas发布视频的可编辑动画</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0098.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-187"></a><a href="prompts/zh-CN/ctv-0048.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0048-1-frame-d96ccc6978a945f9.webp" alt="在 HyperFrames 发布视频中重建 Astra" width="100%"></a><br><a href="https://x.com/WaterrrMiao/status/2096240164138004729"><b>在 HyperFrames 发布视频中重建 Astra</b></a><br><sub><a href="https://x.com/WaterrrMiao">@WaterrrMiao</a> · <a href="prompts/zh-CN/ctv-0048.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-188"></a><a href="prompts/zh-CN/ctv-0151.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0151-1-b123771568aa2eb7.webp" alt="逐个镜头重现 iPhone 17 Pro 广告并提供可编辑的时间线" width="100%"></a><br><a href="https://x.com/chatcutapp/status/2096925943575330908"><b>逐个镜头重现 iPhone 17 Pro 广告并提供可编辑的时间线</b></a><br><sub><a href="https://x.com/chatcutapp">@chatcutapp</a> · <a href="prompts/zh-CN/ctv-0151.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-189"></a><a href="prompts/zh-CN/ctv-0478.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0478-1-frame-c79af28acdecc5ae.webp" alt="动画参考重建为 Three.js 短片" width="100%"></a><br><a href="https://x.com/anstapnever/status/2119082173387137034"><b>动画参考重建为 Three.js 短片</b></a><br><sub><a href="https://x.com/anstapnever">@anstapnever</a> · <a href="prompts/zh-CN/ctv-0478.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-190"></a><a href="prompts/zh-CN/ctv-0267.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0267-1-2949fc522b8cd3cb.webp" alt="参考动画的代码重构" width="100%"></a><br><a href="https://x.com/Inmerson/status/2107090731630244285"><b>参考动画的代码重构</b></a><br><sub><a href="https://x.com/Inmerson">@Inmerson</a> · <a href="prompts/zh-CN/ctv-0267.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-33"></a>
-### 案例 33: [用代码重建的流行动画](https://x.com/alexandr_wang/status/2109904717027627374) (作者 [@alexandr_wang](https://x.com/alexandr_wang))
-
-**该转发归功于 Muse Wonder 的代码重制。**
-
-链接的片段及其原始发布帐户是独立记录的.
-
-<a href="https://x.com/chetaslua/status/2109753969685983672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="预览 · 用代码重建的流行动画" width="520"></a>
-
-- 报告型号 · Muse Wonder
-- 源指标快照 (2026-10-14) · 477 喜欢, 60,858 浏览次数
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-34"></a>
-### 案例 34: [After Effects 参考运动重建](https://x.com/higgsfield_ai/status/2096306588978196786) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**根据参考视频时序生成具有透明背景的可编辑、独立的合成。**
-
-分析视频运动和时间，然后逐个元素构建作品.
-
-<a href="https://x.com/higgsfield_ai/status/2096306588978196786"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="预览 · After Effects 参考运动重建" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · After Effects
-- 源指标快照 (2026-09-06) · 325 喜欢, 25,126 浏览次数
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-35"></a>
-### 案例 35: [宿舍照片变成循环房间视频](https://x.com/rionaifantasy/status/2096163579925770671) (作者 [@rionaifantasy](https://x.com/rionaifantasy))
-
-**创作者以照片为参考，用Three.js和Blender搭建了房间，并导出了单独的显示视频.**
-
-<a href="https://x.com/rionaifantasy/status/2096163579925770671"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="预览 · 宿舍照片变成循环房间视频" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Three.js, Blender
-- 源指标快照 (2026-09-06) · 125 喜欢, 29,191 浏览次数
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-36"></a>
-### 案例 36: [使用 Remotion 复制 Devin Jatho 的视频风格](https://x.com/makwanatejas170/status/2097021022574883036) (作者 [@makwanatejas170](https://x.com/makwanatejas170))
-
-**通过一些提示生成视频风格再现。**
-
-作者说已经接近参考文献，但还不够完美.
-
-<a href="https://x.com/makwanatejas170/status/2097021022574883036"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt="预览 · 使用 Remotion 复制 Devin Jatho 的视频风格" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Remotion
-- 源指标快照 (2026-09-09) · 94 喜欢, 9,306 浏览次数
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-37"></a>
-### 案例 37: [将保存的编辑调整为运动参考](https://x.com/rewind02/status/2108325561508434397) (作者 [@rewind02](https://x.com/rewind02))
-
-**创建者演示了 Claude Motion 和 Katana 作为参考驱动的运动设计工作流程.**
-
-<a href="https://x.com/rewind02/status/2108325561508434397"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="预览 · 将保存的编辑调整为运动参考" width="520"></a>
-
-- 报告型号 · Claude Motion
-- 技术栈 · Claude Motion, Higgsfield Katana
-
-Type: Demo | Date: 2026-10-08
-
----
+<a id="code-plus-ai-assets"></a>
 
 ## 🧩 代码加上生成的资产
 
-[打开类别图库](gallery/zh-CN/09-code-plus-ai-assets.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-38"></a><a href="prompts/zh-CN/ctv-0254.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="使用GPT-6 Astra构建长篇AI广告视频自动化流程" width="100%"></a><br><a href="https://x.com/EXM7777/status/2097713112250253528"><b>使用GPT-6 Astra构建长篇AI广告视频自动化流程</b></a><br><sub><a href="https://x.com/EXM7777">@EXM7777</a> · <a href="prompts/zh-CN/ctv-0254.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-39"></a><a href="prompts/zh-CN/ctv-0127.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="Blender场景转换为H3 Max渲染" width="100%"></a><br><a href="https://x.com/ailker/status/2096686034691952874"><b>Blender场景转换为H3 Max渲染</b></a><br><sub><a href="https://x.com/ailker">@ailker</a> · <a href="prompts/zh-CN/ctv-0127.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="prompts/zh-CN/ctv-0065.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="从角色概念到绑定和动画的多工具制作" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096342420543660277"><b>从角色概念到绑定和动画的多工具制作</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0065.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-41"></a><a href="prompts/zh-CN/ctv-0159.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="基于路径的预测在CapCut完成" width="100%"></a><br><a href="https://x.com/AmControo/status/2096985316607291672"><b>基于路径的预测在CapCut完成</b></a><br><sub><a href="https://x.com/AmControo">@AmControo</a> · <a href="prompts/zh-CN/ctv-0159.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-42"></a><a href="prompts/zh-CN/ctv-0419.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="Roadster 预览和生成整理" width="100%"></a><br><a href="https://x.com/mattworkman/status/2114825275167175105"><b>Roadster 预览和生成整理</b></a><br><sub><a href="https://x.com/mattworkman">@mattworkman</a> · <a href="prompts/zh-CN/ctv-0419.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-191"></a><a href="prompts/zh-CN/ctv-0113.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0113-1-e69bedb65bec9f5b.webp" alt="使用 3D 峡谷汽车预览约束 Seedance 素材" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2096577565695598727"><b>使用 3D 峡谷汽车预览约束 Seedance 素材</b></a><br><sub><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · <a href="prompts/zh-CN/ctv-0113.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-192"></a><a href="prompts/zh-CN/ctv-0175.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0175-1-e09646d1ff588c7e.webp" alt="将古印度王国的 3D 世界转换为视频" width="100%"></a><br><a href="https://x.com/karankendre/status/2097035475899064618"><b>将古印度王国的 3D 世界转换为视频</b></a><br><sub><a href="https://x.com/karankendre">@karankendre</a> · <a href="prompts/zh-CN/ctv-0175.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-193"></a><a href="prompts/zh-CN/ctv-0019.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0019-1-a5dd3ad70048fad5.webp" alt="编码的金字塔引导吉萨的最后射击" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096088339548115037"><b>编码的金字塔引导吉萨的最后射击</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0019.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-194"></a><a href="prompts/zh-CN/ctv-0214.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0214-1-f6d4a9ca18b8a146.webp" alt="Blender几何体到Dreamina视频渲染过程" width="100%"></a><br><a href="https://x.com/nrqa__/status/2097365909858082950"><b>Blender几何体到Dreamina视频渲染过程</b></a><br><sub><a href="https://x.com/nrqa__">@nrqa__</a> · <a href="prompts/zh-CN/ctv-0214.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-195"></a><a href="prompts/zh-CN/ctv-0163.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0163-1-62f51bea54474b4d.webp" alt="通过 WaveSpeed MCP 连接 Blender 导演和 Seedance 胶片" width="100%"></a><br><a href="https://x.com/wavespeed_ai/status/2097000693194170429"><b>通过 WaveSpeed MCP 连接 Blender 导演和 Seedance 胶片</b></a><br><sub><a href="https://x.com/wavespeed_ai">@wavespeed_ai</a> · <a href="prompts/zh-CN/ctv-0163.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-196"></a><a href="prompts/zh-CN/ctv-0213.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0213-1-9ca96773bb44179a.webp" alt="使用 Astra 和 Dreamina 将几何模型渲染成成品影片" width="100%"></a><br><a href="https://x.com/Parul_Gautam7/status/2097358081336410559"><b>使用 Astra 和 Dreamina 将几何模型渲染成成品影片</b></a><br><sub><a href="https://x.com/Parul_Gautam7">@Parul_Gautam7</a> · <a href="prompts/zh-CN/ctv-0213.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-197"></a><a href="prompts/zh-CN/ctv-0631.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0631-1-frame-1b5c795f630ed3da.webp" alt="带有编码图形和生成镜头的视频内宣传片" width="100%"></a><br><a href="https://x.com/invideoOfficial/status/2108294359854489728"><b>带有编码图形和生成镜头的视频内宣传片</b></a><br><sub><a href="https://x.com/invideoOfficial">@invideoOfficial</a> · <a href="prompts/zh-CN/ctv-0631.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-198"></a><a href="prompts/zh-CN/ctv-0205.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0205-1-8076a4711d0c1dac.webp" alt="使用GPT-6 Astra和Blender创建东京街景和空中碰撞场景" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097308830627733974"><b>使用GPT-6 Astra和Blender创建东京街景和空中碰撞场景</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/zh-CN/ctv-0205.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-199"></a><a href="prompts/zh-CN/ctv-0170.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0170-1-23bc7c7d3ceb38ac.webp" alt="直播时详细模型与块视频预览对比" width="100%"></a><br><a href="https://x.com/RealDavidIsrael/status/2097028838249079149"><b>直播时详细模型与块视频预览对比</b></a><br><sub><a href="https://x.com/RealDavidIsrael">@RealDavidIsrael</a> · <a href="prompts/zh-CN/ctv-0170.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-200"></a><a href="prompts/zh-CN/ctv-0118.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0118-1-411aea633323c9c1.webp" alt="将弧形建筑白色模型渲染成椰林建筑" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2096631667188457630"><b>将弧形建筑白色模型渲染成椰林建筑</b></a><br><sub><a href="https://x.com/atulkumarzz">@atulkumarzz</a> · <a href="prompts/zh-CN/ctv-0118.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-201"></a><a href="prompts/zh-CN/ctv-0189.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0189-1-289f168d9bb928fe.webp" alt="创建一个三十秒的视频，穿越人体化学的各个层面" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097126175458181151"><b>创建一个三十秒的视频，穿越人体化学的各个层面</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/zh-CN/ctv-0189.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-202"></a><a href="prompts/zh-CN/ctv-0196.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0196-1-3c446f6231049e83.webp" alt="从化石数据中恢复翼龙并为其制作动画" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097190860685500769"><b>从化石数据中恢复翼龙并为其制作动画</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/zh-CN/ctv-0196.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-203"></a><a href="prompts/zh-CN/ctv-0226.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0226-1-77e3a37567544403.webp" alt="Astra 推动 AI 电影制作中的空间规划" width="100%"></a><br><a href="https://x.com/Marco_Exito/status/2097379633255854482"><b>Astra 推动 AI 电影制作中的空间规划</b></a><br><sub><a href="https://x.com/Marco_Exito">@Marco_Exito</a> · <a href="prompts/zh-CN/ctv-0226.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-204"></a><a href="prompts/zh-CN/ctv-0165.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0165-1-a5b68addc62ca0e8.webp" alt="测试 Dreamina 粗糙模型到完整视频挑战" width="100%"></a><br><a href="https://x.com/Nozelcode/status/2097006404582457627"><b>测试 Dreamina 粗糙模型到完整视频挑战</b></a><br><sub><a href="https://x.com/Nozelcode">@Nozelcode</a> · <a href="prompts/zh-CN/ctv-0165.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-205"></a><a href="prompts/zh-CN/ctv-0209.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0209-1-e46b0112667936db.webp" alt="GPT-6 Astra 使用 Blender 和 Dreamina 写入几何图形并生成 3D 视频" width="100%"></a><br><a href="https://x.com/riyazmd774/status/2097347162636218630"><b>GPT-6 Astra 使用 Blender 和 Dreamina 写入几何图形并生成 3D 视频</b></a><br><sub><a href="https://x.com/riyazmd774">@riyazmd774</a> · <a href="prompts/zh-CN/ctv-0209.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-206"></a><a href="prompts/zh-CN/ctv-0210.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0210-1-7ac3eada13fd9327.webp" alt="GPT-6 Astra 空间工作流程，用于生成 Blender 几何图形以进行 Seedance 视频渲染" width="100%"></a><br><a href="https://x.com/Div_pradeep/status/2097355403172749353"><b>GPT-6 Astra 空间工作流程，用于生成 Blender 几何图形以进行 Seedance 视频渲染</b></a><br><sub><a href="https://x.com/Div_pradeep">@Div_pradeep</a> · <a href="prompts/zh-CN/ctv-0210.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-207"></a><a href="prompts/zh-CN/ctv-0138.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0138-1-a78b5438c22711ac.webp" alt="测试粗略模型动作对视频生成的约束" width="100%"></a><br><a href="https://x.com/YuanA41755085/status/2096828107512787243"><b>测试粗略模型动作对视频生成的约束</b></a><br><sub><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · <a href="prompts/zh-CN/ctv-0138.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-208"></a><a href="prompts/zh-CN/ctv-0600.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0600-1-c6a37c467d0f5b49.webp" alt="在 DaVinci Resolve 中合成的透明运动图形" width="100%"></a><br><a href="https://x.com/AIWarper/status/2108742919607972053"><b>在 DaVinci Resolve 中合成的透明运动图形</b></a><br><sub><a href="https://x.com/AIWarper">@AIWarper</a> · <a href="prompts/zh-CN/ctv-0600.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-209"></a><a href="prompts/zh-CN/ctv-0047.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0047-1-349aef2dac607d94.webp" alt="从 Blender 的粗略布局升级为电影镜头" width="100%"></a><br><a href="https://x.com/TopviewAIhq/status/2096239357586010498"><b>从 Blender 的粗略布局升级为电影镜头</b></a><br><sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · <a href="prompts/zh-CN/ctv-0047.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-210"></a><a href="prompts/zh-CN/ctv-0207.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0207-1-e533ccb940ffacd4.webp" alt="通过 Blender 和视频生成管道构建程序 3D 场景" width="100%"></a><br><a href="https://x.com/rewind02/status/2097318867777224824"><b>通过 Blender 和视频生成管道构建程序 3D 场景</b></a><br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/zh-CN/ctv-0207.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-211"></a><a href="prompts/zh-CN/ctv-0230.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0230-1-56b23d6b6faec8af.webp" alt="在Blender中渲染多场景和多风格视频剪辑" width="100%"></a><br><a href="https://x.com/gokayfem/status/2097388624178250123"><b>在Blender中渲染多场景和多风格视频剪辑</b></a><br><sub><a href="https://x.com/gokayfem">@gokayfem</a> · <a href="prompts/zh-CN/ctv-0230.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-212"></a><a href="prompts/zh-CN/ctv-0050.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0050-1-82c08b9844249920.webp" alt="将西部场景几何体制作成影片剪辑 Blender" width="100%"></a><br><a href="https://x.com/TopviewAIhq/status/2096252019329716464"><b>将西部场景几何体制作成影片剪辑 Blender</b></a><br><sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · <a href="prompts/zh-CN/ctv-0050.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-213"></a><a href="prompts/zh-CN/ctv-0067.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0067-1-426379ea73564beb.webp" alt="动画剑战从故事板到编辑" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096352124754104618"><b>动画剑战从故事板到编辑</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/zh-CN/ctv-0067.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-214"></a><a href="prompts/zh-CN/ctv-0220.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0220-1-89ce734a7bd22d6c.webp" alt="Astra 编码几何体并通过 Blender 渲染为视频" width="100%"></a><br><a href="https://x.com/Itx_amelia1/status/2097368252951458030"><b>Astra 编码几何体并通过 Blender 渲染为视频</b></a><br><sub><a href="https://x.com/Itx_amelia1">@Itx_amelia1</a> · <a href="prompts/zh-CN/ctv-0220.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-215"></a><a href="prompts/zh-CN/ctv-0221.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0221-1-6bfa2f432754e77c.webp" alt="Astra 编码几何体并使用 Blender 和 Dreamina 渲染" width="100%"></a><br><a href="https://x.com/Jackson_00jk/status/2097368601972154755"><b>Astra 编码几何体并使用 Blender 和 Dreamina 渲染</b></a><br><sub><a href="https://x.com/Jackson_00jk">@Jackson_00jk</a> · <a href="prompts/zh-CN/ctv-0221.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-216"></a><a href="prompts/zh-CN/ctv-0212.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0212-1-17650aaaa0b019a6.webp" alt="使用Astra和Dreamina将Blender白色模型渲染成成品胶片" width="100%"></a><br><a href="https://x.com/socialwithaayan/status/2097357944149155908"><b>使用Astra和Dreamina将Blender白色模型渲染成成品胶片</b></a><br><sub><a href="https://x.com/socialwithaayan">@socialwithaayan</a> · <a href="prompts/zh-CN/ctv-0212.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-217"></a><a href="prompts/zh-CN/ctv-0217.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0217-1-d0c3122bc9326c49.webp" alt="Astra 几何建模和 Seedance 视频渲染工作流程" width="100%"></a><br><a href="https://x.com/Hacknaut/status/2097366918474924180"><b>Astra 几何建模和 Seedance 视频渲染工作流程</b></a><br><sub><a href="https://x.com/Hacknaut">@Hacknaut</a> · <a href="prompts/zh-CN/ctv-0217.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-218"></a><a href="prompts/zh-CN/ctv-0004.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0004-1-4bfcd5420962bef2.webp" alt="Blender 灰色模型到电影般的视频" width="100%"></a><br><a href="https://x.com/Deevid_AI/status/2095919830423498910"><b>Blender 灰色模型到电影般的视频</b></a><br><sub><a href="https://x.com/Deevid_AI">@Deevid_AI</a> · <a href="prompts/zh-CN/ctv-0004.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-219"></a><a href="prompts/zh-CN/ctv-0251.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0251-1-89454729168140a8.webp" alt="使用 Astra 预览 Blender 中的战斗场景" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2097701958400323722"><b>使用 Astra 预览 Blender 中的战斗场景</b></a><br><sub><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · <a href="prompts/zh-CN/ctv-0251.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-220"></a><a href="prompts/zh-CN/ctv-0066.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0066-1-40455708459ce699.webp" alt="Blender 动画到放大视频" width="100%"></a><br><a href="https://x.com/jerrod_lew/status/2096344802371703116"><b>Blender 动画到放大视频</b></a><br><sub><a href="https://x.com/jerrod_lew">@jerrod_lew</a> · <a href="prompts/zh-CN/ctv-0066.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-221"></a><a href="prompts/zh-CN/ctv-0116.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0116-1-4a9ee8be66e352ed.webp" alt="测试 Dreamina Rough 模型渲染管道" width="100%"></a><br><a href="https://x.com/heytafsirul/status/2096628093209510143"><b>测试 Dreamina Rough 模型渲染管道</b></a><br><sub><a href="https://x.com/heytafsirul">@heytafsirul</a> · <a href="prompts/zh-CN/ctv-0116.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-222"></a><a href="prompts/zh-CN/ctv-0215.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0215-1-7da7f1be7bb4329f.webp" alt="Blender 几何到 Dreamina 电影渲染" width="100%"></a><br><a href="https://x.com/ayniikapoor/status/2097366179639927081"><b>Blender 几何到 Dreamina 电影渲染</b></a><br><sub><a href="https://x.com/ayniikapoor">@ayniikapoor</a> · <a href="prompts/zh-CN/ctv-0215.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-223"></a><a href="prompts/zh-CN/ctv-0255.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0255-1-689f428c16dfef31.webp" alt="将 Blender 遮挡变成五猫霓虹灯音乐会视频" width="100%"></a><br><a href="https://x.com/PixVerse/status/2097716985077576159"><b>将 Blender 遮挡变成五猫霓虹灯音乐会视频</b></a><br><sub><a href="https://x.com/PixVerse">@PixVerse</a> · <a href="prompts/zh-CN/ctv-0255.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-224"></a><a href="prompts/zh-CN/ctv-0260.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0260-1-a209bfcda84f1a5b.webp" alt="使用Blender预设空间和镜头并生成视频" width="100%"></a><br><a href="https://x.com/Chengzilhy/status/2097842854467117446"><b>使用Blender预设空间和镜头并生成视频</b></a><br><sub><a href="https://x.com/Chengzilhy">@Chengzilhy</a> · <a href="prompts/zh-CN/ctv-0260.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-225"></a><a href="prompts/zh-CN/ctv-0054.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0054-1-4976037f7d2801c3.webp" alt="模仿桃园并在剪辑过程中完成了30秒的短片" width="100%"></a><br><a href="https://x.com/nicekate8888/status/2096280438717448531"><b>模仿桃园并在剪辑过程中完成了30秒的短片</b></a><br><sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · <a href="prompts/zh-CN/ctv-0054.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-226"></a><a href="prompts/zh-CN/ctv-0247.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0247-1-8ff05316828ceb5c.webp" alt="使用Astra辅助Blender视频镜头运动设计" width="100%"></a><br><a href="https://x.com/opener_ai/status/2097480803605418307"><b>使用Astra辅助Blender视频镜头运动设计</b></a><br><sub><a href="https://x.com/opener_ai">@opener_ai</a> · <a href="prompts/zh-CN/ctv-0247.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-38"></a>
-### 案例 38: [使用GPT-6 Astra构建长篇AI广告视频自动化流程](https://x.com/EXM7777/status/2097713112250253528) (作者 [@EXM7777](https://x.com/EXM7777))
-
-**5分钟以上长篇广告视频，4K 60fps，支持多种宽高比。**
-
- Astra 在 Codex 中安排广告研究、脚本和场景映射，并调用图像、视频和音乐模型来生成内容。建立了长篇广告视频生成流程，可以.
-
-<a href="https://x.com/EXM7777/status/2097713112250253528"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="预览 · 使用GPT-6 Astra构建长篇AI广告视频自动化流程" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 源指标快照 (2026-09-10) · 710 喜欢, 71,359 浏览次数
-
-Type: Integration | Date: 2026-09-09
-
----
-
-<a id="case-39"></a>
-### 案例 39: [Blender场景转换为H3 Max渲染](https://x.com/ailker/status/2096686034691952874) (作者 [@ailker](https://x.com/ailker))
-
-**30 秒场景视频的新渲染版本。**
-
- Astra 和 PATINA 布置了场景。 Blender固定镜头。 H3 Max跟随动画渲染。作者说，30秒制作了30秒的电影。 5000x 比较基于估计的 M4 渲染而不是实际测量.
-
-<a href="https://x.com/ailker/status/2096686034691952874"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="预览 · Blender场景转换为H3 Max渲染" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Blender
-- 源指标快照 (2026-09-08) · 687 喜欢, 53,636 浏览次数
-
-Type: Integration | Date: 2026-09-06
-
----
-
-<a id="case-40"></a>
-### 案例 40: [从角色概念到绑定和动画的多工具制作](https://x.com/higgsfield_ai/status/2096342420543660277) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**包括角色制作过程，包括拓扑、UV、绑定和获取卡通动画。**
-
-将概念和纹理转换为 3D Blender 在进入视频生成之前完成拓扑、UV、绑定并检查返工.
-
-<a href="https://x.com/higgsfield_ai/status/2096342420543660277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="预览 · 从角色概念到绑定和动画的多工具制作" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 技术栈 · Blender
-- 资产 · 图片 (Soul)
-- 源指标快照 (2026-09-06) · 617 喜欢, 40,102 浏览次数
-
-Type: Integration | Date: 2026-09-05
-
----
-
-<a id="case-41"></a>
-### 案例 41: [基于路径的预测在CapCut完成](https://x.com/AmControo/status/2096985316607291672) (作者 [@AmControo](https://x.com/AmControo))
-
-**消息来源描述了在视门中设置相机和字符的动作,然后在Seedance中播放,并在CapCut中完成.**
-
-<a href="https://x.com/AmControo/status/2096985316607291672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="预览 · 基于路径的预测在CapCut完成" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 源指标快照 (2026-09-08) · 536 喜欢, 42,365 浏览次数
-
-Type: Integration | Date: 2026-09-07
-
----
-
-<a id="case-42"></a>
-### 案例 42: [Roadster 预览和生成整理](https://x.com/mattworkman/status/2114825275167175105) (作者 [@mattworkman](https://x.com/mattworkman))
-
-**该工作流程使用 Blender 汽车和摄像机移动来指导 Seedance 中的图像到视频完成.**
-
-<a href="https://x.com/mattworkman/status/2114825275167175105"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="预览 · Roadster 预览和生成整理" width="520"></a>
-
-- 报告型号 · GPT-6.1 Terra
-- 技术栈 · Blender
-- 资产 · 视频截图 (Seedance 2.5)
-- 源指标快照 (2026-10-27) · 518 喜欢, 51,071 浏览次数
-
-Type: Integration | Date: 2026-10-26
-
----
+<a id="model-arena"></a>
 
 ## ⚔️ 相同型号简要比较
 
-[打开类别图库](gallery/zh-CN/arena.md)
-
-<a id="case-43"></a>
-### 案例 43: [单个 Three.js 文件在三个模型上测试](https://x.com/AI_Screening/status/2113688082474221830) (作者 [@AI_Screening](https://x.com/AI_Screening))
-
-**创作者在一个HTML和Three.js测试下比较了Kimi K3.1 Pro、Opus 5.5和GPT-6 Astra的动画输出.**
-
-<a href="https://x.com/AI_Screening/status/2113688082474221830"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0463-1-ce08510f8b627e43.webp" alt="预览 · 单个 Three.js 文件在三个模型上测试" width="520"></a>
-
-- 报告型号 · Opus 5.5, GPT-6 Astra, Kimi K3.1
-- 技术栈 · Three.js
-- 源指标快照 (2026-10-25) · 2,934 喜欢, 353,942 浏览次数
-
-Type: Evaluation | Date: 2026-10-23
-
----
-
-<a id="case-44"></a>
-### 案例 44: [兩個模型在BridgeBench lava燈上](https://x.com/bridgemindai/status/2095962388503679133) (作者 [@bridgemindai](https://x.com/bridgemindai))
-
-**来源比较从相同的简短的运动,并提供不同的运行时间和成本.**
-
-<a href="https://x.com/bridgemindai/status/2095962388503679133"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0007-1-40860c9eff777ad8.webp" alt="预览 · 兩個模型在BridgeBench lava燈上" width="520"></a>
-
-- 报告型号 · GPT-6 Astra
-- 源指标快照 (2026-09-06) · 1,288 喜欢, 43,789 浏览次数
-
-Type: Evaluation | Date: 2026-09-04
-
----
-
-<a id="case-45"></a>
-### 案例 45: [四个模特在自行车上动画一场电影](https://x.com/rubenssoto_ai/status/2110192618269221048) (作者 [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**原创文章显示SVG自行车测试在Opus 5.5,Gemini 4 Argon,GPT-6.1 Sol和GPT-6 Astra.**
-
-<a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="预览 · 四个模特在自行车上动画一场电影" width="520"></a>
-
-- 报告型号 · Gemini 4
-- 源指标快照 (2026-10-15) · 637 喜欢, 111,880 浏览次数
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-46"></a>
-### 案例 46: [四个模型在三维液体运动测试](https://x.com/ann_nnng/status/2110234900616126769) (作者 [@ann_nnng](https://x.com/ann_nnng))
-
-**创作者在四个模型中比较相同的滑动效果,使用 Three.js 与 WebGL.**
-
-<a href="https://x.com/ann_nnng/status/2110234900616126769"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0358-1-6968b41cff90f4ad.webp" alt="预览 · 四个模型在三维液体运动测试" width="520"></a>
-
-- 报告型号 · Opus 5.5, GPT-6 Astra, Gemini 4 Argon, Muse Wonder
-- 技术栈 · Three.js
-- 源指标快照 (2026-10-14) · 423 喜欢, 39,338 浏览次数
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-47"></a>
-### 案例 47: [Astra 和 Fable 在编码动画上进行了测试](https://x.com/leo114119/status/2117209849842761983) (作者 [@leo114119](https://x.com/leo114119))
-
-**创建者展示了两个浏览器代码动画，并对脚本和视觉细节进行了定性比较.**
-
-<a href="https://x.com/leo114119/status/2117209849842761983"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0507-1-bdf80dd838a25155.webp" alt="预览 · Astra 和 Fable 在编码动画上进行了测试" width="520"></a>
-
-- 报告型号 · Fable 5.5, GPT-6 Astra
-- 源指标快照 (2026-11-02) · 308 喜欢, 43,084 浏览次数
-
-Type: Evaluation | Date: 2026-11-02
-
----
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="prompts/zh-CN/ctv-0463.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0463-1-ce08510f8b627e43.webp" alt="单个 Three.js 文件在三个模型上测试" width="100%"></a><br><a href="https://x.com/AI_Screening/status/2113688082474221830"><b>单个 Three.js 文件在三个模型上测试</b></a><br><sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <a href="prompts/zh-CN/ctv-0463.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="prompts/zh-CN/ctv-0007.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0007-1-40860c9eff777ad8.webp" alt="兩個模型在BridgeBench lava燈上" width="100%"></a><br><a href="https://x.com/bridgemindai/status/2095962388503679133"><b>兩個模型在BridgeBench lava燈上</b></a><br><sub><a href="https://x.com/bridgemindai">@bridgemindai</a> · <a href="prompts/zh-CN/ctv-0007.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="prompts/zh-CN/ctv-0313.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="四个模特在自行车上动画一场电影" width="100%"></a><br><a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><b>四个模特在自行车上动画一场电影</b></a><br><sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · <a href="prompts/zh-CN/ctv-0313.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="prompts/zh-CN/ctv-0358.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0358-1-6968b41cff90f4ad.webp" alt="四个模型在三维液体运动测试" width="100%"></a><br><a href="https://x.com/ann_nnng/status/2110234900616126769"><b>四个模型在三维液体运动测试</b></a><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · <a href="prompts/zh-CN/ctv-0358.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="prompts/zh-CN/ctv-0507.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0507-1-bdf80dd838a25155.webp" alt="Astra 和 Fable 在编码动画上进行了测试" width="100%"></a><br><a href="https://x.com/leo114119/status/2117209849842761983"><b>Astra 和 Fable 在编码动画上进行了测试</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="prompts/zh-CN/ctv-0507.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-227"></a><a href="prompts/zh-CN/ctv-0602.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0602-1-frame-8b55562b71fb9494.webp" alt="一份二战简报上有两个解释工具" width="100%"></a><br><a href="https://x.com/motion_so/status/2108614312684380287"><b>一份二战简报上有两个解释工具</b></a><br><sub><a href="https://x.com/motion_so">@motion_so</a> · <a href="prompts/zh-CN/ctv-0602.md">提示词</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-228"></a><a href="prompts/zh-CN/ctv-0308.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0308-1-58482c8e9da71fc6.webp" alt="纽约雨夜与秋景对比" width="100%"></a><br><a href="https://x.com/thehypedotnews/status/2110153216772202945"><b>纽约雨夜与秋景对比</b></a><br><sub><a href="https://x.com/thehypedotnews">@thehypedotnews</a> · <a href="prompts/zh-CN/ctv-0308.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-229"></a><a href="prompts/zh-CN/ctv-0641.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp" alt="两只 SVG 鹈鹕穿越五个季节" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2120151349924938083"><b>两只 SVG 鹈鹕穿越五个季节</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/zh-CN/ctv-0641.md">提示词</a></sub></td>
+<td width="33%" valign="top"><a id="case-230"></a><a href="prompts/zh-CN/ctv-0498.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0498-1-0ff85e74233547ac.webp" alt="两个动画使用不同的资源选择运行" width="100%"></a><br><a href="https://x.com/SahilPanhotra/status/2117591930100195752"><b>两个动画使用不同的资源选择运行</b></a><br><sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <a href="prompts/zh-CN/ctv-0498.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-231"></a><a href="prompts/zh-CN/ctv-0338.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0338-1-2331d133302c7fa8.webp" alt="雨夜东京胡同双模测试" width="100%"></a><br><a href="https://x.com/anxuanng/status/2110833108228706461"><b>雨夜东京胡同双模测试</b></a><br><sub><a href="https://x.com/anxuanng">@anxuanng</a> · <a href="prompts/zh-CN/ctv-0338.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-232"></a><a href="prompts/zh-CN/ctv-0596.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0596-1-frame-c5fbf68334a2909f.webp" alt="关于提示的共享提示" width="100%"></a><br><a href="https://x.com/motion_so/status/2109412370175115294"><b>关于提示的共享提示</b></a><br><sub><a href="https://x.com/motion_so">@motion_so</a> · <a href="prompts/zh-CN/ctv-0596.md">提示词</a></sub></td>
+<td width="33%" valign="top"><a id="case-233"></a><a href="prompts/zh-CN/ctv-0301.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0301-1-93172d51493d459f.webp" alt="姬路城与五任务四模型实验" width="100%"></a><br><a href="https://x.com/petergyang/status/2110116795516661832"><b>姬路城与五任务四模型实验</b></a><br><sub><a href="https://x.com/petergyang">@petergyang</a> · <a href="prompts/zh-CN/ctv-0301.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-234"></a><a href="prompts/zh-CN/ctv-0323.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0323-1-9277a9d77a31de2c.webp" alt="四码画双模型动画测试" width="100%"></a><br><a href="https://x.com/ThatSalariedGuy/status/2110340959338971611"><b>四码画双模型动画测试</b></a><br><sub><a href="https://x.com/ThatSalariedGuy">@ThatSalariedGuy</a> · <a href="prompts/zh-CN/ctv-0323.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-235"></a><a href="prompts/zh-CN/ctv-0341.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0341-1-frame-9ba5df0a4beb0043.webp" alt="产品电影简介在Remotion中拍摄两次" width="100%"></a><br><a href="https://x.com/HelloVyom/status/2110991617423454328"><b>产品电影简介在Remotion中拍摄两次</b></a><br><sub><a href="https://x.com/HelloVyom">@HelloVyom</a> · <a href="prompts/zh-CN/ctv-0341.md">案例</a></sub></td>
+<td width="33%" valign="top"><a id="case-236"></a><a href="prompts/zh-CN/ctv-0135.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp" alt="将四模型循环 Pelican SVG 与逆运动学进行比较" width="100%"></a><br><a href="https://x.com/Lonely__MH/status/2096786035623748083"><b>将四模型循环 Pelican SVG 与逆运动学进行比较</b></a><br><sub><a href="https://x.com/Lonely__MH">@Lonely__MH</a> · <a href="prompts/zh-CN/ctv-0135.md">案例</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-237"></a><a href="prompts/zh-CN/ctv-0644.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0644-1-6f16635e0490668c.webp" alt="福克斯 SVG 循环比较" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2125254550416175477"><b>福克斯 SVG 循环比较</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/zh-CN/ctv-0644.md">案例</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 <a id="related-repositories"></a>
-## 相关仓库
+
+## 🔗 相关仓库
 
 - [探索运动和动画工具](https://github.com/cheercheung/awesome-motion-animation)
 - [浏览 Opus 5.6 视频和动画示例](https://github.com/cheercheung/awesome-opus-5-6-video-and-3d-games)
 - [浏览广告重制工作流程](https://github.com/cheercheung/awesome-ads-clone)
 
 <a id="acknowledge"></a>
+
 ## 🙏 致谢
 
 该集合是根据下面注明的人员和团队公开分享的作品构建的。每个案例都会记入过帐帐户。如果剪辑来自不同的源帖子，则其预览旁边的链接会指向该源。
 
-[@Acoramaa](https://x.com/Acoramaa), [@AI_Screening](https://x.com/AI_Screening), [@ailker](https://x.com/ailker), [@alexandr_wang](https://x.com/alexandr_wang), [@AmControo](https://x.com/AmControo), [@ammaar](https://x.com/ammaar), [@ann_nnng](https://x.com/ann_nnng), [@Aprilzz423](https://x.com/Aprilzz423), [@athrix_codes](https://x.com/athrix_codes), [@bridgemindai](https://x.com/bridgemindai), [@camperaigg](https://x.com/camperaigg), [@chetaslua](https://x.com/chetaslua), [@duncantrussell](https://x.com/duncantrussell), [@everettfish0408](https://x.com/everettfish0408), [@EXM7777](https://x.com/EXM7777), [@gavinpurcell](https://x.com/gavinpurcell), [@Gonnector](https://x.com/Gonnector), [@Google](https://x.com/Google), [@higgsfield](https://x.com/higgsfield), [@higgsfield_ai](https://x.com/higgsfield_ai), [@imjustnewatai](https://x.com/imjustnewatai), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@kickingkeys](https://x.com/kickingkeys), [@koumei_ai5566](https://x.com/koumei_ai5566), [@leo114119](https://x.com/leo114119), [@liu8in](https://x.com/liu8in), [@Majin_AppSheet](https://x.com/Majin_AppSheet), [@makwanatejas170](https://x.com/makwanatejas170), [@mattworkman](https://x.com/mattworkman), [@nateparrott](https://x.com/nateparrott), [@OpenDesignHQ](https://x.com/OpenDesignHQ), [@rewind02](https://x.com/rewind02), [@rionaifantasy](https://x.com/rionaifantasy), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@strawhatsu4](https://x.com/strawhatsu4), [@sundarpichai](https://x.com/sundarpichai), [@ThomasKanze](https://x.com/ThomasKanze), [@tuturetom](https://x.com/tuturetom), [@Voxyz_ai](https://x.com/Voxyz_ai)
+[@0xArtix](https://x.com/0xArtix), [@0xMovez](https://x.com/0xMovez), [@369Serena](https://x.com/369Serena), [@_philschmid](https://x.com/_philschmid), [@_satyam_ai](https://x.com/_satyam_ai), [@Abdullah_Ops1](https://x.com/Abdullah_Ops1), [@abhinavflac](https://x.com/abhinavflac), [@Acoramaa](https://x.com/Acoramaa), [@AdamHoltererer](https://x.com/AdamHoltererer), [@adilinthewild](https://x.com/adilinthewild), [@ai_ai_ailover](https://x.com/ai_ai_ailover), [@AI_Screening](https://x.com/AI_Screening), [@aiclass_g2](https://x.com/aiclass_g2), [@aicreataro](https://x.com/aicreataro), [@ailker](https://x.com/ailker), [@AIWarper](https://x.com/AIWarper), [@akira_papa_IT](https://x.com/akira_papa_IT), [@alexalbert__](https://x.com/alexalbert__), [@alexandr_wang](https://x.com/alexandr_wang), [@AmControo](https://x.com/AmControo), [@ammaar](https://x.com/ammaar), [@Ananth7e](https://x.com/Ananth7e), [@andrestaltz](https://x.com/andrestaltz), [@AnikaCodes](https://x.com/AnikaCodes), [@ann_nnng](https://x.com/ann_nnng), [@anstapnever](https://x.com/anstapnever), [@AntSeed](https://x.com/AntSeed), [@anxuanng](https://x.com/anxuanng), [@Aprilzz423](https://x.com/Aprilzz423), [@ashen_one](https://x.com/ashen_one), [@Asteri_eth](https://x.com/Asteri_eth), [@athrix_codes](https://x.com/athrix_codes), [@atulkumarzz](https://x.com/atulkumarzz), [@axultan](https://x.com/axultan), [@ayniikapoor](https://x.com/ayniikapoor), [@benedictk__](https://x.com/benedictk__), [@berryxia](https://x.com/berryxia), [@Bhavani_00007](https://x.com/Bhavani_00007), [@blueemi99](https://x.com/blueemi99), [@bridgemindai](https://x.com/bridgemindai), [@burkenstocks](https://x.com/burkenstocks), [@camperaigg](https://x.com/camperaigg), [@chasen_liao](https://x.com/chasen_liao), [@chatcutapp](https://x.com/chatcutapp), [@Chengzilhy](https://x.com/Chengzilhy), [@chetaslua](https://x.com/chetaslua), [@crystalsssup](https://x.com/crystalsssup), [@d4m1n](https://x.com/d4m1n), [@DanielZambrini](https://x.com/DanielZambrini), [@dashiAIxz](https://x.com/dashiAIxz), [@Deevid_AI](https://x.com/Deevid_AI), [@DeryaTR_](https://x.com/DeryaTR_), [@devteamdrew](https://x.com/devteamdrew), [@Div_pradeep](https://x.com/Div_pradeep), [@dkundel](https://x.com/dkundel), [@drewfallon12](https://x.com/drewfallon12), [@duncantrussell](https://x.com/duncantrussell), [@everettfish0408](https://x.com/everettfish0408), [@EXM7777](https://x.com/EXM7777), [@Firisis_](https://x.com/Firisis_), [@gavinpurcell](https://x.com/gavinpurcell), [@genevieve__h](https://x.com/genevieve__h), [@GKev1n](https://x.com/GKev1n), [@gokayfem](https://x.com/gokayfem), [@Gonnector](https://x.com/Gonnector), [@Google](https://x.com/Google), [@Hacknaut](https://x.com/Hacknaut), [@hanghuang_](https://x.com/hanghuang_), [@hanifproduktif](https://x.com/hanifproduktif), [@harrisonitsme](https://x.com/harrisonitsme), [@HarshithLucky3](https://x.com/HarshithLucky3), [@HelloVyom](https://x.com/HelloVyom), [@henry19840301](https://x.com/henry19840301), [@heytafsirul](https://x.com/heytafsirul), [@higgsfield](https://x.com/higgsfield), [@higgsfield_ai](https://x.com/higgsfield_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@icreatelife](https://x.com/icreatelife), [@imjustnewatai](https://x.com/imjustnewatai), [@Inmerson](https://x.com/Inmerson), [@invideoOfficial](https://x.com/invideoOfficial), [@IsekaiBardGuild](https://x.com/IsekaiBardGuild), [@ishuagra02](https://x.com/ishuagra02), [@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@Itx_amelia1](https://x.com/Itx_amelia1), [@Jackson_00jk](https://x.com/Jackson_00jk), [@jerrod_lew](https://x.com/jerrod_lew), [@JSFILMZ0412](https://x.com/JSFILMZ0412), [@KanaWorks_AI](https://x.com/KanaWorks_AI), [@karankendre](https://x.com/karankendre), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@kickingkeys](https://x.com/kickingkeys), [@kloss_xyz](https://x.com/kloss_xyz), [@koumei_ai5566](https://x.com/koumei_ai5566), [@LeeLinAI123](https://x.com/LeeLinAI123), [@lemomo_ai](https://x.com/lemomo_ai), [@leo114119](https://x.com/leo114119), [@liu8in](https://x.com/liu8in), [@LiuweijiaVip](https://x.com/LiuweijiaVip), [@Lonely__MH](https://x.com/Lonely__MH), [@lucian__03](https://x.com/lucian__03), [@majidmanzarpour](https://x.com/majidmanzarpour), [@Majin_AppSheet](https://x.com/Majin_AppSheet), [@makwanatejas170](https://x.com/makwanatejas170), [@Marco_Exito](https://x.com/Marco_Exito), [@marcthecreatorr](https://x.com/marcthecreatorr), [@marmaduke091](https://x.com/marmaduke091), [@masafumi](https://x.com/masafumi), [@mattworkman](https://x.com/mattworkman), [@mhmazur](https://x.com/mhmazur), [@mirochill](https://x.com/mirochill), [@motion_so](https://x.com/motion_so), [@Mr_Salio](https://x.com/Mr_Salio), [@mrblackstudio](https://x.com/mrblackstudio), [@nateparrott](https://x.com/nateparrott), [@nemumusitocha](https://x.com/nemumusitocha), [@nicekate8888](https://x.com/nicekate8888), [@notjazii](https://x.com/notjazii), [@Nozelcode](https://x.com/Nozelcode), [@nrqa__](https://x.com/nrqa__), [@omarsar0](https://x.com/omarsar0), [@op7418](https://x.com/op7418), [@OpenDesignHQ](https://x.com/OpenDesignHQ), [@opener_ai](https://x.com/opener_ai), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@Parul_Gautam7](https://x.com/Parul_Gautam7), [@petergyang](https://x.com/petergyang), [@PixVerse](https://x.com/PixVerse), [@procesor_x](https://x.com/procesor_x), [@RealDavidIsrael](https://x.com/RealDavidIsrael), [@renoiseai](https://x.com/renoiseai), [@rewind02](https://x.com/rewind02), [@RezAIT00](https://x.com/RezAIT00), [@rionaifantasy](https://x.com/rionaifantasy), [@riyazmd774](https://x.com/riyazmd774), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@Saccc_c](https://x.com/Saccc_c), [@SahilPanhotra](https://x.com/SahilPanhotra), [@seeconvm](https://x.com/seeconvm), [@senthilnayagam](https://x.com/senthilnayagam), [@simonw](https://x.com/simonw), [@Skoorbkaz](https://x.com/Skoorbkaz), [@socialwithaayan](https://x.com/socialwithaayan), [@SoyKokii](https://x.com/SoyKokii), [@strawhatsu4](https://x.com/strawhatsu4), [@SuguruKun_ai](https://x.com/SuguruKun_ai), [@sundarpichai](https://x.com/sundarpichai), [@superalesha](https://x.com/superalesha), [@taiga_aii](https://x.com/taiga_aii), [@takamasa045](https://x.com/takamasa045), [@TeKe0824](https://x.com/TeKe0824), [@ThatSalariedGuy](https://x.com/ThatSalariedGuy), [@thehypedotnews](https://x.com/thehypedotnews), [@thomas_guilcher](https://x.com/thomas_guilcher), [@ThomasKanze](https://x.com/ThomasKanze), [@TopviewAIhq](https://x.com/TopviewAIhq), [@tuturetom](https://x.com/tuturetom), [@Voxyz_ai](https://x.com/Voxyz_ai), [@WaterrrMiao](https://x.com/WaterrrMiao), [@wavespeed_ai](https://x.com/wavespeed_ai), [@wshuyi](https://x.com/wshuyi), [@xikhar](https://x.com/xikhar), [@YuanA41755085](https://x.com/YuanA41755085), [@Yuupapa_free](https://x.com/Yuupapa_free), [@zentalksai](https://x.com/zentalksai), [@ziwenxu_](https://x.com/ziwenxu_)
 
 原创视频、预览、提示和标记属于其各自的权利所有者。提出问题以纠正归因或请求删除。

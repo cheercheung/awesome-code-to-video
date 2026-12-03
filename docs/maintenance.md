@@ -1,6 +1,6 @@
 # Maintaining the collection
 
-[The case data](../data/cases.json) is the canonical public inventory. The CSV is a compact export, the eleven READMEs carry the same featured case sequence, and each language offers the full case inventory grouped into category galleries. New public case numbers are appended and existing numbers are kept stable.
+[The case data](../data/cases.json) is the canonical public inventory. The CSV is a compact export, the eleven READMEs show the same three-column video gallery and link to individual detail pages in each language. The full-length category collections also remain available. New public case numbers are appended and existing numbers are kept stable.
 
 ## Review a source
 
@@ -13,8 +13,8 @@
 
 ## Update the catalog
 
-Keep the numeric case anchor, the source-linked heading, a practical takeaway, evidence notes and the Type and Date line. Retain the English type value across translations. Match each gallery Menu, locale heading, author link and optional prompt path with the case data. Keep the featured selection in the same order across the README editions. Update the source ID index and CSV when you add a case.
+Keep the numeric case anchor, the source-linked heading, a practical takeaway, evidence notes and the Type and Date line. Retain the English type value across translations. Match each gallery Menu, locale heading, author link and optional prompt path with the case data. Use the same three-column order and stable case numbers in the eleven README editions. Regenerate the public content-layout index and link each card to its corresponding detail page. Update the source ID index and CSV when you add a case.
 
 Use the canonical language order in the README badges. Translate titles and visible prose and preserve source URLs, media references, stable anchors, dates and exact prompt bytes.
 
-Run `python3 scripts/audit.py` before opening a pull request. It checks the eleven editions, references, and consistency with the inventory. Also follow any changed source links and preview images, and inspect the GitHub rendering at desktop and narrow widths. If the repository reaches ten stars, add the Star History chart as the last section of every README.
+Run `python3 scripts/audit.py` before opening a pull request. It checks the eleven README editions, the 3-column video cards, matching case details, and consistency with the inventory. Also follow any changed source links and preview images, and inspect the GitHub rendering at desktop and narrow widths. If the repository reaches ten stars, add the Star History chart as the last section of every README.

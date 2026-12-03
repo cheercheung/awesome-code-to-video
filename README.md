@@ -1,20 +1,14 @@
 <div align="center">
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/banner-8df7aca6c5604c14.webp" alt="Awesome Code to Video. Films, motion graphics and workflows made with code" width="760">
+<a href="#menu"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/banner-6a521ee9ee712a19.webp" alt="Awesome Code to Video. Films, motion graphics and workflows made with code" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Gallery](https://img.shields.io/badge/Gallery-Code_to_Video-52668b)](#catalog)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Gallery](https://img.shields.io/badge/Gallery-Code_to_Video-9b331e)](docs/prompts.md)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
-<div align="center">
-<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" width="240" alt="A fruit fly&#x27;s life in JavaScript"></a>
-<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" width="240" alt="A paper-collage town asks a question"></a>
-<a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" width="240" alt="Foxes, paper birds and sound written in Python"></a>
-</div>
-
-[Browse the pure-code film gallery](gallery/06-code-film.md)
+<a id="introduction"></a>
 
 ## 🍌 Introduction
 
@@ -22,874 +16,547 @@ A curated gallery of videos made with code, from narrative shorts and Blender re
 
 The collection covers visuals rendered in code, workflows that add generated audio, images or shots, and pipelines where a coded scene guides the final render.
 
-## 📊 Overview
-
-- **237** · Published cases from ten categories including a same-brief comparison section
-- **47** · Featured on this page
-- Cards link to the original post and posting account, with a cover, date, technical notes and a verbatim prompt when one was verified.
+**237** · Published cases from ten categories including a same-brief comparison section
 
 > [!NOTE]
 > The source post and its video attachment were checked. Model, timing, cost and production claims are attributed to the source. These cases were not rerun, and the comparisons are observational.
 
-<a id="catalog"></a>
-
-[Launch films and product promos](gallery/01-launch-promo.md) · [Repository and developer product videos](gallery/02-dev-product.md) · [Explainers and tutorials](gallery/03-explainer.md) · [Data and report animation](gallery/04-data-report.md) · [Generative art and motion graphics](gallery/05-generative-motion.md) · [Code-rendered narrative shorts](gallery/06-code-film.md) · [3D and Blender renders](gallery/07-3d-render.md) · [Ad and style remakes](gallery/08-remake.md) · [Code plus generated assets](gallery/09-code-plus-ai-assets.md) · [Same-brief model comparisons](gallery/arena.md)
-
 <a id="quick-start"></a>
+
 ## ⚡ Quick Start
 
 Open a category gallery to scan covers, then follow a title to the source. Start with a case that matches the type of video you want to make. Use prompts only when a source publishes them and check the dependencies and reference assets before trying a workflow.
 
-[Browse verified prompts](prompts/INDEX.md)
+[Browse verified prompts](docs/prompts.md)
+
+[Launch films and product promos](gallery/01-launch-promo.md) · [Repository and developer product videos](gallery/02-dev-product.md) · [Explainers and tutorials](gallery/03-explainer.md) · [Data and report animation](gallery/04-data-report.md) · [Generative art and motion graphics](gallery/05-generative-motion.md) · [Code-rendered narrative shorts](gallery/06-code-film.md) · [3D and Blender renders](gallery/07-3d-render.md) · [Ad and style remakes](gallery/08-remake.md) · [Code plus generated assets](gallery/09-code-plus-ai-assets.md) · [Same-brief model comparisons](gallery/arena.md)
+
+<a id="news"></a>
+
+## 📰 News
+
+- **December 3, 2026:** Video Prompt Gallery layout published.
+
+<a id="menu"></a>
 
 ## 📑 Menu
 
-| Case | Category | What it shows | Type |
-| --- | --- | --- | --- |
-| [Brand Remotion Marketing Video](#case-1) | Launch films and product promos | brand Remotion marketing video. | Demo |
-| [Remotion Unusual results for publishing videos](#case-2) | Launch films and product promos | The request is displayed on the starting interface of the video, followed by an animation of a hand-drawn horse on paper. | Demo |
-| [A 1990s toy commercial in Blender](#case-3) | Launch films and product promos | The creator reports animating the retro ad with Python and rendering it in Blender. | Demo |
-| [HTML remake Machine Age style release video](#case-4) | Launch films and product promos | The author ran Astra on his own HyperFrames harness and reproduced the a16z Machine Age video as a model release using only HTML. | Demo |
-| [A six-line launch film brief in HyperFrames](#case-5) | Launch films and product promos | The creator reports using a short prompt and reference film for a HyperFrames launch, with an ElevenLabs voice track. | Demo |
-| [Visual changelog for three repository features](#case-6) | Repository and developer product videos | The author prompts a Claude Motion artifact to select and present the three latest features in a repository. | Demo |
-| [Use motion-flavor skill to create Atomik Growth release video](#case-7) | Repository and developer product videos | Atomik Growth released a short video. | Demo |
-| [One article turned into two animated explainers](#case-8) | Explainers and tutorials | The author compares exported MP4 explainers from Claude Motion and a Claude Code plus HyperFrames workflow using the same article. | Tutorial |
-| [Animated OpenDesign API explainer](#case-9) | Explainers and tutorials | The author used DeepSeek V4.1 Flash in OpenDesign's Motion Design workflow to explain an agent integration. | Tutorial |
-| [Canvas dynamic visuals and TTS narration](#case-10) | Explainers and tutorials | Video Sampling Observation The fourth generation of Canvas introduces motion effects and digital charts. | Tutorial |
-| [Automatically create After Effects font animation tutorial](#case-11) | Explainers and tutorials | Tutorials, project files and reusable presets. | Tutorial |
-| [Seven steps from prompt to answer](#case-12) | Explainers and tutorials | The author used the ISO-GLOW skill with Claude Motion to animate the stages between a submitted prompt and a response. | Tutorial |
-| [LilyPond notation synchronized to a sonata](#case-13) | Data and report animation | The video follows a score written in LilyPond, with the musical notes on screen derived from that score file. | Demo |
-| [Produces a double black hole merger animation based on LIGO data](#case-14) | Data and report animation | contains a 360-frame black hole merger animation with Earth-scale reference. | Demo |
-| [Measure-by-measure choir practice score](#case-15) | Data and report animation | The workflow turns notes into editable music data and highlights each score measure as a rehearsal track plays. | Demo |
-| [Build an AI data center concept scene with equipment and topping animation](#case-16) | Data and report animation | Editable .blend scene with 24 racks, cooling, backup power, ducts, trunking, and operations corridors. | Demo |
-| [A century of film genres in motion](#case-17) | Data and report animation | The creator uses Claude Motion and Opus 5.5 to turn a survey of film genres over time into animated charts. | Demo |
-| [dot printing style jellyfish, lighthouse, ring](#case-18) | Generative art and motion graphics | Opus 5 drew every frame using JavaScript. | Demo |
-| [Code Painting Portfolio](#case-19) | Generative art and motion graphics | Video sampling observation Code visual works such as bubbles in the sink and color paintings in the bowl. | Demo |
-| [A cat animated through twelve art styles](#case-20) | Generative art and motion graphics | The creator shares an Opus 5.5 motion study made with the huashu-art-motion skill. | Demo |
-| [Particle squid with visible animation controls](#case-21) | Generative art and motion graphics | The poster says they used Claude to identify the p5.js point-placement technique and then made a separate squid animation. | Demo |
-| [Step by step from line drawing to oil painting of seascape](#case-22) | Generative art and motion graphics | Opus 5.5 drew every frame in JavaScript. | Demo |
-| [A fruit fly's life in JavaScript](#case-23) | Code-rendered narrative shorts | The short uses a print-like treatment. | Demo |
-| [A paper-collage town asks a question](#case-24) | Code-rendered narrative shorts | The short uses JavaScript to animate a paper-cutout town. | Demo |
-| [Blender Back room short film](#case-25) | Code-rendered narrative shorts | Blender Backroom short film. | Demo |
-| [A narrative short rendered entirely in code](#case-26) | Code-rendered narrative shorts | The creator attributes the pictures to Fable 5.5 and reports a single prompt. | Demo |
-| [A piano-playing creature and a black cat](#case-27) | Code-rendered narrative shorts | The creator credits Opus 5.5 with composing the piano track and uses JavaScript to draw the animation. | Demo |
-| [Pixel CAD turned into an exploded-view film](#case-28) | 3D and Blender renders | The source describes starting from raw Pixel CAD and using Gemini 4 Argon for the animated assembly, camera choreography, lighting and audio. | Demo |
-| [packages 3D laser card production as a Skill](#case-29) | 3D and Blender renders | is a holographic parallax card production tool that supports real-life or cartoon images. | Demo |
-| [A camera ride on a lightning bolt](#case-30) | 3D and Blender renders | The author describes a storm simulation in Claude Code and reports 182 minutes and US 17.57 for the scene. | Demo |
-| [Mobile Phone Control Argon Tennis](#case-31) | 3D and Blender renders | Video Sampling Observation: Real person holding a mobile phone to control the large-screen tennis game and QR code connection instructions. | Demo |
-| [pure Python daylight library with homemade rendering pipeline](#case-32) | 3D and Blender renders | Google said the model was used to write homemade ray tracing, video and audio mixing tools and complete the library introduction video with the help of Gemini 3.8 TTS and Lyria 3.5. | Demo |
-| [A trending animation rebuilt with code](#case-33) | Ad and style remakes | The repost credits Muse Wonder with a code remake. | Demo |
-| [After Effects reference motion reconstruction](#case-34) | Ad and style remakes | Generates editable, stand-alone compositions with transparent backgrounds based on reference video timing. | Demo |
-| [A dormitory photo becomes a looping room video](#case-35) | Ad and style remakes | The creator used photos as references, built the room with Three.js and Blender, and exported a separate display video. | Demo |
-| [uses Remotion to replicate Devin Jatho’s video style](#case-36) | Ad and style remakes | Video style reproduction generated with a few hints. | Demo |
-| [Adapting a saved edit into a motion reference](#case-37) | Ad and style remakes | The creator demonstrates Claude Motion and Katana as a reference-driven motion design workflow. | Demo |
-| [Use GPT-6 Astra to build a long-form AI advertising video automation process](#case-38) | Code plus generated assets | Long-form advertising video of more than 5 minutes, 4K 60fps, supports multiple aspect ratios. | Integration |
-| [Blender scene is converted to H3 Max rendering](#case-39) | Code plus generated assets | A new rendering version of the 30-second scene video. | Integration |
-| [Multi-tool production from character concept to rigging and animation](#case-40) | Code plus generated assets | includes the character production process including topology, UV, binding and access to cartoon animation. | Integration |
-| [Path-based previs finished in CapCut](#case-41) | Code plus generated assets | The source describes establishing camera and character motion in the viewport, then rendering in Seedance and finishing in CapCut. | Integration |
-| [Roadster previs and generative finishing](#case-42) | Code plus generated assets | The workflow uses a Blender car and camera move to guide an image-to-video finish in Seedance. | Integration |
-| [A single-file Three.js test across three models](#case-43) | Same-brief model comparisons | The creator compares animated outputs from Kimi K3.1 Pro, Opus 5.5 and GPT-6 Astra under one HTML and Three.js test. | Evaluation |
-| [Two models on the BridgeBench lava lamp](#case-44) | Same-brief model comparisons | The source compares movement from an identical brief and supplies separate runtimes and costs. | Evaluation |
-| [Four models animate a pelican on a bicycle](#case-45) | Same-brief model comparisons | The original post shows an SVG cycling test across Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol and GPT-6 Astra. | Evaluation |
-| [Four models on a three-dimensional liquid motion test](#case-46) | Same-brief model comparisons | The creator compares the same sloshing effect across four models using Three.js with WebGL. | Evaluation |
-| [Astra and Fable tested on a coded animation](#case-47) | Same-brief model comparisons | The creator shows two browser-code animations and gives a qualitative comparison of the scripts and visual detail. | Evaluation |
+- [🍌 Introduction](#introduction)
+- [⚡ Quick Start](#quick-start)
+- [📰 News](#news)
+- [📑 Menu](#menu)
+- [🚀 Launch films and product promos](#launch-promo) (29)
+- [🧑‍💻 Repository and developer product videos](#dev-product) (2)
+- [📚 Explainers and tutorials](#explainer) (8)
+- [📊 Data and report animation](#data-report) (7)
+- [🎨 Generative art and motion graphics](#generative-motion) (48)
+- [🎬 Code-rendered narrative shorts](#code-film) (28)
+- [🧊 3D and Blender renders](#3d-render) (47)
+- [🔁 Ad and style remakes](#remake) (11)
+- [🧩 Code plus generated assets](#code-plus-ai-assets) (41)
+- [⚔️ Same-brief model comparisons](#model-arena) (16)
+- [🔗 Related Repositories](#related-repositories)
+- [🙏 Acknowledge](#acknowledge)
 
-| Section | Purpose |
-| --- | --- |
-| [Related Repositories](#related-repositories) | Find adjacent collections about motion tools, video and remakes |
-| [Quick Start](#quick-start) | Choose an example and inspect its workflow |
-| [Acknowledge](#acknowledge) | Read creator credits and request a correction |
+<a id="launch-promo"></a>
 
 ## 🚀 Launch films and product promos
 
-[Open the category gallery](gallery/01-launch-promo.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-1"></a><a href="prompts/ctv-0002.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="Brand Remotion Marketing Video" width="100%"></a><br><a href="https://x.com/bridgemindai/status/2095963477542056143"><b>Brand Remotion Marketing Video</b></a><br><sub><a href="https://x.com/bridgemindai">@bridgemindai</a> · <a href="prompts/ctv-0002.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-2"></a><a href="prompts/ctv-0264.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="Remotion Unusual results for publishing videos" width="100%"></a><br><a href="https://x.com/ThomasKanze/status/2106049609072320803"><b>Remotion Unusual results for publishing videos</b></a><br><sub><a href="https://x.com/ThomasKanze">@ThomasKanze</a> · <a href="prompts/ctv-0264.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-3"></a><a href="prompts/ctv-0570.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="A 1990s toy commercial in Blender" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><b>A 1990s toy commercial in Blender</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/ctv-0570.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-4"></a><a href="prompts/ctv-0025.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="HTML remake Machine Age style release video" width="100%"></a><br><a href="https://x.com/liu8in/status/2096120563156779229"><b>HTML remake Machine Age style release video</b></a><br><sub><a href="https://x.com/liu8in">@liu8in</a> · <a href="prompts/ctv-0025.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-5"></a><a href="prompts/ctv-0044.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="A six-line launch film brief in HyperFrames" width="100%"></a><br><a href="https://x.com/athrix_codes/status/2096209514248958161"><b>A six-line launch film brief in HyperFrames</b></a><br><sub><a href="https://x.com/athrix_codes">@athrix_codes</a> · <a href="prompts/ctv-0044.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="prompts/ctv-0627.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0627-1-frame-7efd07d77b6b18f5.webp" alt="Code-rendered automotive commercial" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108312022429602298"><b>Code-rendered automotive commercial</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0627.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="prompts/ctv-0630.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0630-1-739be855f4695d32.webp" alt="Title cards, infographics and closing animation" width="100%"></a><br><a href="https://x.com/burkenstocks/status/2108297521114271997"><b>Title cards, infographics and closing animation</b></a><br><sub><a href="https://x.com/burkenstocks">@burkenstocks</a> · <a href="prompts/ctv-0630.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="prompts/ctv-0027.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0027-1-c137519b747c9f21.webp" alt="A HyperFrames launch with local narration" width="100%"></a><br><a href="https://x.com/SuguruKun_ai/status/2096133389107769703"><b>A HyperFrames launch with local narration</b></a><br><sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · <a href="prompts/ctv-0027.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="prompts/ctv-0612.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0612-1-frame-af1e4e1060fd92ea.webp" alt="Reference-led launch film made in code" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108370085178138694"><b>Reference-led launch film made in code</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0612.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="prompts/ctv-0303.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0303-1-frame-5d3b325ad5380636.webp" alt="Drive material HyperFrames trailer" width="100%"></a><br><a href="https://x.com/genevieve__h/status/2110133407351017847"><b>Drive material HyperFrames trailer</b></a><br><sub><a href="https://x.com/genevieve__h">@genevieve__h</a> · <a href="prompts/ctv-0303.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="prompts/ctv-0464.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0464-1-fcee9b099efc5c96.webp" alt="Kimi K3.1 launch video in Three.js" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2113683399680700591"><b>Kimi K3.1 launch video in Three.js</b></a><br><sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · <a href="prompts/ctv-0464.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="prompts/ctv-0455.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0455-1-frame-0866f2e9c3a34c7c.webp" alt="Netflix-inspired brand video" width="100%"></a><br><a href="https://x.com/zentalksai/status/2113710465797009464"><b>Netflix-inspired brand video</b></a><br><sub><a href="https://x.com/zentalksai">@zentalksai</a> · <a href="prompts/ctv-0455.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="prompts/ctv-0615.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0615-1-e30be4094cad7358.webp" alt="Launch video produced in a single workspace" width="100%"></a><br><a href="https://x.com/axultan/status/2108339788701126724"><b>Launch video produced in a single workspace</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="prompts/ctv-0615.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="prompts/ctv-0613.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0613-1-frame-76c445a4992ddad7.webp" alt="A launch workflow from shoot to finishing" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108362169163358365"><b>A launch workflow from shoot to finishing</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0613.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="prompts/ctv-0062.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0062-1-6d375816effc3842.webp" alt="Blender News program opening animation" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096320620862841139"><b>Blender News program opening animation</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0062.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="prompts/ctv-0623.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0623-1-frame-65f2e25b41eac9b3.webp" alt="Animated brand mascot" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108322424492339297"><b>Animated brand mascot</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0623.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="prompts/ctv-0364.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0364-1-081278a44ab037ce.webp" alt="Personal intro and a scrolling media kit" width="100%"></a><br><a href="https://x.com/chasen_liao/status/2114194687959740679"><b>Personal intro and a scrolling media kit</b></a><br><sub><a href="https://x.com/chasen_liao">@chasen_liao</a> · <a href="prompts/ctv-0364.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="prompts/ctv-0622.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0622-1-8969b0f5eaa7c7cb.webp" alt="A product interface pulled apart in 3D" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108324188100686223"><b>A product interface pulled apart in 3D</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0622.md">Prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="prompts/ctv-0616.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0616-1-8d9aa91869d7a5fb.webp" alt="A product commercial built entirely in code" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108337982231228481"><b>A product commercial built entirely in code</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0616.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="prompts/ctv-0315.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0315-1-frame-7476fa3e3de1131d.webp" alt="HyperFrames publish video" width="100%"></a><br><a href="https://x.com/hanifproduktif/status/2110182874913910978"><b>HyperFrames publish video</b></a><br><sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · <a href="prompts/ctv-0315.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="prompts/ctv-0318.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0318-1-96dd48f6dedb5721.webp" alt="Canvas smart watch advertising and TTS process" width="100%"></a><br><a href="https://x.com/Majin_AppSheet/status/2110267143912837215"><b>Canvas smart watch advertising and TTS process</b></a><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · <a href="prompts/ctv-0318.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="prompts/ctv-0450.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0450-1-frame-d9876a77fa6d259d.webp" alt="AntSeed launch in Three.js" width="100%"></a><br><a href="https://x.com/AntSeed/status/2113717837168566696"><b>AntSeed launch in Three.js</b></a><br><sub><a href="https://x.com/AntSeed">@AntSeed</a> · <a href="prompts/ctv-0450.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="prompts/ctv-0619.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0619-1-2e8ddeb31777fe73.webp" alt="Glitch typography for a promotion" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108330828216565858"><b>Glitch typography for a promotion</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0619.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="prompts/ctv-0049.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0049-1-27680ea742604902.webp" alt="Create a Tender Scout ad in Remotion" width="100%"></a><br><a href="https://x.com/Abdullah_Ops1/status/2096249736349024682"><b>Create a Tender Scout ad in Remotion</b></a><br><sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · <a href="prompts/ctv-0049.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="prompts/ctv-0608.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0608-1-69444db1287b76a0.webp" alt="A teaser from a motion designer&#x27;s brief" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108400820198985759"><b>A teaser from a motion designer&#x27;s brief</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0608.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="prompts/ctv-0459.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0459-1-8eea999f87f94344.webp" alt="Orchestral pre-launch remix in Three.js" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2113702615263359305"><b>Orchestral pre-launch remix in Three.js</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/ctv-0459.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="prompts/ctv-0051.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0051-1-frame-cd37190507632e43.webp" alt="Create a 30 to 60 second introductory video for AdCar TV" width="100%"></a><br><a href="https://x.com/d4m1n/status/2096258259459964963"><b>Create a 30 to 60 second introductory video for AdCar TV</b></a><br><sub><a href="https://x.com/d4m1n">@d4m1n</a> · <a href="prompts/ctv-0051.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="prompts/ctv-0109.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0109-1-d7e5c3d71d1bdf67.webp" alt="Create 3D e-book ads for J-POP 3.0 books" width="100%"></a><br><a href="https://x.com/TeKe0824/status/2096563405041889687"><b>Create 3D e-book ads for J-POP 3.0 books</b></a><br><sub><a href="https://x.com/TeKe0824">@TeKe0824</a> · <a href="prompts/ctv-0109.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="prompts/ctv-0016.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0016-1-frame-2c66710e1c1523a0.webp" alt="24-second space-themed release celebration short film" width="100%"></a><br><a href="https://x.com/takamasa045/status/2096068927415849406"><b>24-second space-themed release celebration short film</b></a><br><sub><a href="https://x.com/takamasa045">@takamasa045</a> · <a href="prompts/ctv-0016.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-1"></a>
-### Case 1: [Brand Remotion Marketing Video](https://x.com/bridgemindai/status/2095963477542056143) (by [@bridgemindai](https://x.com/bridgemindai))
-
-**brand Remotion marketing video.**
-
-BridgeMind account name one-shot soundtrack generated by Python Platform self-operated demo No independent review of soundtrack, project verification or brand acceptance.
-
-<a href="https://x.com/bridgemindai/status/2095963477542056143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="Preview · Brand Remotion Marketing Video" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Remotion, Python
-- Assets · Music and sound (Python)
-- Source metrics snapshot (2026-09-06) · 1,212 likes, 57,055 views
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-2"></a>
-### Case 2: [Remotion Unusual results for publishing videos](https://x.com/ThomasKanze/status/2106049609072320803) (by [@ThomasKanze](https://x.com/ThomasKanze))
-
-**The request is displayed on the starting interface of the video, followed by an animation of a hand-drawn horse on paper.**
-
-<a href="https://x.com/ThomasKanze/status/2106049609072320803"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="Preview · Remotion Unusual results for publishing videos" width="520"></a>
-
-- Reported models · Gemini 4
-- Stack · Remotion
-- Source metrics snapshot (2026-10-04) · 1,080 likes, 121,047 views
-
-Type: Demo | Date: 2026-10-02
-
----
-
-<a id="case-3"></a>
-### Case 3: [A 1990s toy commercial in Blender](https://x.com/kevin_t_ngo/status/2119972124211454139) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**The creator reports animating the retro ad with Python and rendering it in Blender.**
-
-<a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="Preview · A 1990s toy commercial in Blender" width="520"></a>
-
-- Reported models · Fable 5.2
-- Stack · Blender, Python
-- Source metrics snapshot (2026-11-10) · 756 likes, 28,717 views
-
-Type: Demo | Date: 2026-11-10
-
----
-
-<a id="case-4"></a>
-### Case 4: [HTML remake Machine Age style release video](https://x.com/liu8in/status/2096120563156779229) (by [@liu8in](https://x.com/liu8in))
-
-**The author ran Astra on his own HyperFrames harness and reproduced the a16z Machine Age video as a model release using only HTML.**
-
-The author ran Astra on his own HyperFrames harness and reproduced the a16z Machine Age video as a model release using only HTML.
-
-<a href="https://x.com/liu8in/status/2096120563156779229"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="Preview · HTML remake Machine Age style release video" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · HyperFrames
-- Source metrics snapshot (2026-09-06) · 672 likes, 47,097 views
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-5"></a>
-### Case 5: [A six-line launch film brief in HyperFrames](https://x.com/athrix_codes/status/2096209514248958161) (by [@athrix_codes](https://x.com/athrix_codes))
-
-**The creator reports using a short prompt and reference film for a HyperFrames launch, with an ElevenLabs voice track.**
-
-<a href="https://x.com/athrix_codes/status/2096209514248958161"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="Preview · A six-line launch film brief in HyperFrames" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · HyperFrames
-- Assets · Voice (elevenLabs)
-- Source metrics snapshot (2026-09-06) · 556 likes, 30,462 views
-
-Type: Demo | Date: 2026-09-05
-
----
+<a id="dev-product"></a>
 
 ## 🧑‍💻 Repository and developer product videos
 
-[Open the category gallery](gallery/02-dev-product.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-6"></a><a href="prompts/ctv-0618.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0618-1-frame-4f6075a63f4d7594.webp" alt="Visual changelog for three repository features" width="100%"></a><br><a href="https://x.com/nateparrott/status/2108331084660592900"><b>Visual changelog for three repository features</b></a><br><sub><a href="https://x.com/nateparrott">@nateparrott</a> · <a href="prompts/ctv-0618.md">Prompt</a></sub></td>
+<td width="33%" valign="top"><a id="case-7"></a><a href="prompts/ctv-0103.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp" alt="Use motion-flavor skill to create Atomik Growth release video" width="100%"></a><br><a href="https://x.com/makwanatejas170/status/2096555742597988400"><b>Use motion-flavor skill to create Atomik Growth release video</b></a><br><sub><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · <a href="prompts/ctv-0103.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-6"></a>
-### Case 6: [Visual changelog for three repository features](https://x.com/nateparrott/status/2108331084660592900) (by [@nateparrott](https://x.com/nateparrott))
-
-**The author prompts a Claude Motion artifact to select and present the three latest features in a repository.**
-
-<a href="https://x.com/nateparrott/status/2108331084660592900"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0618-1-frame-4f6075a63f4d7594.webp" alt="Preview · Visual changelog for three repository features" width="520"></a>
-
-- Reported models · Claude Motion
-- Stack · Claude Motion
-
-**Prompt:**
-
-```
-make a visual changelog of the 3 newest features in this repo, using a Claude Motion artifact
-```
-
-[Prompt](prompts/ctv-0618.md)
-
-Type: Demo | Date: 2026-10-08
-
----
-
-<a id="case-7"></a>
-### Case 7: [Use motion-flavor skill to create Atomik Growth release video](https://x.com/makwanatejas170/status/2096555742597988400) (by [@makwanatejas170](https://x.com/makwanatejas170))
-
-**Atomik Growth released a short video.**
-
-Astra was generated with the author's motion-flavor skill in the HyperFrames and Remotion workflow.
-
-<a href="https://x.com/makwanatejas170/status/2096555742597988400"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp" alt="Preview · Use motion-flavor skill to create Atomik Growth release video" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Remotion, HyperFrames
-- Source metrics snapshot (2026-09-08) · 59 likes, 4,566 views
-
-Type: Demo | Date: 2026-09-06
-
----
+<a id="explainer"></a>
 
 ## 📚 Explainers and tutorials
 
-[Open the category gallery](gallery/03-explainer.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-8"></a><a href="prompts/ctv-0624.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="One article turned into two animated explainers" width="100%"></a><br><a href="https://x.com/koumei_ai5566/status/2108319598735130977"><b>One article turned into two animated explainers</b></a><br><sub><a href="https://x.com/koumei_ai5566">@koumei_ai5566</a> · <a href="prompts/ctv-0624.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-9"></a><a href="prompts/ctv-0377.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="Animated OpenDesign API explainer" width="100%"></a><br><a href="https://x.com/tuturetom/status/2111442747999789204"><b>Animated OpenDesign API explainer</b></a><br><sub><a href="https://x.com/tuturetom">@tuturetom</a> · <a href="prompts/ctv-0377.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-10"></a><a href="prompts/ctv-0310.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="Canvas dynamic visuals and TTS narration" width="100%"></a><br><a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><b>Canvas dynamic visuals and TTS narration</b></a><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · <a href="prompts/ctv-0310.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-11"></a><a href="prompts/ctv-0180.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="Automatically create After Effects font animation tutorial" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2097054300614856823"><b>Automatically create After Effects font animation tutorial</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0180.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-12"></a><a href="prompts/ctv-0603.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="Seven steps from prompt to answer" width="100%"></a><br><a href="https://x.com/Aprilzz423/status/2108527288610590728"><b>Seven steps from prompt to answer</b></a><br><sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · <a href="prompts/ctv-0603.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="prompts/ctv-0148.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0148-1-frame-f7815aa99548d962.webp" alt="Create a 3D welding instructional video with clone narration" width="100%"></a><br><a href="https://x.com/akira_papa_IT/status/2096918149350457778"><b>Create a 3D welding instructional video with clone narration</b></a><br><sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · <a href="prompts/ctv-0148.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="prompts/ctv-0152.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0152-1-08de6c909cef550e.webp" alt="Five strength training three-dimensional explanation video" width="100%"></a><br><a href="https://x.com/akira_papa_IT/status/2096939041354658303"><b>Five strength training three-dimensional explanation video</b></a><br><sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · <a href="prompts/ctv-0152.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="prompts/ctv-0077.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0077-1-66e7c7ae2dc700ed.webp" alt="Excalidraw explainer with synthesized narration" width="100%"></a><br><a href="https://x.com/wshuyi/status/2096393490439749875"><b>Excalidraw explainer with synthesized narration</b></a><br><sub><a href="https://x.com/wshuyi">@wshuyi</a> · <a href="prompts/ctv-0077.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-8"></a>
-### Case 8: [One article turned into two animated explainers](https://x.com/koumei_ai5566/status/2108319598735130977) (by [@koumei_ai5566](https://x.com/koumei_ai5566))
-
-**The author compares exported MP4 explainers from Claude Motion and a Claude Code plus HyperFrames workflow using the same article.**
-
-<a href="https://x.com/koumei_ai5566/status/2108319598735130977"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="Preview · One article turned into two animated explainers" width="520"></a>
-
-- Stack · HyperFrames
-
-Type: Tutorial | Date: 2026-10-08
-
----
-
-<a id="case-9"></a>
-### Case 9: [Animated OpenDesign API explainer](https://x.com/tuturetom/status/2111442747999789204) (by [@tuturetom](https://x.com/tuturetom))
-
-**The author used DeepSeek V4.1 Flash in OpenDesign's Motion Design workflow to explain an agent integration.**
-
-The footage is attributed to the OpenDesign project.
-
-<a href="https://x.com/OpenDesignHQ/status/2111440345032790310"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="Preview · Animated OpenDesign API explainer" width="520"></a>
-
-- Reported models · Opus 5.5, DeepSeek V4.1 Flash
-- Source metrics snapshot (2026-10-18) · 469 likes, 34,659 views
-
-Type: Tutorial | Date: 2026-10-17
-
----
-
-<a id="case-10"></a>
-### Case 10: [Canvas dynamic visuals and TTS narration](https://x.com/Majin_AppSheet/status/2110160290088382522) (by [@Majin_AppSheet](https://x.com/Majin_AppSheet))
-
-**Video Sampling Observation The fourth generation of Canvas introduces motion effects and digital charts.**
-
-The narration is signed by the author 2.5 FlashTTS. The specific parameters and complete steps of Gemini Canvas and Gemini TTS 2.5 Flash are subject to the original text. Unknown parts will not.
-
-<a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="Preview · Canvas dynamic visuals and TTS narration" width="520"></a>
-
-- Reported models · Gemini 4
-- Stack · Canvas
-- Assets · Voice (Gemini TTS)
-- Source metrics snapshot (2026-10-15) · 228 likes, 23,718 views
-
-Type: Tutorial | Date: 2026-10-14
-
----
-
-<a id="case-11"></a>
-### Case 11: [Automatically create After Effects font animation tutorial](https://x.com/higgsfield_ai/status/2097054300614856823) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Tutorials, project files and reusable presets.**
-
-Astra animated fonts, writing expressions, creating narration and editing.
-
-<a href="https://x.com/higgsfield_ai/status/2097054300614856823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="Preview · Automatically create After Effects font animation tutorial" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · After Effects
-- Source metrics snapshot (2026-09-09) · 115 likes, 12,529 views
-
-Type: Tutorial | Date: 2026-09-07
-
----
-
-<a id="case-12"></a>
-### Case 12: [Seven steps from prompt to answer](https://x.com/Aprilzz423/status/2108527288610590728) (by [@Aprilzz423](https://x.com/Aprilzz423))
-
-**The author used the ISO-GLOW skill with Claude Motion to animate the stages between a submitted prompt and a response.**
-
-<a href="https://x.com/Aprilzz423/status/2108527288610590728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="Preview · Seven steps from prompt to answer" width="520"></a>
-
-- Reported models · Claude Motion
-- Stack · Claude Motion
-
-Type: Tutorial | Date: 2026-10-09
-
----
+<a id="data-report"></a>
 
 ## 📊 Data and report animation
 
-[Open the category gallery](gallery/04-data-report.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-13"></a><a href="prompts/ctv-0583.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="LilyPond notation synchronized to a sonata" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2119919644836347926"><b>LilyPond notation synchronized to a sonata</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/ctv-0583.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-14"></a><a href="prompts/ctv-0188.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="Produces a double black hole merger animation based on LIGO data" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097121609723351206"><b>Produces a double black hole merger animation based on LIGO data</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/ctv-0188.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-15"></a><a href="prompts/ctv-0015.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="Measure-by-measure choir practice score" width="100%"></a><br><a href="https://x.com/Gonnector/status/2096064375870333249"><b>Measure-by-measure choir practice score</b></a><br><sub><a href="https://x.com/Gonnector">@Gonnector</a> · <a href="prompts/ctv-0015.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-16"></a><a href="prompts/ctv-0142.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="Build an AI data center concept scene with equipment and topping animation" width="100%"></a><br><a href="https://x.com/Acoramaa/status/2096862948601819410"><b>Build an AI data center concept scene with equipment and topping animation</b></a><br><sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · <a href="prompts/ctv-0142.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="prompts/ctv-0598.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="A century of film genres in motion" width="100%"></a><br><a href="https://x.com/gavinpurcell/status/2108932593911816392"><b>A century of film genres in motion</b></a><br><sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · <a href="prompts/ctv-0598.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="prompts/ctv-0108.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0108-1-aeb1e9d0eda2a9a3.webp" alt="Lanterns animated from a concerto score" width="100%"></a><br><a href="https://x.com/mhmazur/status/2096563272665211268"><b>Lanterns animated from a concerto score</b></a><br><sub><a href="https://x.com/mhmazur">@mhmazur</a> · <a href="prompts/ctv-0108.md">Prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="prompts/ctv-0249.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp" alt="A USD kitchen scene in a Direct3D 12 render" width="100%"></a><br><a href="https://x.com/masafumi/status/2097662568265555973"><b>A USD kitchen scene in a Direct3D 12 render</b></a><br><sub><a href="https://x.com/masafumi">@masafumi</a> · <a href="prompts/ctv-0249.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-13"></a>
-### Case 13: [LilyPond notation synchronized to a sonata](https://x.com/imjustnewatai/status/2119919644836347926) (by [@imjustnewatai](https://x.com/imjustnewatai))
-
-**The video follows a score written in LilyPond, with the musical notes on screen derived from that score file.**
-
-<a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="Preview · LilyPond notation synchronized to a sonata" width="520"></a>
-
-- Reported models · Fable 5.2
-- Source metrics snapshot (2026-11-10) · 308 likes, 25,820 views
-
-Type: Demo | Date: 2026-11-09
-
----
-
-<a id="case-14"></a>
-### Case 14: [Produces a double black hole merger animation based on LIGO data](https://x.com/higgsfield/status/2097121609723351206) (by [@higgsfield](https://x.com/higgsfield))
-
-**contains a 360-frame black hole merger animation with Earth-scale reference.**
-
-Astra used the 2015 LIGO merger data to process physics and write the Blender script, which was rendered by Higgsfield. The platform shows the double black hole merger process and Earth-scale comparison.
-
-<a href="https://x.com/higgsfield/status/2097121609723351206"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="Preview · Produces a double black hole merger animation based on LIGO data" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Blender
-- Source metrics snapshot (2026-09-09) · 139 likes, 11,677 views
-
-Type: Demo | Date: 2026-09-08
-
----
-
-<a id="case-15"></a>
-### Case 15: [Measure-by-measure choir practice score](https://x.com/Gonnector/status/2096064375870333249) (by [@Gonnector](https://x.com/Gonnector))
-
-**The workflow turns notes into editable music data and highlights each score measure as a rehearsal track plays.**
-
-<a href="https://x.com/Gonnector/status/2096064375870333249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="Preview · Measure-by-measure choir practice score" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Source metrics snapshot (2026-09-06) · 92 likes, 9,752 views
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-16"></a>
-### Case 16: [Build an AI data center concept scene with equipment and topping animation](https://x.com/Acoramaa/status/2096862948601819410) (by [@Acoramaa](https://x.com/Acoramaa))
-
-**Editable .blend scene with 24 racks, cooling, backup power, ducts, trunking, and operations corridors.**
-
-Use Astra to iterate on the Blender scene and create a 16-second shot of the roof rising and fans spinning. The author has an editable concept visualization that can continue to adjust racks,.
-
-<a href="https://x.com/Acoramaa/status/2096862948601819410"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="Preview · Build an AI data center concept scene with equipment and topping animation" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Blender
-- Source metrics snapshot (2026-09-08) · 77 likes, 3,512 views
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-17"></a>
-### Case 17: [A century of film genres in motion](https://x.com/gavinpurcell/status/2108932593911816392) (by [@gavinpurcell](https://x.com/gavinpurcell))
-
-**The creator uses Claude Motion and Opus 5.5 to turn a survey of film genres over time into animated charts.**
-
-<a href="https://x.com/gavinpurcell/status/2108932593911816392"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="Preview · A century of film genres in motion" width="520"></a>
-
-- Reported models · Opus 5.5, Claude Motion
-- Stack · Claude Motion
-
-Type: Demo | Date: 2026-10-10
-
----
+<a id="generative-motion"></a>
 
 ## 🎨 Generative art and motion graphics
 
-[Open the category gallery](gallery/05-generative-motion.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-18"></a><a href="prompts/ctv-0662.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="dot printing style jellyfish, lighthouse, ring" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><b>dot printing style jellyfish, lighthouse, ring</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/ctv-0662.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-19"></a><a href="prompts/ctv-0271.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="Code Painting Portfolio" width="100%"></a><br><a href="https://x.com/kickingkeys/status/2110037855452180633"><b>Code Painting Portfolio</b></a><br><sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · <a href="prompts/ctv-0271.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="prompts/ctv-0665.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="A cat animated through twelve art styles" width="100%"></a><br><a href="https://x.com/Voxyz_ai/status/2109690569563746755"><b>A cat animated through twelve art styles</b></a><br><sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · <a href="prompts/ctv-0665.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-21"></a><a href="prompts/ctv-0666.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="Particle squid with visible animation controls" width="100%"></a><br><a href="https://x.com/ann_nnng/status/2091753971761430717"><b>Particle squid with visible animation controls</b></a><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · <a href="prompts/ctv-0666.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-22"></a><a href="prompts/ctv-0668.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="Step by step from line drawing to oil painting of seascape" width="100%"></a><br><a href="https://x.com/strawhatsu4/status/2102457111787745405"><b>Step by step from line drawing to oil painting of seascape</b></a><br><sub><a href="https://x.com/strawhatsu4">@strawhatsu4</a> · <a href="prompts/ctv-0668.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="prompts/ctv-0610.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0610-1-2f175b0c08301a0c.webp" alt="Editable motion graphics rendered pixel by pixel" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108378429737628038"><b>Editable motion graphics rendered pixel by pixel</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0610.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="prompts/ctv-0628.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0628-1-63ff20ac2c5c5fec.webp" alt="A Katana sequence authored in code" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2108311819660177652"><b>A Katana sequence authored in code</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="prompts/ctv-0628.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="prompts/ctv-0633.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0633-1-frame-ea4281a557186167.webp" alt="A moving landscape painted by Gemini" width="100%"></a><br><a href="https://x.com/Google/status/2121004369617485896"><b>A moving landscape painted by Gemini</b></a><br><sub><a href="https://x.com/Google">@Google</a> · <a href="prompts/ctv-0633.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="prompts/ctv-0269.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0269-1-f56f0de1d22ef89c.webp" alt="JavaScript New York skyline drawing" width="100%"></a><br><a href="https://x.com/chetaslua/status/2109896242704912818"><b>JavaScript New York skyline drawing</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0269.md">Prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-81"></a><a href="prompts/ctv-0296.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0296-1-frame-2a8a74a0b98955e7.webp" alt="Devin reference image transferred to Frieren SVG" width="100%"></a><br><a href="https://x.com/notjazii/status/2110104441760403923"><b>Devin reference image transferred to Frieren SVG</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/ctv-0296.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-82"></a><a href="prompts/ctv-0611.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0611-1-a223f21261667630.webp" alt="A Katana motion study after a long run" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108372803464692139"><b>A Katana motion study after a long run</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0611.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="prompts/ctv-0506.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0506-1-frame-c64db2fe7ba8495f.webp" alt="Abstract motion study from an open brief" width="100%"></a><br><a href="https://x.com/notjazii/status/2117221957104239010"><b>Abstract motion study from an open brief</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/ctv-0506.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-84"></a><a href="prompts/ctv-0490.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0490-1-frame-04e21ca1edafe863.webp" alt="A life cycle told as a tree animation" width="100%"></a><br><a href="https://x.com/notjazii/status/2117972258090357164"><b>A life cycle told as a tree animation</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/ctv-0490.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="prompts/ctv-0009.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="Pelican SVG animation" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2096000334418038940"><b>Pelican SVG animation</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/ctv-0009.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-86"></a><a href="prompts/ctv-0540.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0540-1-10bafc0ace6114a5.webp" alt="One-prompt motion-design study" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2105985484472377531"><b>One-prompt motion-design study</b></a><br><sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · <a href="prompts/ctv-0540.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-87"></a><a href="prompts/ctv-0346.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0346-1-e630cc4227f6dc1a.webp" alt="45 seconds dynamic graphics and public prompt words" width="100%"></a><br><a href="https://x.com/IamEmily2050/status/2111381391246320012"><b>45 seconds dynamic graphics and public prompt words</b></a><br><sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <a href="prompts/ctv-0346.md">Prompt</a></sub></td>
+<td width="33%" valign="top"><a id="case-88"></a><a href="prompts/ctv-0567.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0567-1-02634d9e0b69a0a0.webp" alt="Code-painted images with small animated accents" width="100%"></a><br><a href="https://x.com/chetaslua/status/2119981510199808368"><b>Code-painted images with small animated accents</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0567.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="prompts/ctv-0317.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0317-1-frame-72cbce89a9c8829e.webp" alt="Antigravity CLI reference video to SVG" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2110250886706712728"><b>Antigravity CLI reference video to SVG</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="prompts/ctv-0317.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="prompts/ctv-0606.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0606-1-1525aa3cfae97924.webp" alt="Three-dimensional motion graphics in Katana" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108423513480876234"><b>Three-dimensional motion graphics in Katana</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0606.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="prompts/ctv-0052.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0052-1-105ea631878bf415.webp" alt="Generate special effects and motion graphics in After Effects" width="100%"></a><br><a href="https://x.com/icreatelife/status/2096261585249370516"><b>Generate special effects and motion graphics in After Effects</b></a><br><sub><a href="https://x.com/icreatelife">@icreatelife</a> · <a href="prompts/ctv-0052.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="prompts/ctv-0292.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0292-1-058e1fad33e3f96f.webp" alt="Manhattan photo to code oil painting" width="100%"></a><br><a href="https://x.com/_philschmid/status/2110064538569560107"><b>Manhattan photo to code oil painting</b></a><br><sub><a href="https://x.com/_philschmid">@_philschmid</a> · <a href="prompts/ctv-0292.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="prompts/ctv-0283.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0283-1-76c33e60a4977aba.webp" alt="SVG Model preference satire animation" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2110050746700116479"><b>SVG Model preference satire animation</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="prompts/ctv-0283.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-94"></a><a href="prompts/ctv-0576.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0576-1-frame-fef06fd2132ff0db.webp" alt="Animated painting and synthesized audio" width="100%"></a><br><a href="https://x.com/kickingkeys/status/2119945841997672698"><b>Animated painting and synthesized audio</b></a><br><sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · <a href="prompts/ctv-0576.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="prompts/ctv-0494.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0494-1-275184f836c04572.webp" alt="Pixel-art island with fireworks" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2117693193429139965"><b>Pixel-art island with fireworks</b></a><br><sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · <a href="prompts/ctv-0494.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="prompts/ctv-0128.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0128-1-17b8973343cbc637.webp" alt="Making Journey into a Black Hole animated scene" width="100%"></a><br><a href="https://x.com/omarsar0/status/2096692234196283511"><b>Making Journey into a Black Hole animated scene</b></a><br><sub><a href="https://x.com/omarsar0">@omarsar0</a> · <a href="prompts/ctv-0128.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="prompts/ctv-0625.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0625-1-frame-5b8b9fb58f656eff.webp" alt="Tuning a code-based motion sequence" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108318576470089979"><b>Tuning a code-based motion sequence</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0625.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="prompts/ctv-0523.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="A cycling pelican drawn as SVG" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2116461400931565791"><b>A cycling pelican drawn as SVG</b></a><br><sub><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · <a href="prompts/ctv-0523.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-99"></a><a href="prompts/ctv-0617.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0617-1-845471099ed9e019.webp" alt="Short animation made in Claude Motion" width="100%"></a><br><a href="https://x.com/drewfallon12/status/2108335303102537835"><b>Short animation made in Claude Motion</b></a><br><sub><a href="https://x.com/drewfallon12">@drewfallon12</a> · <a href="prompts/ctv-0617.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="prompts/ctv-0558.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0558-1-frame-998ddb72f67c3944.webp" alt="Nintendo Switch motion in SVG" width="100%"></a><br><a href="https://x.com/ishuagra02/status/2105779174921359470"><b>Nintendo Switch motion in SVG</b></a><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · <a href="prompts/ctv-0558.md">Prompt</a></sub></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="prompts/ctv-0626.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0626-1-8a989422a1f96f69.webp" alt="A motion graphic with editable frames" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108318230574227524"><b>A motion graphic with editable frames</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0626.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-102"></a><a href="prompts/ctv-0614.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0614-1-07d15d780b51c9d3.webp" alt="Generation and editing on one timeline" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108346535499227448"><b>Generation and editing on one timeline</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0614.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="prompts/ctv-0469.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="Cycling pelican with an on-screen control panel" width="100%"></a><br><a href="https://x.com/leo114119/status/2113228446398877911"><b>Cycling pelican with an on-screen control panel</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="prompts/ctv-0469.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-104"></a><a href="prompts/ctv-0266.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0266-1-520cbc847bc6e19c.webp" alt="SVG credit card machine performance test" width="100%"></a><br><a href="https://x.com/mirochill/status/2106431107516514517"><b>SVG credit card machine performance test</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="prompts/ctv-0266.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="prompts/ctv-0399.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0399-1-8e905c8cf6259777.webp" alt="Animation programmed with Gemini Carbon and Flash" width="100%"></a><br><a href="https://x.com/AnikaCodes/status/2116055328005685507"><b>Animation programmed with Gemini Carbon and Flash</b></a><br><sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · <a href="prompts/ctv-0399.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="prompts/ctv-0281.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="Devin SVG Pelican Ride" width="100%"></a><br><a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><b>Devin SVG Pelican Ride</b></a><br><sub><a href="https://x.com/LiuweijiaVip">@LiuweijiaVip</a> · <a href="prompts/ctv-0281.md">Prompt</a></sub></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="prompts/ctv-0307.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="SVG Pelican Classic Test" width="100%"></a><br><a href="https://x.com/berryxia/status/2110153188192248026"><b>SVG Pelican Classic Test</b></a><br><sub><a href="https://x.com/berryxia">@berryxia</a> · <a href="prompts/ctv-0307.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="prompts/ctv-0324.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="Pelican animation bypasses tool selection test for SVG" width="100%"></a><br><a href="https://x.com/GKev1n/status/2110346623847170289"><b>Pelican animation bypasses tool selection test for SVG</b></a><br><sub><a href="https://x.com/GKev1n">@GKev1n</a> · <a href="prompts/ctv-0324.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="prompts/ctv-0034.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0034-1-33c7f042e9c80b5c.webp" alt="Four photos are coded to generate scene videos" width="100%"></a><br><a href="https://x.com/ai_ai_ailover/status/2096175723614703738"><b>Four photos are coded to generate scene videos</b></a><br><sub><a href="https://x.com/ai_ai_ailover">@ai_ai_ailover</a> · <a href="prompts/ctv-0034.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="prompts/ctv-0335.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0335-1-frame-c67e99699a540493.webp" alt="HyperFrames Fifteen seconds text stacking feedback with dynamic effect" width="100%"></a><br><a href="https://x.com/SahilPanhotra/status/2110703103679115541"><b>HyperFrames Fifteen seconds text stacking feedback with dynamic effect</b></a><br><sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <a href="prompts/ctv-0335.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="prompts/ctv-0193.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0193-1-5eaca9aaf0889873.webp" alt="Astra creates Rive state machine animation through Computer Use" width="100%"></a><br><a href="https://x.com/dashiAIxz/status/2097152855526576253"><b>Astra creates Rive state machine animation through Computer Use</b></a><br><sub><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · <a href="prompts/ctv-0193.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-112"></a><a href="prompts/ctv-0288.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="SVG Pelican animation without JS" width="100%"></a><br><a href="https://x.com/procesor_x/status/2110056817728369054"><b>SVG Pelican animation without JS</b></a><br><sub><a href="https://x.com/procesor_x">@procesor_x</a> · <a href="prompts/ctv-0288.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="prompts/ctv-0272.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0272-1-f4bd50e0cd80914a.webp" alt="Daisy Bell SVG Spectrum" width="100%"></a><br><a href="https://x.com/AdamHoltererer/status/2110039082764280146"><b>Daisy Bell SVG Spectrum</b></a><br><sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · <a href="prompts/ctv-0272.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="prompts/ctv-0075.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0075-1-857fa79d655d5472.webp" alt="Use code to generate ASCII and binary dynamic self-portraits" width="100%"></a><br><a href="https://x.com/Skoorbkaz/status/2096390330597736853"><b>Use code to generate ASCII and binary dynamic self-portraits</b></a><br><sub><a href="https://x.com/Skoorbkaz">@Skoorbkaz</a> · <a href="prompts/ctv-0075.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="prompts/ctv-0068.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0068-1-492852a4eeb04362.webp" alt="Seven-layer dynamic geometric composition animation" width="100%"></a><br><a href="https://x.com/0xArtix/status/2096359972724527171"><b>Seven-layer dynamic geometric composition animation</b></a><br><sub><a href="https://x.com/0xArtix">@0xArtix</a> · <a href="prompts/ctv-0068.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="prompts/ctv-0351.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="Pelican SVG generation and animation" width="100%"></a><br><a href="https://x.com/simonw/status/2094938927727804684"><b>Pelican SVG generation and animation</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="prompts/ctv-0351.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="prompts/ctv-0647.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0647-1-frame-405b0097e6b3ac4d.webp" alt="A calligraphy machine in motion" width="100%"></a><br><a href="https://x.com/lemomo_ai/status/2125250592243155013"><b>A calligraphy machine in motion</b></a><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · <a href="prompts/ctv-0647.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-118"></a><a href="prompts/ctv-0655.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0655-1-7979b48a671fcaff.webp" alt="Single-file music animation" width="100%"></a><br><a href="https://x.com/notjazii/status/2125517704031621562"><b>Single-file music animation</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/ctv-0655.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="prompts/ctv-0657.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0657-1-frame-5cbbe7d899088334.webp" alt="A running cow animation test" width="100%"></a><br><a href="https://x.com/GKev1n/status/2125159991808061883"><b>A running cow animation test</b></a><br><sub><a href="https://x.com/GKev1n">@GKev1n</a> · <a href="prompts/ctv-0657.md">Demo</a></sub></td>
+</tr>
+</table>
 
-<a id="case-18"></a>
-### Case 18: [dot printing style jellyfish, lighthouse, ring](https://x.com/kevin_t_ngo/status/2099477219877978289) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**Opus 5 drew every frame using JavaScript.**
-
-<a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="Preview · dot printing style jellyfish, lighthouse, ring" width="520"></a>
-
-- Reported models · Opus 5
-- Source metrics snapshot (2026-11-09) · 4,845 likes
-
-Type: Demo | Date: 2026-09-14
-
----
-
-<a id="case-19"></a>
-### Case 19: [Code Painting Portfolio](https://x.com/kickingkeys/status/2110037855452180633) (by [@kickingkeys](https://x.com/kickingkeys))
-
-**Video sampling observation Code visual works such as bubbles in the sink and color paintings in the bowl.**
-
-The specific parameters and complete steps of Google AI Studio are subject to the original text. Unknown parts will not be filled in.
-
-<a href="https://x.com/kickingkeys/status/2110037855452180633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="Preview · Code Painting Portfolio" width="520"></a>
-
-- Reported models · Gemini 4
-- Source metrics snapshot (2026-10-15) · 2,453 likes, 165,939 views
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-20"></a>
-### Case 20: [A cat animated through twelve art styles](https://x.com/Voxyz_ai/status/2109690569563746755) (by [@Voxyz_ai](https://x.com/Voxyz_ai))
-
-**The creator shares an Opus 5.5 motion study made with the huashu-art-motion skill.**
-
-<a href="https://x.com/Voxyz_ai/status/2109690569563746755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="Preview · A cat animated through twelve art styles" width="520"></a>
-
-- Reported models · Opus 5.5
-- Source metrics snapshot (2026-11-09) · 2,121 likes
-
-Type: Demo | Date: 2026-10-12
-
----
-
-<a id="case-21"></a>
-### Case 21: [Particle squid with visible animation controls](https://x.com/ann_nnng/status/2091753971761430717) (by [@ann_nnng](https://x.com/ann_nnng))
-
-**The poster says they used Claude to identify the p5.js point-placement technique and then made a separate squid animation.**
-
-<a href="https://x.com/ann_nnng/status/2091753971761430717"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="Preview · Particle squid with visible animation controls" width="520"></a>
-
-- Stack · p5.js
-- Source metrics snapshot (2026-11-09) · 1,876 likes
-
-Type: Demo | Date: 2026-08-24
-
----
-
-<a id="case-22"></a>
-### Case 22: [Step by step from line drawing to oil painting of seascape](https://x.com/strawhatsu4/status/2102457111787745405) (by [@strawhatsu4](https://x.com/strawhatsu4))
-
-**Opus 5.5 drew every frame in JavaScript.**
-
-<a href="https://x.com/strawhatsu4/status/2102457111787745405"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="Preview · Step by step from line drawing to oil painting of seascape" width="520"></a>
-
-- Reported models · Opus 5.5
-- Source metrics snapshot (2026-11-09) · 1,516 likes
-
-Type: Demo | Date: 2026-09-22
-
----
+<a id="code-film"></a>
 
 ## 🎬 Code-rendered narrative shorts
 
-[Open the category gallery](gallery/06-code-film.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-23"></a><a href="prompts/ctv-0661.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="A fruit fly&#x27;s life in JavaScript" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><b>A fruit fly&#x27;s life in JavaScript</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/ctv-0661.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="prompts/ctv-0663.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="A paper-collage town asks a question" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><b>A paper-collage town asks a question</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/ctv-0663.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-25"></a><a href="prompts/ctv-0001.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Blender Back room short film" width="100%"></a><br><a href="https://x.com/duncantrussell/status/2096003511104508411"><b>Blender Back room short film</b></a><br><sub><a href="https://x.com/duncantrussell">@duncantrussell</a> · <a href="prompts/ctv-0001.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-26"></a><a href="prompts/ctv-0512.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="A narrative short rendered entirely in code" width="100%"></a><br><a href="https://x.com/chetaslua/status/2117169796290916732"><b>A narrative short rendered entirely in code</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0512.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="prompts/ctv-0664.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="A piano-playing creature and a black cat" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><b>A piano-playing creature and a black cat</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/ctv-0664.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-120"></a><a href="prompts/ctv-0533.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="Human progress and the next 30 years" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2106081142143168580"><b>Human progress and the next 30 years</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/ctv-0533.md">Prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-121"></a><a href="prompts/ctv-0660.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="A crayon history of dinosaurs" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><b>A crayon history of dinosaurs</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/ctv-0660.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="prompts/ctv-0488.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="An 83-second animated short built by agent teams" width="100%"></a><br><a href="https://x.com/0xMovez/status/2117987052419428576"><b>An 83-second animated short built by agent teams</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/ctv-0488.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="prompts/ctv-0504.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="Foxes, paper birds and sound written in Python" width="100%"></a><br><a href="https://x.com/chetaslua/status/2117224839010459987"><b>Foxes, paper birds and sound written in Python</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0504.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-124"></a><a href="prompts/ctv-0547.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="An imagined Hugging Face incident" width="100%"></a><br><a href="https://x.com/chetaslua/status/2105884276864782557"><b>An imagined Hugging Face incident</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0547.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-125"></a><a href="prompts/ctv-0479.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="A giant robot catches a meteor" width="100%"></a><br><a href="https://x.com/seeconvm/status/2119052317227987018"><b>A giant robot catches a meteor</b></a><br><sub><a href="https://x.com/seeconvm">@seeconvm</a> · <a href="prompts/ctv-0479.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="prompts/ctv-0493.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="A 42-second animation in one HTML renderer" width="100%"></a><br><a href="https://x.com/0xMovez/status/2117700681867903169"><b>A 42-second animation in one HTML renderer</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/ctv-0493.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="prompts/ctv-0486.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="A short assembled with JavaScript and Python" width="100%"></a><br><a href="https://x.com/devteamdrew/status/2118008142403649662"><b>A short assembled with JavaScript and Python</b></a><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · <a href="prompts/ctv-0486.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="prompts/ctv-0566.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="Eight worlds in a two-minute Three.js short" width="100%"></a><br><a href="https://x.com/0xMovez/status/2121001440470577157"><b>Eight worlds in a two-minute Three.js short</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/ctv-0566.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="prompts/ctv-0541.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="A code-rendered history of civilization" width="100%"></a><br><a href="https://x.com/ziwenxu_/status/2105983571848741045"><b>A code-rendered history of civilization</b></a><br><sub><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · <a href="prompts/ctv-0541.md">Prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-130"></a><a href="prompts/ctv-0568.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="A cinematic history of science" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2119974354260013293"><b>A cinematic history of science</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/ctv-0568.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="prompts/ctv-0474.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="Anime-style action rendered in Three.js" width="100%"></a><br><a href="https://x.com/anstapnever/status/2119772039037014524"><b>Anime-style action rendered in Three.js</b></a><br><sub><a href="https://x.com/anstapnever">@anstapnever</a> · <a href="prompts/ctv-0474.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="prompts/ctv-0496.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="A clockwork bird comes to life" width="100%"></a><br><a href="https://x.com/camperaigg/status/2117666378174050352"><b>A clockwork bird comes to life</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/ctv-0496.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-133"></a><a href="prompts/ctv-0536.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="Human history in procedural scenes" width="100%"></a><br><a href="https://x.com/blueemi99/status/2106041578204655748"><b>Human history in procedural scenes</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="prompts/ctv-0536.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-134"></a><a href="prompts/ctv-0586.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="Six shots through a Bombay bazaar" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2119918834841010320"><b>Six shots through a Bombay bazaar</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0586.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="prompts/ctv-0492.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="Impact frames in a stick-figure short" width="100%"></a><br><a href="https://x.com/camperaigg/status/2117717189059026969"><b>Impact frames in a stick-figure short</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/ctv-0492.md">Prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-136"></a><a href="prompts/ctv-0594.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="Clawd short with separate planning and execution" width="100%"></a><br><a href="https://x.com/kloss_xyz/status/2119910613828980846"><b>Clawd short with separate planning and execution</b></a><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · <a href="prompts/ctv-0594.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-137"></a><a href="prompts/ctv-0094.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="Use Blender to create a short film of The Last Train in the Abandoned City" width="100%"></a><br><a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><b>Use Blender to create a short film of The Last Train in the Abandoned City</b></a><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · <a href="prompts/ctv-0094.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="prompts/ctv-0074.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="Organize Japan travel photos into Remotion videos" width="100%"></a><br><a href="https://x.com/Firisis_/status/2096389164279214456"><b>Organize Japan travel photos into Remotion videos</b></a><br><sub><a href="https://x.com/Firisis_">@Firisis_</a> · <a href="prompts/ctv-0074.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-139"></a><a href="prompts/ctv-0003.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="Brittany street scene short film" width="100%"></a><br><a href="https://x.com/thomas_guilcher/status/2095845691373351276"><b>Brittany street scene short film</b></a><br><sub><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · <a href="prompts/ctv-0003.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-140"></a><a href="prompts/ctv-0642.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="The Tea Ride in Three.js" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125253343480275008"><b>The Tea Ride in Three.js</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0642.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="prompts/ctv-0649.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="Code-rendered anime short" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125331978891461023"><b>Code-rendered anime short</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0649.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-142"></a><a href="prompts/ctv-0656.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="Four centuries of New York in voxels" width="100%"></a><br><a href="https://x.com/LeeLinAI123/status/2125362983278682164"><b>Four centuries of New York in voxels</b></a><br><sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · <a href="prompts/ctv-0656.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-23"></a>
-### Case 23: [A fruit fly's life in JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**The short uses a print-like treatment.**
-
-The author credits Opus 5 and says each frame was drawn in JavaScript.
-
-<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="Preview · A fruit fly&#x27;s life in JavaScript" width="520"></a>
-
-- Reported models · Opus 5
-- Source metrics snapshot (2026-11-09) · 6,837 likes
-
-Type: Demo | Date: 2026-09-15
-
----
-
-<a id="case-24"></a>
-### Case 24: [A paper-collage town asks a question](https://x.com/kevin_t_ngo/status/2102437977435893771) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**The short uses JavaScript to animate a paper-cutout town.**
-
-A girl's question sets the story apart from the other characters' requests.
-
-<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="Preview · A paper-collage town asks a question" width="520"></a>
-
-- Reported models · Opus 5.5
-- Source metrics snapshot (2026-11-09) · 6,186 likes
-
-Type: Demo | Date: 2026-09-22
-
----
-
-<a id="case-25"></a>
-### Case 25: [Blender Back room short film](https://x.com/duncantrussell/status/2096003511104508411) (by [@duncantrussell](https://x.com/duncantrussell))
-
-**Blender Backroom short film.**
-
-Scene creation, VHS effects, sound effects. About 5 prompts. 30 minutes to produce, 20 minutes to export. The author clearly renders for Blender. It is not a direct output of Vincent video model.
-
-<a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Preview · Blender Back room short film" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Blender
-- Source metrics snapshot (2026-09-06) · 5,143 likes, 2,158,261 views
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-26"></a>
-### Case 26: [A narrative short rendered entirely in code](https://x.com/chetaslua/status/2117169796290916732) (by [@chetaslua](https://x.com/chetaslua))
-
-**The creator attributes the pictures to Fable 5.5 and reports a single prompt.**
-
-The source does not establish that other runs reproduce it.
-
-<a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="Preview · A narrative short rendered entirely in code" width="520"></a>
-
-- Reported models · Fable 5.5, Fable 5.1, Opus 5.5
-- Source metrics snapshot (2026-11-02) · 3,692 likes, 406,661 views
-
-Type: Demo | Date: 2026-11-02
-
----
-
-<a id="case-27"></a>
-### Case 27: [A piano-playing creature and a black cat](https://x.com/kevin_t_ngo/status/2103482164193165711) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**The creator credits Opus 5.5 with composing the piano track and uses JavaScript to draw the animation.**
-
-<a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="Preview · A piano-playing creature and a black cat" width="520"></a>
-
-- Reported models · Opus 5.5
-- Source metrics snapshot (2026-11-09) · 3,110 likes
-
-Type: Demo | Date: 2026-09-25
-
----
+<a id="3d-render"></a>
 
 ## 🧊 3D and Blender renders
 
-[Open the category gallery](gallery/07-3d-render.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="prompts/ctv-0291.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="Pixel CAD turned into an exploded-view film" width="100%"></a><br><a href="https://x.com/sundarpichai/status/2110059840957768027"><b>Pixel CAD turned into an exploded-view film</b></a><br><sub><a href="https://x.com/sundarpichai">@sundarpichai</a> · <a href="prompts/ctv-0291.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="prompts/ctv-0134.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="packages 3D laser card production as a Skill" width="100%"></a><br><a href="https://x.com/everettfish0408/status/2096765359282061544"><b>packages 3D laser card production as a Skill</b></a><br><sub><a href="https://x.com/everettfish0408">@everettfish0408</a> · <a href="prompts/ctv-0134.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-30"></a><a href="prompts/ctv-0480.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="A camera ride on a lightning bolt" width="100%"></a><br><a href="https://x.com/camperaigg/status/2119052253982306393"><b>A camera ride on a lightning bolt</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/ctv-0480.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-31"></a><a href="prompts/ctv-0289.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="Mobile Phone Control Argon Tennis" width="100%"></a><br><a href="https://x.com/ammaar/status/2110057926799073462"><b>Mobile Phone Control Argon Tennis</b></a><br><sub><a href="https://x.com/ammaar">@ammaar</a> · <a href="prompts/ctv-0289.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="prompts/ctv-0332.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="pure Python daylight library with homemade rendering pipeline" width="100%"></a><br><a href="https://x.com/Google/status/2110525636884259180"><b>pure Python daylight library with homemade rendering pipeline</b></a><br><sub><a href="https://x.com/Google">@Google</a> · <a href="prompts/ctv-0332.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="prompts/ctv-0572.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0572-1-frame-15c8444f8c1b02f4.webp" alt="Fable 5.2 just built a Bugatti Tourbillon in Blender" width="100%"></a><br><a href="https://x.com/xikhar/status/2119966147328299284"><b>Fable 5.2 just built a Bugatti Tourbillon in Blender</b></a><br><sub><a href="https://x.com/xikhar">@xikhar</a> · <a href="prompts/ctv-0572.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-144"></a><a href="prompts/ctv-0198.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0198-1-f498743f6ce6ab2c.webp" alt="A Summer Palace pavilion reconstructed in Blender" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2097225315089256814"><b>A Summer Palace pavilion reconstructed in Blender</b></a><br><sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · <a href="prompts/ctv-0198.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-145"></a><a href="prompts/ctv-0008.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0008-1-55c9b6aa5c7a3ddb.webp" alt="Blender Castle and Video" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2095989696094720158"><b>Blender Castle and Video</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="prompts/ctv-0008.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="prompts/ctv-0460.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0460-1-db3d880cd20d51a9.webp" alt="A rendered Changi Airport scene" width="100%"></a><br><a href="https://x.com/crystalsssup/status/2113698280991580577"><b>A rendered Changi Airport scene</b></a><br><sub><a href="https://x.com/crystalsssup">@crystalsssup</a> · <a href="prompts/ctv-0460.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-147"></a><a href="prompts/ctv-0378.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0378-1-c5d033f3a72efa4d.webp" alt="A short built with Blender and Three.js" width="100%"></a><br><a href="https://x.com/superalesha/status/2111411889217651196"><b>A short built with Blender and Three.js</b></a><br><sub><a href="https://x.com/superalesha">@superalesha</a> · <a href="prompts/ctv-0378.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-148"></a><a href="prompts/ctv-0058.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0058-1-7e4d79331854a374.webp" alt="Use Bricklink Studio to design bricks and render 4K video" width="100%"></a><br><a href="https://x.com/dkundel/status/2096297005924729240"><b>Use Bricklink Studio to design bricks and render 4K video</b></a><br><sub><a href="https://x.com/dkundel">@dkundel</a> · <a href="prompts/ctv-0058.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-149"></a><a href="prompts/ctv-0097.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0097-1-27e72ae341618536.webp" alt="Rendering the Taj Mahal scene with Blender" width="100%"></a><br><a href="https://x.com/senthilnayagam/status/2096543077917986823"><b>Rendering the Taj Mahal scene with Blender</b></a><br><sub><a href="https://x.com/senthilnayagam">@senthilnayagam</a> · <a href="prompts/ctv-0097.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-150"></a><a href="prompts/ctv-0187.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0187-1-1ba2c4c0dd9418e7.webp" alt="Rebuilding Notre Dame with 22,874 building blocks" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097116143022669928"><b>Rebuilding Notre Dame with 22,874 building blocks</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/ctv-0187.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-151"></a><a href="prompts/ctv-0371.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0371-1-1cd8ab6bdaeacec6.webp" alt="A 32-second rocket scene in Blender" width="100%"></a><br><a href="https://x.com/superalesha/status/2111807210976379052"><b>A 32-second rocket scene in Blender</b></a><br><sub><a href="https://x.com/superalesha">@superalesha</a> · <a href="prompts/ctv-0371.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-152"></a><a href="prompts/ctv-0311.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0311-1-3e8a694c61906a85.webp" alt="Fusion Blender Enterprise spaceship" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2110166300622471434"><b>Fusion Blender Enterprise spaceship</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/ctv-0311.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-153"></a><a href="prompts/ctv-0183.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0183-1-9837208486b0e798.webp" alt="Reconstructs and animates OP-XY in Blender based on photos and videos" width="100%"></a><br><a href="https://x.com/mrblackstudio/status/2097082023990960277"><b>Reconstructs and animates OP-XY in Blender based on photos and videos</b></a><br><sub><a href="https://x.com/mrblackstudio">@mrblackstudio</a> · <a href="prompts/ctv-0183.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-154"></a><a href="prompts/ctv-0244.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0244-1-frame-2b92ba3783383ffe.webp" alt="Reconstruct video into Three.js scene with GPT-6 Astra" width="100%"></a><br><a href="https://x.com/henry19840301/status/2097588270171660321"><b>Reconstruct video into Three.js scene with GPT-6 Astra</b></a><br><sub><a href="https://x.com/henry19840301">@henry19840301</a> · <a href="prompts/ctv-0244.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-155"></a><a href="prompts/ctv-0588.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0588-1-2ab7c41978b2e79e.webp" alt="Procedural aircraft assembly in Blender" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2119918248955392431"><b>Procedural aircraft assembly in Blender</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0588.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-156"></a><a href="prompts/ctv-0095.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0095-1-12cf5d3d6f1d3c90.webp" alt="Reconstructs video characters and environments into Blender animations" width="100%"></a><br><a href="https://x.com/IsekaiBardGuild/status/2096526691674054700"><b>Reconstructs video characters and environments into Blender animations</b></a><br><sub><a href="https://x.com/IsekaiBardGuild">@IsekaiBardGuild</a> · <a href="prompts/ctv-0095.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-157"></a><a href="prompts/ctv-0119.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0119-1-ae44df89a5255947.webp" alt="Use dynamic white models to control the five-shot storyboard of the suspense short film The Last Second" width="100%"></a><br><a href="https://x.com/YuanA41755085/status/2096632198539710721"><b>Use dynamic white models to control the five-shot storyboard of the suspense short film The Last Second</b></a><br><sub><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · <a href="prompts/ctv-0119.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-158"></a><a href="prompts/ctv-0194.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0194-1-397de0c45141e21f.webp" alt="Use Blender MCP to create explosion view animation of flower house" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097153139795468365"><b>Use Blender MCP to create explosion view animation of flower house</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/ctv-0194.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-159"></a><a href="prompts/ctv-0565.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0565-1-frame-4bfef5e38e11b3b8.webp" alt="An open-world city trailer without a game engine" width="100%"></a><br><a href="https://x.com/hanghuang_/status/2121361932456427644"><b>An open-world city trailer without a game engine</b></a><br><sub><a href="https://x.com/hanghuang_">@hanghuang_</a> · <a href="prompts/ctv-0565.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-160"></a><a href="prompts/ctv-0017.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0017-1-082f81adee6d2074.webp" alt="Donut modeling and frosting falling display animation" width="100%"></a><br><a href="https://x.com/op7418/status/2096077414157922681"><b>Donut modeling and frosting falling display animation</b></a><br><sub><a href="https://x.com/op7418">@op7418</a> · <a href="prompts/ctv-0017.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-161"></a><a href="prompts/ctv-0043.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0043-1-e8c43f4a323addd5.webp" alt="Generate MacBook Pro model and create video in Blender" width="100%"></a><br><a href="https://x.com/blueemi99/status/2096206007193976876"><b>Generate MacBook Pro model and create video in Blender</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="prompts/ctv-0043.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-162"></a><a href="prompts/ctv-0286.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0286-1-frame-8e453f7dbea9ceec.webp" alt="single Python black hole rendering" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2110052226844791094"><b>single Python black hole rendering</b></a><br><sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · <a href="prompts/ctv-0286.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-163"></a><a href="prompts/ctv-0164.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0164-1-bff35ccff8387989.webp" alt="Reconstruction of St. Stephen&#x27;s Cathedral in Vienna based on historical data" width="100%"></a><br><a href="https://x.com/benedictk__/status/2097004822645837938"><b>Reconstruction of St. Stephen&#x27;s Cathedral in Vienna based on historical data</b></a><br><sub><a href="https://x.com/benedictk__">@benedictk__</a> · <a href="prompts/ctv-0164.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-164"></a><a href="prompts/ctv-0306.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0306-1-7c71a2c93105f80b.webp" alt="Blender Python animation with sound" width="100%"></a><br><a href="https://x.com/aicreataro/status/2110148938636611865"><b>Blender Python animation with sound</b></a><br><sub><a href="https://x.com/aicreataro">@aicreataro</a> · <a href="prompts/ctv-0306.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-165"></a><a href="prompts/ctv-0172.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0172-1-f33daa96a89d518f.webp" alt="Black hole model and cinematic flyby" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2097029957130272784"><b>Black hole model and cinematic flyby</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0172.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-166"></a><a href="prompts/ctv-0026.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0026-1-01c5cf857254ed30.webp" alt="T-rex model binding and animation" width="100%"></a><br><a href="https://x.com/majidmanzarpour/status/2096133339329536249"><b>T-rex model binding and animation</b></a><br><sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · <a href="prompts/ctv-0026.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-167"></a><a href="prompts/ctv-0030.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0030-1-frame-5be1b0b58c8294a8.webp" alt="Blender animation of a ship stranded at sea" width="100%"></a><br><a href="https://x.com/Ananth7e/status/2096159964247277835"><b>Blender animation of a ship stranded at sea</b></a><br><sub><a href="https://x.com/Ananth7e">@Ananth7e</a> · <a href="prompts/ctv-0030.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-168"></a><a href="prompts/ctv-0102.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0102-1-e97558c95a92ee0e.webp" alt="Centaur binding and animation failed" width="100%"></a><br><a href="https://x.com/andrestaltz/status/2096552362802315747"><b>Centaur binding and animation failed</b></a><br><sub><a href="https://x.com/andrestaltz">@andrestaltz</a> · <a href="prompts/ctv-0102.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-169"></a><a href="prompts/ctv-0084.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0084-1-edcab769e9a001a0.webp" alt="Build a 3D camera with 1025 disassembled parts" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096441158465683634"><b>Build a 3D camera with 1025 disassembled parts</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0084.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-170"></a><a href="prompts/ctv-0312.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0312-1-f405267ed6613abc.webp" alt="Tripo Blender Feilong process" width="100%"></a><br><a href="https://x.com/ashen_one/status/2110192210964521388"><b>Tripo Blender Feilong process</b></a><br><sub><a href="https://x.com/ashen_one">@ashen_one</a> · <a href="prompts/ctv-0312.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-171"></a><a href="prompts/ctv-0295.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0295-1-b44af98b6281e3ec.webp" alt="Mixar Blender Space Station" width="100%"></a><br><a href="https://x.com/_satyam_ai/status/2110097633922662752"><b>Mixar Blender Space Station</b></a><br><sub><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · <a href="prompts/ctv-0295.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-172"></a><a href="prompts/ctv-0083.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0083-1-623a64ef7eb9bd37.webp" alt="Use Blender to create animation of elephant figures running in the school" width="100%"></a><br><a href="https://x.com/Yuupapa_free/status/2096432585111216201"><b>Use Blender to create animation of elephant figures running in the school</b></a><br><sub><a href="https://x.com/Yuupapa_free">@Yuupapa_free</a> · <a href="prompts/ctv-0083.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-173"></a><a href="prompts/ctv-0029.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0029-1-ff32ca6d786bf6e2.webp" alt="coffee shop photo to Blender roaming" width="100%"></a><br><a href="https://x.com/harrisonitsme/status/2096143359505269079"><b>coffee shop photo to Blender roaming</b></a><br><sub><a href="https://x.com/harrisonitsme">@harrisonitsme</a> · <a href="prompts/ctv-0029.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-174"></a><a href="prompts/ctv-0126.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0126-1-dcb4b9a0b239fcae.webp" alt="shows the Blender process from basic mesh to rigged bat" width="100%"></a><br><a href="https://x.com/Asteri_eth/status/2096667808494989579"><b>shows the Blender process from basic mesh to rigged bat</b></a><br><sub><a href="https://x.com/Asteri_eth">@Asteri_eth</a> · <a href="prompts/ctv-0126.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-175"></a><a href="prompts/ctv-0140.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0140-1-313dd2faeccdba83.webp" alt="Make Taiga character illustrations into 3D videos and record the production process" width="100%"></a><br><a href="https://x.com/taiga_aii/status/2096856029657268545"><b>Make Taiga character illustrations into 3D videos and record the production process</b></a><br><sub><a href="https://x.com/taiga_aii">@taiga_aii</a> · <a href="prompts/ctv-0140.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-176"></a><a href="prompts/ctv-0082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0082-1-41562f8493c67ffc.webp" alt="Build a Strandbeest style mechanical walking structure in Blender" width="100%"></a><br><a href="https://x.com/aiclass_g2/status/2096432472695418931"><b>Build a Strandbeest style mechanical walking structure in Blender</b></a><br><sub><a href="https://x.com/aiclass_g2">@aiclass_g2</a> · <a href="prompts/ctv-0082.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-177"></a><a href="prompts/ctv-0199.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0199-1-ad74ccbb36d26d4b.webp" alt="A 3D scene and soundtrack assembled with Renoise" width="100%"></a><br><a href="https://x.com/renoiseai/status/2097250512030892290"><b>A 3D scene and soundtrack assembled with Renoise</b></a><br><sub><a href="https://x.com/renoiseai">@renoiseai</a> · <a href="prompts/ctv-0199.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-178"></a><a href="prompts/ctv-0234.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0234-1-fd407aa030bb4880.webp" alt="Create danceable 3D characters from photos" width="100%"></a><br><a href="https://x.com/SoyKokii/status/2097451599119749543"><b>Create danceable 3D characters from photos</b></a><br><sub><a href="https://x.com/SoyKokii">@SoyKokii</a> · <a href="prompts/ctv-0234.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-179"></a><a href="prompts/ctv-0349.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0349-1-5bfaf5bcc403379e.webp" alt="From lot photos to house tour video" width="100%"></a><br><a href="https://x.com/alexalbert__/status/2094860187743986169"><b>From lot photos to house tour video</b></a><br><sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · <a href="prompts/ctv-0349.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-180"></a><a href="prompts/ctv-0643.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0643-1-2204379e384df358.webp" alt="Phoenix above the clouds" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125226204764733481"><b>Phoenix above the clouds</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/ctv-0643.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-181"></a><a href="prompts/ctv-0646.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0646-1-818faba5c4c9ee96.webp" alt="Python observatory animation" width="100%"></a><br><a href="https://x.com/LeeLinAI123/status/2125403314221142191"><b>Python observatory animation</b></a><br><sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · <a href="prompts/ctv-0646.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-182"></a><a href="prompts/ctv-0648.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0648-1-frame-7bb4f4f26dd8ddbb.webp" alt="Exploded mechanical watch animation" width="100%"></a><br><a href="https://x.com/lucian__03/status/2125364841858953393"><b>Exploded mechanical watch animation</b></a><br><sub><a href="https://x.com/lucian__03">@lucian__03</a> · <a href="prompts/ctv-0648.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-183"></a><a href="prompts/ctv-0650.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0650-1-f55769422a504d40.webp" alt="Icy mountain scene" width="100%"></a><br><a href="https://x.com/Mr_Salio/status/2125255537122046339"><b>Icy mountain scene</b></a><br><sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <a href="prompts/ctv-0650.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-184"></a><a href="prompts/ctv-0654.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0654-1-fb8563d836efa196.webp" alt="A miniature world inside a watch" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2125285225769164985"><b>A miniature world inside a watch</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="prompts/ctv-0654.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-28"></a>
-### Case 28: [Pixel CAD turned into an exploded-view film](https://x.com/sundarpichai/status/2110059840957768027) (by [@sundarpichai](https://x.com/sundarpichai))
-
-**The source describes starting from raw Pixel CAD and using Gemini 4 Argon for the animated assembly, camera choreography, lighting and audio.**
-
-<a href="https://x.com/sundarpichai/status/2110059840957768027"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="Preview · Pixel CAD turned into an exploded-view film" width="520"></a>
-
-- Reported models · Gemini 4
-- Stack · Blender
-- Source metrics snapshot (2026-10-15) · 6,945 likes, 408,549 views
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-29"></a>
-### Case 29: [packages 3D laser card production as a Skill](https://x.com/everettfish0408/status/2096765359282061544) (by [@everettfish0408](https://x.com/everettfish0408))
-
-**is a holographic parallax card production tool that supports real-life or cartoon images.**
-
-The process of dismantling images, parallax, laser and flashing stars is encapsulated into holo-card-studio.
-
-<a href="https://x.com/everettfish0408/status/2096765359282061544"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="Preview · packages 3D laser card production as a Skill" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Blender
-- Source metrics snapshot (2026-09-08) · 2,924 likes, 277,447 views
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-30"></a>
-### Case 30: [A camera ride on a lightning bolt](https://x.com/camperaigg/status/2119052253982306393) (by [@camperaigg](https://x.com/camperaigg))
-
-**The author describes a storm simulation in Claude Code and reports 182 minutes and US 17.57 for the scene.**
-
-<a href="https://x.com/camperaigg/status/2119052253982306393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="Preview · A camera ride on a lightning bolt" width="520"></a>
-
-- Reported models · Fable 5.5
-- Source metrics snapshot (2026-11-14) · 2,198 likes, 108,554 views
-
-Type: Demo | Date: 2026-11-07
-
----
-
-<a id="case-31"></a>
-### Case 31: [Mobile Phone Control Argon Tennis](https://x.com/ammaar/status/2110057926799073462) (by [@ammaar](https://x.com/ammaar))
-
-**Video Sampling Observation: Real person holding a mobile phone to control the large-screen tennis game and QR code connection instructions.**
-
-The specific parameters and complete steps of Three.js are subject to the original text. Unknown parts will not be filled in.
-
-<a href="https://x.com/ammaar/status/2110057926799073462"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="Preview · Mobile Phone Control Argon Tennis" width="520"></a>
-
-- Reported models · Gemini 4
-- Stack · Three.js
-- Source metrics snapshot (2026-10-15) · 1,495 likes, 133,148 views
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-32"></a>
-### Case 32: [pure Python daylight library with homemade rendering pipeline](https://x.com/Google/status/2110525636884259180) (by [@Google](https://x.com/Google))
-
-**Google said the model was used to write homemade ray tracing, video and audio mixing tools and complete the library introduction video with the help of Gemini 3.8 TTS and Lyria 3.5.**
-
-<a href="https://x.com/Google/status/2110525636884259180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="Preview · pure Python daylight library with homemade rendering pipeline" width="520"></a>
-
-- Reported models · Gemini 4
-- Stack · Python
-- Assets · Music and sound (Python)
-- Source metrics snapshot (2026-10-15) · 1,362 likes, 177,102 views
-
-Type: Demo | Date: 2026-10-15
-
----
+<a id="remake"></a>
 
 ## 🔁 Ad and style remakes
 
-[Open the category gallery](gallery/08-remake.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="prompts/ctv-0360.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="A trending animation rebuilt with code" width="100%"></a><br><a href="https://x.com/alexandr_wang/status/2109904717027627374"><b>A trending animation rebuilt with code</b></a><br><sub><a href="https://x.com/alexandr_wang">@alexandr_wang</a> · <a href="prompts/ctv-0360.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="prompts/ctv-0059.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="After Effects reference motion reconstruction" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096306588978196786"><b>After Effects reference motion reconstruction</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0059.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="prompts/ctv-0031.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="A dormitory photo becomes a looping room video" width="100%"></a><br><a href="https://x.com/rionaifantasy/status/2096163579925770671"><b>A dormitory photo becomes a looping room video</b></a><br><sub><a href="https://x.com/rionaifantasy">@rionaifantasy</a> · <a href="prompts/ctv-0031.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="prompts/ctv-0169.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt="uses Remotion to replicate Devin Jatho’s video style" width="100%"></a><br><a href="https://x.com/makwanatejas170/status/2097021022574883036"><b>uses Remotion to replicate Devin Jatho’s video style</b></a><br><sub><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · <a href="prompts/ctv-0169.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="prompts/ctv-0620.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="Adapting a saved edit into a motion reference" width="100%"></a><br><a href="https://x.com/rewind02/status/2108325561508434397"><b>Adapting a saved edit into a motion reference</b></a><br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/ctv-0620.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-185"></a><a href="prompts/ctv-0046.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0046-1-52079a55ab2784a9.webp" alt="uses Codex and Remotion to reproduce the DJ theme animation" width="100%"></a><br><a href="https://x.com/369Serena/status/2096238284351447502"><b>uses Codex and Remotion to reproduce the DJ theme animation</b></a><br><sub><a href="https://x.com/369Serena">@369Serena</a> · <a href="prompts/ctv-0046.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-186"></a><a href="prompts/ctv-0098.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0098-1-cccbb6ef124de2dd.webp" alt="Rebuild the editable animation of Canvas published video" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096543590159880342"><b>Rebuild the editable animation of Canvas published video</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0098.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-187"></a><a href="prompts/ctv-0048.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0048-1-frame-d96ccc6978a945f9.webp" alt="Rebuilding Astra in HyperFrames Release Video" width="100%"></a><br><a href="https://x.com/WaterrrMiao/status/2096240164138004729"><b>Rebuilding Astra in HyperFrames Release Video</b></a><br><sub><a href="https://x.com/WaterrrMiao">@WaterrrMiao</a> · <a href="prompts/ctv-0048.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-188"></a><a href="prompts/ctv-0151.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0151-1-b123771568aa2eb7.webp" alt="Reproduce iPhone 17 Pro ad shot by shot and deliver editable timeline" width="100%"></a><br><a href="https://x.com/chatcutapp/status/2096925943575330908"><b>Reproduce iPhone 17 Pro ad shot by shot and deliver editable timeline</b></a><br><sub><a href="https://x.com/chatcutapp">@chatcutapp</a> · <a href="prompts/ctv-0151.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-189"></a><a href="prompts/ctv-0478.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0478-1-frame-c79af28acdecc5ae.webp" alt="An anime reference rebuilt as a Three.js short" width="100%"></a><br><a href="https://x.com/anstapnever/status/2119082173387137034"><b>An anime reference rebuilt as a Three.js short</b></a><br><sub><a href="https://x.com/anstapnever">@anstapnever</a> · <a href="prompts/ctv-0478.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-190"></a><a href="prompts/ctv-0267.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0267-1-2949fc522b8cd3cb.webp" alt="Code reconstruction of reference animation" width="100%"></a><br><a href="https://x.com/Inmerson/status/2107090731630244285"><b>Code reconstruction of reference animation</b></a><br><sub><a href="https://x.com/Inmerson">@Inmerson</a> · <a href="prompts/ctv-0267.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-33"></a>
-### Case 33: [A trending animation rebuilt with code](https://x.com/alexandr_wang/status/2109904717027627374) (by [@alexandr_wang](https://x.com/alexandr_wang))
-
-**The repost credits Muse Wonder with a code remake.**
-
-The linked footage and its original posting account are recorded independently.
-
-<a href="https://x.com/chetaslua/status/2109753969685983672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="Preview · A trending animation rebuilt with code" width="520"></a>
-
-- Reported models · Muse Wonder
-- Source metrics snapshot (2026-10-14) · 477 likes, 60,858 views
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-34"></a>
-### Case 34: [After Effects reference motion reconstruction](https://x.com/higgsfield_ai/status/2096306588978196786) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Generates editable, stand-alone compositions with transparent backgrounds based on reference video timing.**
-
-Analyze video motion and timing and then build compositions element by element.
-
-<a href="https://x.com/higgsfield_ai/status/2096306588978196786"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="Preview · After Effects reference motion reconstruction" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · After Effects
-- Source metrics snapshot (2026-09-06) · 325 likes, 25,126 views
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-35"></a>
-### Case 35: [A dormitory photo becomes a looping room video](https://x.com/rionaifantasy/status/2096163579925770671) (by [@rionaifantasy](https://x.com/rionaifantasy))
-
-**The creator used photos as references, built the room with Three.js and Blender, and exported a separate display video.**
-
-<a href="https://x.com/rionaifantasy/status/2096163579925770671"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="Preview · A dormitory photo becomes a looping room video" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Three.js, Blender
-- Source metrics snapshot (2026-09-06) · 125 likes, 29,191 views
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-36"></a>
-### Case 36: [uses Remotion to replicate Devin Jatho’s video style](https://x.com/makwanatejas170/status/2097021022574883036) (by [@makwanatejas170](https://x.com/makwanatejas170))
-
-**Video style reproduction generated with a few hints.**
-
-The author says it is close to the reference but not perfect yet.
-
-<a href="https://x.com/makwanatejas170/status/2097021022574883036"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt="Preview · uses Remotion to replicate Devin Jatho’s video style" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Remotion
-- Source metrics snapshot (2026-09-09) · 94 likes, 9,306 views
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-37"></a>
-### Case 37: [Adapting a saved edit into a motion reference](https://x.com/rewind02/status/2108325561508434397) (by [@rewind02](https://x.com/rewind02))
-
-**The creator demonstrates Claude Motion and Katana as a reference-driven motion design workflow.**
-
-<a href="https://x.com/rewind02/status/2108325561508434397"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="Preview · Adapting a saved edit into a motion reference" width="520"></a>
-
-- Reported models · Claude Motion
-- Stack · Claude Motion, Higgsfield Katana
-
-Type: Demo | Date: 2026-10-08
-
----
+<a id="code-plus-ai-assets"></a>
 
 ## 🧩 Code plus generated assets
 
-[Open the category gallery](gallery/09-code-plus-ai-assets.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-38"></a><a href="prompts/ctv-0254.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="Use GPT-6 Astra to build a long-form AI advertising video automation process" width="100%"></a><br><a href="https://x.com/EXM7777/status/2097713112250253528"><b>Use GPT-6 Astra to build a long-form AI advertising video automation process</b></a><br><sub><a href="https://x.com/EXM7777">@EXM7777</a> · <a href="prompts/ctv-0254.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-39"></a><a href="prompts/ctv-0127.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="Blender scene is converted to H3 Max rendering" width="100%"></a><br><a href="https://x.com/ailker/status/2096686034691952874"><b>Blender scene is converted to H3 Max rendering</b></a><br><sub><a href="https://x.com/ailker">@ailker</a> · <a href="prompts/ctv-0127.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="prompts/ctv-0065.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="Multi-tool production from character concept to rigging and animation" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096342420543660277"><b>Multi-tool production from character concept to rigging and animation</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0065.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-41"></a><a href="prompts/ctv-0159.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="Path-based previs finished in CapCut" width="100%"></a><br><a href="https://x.com/AmControo/status/2096985316607291672"><b>Path-based previs finished in CapCut</b></a><br><sub><a href="https://x.com/AmControo">@AmControo</a> · <a href="prompts/ctv-0159.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-42"></a><a href="prompts/ctv-0419.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="Roadster previs and generative finishing" width="100%"></a><br><a href="https://x.com/mattworkman/status/2114825275167175105"><b>Roadster previs and generative finishing</b></a><br><sub><a href="https://x.com/mattworkman">@mattworkman</a> · <a href="prompts/ctv-0419.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-191"></a><a href="prompts/ctv-0113.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0113-1-e69bedb65bec9f5b.webp" alt="Constraining Seedance footage with a 3D canyon car preview" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2096577565695598727"><b>Constraining Seedance footage with a 3D canyon car preview</b></a><br><sub><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · <a href="prompts/ctv-0113.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-192"></a><a href="prompts/ctv-0175.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0175-1-e09646d1ff588c7e.webp" alt="Convert the 3D world of ancient Indian kingdoms into video" width="100%"></a><br><a href="https://x.com/karankendre/status/2097035475899064618"><b>Convert the 3D world of ancient Indian kingdoms into video</b></a><br><sub><a href="https://x.com/karankendre">@karankendre</a> · <a href="prompts/ctv-0175.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-193"></a><a href="prompts/ctv-0019.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0019-1-a5dd3ad70048fad5.webp" alt="A coded pyramid guides the final Giza shot" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096088339548115037"><b>A coded pyramid guides the final Giza shot</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0019.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-194"></a><a href="prompts/ctv-0214.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0214-1-f6d4a9ca18b8a146.webp" alt="Blender geometry to Dreamina video rendering process" width="100%"></a><br><a href="https://x.com/nrqa__/status/2097365909858082950"><b>Blender geometry to Dreamina video rendering process</b></a><br><sub><a href="https://x.com/nrqa__">@nrqa__</a> · <a href="prompts/ctv-0214.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-195"></a><a href="prompts/ctv-0163.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0163-1-62f51bea54474b4d.webp" alt="Connect Blender director and Seedance film through WaveSpeed MCP" width="100%"></a><br><a href="https://x.com/wavespeed_ai/status/2097000693194170429"><b>Connect Blender director and Seedance film through WaveSpeed MCP</b></a><br><sub><a href="https://x.com/wavespeed_ai">@wavespeed_ai</a> · <a href="prompts/ctv-0163.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-196"></a><a href="prompts/ctv-0213.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0213-1-9ca96773bb44179a.webp" alt="Use Astra and Dreamina to render geometric models into finished films" width="100%"></a><br><a href="https://x.com/Parul_Gautam7/status/2097358081336410559"><b>Use Astra and Dreamina to render geometric models into finished films</b></a><br><sub><a href="https://x.com/Parul_Gautam7">@Parul_Gautam7</a> · <a href="prompts/ctv-0213.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-197"></a><a href="prompts/ctv-0631.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0631-1-frame-1b5c795f630ed3da.webp" alt="An Invideo promo with coded graphics and generated shots" width="100%"></a><br><a href="https://x.com/invideoOfficial/status/2108294359854489728"><b>An Invideo promo with coded graphics and generated shots</b></a><br><sub><a href="https://x.com/invideoOfficial">@invideoOfficial</a> · <a href="prompts/ctv-0631.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-198"></a><a href="prompts/ctv-0205.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0205-1-8076a4711d0c1dac.webp" alt="Use GPT-6 Astra and Blender to create Tokyo street scenes and aerial collision scenes" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097308830627733974"><b>Use GPT-6 Astra and Blender to create Tokyo street scenes and aerial collision scenes</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/ctv-0205.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-199"></a><a href="prompts/ctv-0170.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0170-1-23bc7c7d3ceb38ac.webp" alt="Comparing detailed model and block video preview during live broadcast" width="100%"></a><br><a href="https://x.com/RealDavidIsrael/status/2097028838249079149"><b>Comparing detailed model and block video preview during live broadcast</b></a><br><sub><a href="https://x.com/RealDavidIsrael">@RealDavidIsrael</a> · <a href="prompts/ctv-0170.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-200"></a><a href="prompts/ctv-0118.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0118-1-411aea633323c9c1.webp" alt="renders the curved building white model into a coconut grove building" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2096631667188457630"><b>renders the curved building white model into a coconut grove building</b></a><br><sub><a href="https://x.com/atulkumarzz">@atulkumarzz</a> · <a href="prompts/ctv-0118.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-201"></a><a href="prompts/ctv-0189.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0189-1-289f168d9bb928fe.webp" alt="Create a thirty-second video that travels through the layers of human body chemistry" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097126175458181151"><b>Create a thirty-second video that travels through the layers of human body chemistry</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/ctv-0189.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-202"></a><a href="prompts/ctv-0196.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0196-1-3c446f6231049e83.webp" alt="Restore and animate a pterosaur from fossil data" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097190860685500769"><b>Restore and animate a pterosaur from fossil data</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/ctv-0196.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-203"></a><a href="prompts/ctv-0226.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0226-1-77e3a37567544403.webp" alt="Astra drives space planning in AI film production" width="100%"></a><br><a href="https://x.com/Marco_Exito/status/2097379633255854482"><b>Astra drives space planning in AI film production</b></a><br><sub><a href="https://x.com/Marco_Exito">@Marco_Exito</a> · <a href="prompts/ctv-0226.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-204"></a><a href="prompts/ctv-0165.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0165-1-a5b68addc62ca0e8.webp" alt="Test Dreamina rough model to full video challenge" width="100%"></a><br><a href="https://x.com/Nozelcode/status/2097006404582457627"><b>Test Dreamina rough model to full video challenge</b></a><br><sub><a href="https://x.com/Nozelcode">@Nozelcode</a> · <a href="prompts/ctv-0165.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-205"></a><a href="prompts/ctv-0209.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0209-1-e46b0112667936db.webp" alt="GPT-6 Astra Write geometry and generate 3D video with Blender with Dreamina" width="100%"></a><br><a href="https://x.com/riyazmd774/status/2097347162636218630"><b>GPT-6 Astra Write geometry and generate 3D video with Blender with Dreamina</b></a><br><sub><a href="https://x.com/riyazmd774">@riyazmd774</a> · <a href="prompts/ctv-0209.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-206"></a><a href="prompts/ctv-0210.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0210-1-7ac3eada13fd9327.webp" alt="GPT-6 Astra spatial workflow for generating Blender geometry for Seedance video rendering" width="100%"></a><br><a href="https://x.com/Div_pradeep/status/2097355403172749353"><b>GPT-6 Astra spatial workflow for generating Blender geometry for Seedance video rendering</b></a><br><sub><a href="https://x.com/Div_pradeep">@Div_pradeep</a> · <a href="prompts/ctv-0210.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-207"></a><a href="prompts/ctv-0138.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0138-1-a78b5438c22711ac.webp" alt="Tests the constraints of coarse model actions on video generation" width="100%"></a><br><a href="https://x.com/YuanA41755085/status/2096828107512787243"><b>Tests the constraints of coarse model actions on video generation</b></a><br><sub><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · <a href="prompts/ctv-0138.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-208"></a><a href="prompts/ctv-0600.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0600-1-c6a37c467d0f5b49.webp" alt="Transparent motion graphics composited in DaVinci Resolve" width="100%"></a><br><a href="https://x.com/AIWarper/status/2108742919607972053"><b>Transparent motion graphics composited in DaVinci Resolve</b></a><br><sub><a href="https://x.com/AIWarper">@AIWarper</a> · <a href="prompts/ctv-0600.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-209"></a><a href="prompts/ctv-0047.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0047-1-349aef2dac607d94.webp" alt="advances from the rough layout of Blender to a cinema lens" width="100%"></a><br><a href="https://x.com/TopviewAIhq/status/2096239357586010498"><b>advances from the rough layout of Blender to a cinema lens</b></a><br><sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · <a href="prompts/ctv-0047.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-210"></a><a href="prompts/ctv-0207.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0207-1-e533ccb940ffacd4.webp" alt="Build procedural 3D scenes through Blender and video generation pipeline" width="100%"></a><br><a href="https://x.com/rewind02/status/2097318867777224824"><b>Build procedural 3D scenes through Blender and video generation pipeline</b></a><br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/ctv-0207.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-211"></a><a href="prompts/ctv-0230.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0230-1-56b23d6b6faec8af.webp" alt="Rendering multi-scene and multi-style video clips in Blender" width="100%"></a><br><a href="https://x.com/gokayfem/status/2097388624178250123"><b>Rendering multi-scene and multi-style video clips in Blender</b></a><br><sub><a href="https://x.com/gokayfem">@gokayfem</a> · <a href="prompts/ctv-0230.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-212"></a><a href="prompts/ctv-0050.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0050-1-82c08b9844249920.webp" alt="Make the western scene geometry into a movie clip Blender" width="100%"></a><br><a href="https://x.com/TopviewAIhq/status/2096252019329716464"><b>Make the western scene geometry into a movie clip Blender</b></a><br><sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · <a href="prompts/ctv-0050.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-213"></a><a href="prompts/ctv-0067.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0067-1-426379ea73564beb.webp" alt="Animated sword fight from storyboard to editing" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096352124754104618"><b>Animated sword fight from storyboard to editing</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/ctv-0067.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-214"></a><a href="prompts/ctv-0220.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0220-1-89ce734a7bd22d6c.webp" alt="Astra encoded geometry and rendered to video via Blender" width="100%"></a><br><a href="https://x.com/Itx_amelia1/status/2097368252951458030"><b>Astra encoded geometry and rendered to video via Blender</b></a><br><sub><a href="https://x.com/Itx_amelia1">@Itx_amelia1</a> · <a href="prompts/ctv-0220.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-215"></a><a href="prompts/ctv-0221.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0221-1-6bfa2f432754e77c.webp" alt="Astra encoded geometry and rendered with Blender and Dreamina" width="100%"></a><br><a href="https://x.com/Jackson_00jk/status/2097368601972154755"><b>Astra encoded geometry and rendered with Blender and Dreamina</b></a><br><sub><a href="https://x.com/Jackson_00jk">@Jackson_00jk</a> · <a href="prompts/ctv-0221.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-216"></a><a href="prompts/ctv-0212.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0212-1-17650aaaa0b019a6.webp" alt="Use Astra and Dreamina to render the Blender white model into a finished film" width="100%"></a><br><a href="https://x.com/socialwithaayan/status/2097357944149155908"><b>Use Astra and Dreamina to render the Blender white model into a finished film</b></a><br><sub><a href="https://x.com/socialwithaayan">@socialwithaayan</a> · <a href="prompts/ctv-0212.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-217"></a><a href="prompts/ctv-0217.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0217-1-d0c3122bc9326c49.webp" alt="Astra geometric modeling and Seedance video rendering workflow" width="100%"></a><br><a href="https://x.com/Hacknaut/status/2097366918474924180"><b>Astra geometric modeling and Seedance video rendering workflow</b></a><br><sub><a href="https://x.com/Hacknaut">@Hacknaut</a> · <a href="prompts/ctv-0217.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-218"></a><a href="prompts/ctv-0004.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0004-1-4bfcd5420962bef2.webp" alt="Blender Gray model to movie-like video" width="100%"></a><br><a href="https://x.com/Deevid_AI/status/2095919830423498910"><b>Blender Gray model to movie-like video</b></a><br><sub><a href="https://x.com/Deevid_AI">@Deevid_AI</a> · <a href="prompts/ctv-0004.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-219"></a><a href="prompts/ctv-0251.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0251-1-89454729168140a8.webp" alt="Previsualizing battle scenes in Blender using Astra" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2097701958400323722"><b>Previsualizing battle scenes in Blender using Astra</b></a><br><sub><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · <a href="prompts/ctv-0251.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-220"></a><a href="prompts/ctv-0066.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0066-1-40455708459ce699.webp" alt="Blender animation to Magnific video" width="100%"></a><br><a href="https://x.com/jerrod_lew/status/2096344802371703116"><b>Blender animation to Magnific video</b></a><br><sub><a href="https://x.com/jerrod_lew">@jerrod_lew</a> · <a href="prompts/ctv-0066.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-221"></a><a href="prompts/ctv-0116.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0116-1-4a9ee8be66e352ed.webp" alt="Tests Dreamina Rough Model Rendering Pipeline" width="100%"></a><br><a href="https://x.com/heytafsirul/status/2096628093209510143"><b>Tests Dreamina Rough Model Rendering Pipeline</b></a><br><sub><a href="https://x.com/heytafsirul">@heytafsirul</a> · <a href="prompts/ctv-0116.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-222"></a><a href="prompts/ctv-0215.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0215-1-7da7f1be7bb4329f.webp" alt="Blender geometry to Dreamina film rendering" width="100%"></a><br><a href="https://x.com/ayniikapoor/status/2097366179639927081"><b>Blender geometry to Dreamina film rendering</b></a><br><sub><a href="https://x.com/ayniikapoor">@ayniikapoor</a> · <a href="prompts/ctv-0215.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-223"></a><a href="prompts/ctv-0255.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0255-1-689f428c16dfef31.webp" alt="turns Blender blockout into a Five Cats Neon concert video" width="100%"></a><br><a href="https://x.com/PixVerse/status/2097716985077576159"><b>turns Blender blockout into a Five Cats Neon concert video</b></a><br><sub><a href="https://x.com/PixVerse">@PixVerse</a> · <a href="prompts/ctv-0255.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-224"></a><a href="prompts/ctv-0260.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0260-1-a209bfcda84f1a5b.webp" alt="Use Blender to preset space and lens and generate video" width="100%"></a><br><a href="https://x.com/Chengzilhy/status/2097842854467117446"><b>Use Blender to preset space and lens and generate video</b></a><br><sub><a href="https://x.com/Chengzilhy">@Chengzilhy</a> · <a href="prompts/ctv-0260.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-225"></a><a href="prompts/ctv-0054.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0054-1-4976037f7d2801c3.webp" alt="Modeled Peach Garden and completed the 30-second short film during editing" width="100%"></a><br><a href="https://x.com/nicekate8888/status/2096280438717448531"><b>Modeled Peach Garden and completed the 30-second short film during editing</b></a><br><sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · <a href="prompts/ctv-0054.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-226"></a><a href="prompts/ctv-0247.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0247-1-8ff05316828ceb5c.webp" alt="uses Astra to assist Blender video lens motion design" width="100%"></a><br><a href="https://x.com/opener_ai/status/2097480803605418307"><b>uses Astra to assist Blender video lens motion design</b></a><br><sub><a href="https://x.com/opener_ai">@opener_ai</a> · <a href="prompts/ctv-0247.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-38"></a>
-### Case 38: [Use GPT-6 Astra to build a long-form AI advertising video automation process](https://x.com/EXM7777/status/2097713112250253528) (by [@EXM7777](https://x.com/EXM7777))
-
-**Long-form advertising video of more than 5 minutes, 4K 60fps, supports multiple aspect ratios.**
-
-Astra arranges advertising research, scripts and scene mapping in Codex and calls image, video and music models to generate content. Established a long-form advertising video generation process that can.
-
-<a href="https://x.com/EXM7777/status/2097713112250253528"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="Preview · Use GPT-6 Astra to build a long-form AI advertising video automation process" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Source metrics snapshot (2026-09-10) · 710 likes, 71,359 views
-
-Type: Integration | Date: 2026-09-09
-
----
-
-<a id="case-39"></a>
-### Case 39: [Blender scene is converted to H3 Max rendering](https://x.com/ailker/status/2096686034691952874) (by [@ailker](https://x.com/ailker))
-
-**A new rendering version of the 30-second scene video.**
-
-Astra and PATINA set up the scene. Blender fixed shot. H3 Max followed the animation rendering. The author said that 30 seconds produced a 30-second film. The 5000x comparison is based on estimated M4 rendering rather than actual measurement.
-
-<a href="https://x.com/ailker/status/2096686034691952874"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="Preview · Blender scene is converted to H3 Max rendering" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Blender
-- Source metrics snapshot (2026-09-08) · 687 likes, 53,636 views
-
-Type: Integration | Date: 2026-09-06
-
----
-
-<a id="case-40"></a>
-### Case 40: [Multi-tool production from character concept to rigging and animation](https://x.com/higgsfield_ai/status/2096342420543660277) (by [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**includes the character production process including topology, UV, binding and access to cartoon animation.**
-
-Convert concepts and textures to 3D Blender Complete topology, UV, binding and check for rework before entering video generation.
-
-<a href="https://x.com/higgsfield_ai/status/2096342420543660277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="Preview · Multi-tool production from character concept to rigging and animation" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Stack · Blender
-- Assets · Images (Soul)
-- Source metrics snapshot (2026-09-06) · 617 likes, 40,102 views
-
-Type: Integration | Date: 2026-09-05
-
----
-
-<a id="case-41"></a>
-### Case 41: [Path-based previs finished in CapCut](https://x.com/AmControo/status/2096985316607291672) (by [@AmControo](https://x.com/AmControo))
-
-**The source describes establishing camera and character motion in the viewport, then rendering in Seedance and finishing in CapCut.**
-
-<a href="https://x.com/AmControo/status/2096985316607291672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="Preview · Path-based previs finished in CapCut" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Source metrics snapshot (2026-09-08) · 536 likes, 42,365 views
-
-Type: Integration | Date: 2026-09-07
-
----
-
-<a id="case-42"></a>
-### Case 42: [Roadster previs and generative finishing](https://x.com/mattworkman/status/2114825275167175105) (by [@mattworkman](https://x.com/mattworkman))
-
-**The workflow uses a Blender car and camera move to guide an image-to-video finish in Seedance.**
-
-<a href="https://x.com/mattworkman/status/2114825275167175105"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="Preview · Roadster previs and generative finishing" width="520"></a>
-
-- Reported models · GPT-6.1 Terra
-- Stack · Blender
-- Assets · Video shots (Seedance 2.5)
-- Source metrics snapshot (2026-10-27) · 518 likes, 51,071 views
-
-Type: Integration | Date: 2026-10-26
-
----
+<a id="model-arena"></a>
 
 ## ⚔️ Same-brief model comparisons
 
-[Open the category gallery](gallery/arena.md)
-
-<a id="case-43"></a>
-### Case 43: [A single-file Three.js test across three models](https://x.com/AI_Screening/status/2113688082474221830) (by [@AI_Screening](https://x.com/AI_Screening))
-
-**The creator compares animated outputs from Kimi K3.1 Pro, Opus 5.5 and GPT-6 Astra under one HTML and Three.js test.**
-
-<a href="https://x.com/AI_Screening/status/2113688082474221830"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0463-1-ce08510f8b627e43.webp" alt="Preview · A single-file Three.js test across three models" width="520"></a>
-
-- Reported models · Opus 5.5, GPT-6 Astra, Kimi K3.1
-- Stack · Three.js
-- Source metrics snapshot (2026-10-25) · 2,934 likes, 353,942 views
-
-Type: Evaluation | Date: 2026-10-23
-
----
-
-<a id="case-44"></a>
-### Case 44: [Two models on the BridgeBench lava lamp](https://x.com/bridgemindai/status/2095962388503679133) (by [@bridgemindai](https://x.com/bridgemindai))
-
-**The source compares movement from an identical brief and supplies separate runtimes and costs.**
-
-The preferred look is the author's judgement.
-
-<a href="https://x.com/bridgemindai/status/2095962388503679133"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0007-1-40860c9eff777ad8.webp" alt="Preview · Two models on the BridgeBench lava lamp" width="520"></a>
-
-- Reported models · GPT-6 Astra
-- Source metrics snapshot (2026-09-06) · 1,288 likes, 43,789 views
-
-Type: Evaluation | Date: 2026-09-04
-
----
-
-<a id="case-45"></a>
-### Case 45: [Four models animate a pelican on a bicycle](https://x.com/rubenssoto_ai/status/2110192618269221048) (by [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**The original post shows an SVG cycling test across Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol and GPT-6 Astra.**
-
-<a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="Preview · Four models animate a pelican on a bicycle" width="520"></a>
-
-- Reported models · Gemini 4
-- Source metrics snapshot (2026-10-15) · 637 likes, 111,880 views
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-46"></a>
-### Case 46: [Four models on a three-dimensional liquid motion test](https://x.com/ann_nnng/status/2110234900616126769) (by [@ann_nnng](https://x.com/ann_nnng))
-
-**The creator compares the same sloshing effect across four models using Three.js with WebGL.**
-
-<a href="https://x.com/ann_nnng/status/2110234900616126769"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0358-1-6968b41cff90f4ad.webp" alt="Preview · Four models on a three-dimensional liquid motion test" width="520"></a>
-
-- Reported models · Opus 5.5, GPT-6 Astra, Gemini 4 Argon, Muse Wonder
-- Stack · Three.js
-- Source metrics snapshot (2026-10-14) · 423 likes, 39,338 views
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-47"></a>
-### Case 47: [Astra and Fable tested on a coded animation](https://x.com/leo114119/status/2117209849842761983) (by [@leo114119](https://x.com/leo114119))
-
-**The creator shows two browser-code animations and gives a qualitative comparison of the scripts and visual detail.**
-
-<a href="https://x.com/leo114119/status/2117209849842761983"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0507-1-bdf80dd838a25155.webp" alt="Preview · Astra and Fable tested on a coded animation" width="520"></a>
-
-- Reported models · Fable 5.5, GPT-6 Astra
-- Source metrics snapshot (2026-11-02) · 308 likes, 43,084 views
-
-Type: Evaluation | Date: 2026-11-02
-
----
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="prompts/ctv-0463.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0463-1-ce08510f8b627e43.webp" alt="A single-file Three.js test across three models" width="100%"></a><br><a href="https://x.com/AI_Screening/status/2113688082474221830"><b>A single-file Three.js test across three models</b></a><br><sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <a href="prompts/ctv-0463.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="prompts/ctv-0007.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0007-1-40860c9eff777ad8.webp" alt="Two models on the BridgeBench lava lamp" width="100%"></a><br><a href="https://x.com/bridgemindai/status/2095962388503679133"><b>Two models on the BridgeBench lava lamp</b></a><br><sub><a href="https://x.com/bridgemindai">@bridgemindai</a> · <a href="prompts/ctv-0007.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="prompts/ctv-0313.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="Four models animate a pelican on a bicycle" width="100%"></a><br><a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><b>Four models animate a pelican on a bicycle</b></a><br><sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · <a href="prompts/ctv-0313.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="prompts/ctv-0358.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0358-1-6968b41cff90f4ad.webp" alt="Four models on a three-dimensional liquid motion test" width="100%"></a><br><a href="https://x.com/ann_nnng/status/2110234900616126769"><b>Four models on a three-dimensional liquid motion test</b></a><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · <a href="prompts/ctv-0358.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="prompts/ctv-0507.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0507-1-bdf80dd838a25155.webp" alt="Astra and Fable tested on a coded animation" width="100%"></a><br><a href="https://x.com/leo114119/status/2117209849842761983"><b>Astra and Fable tested on a coded animation</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="prompts/ctv-0507.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-227"></a><a href="prompts/ctv-0602.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0602-1-frame-8b55562b71fb9494.webp" alt="Two explainer tools on one World War II brief" width="100%"></a><br><a href="https://x.com/motion_so/status/2108614312684380287"><b>Two explainer tools on one World War II brief</b></a><br><sub><a href="https://x.com/motion_so">@motion_so</a> · <a href="prompts/ctv-0602.md">Prompt</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-228"></a><a href="prompts/ctv-0308.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0308-1-58482c8e9da71fc6.webp" alt="Comparison of New York rainy night and autumn scenes" width="100%"></a><br><a href="https://x.com/thehypedotnews/status/2110153216772202945"><b>Comparison of New York rainy night and autumn scenes</b></a><br><sub><a href="https://x.com/thehypedotnews">@thehypedotnews</a> · <a href="prompts/ctv-0308.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-229"></a><a href="prompts/ctv-0641.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp" alt="Two SVG pelicans ride through five seasons" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2120151349924938083"><b>Two SVG pelicans ride through five seasons</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/ctv-0641.md">Prompt</a></sub></td>
+<td width="33%" valign="top"><a id="case-230"></a><a href="prompts/ctv-0498.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0498-1-0ff85e74233547ac.webp" alt="Two animation runs with different asset choices" width="100%"></a><br><a href="https://x.com/SahilPanhotra/status/2117591930100195752"><b>Two animation runs with different asset choices</b></a><br><sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <a href="prompts/ctv-0498.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-231"></a><a href="prompts/ctv-0338.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0338-1-2331d133302c7fa8.webp" alt="Dual model test in Tokyo alley on rainy night" width="100%"></a><br><a href="https://x.com/anxuanng/status/2110833108228706461"><b>Dual model test in Tokyo alley on rainy night</b></a><br><sub><a href="https://x.com/anxuanng">@anxuanng</a> · <a href="prompts/ctv-0338.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-232"></a><a href="prompts/ctv-0596.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0596-1-frame-c5fbf68334a2909f.webp" alt="A shared prompt about prompts" width="100%"></a><br><a href="https://x.com/motion_so/status/2109412370175115294"><b>A shared prompt about prompts</b></a><br><sub><a href="https://x.com/motion_so">@motion_so</a> · <a href="prompts/ctv-0596.md">Prompt</a></sub></td>
+<td width="33%" valign="top"><a id="case-233"></a><a href="prompts/ctv-0301.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0301-1-93172d51493d459f.webp" alt="Himeji Castle and the Five Missions Four Model Experiment" width="100%"></a><br><a href="https://x.com/petergyang/status/2110116795516661832"><b>Himeji Castle and the Five Missions Four Model Experiment</b></a><br><sub><a href="https://x.com/petergyang">@petergyang</a> · <a href="prompts/ctv-0301.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-234"></a><a href="prompts/ctv-0323.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0323-1-9277a9d77a31de2c.webp" alt="Dual model animation test of four code paintings" width="100%"></a><br><a href="https://x.com/ThatSalariedGuy/status/2110340959338971611"><b>Dual model animation test of four code paintings</b></a><br><sub><a href="https://x.com/ThatSalariedGuy">@ThatSalariedGuy</a> · <a href="prompts/ctv-0323.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-235"></a><a href="prompts/ctv-0341.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0341-1-frame-9ba5df0a4beb0043.webp" alt="A product-film brief rendered twice in Remotion" width="100%"></a><br><a href="https://x.com/HelloVyom/status/2110991617423454328"><b>A product-film brief rendered twice in Remotion</b></a><br><sub><a href="https://x.com/HelloVyom">@HelloVyom</a> · <a href="prompts/ctv-0341.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-236"></a><a href="prompts/ctv-0135.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp" alt="Comparing Quad Model Cycling Pelican SVG with Inverse Kinematics" width="100%"></a><br><a href="https://x.com/Lonely__MH/status/2096786035623748083"><b>Comparing Quad Model Cycling Pelican SVG with Inverse Kinematics</b></a><br><sub><a href="https://x.com/Lonely__MH">@Lonely__MH</a> · <a href="prompts/ctv-0135.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-237"></a><a href="prompts/ctv-0644.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0644-1-6f16635e0490668c.webp" alt="Fox SVG loop comparison" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2125254550416175477"><b>Fox SVG loop comparison</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/ctv-0644.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 <a id="related-repositories"></a>
-## Related Repositories
+
+## 🔗 Related Repositories
 
 - [Explore motion and animation tools](https://github.com/cheercheung/awesome-motion-animation)
 - [Browse Opus 5.6 video and animation examples](https://github.com/cheercheung/awesome-opus-5-6-video-and-3d-games)
 - [Browse ad-remake workflows](https://github.com/cheercheung/awesome-ads-clone)
 
 <a id="acknowledge"></a>
+
 ## 🙏 Acknowledge
 
 The collection is built from work shared publicly by the people and teams credited below. Posting accounts are credited on each case. If a clip comes from a distinct source post, the link beside its preview leads to that source.
 
-[@Acoramaa](https://x.com/Acoramaa), [@AI_Screening](https://x.com/AI_Screening), [@ailker](https://x.com/ailker), [@alexandr_wang](https://x.com/alexandr_wang), [@AmControo](https://x.com/AmControo), [@ammaar](https://x.com/ammaar), [@ann_nnng](https://x.com/ann_nnng), [@Aprilzz423](https://x.com/Aprilzz423), [@athrix_codes](https://x.com/athrix_codes), [@bridgemindai](https://x.com/bridgemindai), [@camperaigg](https://x.com/camperaigg), [@chetaslua](https://x.com/chetaslua), [@duncantrussell](https://x.com/duncantrussell), [@everettfish0408](https://x.com/everettfish0408), [@EXM7777](https://x.com/EXM7777), [@gavinpurcell](https://x.com/gavinpurcell), [@Gonnector](https://x.com/Gonnector), [@Google](https://x.com/Google), [@higgsfield](https://x.com/higgsfield), [@higgsfield_ai](https://x.com/higgsfield_ai), [@imjustnewatai](https://x.com/imjustnewatai), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@kickingkeys](https://x.com/kickingkeys), [@koumei_ai5566](https://x.com/koumei_ai5566), [@leo114119](https://x.com/leo114119), [@liu8in](https://x.com/liu8in), [@Majin_AppSheet](https://x.com/Majin_AppSheet), [@makwanatejas170](https://x.com/makwanatejas170), [@mattworkman](https://x.com/mattworkman), [@nateparrott](https://x.com/nateparrott), [@OpenDesignHQ](https://x.com/OpenDesignHQ), [@rewind02](https://x.com/rewind02), [@rionaifantasy](https://x.com/rionaifantasy), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@strawhatsu4](https://x.com/strawhatsu4), [@sundarpichai](https://x.com/sundarpichai), [@ThomasKanze](https://x.com/ThomasKanze), [@tuturetom](https://x.com/tuturetom), [@Voxyz_ai](https://x.com/Voxyz_ai)
+[@0xArtix](https://x.com/0xArtix), [@0xMovez](https://x.com/0xMovez), [@369Serena](https://x.com/369Serena), [@_philschmid](https://x.com/_philschmid), [@_satyam_ai](https://x.com/_satyam_ai), [@Abdullah_Ops1](https://x.com/Abdullah_Ops1), [@abhinavflac](https://x.com/abhinavflac), [@Acoramaa](https://x.com/Acoramaa), [@AdamHoltererer](https://x.com/AdamHoltererer), [@adilinthewild](https://x.com/adilinthewild), [@ai_ai_ailover](https://x.com/ai_ai_ailover), [@AI_Screening](https://x.com/AI_Screening), [@aiclass_g2](https://x.com/aiclass_g2), [@aicreataro](https://x.com/aicreataro), [@ailker](https://x.com/ailker), [@AIWarper](https://x.com/AIWarper), [@akira_papa_IT](https://x.com/akira_papa_IT), [@alexalbert__](https://x.com/alexalbert__), [@alexandr_wang](https://x.com/alexandr_wang), [@AmControo](https://x.com/AmControo), [@ammaar](https://x.com/ammaar), [@Ananth7e](https://x.com/Ananth7e), [@andrestaltz](https://x.com/andrestaltz), [@AnikaCodes](https://x.com/AnikaCodes), [@ann_nnng](https://x.com/ann_nnng), [@anstapnever](https://x.com/anstapnever), [@AntSeed](https://x.com/AntSeed), [@anxuanng](https://x.com/anxuanng), [@Aprilzz423](https://x.com/Aprilzz423), [@ashen_one](https://x.com/ashen_one), [@Asteri_eth](https://x.com/Asteri_eth), [@athrix_codes](https://x.com/athrix_codes), [@atulkumarzz](https://x.com/atulkumarzz), [@axultan](https://x.com/axultan), [@ayniikapoor](https://x.com/ayniikapoor), [@benedictk__](https://x.com/benedictk__), [@berryxia](https://x.com/berryxia), [@Bhavani_00007](https://x.com/Bhavani_00007), [@blueemi99](https://x.com/blueemi99), [@bridgemindai](https://x.com/bridgemindai), [@burkenstocks](https://x.com/burkenstocks), [@camperaigg](https://x.com/camperaigg), [@chasen_liao](https://x.com/chasen_liao), [@chatcutapp](https://x.com/chatcutapp), [@Chengzilhy](https://x.com/Chengzilhy), [@chetaslua](https://x.com/chetaslua), [@crystalsssup](https://x.com/crystalsssup), [@d4m1n](https://x.com/d4m1n), [@DanielZambrini](https://x.com/DanielZambrini), [@dashiAIxz](https://x.com/dashiAIxz), [@Deevid_AI](https://x.com/Deevid_AI), [@DeryaTR_](https://x.com/DeryaTR_), [@devteamdrew](https://x.com/devteamdrew), [@Div_pradeep](https://x.com/Div_pradeep), [@dkundel](https://x.com/dkundel), [@drewfallon12](https://x.com/drewfallon12), [@duncantrussell](https://x.com/duncantrussell), [@everettfish0408](https://x.com/everettfish0408), [@EXM7777](https://x.com/EXM7777), [@Firisis_](https://x.com/Firisis_), [@gavinpurcell](https://x.com/gavinpurcell), [@genevieve__h](https://x.com/genevieve__h), [@GKev1n](https://x.com/GKev1n), [@gokayfem](https://x.com/gokayfem), [@Gonnector](https://x.com/Gonnector), [@Google](https://x.com/Google), [@Hacknaut](https://x.com/Hacknaut), [@hanghuang_](https://x.com/hanghuang_), [@hanifproduktif](https://x.com/hanifproduktif), [@harrisonitsme](https://x.com/harrisonitsme), [@HarshithLucky3](https://x.com/HarshithLucky3), [@HelloVyom](https://x.com/HelloVyom), [@henry19840301](https://x.com/henry19840301), [@heytafsirul](https://x.com/heytafsirul), [@higgsfield](https://x.com/higgsfield), [@higgsfield_ai](https://x.com/higgsfield_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@icreatelife](https://x.com/icreatelife), [@imjustnewatai](https://x.com/imjustnewatai), [@Inmerson](https://x.com/Inmerson), [@invideoOfficial](https://x.com/invideoOfficial), [@IsekaiBardGuild](https://x.com/IsekaiBardGuild), [@ishuagra02](https://x.com/ishuagra02), [@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@Itx_amelia1](https://x.com/Itx_amelia1), [@Jackson_00jk](https://x.com/Jackson_00jk), [@jerrod_lew](https://x.com/jerrod_lew), [@JSFILMZ0412](https://x.com/JSFILMZ0412), [@KanaWorks_AI](https://x.com/KanaWorks_AI), [@karankendre](https://x.com/karankendre), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@kickingkeys](https://x.com/kickingkeys), [@kloss_xyz](https://x.com/kloss_xyz), [@koumei_ai5566](https://x.com/koumei_ai5566), [@LeeLinAI123](https://x.com/LeeLinAI123), [@lemomo_ai](https://x.com/lemomo_ai), [@leo114119](https://x.com/leo114119), [@liu8in](https://x.com/liu8in), [@LiuweijiaVip](https://x.com/LiuweijiaVip), [@Lonely__MH](https://x.com/Lonely__MH), [@lucian__03](https://x.com/lucian__03), [@majidmanzarpour](https://x.com/majidmanzarpour), [@Majin_AppSheet](https://x.com/Majin_AppSheet), [@makwanatejas170](https://x.com/makwanatejas170), [@Marco_Exito](https://x.com/Marco_Exito), [@marcthecreatorr](https://x.com/marcthecreatorr), [@marmaduke091](https://x.com/marmaduke091), [@masafumi](https://x.com/masafumi), [@mattworkman](https://x.com/mattworkman), [@mhmazur](https://x.com/mhmazur), [@mirochill](https://x.com/mirochill), [@motion_so](https://x.com/motion_so), [@Mr_Salio](https://x.com/Mr_Salio), [@mrblackstudio](https://x.com/mrblackstudio), [@nateparrott](https://x.com/nateparrott), [@nemumusitocha](https://x.com/nemumusitocha), [@nicekate8888](https://x.com/nicekate8888), [@notjazii](https://x.com/notjazii), [@Nozelcode](https://x.com/Nozelcode), [@nrqa__](https://x.com/nrqa__), [@omarsar0](https://x.com/omarsar0), [@op7418](https://x.com/op7418), [@OpenDesignHQ](https://x.com/OpenDesignHQ), [@opener_ai](https://x.com/opener_ai), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@Parul_Gautam7](https://x.com/Parul_Gautam7), [@petergyang](https://x.com/petergyang), [@PixVerse](https://x.com/PixVerse), [@procesor_x](https://x.com/procesor_x), [@RealDavidIsrael](https://x.com/RealDavidIsrael), [@renoiseai](https://x.com/renoiseai), [@rewind02](https://x.com/rewind02), [@RezAIT00](https://x.com/RezAIT00), [@rionaifantasy](https://x.com/rionaifantasy), [@riyazmd774](https://x.com/riyazmd774), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@Saccc_c](https://x.com/Saccc_c), [@SahilPanhotra](https://x.com/SahilPanhotra), [@seeconvm](https://x.com/seeconvm), [@senthilnayagam](https://x.com/senthilnayagam), [@simonw](https://x.com/simonw), [@Skoorbkaz](https://x.com/Skoorbkaz), [@socialwithaayan](https://x.com/socialwithaayan), [@SoyKokii](https://x.com/SoyKokii), [@strawhatsu4](https://x.com/strawhatsu4), [@SuguruKun_ai](https://x.com/SuguruKun_ai), [@sundarpichai](https://x.com/sundarpichai), [@superalesha](https://x.com/superalesha), [@taiga_aii](https://x.com/taiga_aii), [@takamasa045](https://x.com/takamasa045), [@TeKe0824](https://x.com/TeKe0824), [@ThatSalariedGuy](https://x.com/ThatSalariedGuy), [@thehypedotnews](https://x.com/thehypedotnews), [@thomas_guilcher](https://x.com/thomas_guilcher), [@ThomasKanze](https://x.com/ThomasKanze), [@TopviewAIhq](https://x.com/TopviewAIhq), [@tuturetom](https://x.com/tuturetom), [@Voxyz_ai](https://x.com/Voxyz_ai), [@WaterrrMiao](https://x.com/WaterrrMiao), [@wavespeed_ai](https://x.com/wavespeed_ai), [@wshuyi](https://x.com/wshuyi), [@xikhar](https://x.com/xikhar), [@YuanA41755085](https://x.com/YuanA41755085), [@Yuupapa_free](https://x.com/Yuupapa_free), [@zentalksai](https://x.com/zentalksai), [@ziwenxu_](https://x.com/ziwenxu_)
 
 Original videos, previews, prompts and marks belong to their respective rights holders. Open an issue to correct attribution or request removal.

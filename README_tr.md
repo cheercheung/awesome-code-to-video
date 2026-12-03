@@ -1,20 +1,14 @@
 <div align="center">
 
-<img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/banner-8df7aca6c5604c14.webp" alt="Harika Video Kodu. Kodla yapılan filmler, hareketli grafikler ve iş akışları" width="760">
+<a href="#menu"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/banner-6a521ee9ee712a19.webp" alt="Harika Video Kodu. Kodla yapılan filmler, hareketli grafikler ve iş akışları" width="760"></a>
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Gallery](https://img.shields.io/badge/Gallery-Code_to_Video-52668b)](#catalog)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE) [![Gallery](https://img.shields.io/badge/Gallery-Code_to_Video-9b331e)](docs/prompts.md)
 
 [![English](https://img.shields.io/badge/English-111111)](README.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-ffb703)](README_es.md) [![Português](https://img.shields.io/badge/Portugu%C3%AAs-2a9d8f)](README_pt.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-52b788)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-4ea8de)](README_ko.md) [![Deutsch](https://img.shields.io/badge/Deutsch-f4a261)](README_de.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-e76f51)](README_fr.md) [![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-d62828)](README_tr.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-8338ec)](README_zh-TW.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-ef476f)](README_zh-CN.md) [![Русский](https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-577590)](README_ru.md)
 
 </div>
 
-<div align="center">
-<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" width="240" alt="JavaScript&#x27;de bir meyve sineğinin hayatı"></a>
-<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" width="240" alt="Kağıttan kolaj kasabası bir soru soruyor"></a>
-<a href="https://x.com/chetaslua/status/2117224839010459987"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" width="240" alt="Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses"></a>
-</div>
-
-[Saf kodlu film galerisine göz atın](gallery/tr/06-code-film.md)
+<a id="introduction"></a>
 
 ## 🍌 Giriş
 
@@ -22,872 +16,547 @@ Kısa anlatımlardan ve Blender görsellerinden ürün filmlerine, açıklayıc�
 
 Koleksiyon, kodla işlenmiş görselleri, oluşturulan ses, görüntü veya çekimleri ekleyen iş akışlarını ve kodlanmış bir sahnenin son işlemeyi yönlendirdiği ardışık düzenleri kapsar.
 
-## 📊 Genel bakış
-
-- **237** · Aynı kısa karşılaştırma bölümü de dahil olmak üzere on kategoriden yayınlanmış vakalar
-- **47** · Bu sayfada öne çıkanlar
-- Kartlar, kapak, tarih, teknik notlar ve doğrulandığında kelimesi kelimesine bilgi istemiyle birlikte orijinal gönderiye ve gönderi hesabına bağlanır.
+**237** · Aynı kısa karşılaştırma bölümü de dahil olmak üzere on kategoriden yayınlanmış vakalar
 
 > [!NOTE]
 > Kaynak gönderi ve video eki kontrol edildi. Model, zamanlama, maliyet ve üretim iddiaları kaynağa atfedilir. Bu vakalar tekrar yürütülmemiştir ve karşılaştırmalar gözlemseldir.
 
-<a id="catalog"></a>
-
-[Lansman filmleri ve ürün tanıtımları](gallery/tr/01-launch-promo.md) · [Depo ve geliştirici ürün videoları](gallery/tr/02-dev-product.md) · [Açıklayıcılar ve öğreticiler](gallery/tr/03-explainer.md) · [Veri ve rapor animasyonu](gallery/tr/04-data-report.md) · [Üretken sanat ve hareketli grafikler](gallery/tr/05-generative-motion.md) · [Kodla işlenmiş anlatım kısaları](gallery/tr/06-code-film.md) · [3D ve Blender görselleri](gallery/tr/07-3d-render.md) · [Reklam ve stil yeniden yapımları](gallery/tr/08-remake.md) · [Kodu artı oluşturulan varlıklar](gallery/tr/09-code-plus-ai-assets.md) · [Aynı kısa model karşılaştırmaları](gallery/tr/arena.md)
-
 <a id="quick-start"></a>
+
 ## ⚡ Hızlı başlangıç
 
 Kapakları taramak için bir kategori galerisi açın, ardından kaynağa giden bir başlığı takip edin. Yapmak istediğiniz video türüne uygun bir vakayla başlayın. İstemleri yalnızca bir kaynak bunları yayınladığında kullanın ve bir iş akışını denemeden önce bağımlılıkları ve referans varlıklarını kontrol edin.
 
-[Doğrulanmış istemlere göz atın](prompts/INDEX.md)
+[Doğrulanmış istemlere göz atın](docs/prompts.md)
+
+[Lansman filmleri ve ürün tanıtımları](gallery/tr/01-launch-promo.md) · [Depo ve geliştirici ürün videoları](gallery/tr/02-dev-product.md) · [Açıklayıcılar ve öğreticiler](gallery/tr/03-explainer.md) · [Veri ve rapor animasyonu](gallery/tr/04-data-report.md) · [Üretken sanat ve hareketli grafikler](gallery/tr/05-generative-motion.md) · [Kodla işlenmiş anlatım kısaları](gallery/tr/06-code-film.md) · [3D ve Blender görselleri](gallery/tr/07-3d-render.md) · [Reklam ve stil yeniden yapımları](gallery/tr/08-remake.md) · [Kodu artı oluşturulan varlıklar](gallery/tr/09-code-plus-ai-assets.md) · [Aynı kısa model karşılaştırmaları](gallery/tr/arena.md)
+
+<a id="news"></a>
+
+## 📰 Haberler
+
+- **3 Aralık 2026:** Yeni video istemi galerisi yayımlandı.
+
+<a id="menu"></a>
 
 ## 📑 İçindekiler
 
-| Örnek | Kategori | Ne gösteriyor | Tür |
-| --- | --- | --- | --- |
-| [Marka Remotion Pazarlama Videosu](#case-1) | Lansman filmleri ve ürün tanıtımları | markası Remotion pazarlama videosu. | Demo |
-| [Remotion Video yayınlamada olağandışı sonuçlar](#case-2) | Lansman filmleri ve ürün tanıtımları | İstek, videonun başlangıç arayüzünde görüntülenir ve ardından kağıt üzerinde elle çizilmiş bir atın animasyonu görüntülenir. | Demo |
-| [Blender'de 1990'lardan kalma bir oyuncak reklamı](#case-3) | Lansman filmleri ve ürün tanıtımları | Yaratıcı, retro reklamı Python ile canlandırdığını ve onu Blender'de oluşturduğunu bildiriyor. | Demo |
-| [HTML, Machine Age tarzı yeniden yapım videosunu yayınladı](#case-4) | Lansman filmleri ve ürün tanıtımları | Yazar, Astra'yı kendi HyperFrames donanımı üzerinde çalıştırdı ve a16z Machine Age videosunu yalnızca HTML kullanarak bir model sürümü olarak yeniden üretti. | Demo |
-| [HyperFrames'te altı çizgi başlatma filmi kısa](#case-5) | Lansman filmleri ve ürün tanıtımları | Yaratıcı, HyperFrames'in başlatılması için kısa bir prompt ve referans filmi kullanarak, ElevenLabs sesli bir sesle raporlar. | Demo |
-| [Üç depo özelliği için görsel değişiklik günlüğü](#case-6) | Depo ve geliştirici ürün videoları | Yazar, bir veri havuzundaki en yeni üç özelliği seçip sunmak için bir Claude Motion yapıtını ister. | Demo |
-| [Atomik Growth yayın videosunu oluşturmak için hareket-tadını kullanma becerisini kullanın](#case-7) | Depo ve geliştirici ürün videoları | Atomik Growth kısa bir video yayınladı. | Demo |
-| [Bir makale iki animasyonlu açıklayıcıya dönüştü](#case-8) | Açıklayıcılar ve öğreticiler | Yazar aynı makaleyi kullanarak Claude Motion'den dışa aktarılan MP4 açıklayıcıları ile Claude Code artı HyperFrames iş akışını karşılaştırıyor. | Tutorial |
-| [Animasyonlu OpenDesign API açıklayıcısı](#case-9) | Açıklayıcılar ve öğreticiler | Yazar, bir aracı entegrasyonunu açıklamak için OpenDesign'ın Hareket Tasarımı iş akışında DeepSeek V4.1 Flash'ı kullandı. | Tutorial |
-| [Canvas dinamik görselleri ve TTS anlatımı](#case-10) | Açıklayıcılar ve öğreticiler | Video Örnekleme Gözlemi Dördüncü nesil Canvas, hareket efektlerini ve dijital grafikleri sunar. | Tutorial |
-| [Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi](#case-11) | Açıklayıcılar ve öğreticiler | Öğreticiler, proje dosyaları ve yeniden kullanılabilir ön ayarlar. | Tutorial |
-| [İstemden yanıta yedi adım](#case-12) | Açıklayıcılar ve öğreticiler | Yazar, gönderilen istem ile yanıt arasındaki aşamaları canlandırmak için Claude Motion ile ISO-GLOW becerisini kullandı. | Tutorial |
-| [LilyPond notasyonu sonata senkronize edildi](#case-13) | Veri ve rapor animasyonu | Video, LilyPond ile yazılmış bir partisyonu takip ediyor ve ekrandaki müzik notaları bu partisyon dosyasından türetilmiş durumda. | Demo |
-| [LIGO verilerine dayalı olarak çift kara delik birleşme animasyonu üretir](#case-14) | Veri ve rapor animasyonu | , Dünya ölçeğinde referansa sahip 360 karelik bir kara delik birleşme animasyonu içerir. | Demo |
-| [Ölçü bazında koro uygulama puanı](#case-15) | Veri ve rapor animasyonu | İş akışı, notaları düzenlenebilir müzik verilerine dönüştürür ve bir prova parçası çalınırken her nota ölçüsünü vurgular. | Demo |
-| [Ekipman ve üst animasyonla bir yapay zeka veri merkezi konsept sahnesi oluşturun](#case-16) | Veri ve rapor animasyonu | 24 raf, soğutma, yedek güç, kanallar, kanal ve operasyon koridorlarıyla düzenlenebilir .blend sahnesi. | Demo |
-| [Hareket halindeki film türlerinin yüzyılı](#case-17) | Veri ve rapor animasyonu | İçerik oluşturucu, zaman içindeki film türleri anketini animasyonlu grafiklere dönüştürmek için Claude Motion ve Opus 5.5'yi kullanıyor. | Demo |
-| [nokta baskı tarzı denizanası, deniz feneri, yüzük](#case-18) | Üretken sanat ve hareketli grafikler | Opus 5 her kareyi JavaScript kullanarak çizdi. | Demo |
-| [Kod Boyama Portföyü](#case-19) | Üretken sanat ve hareketli grafikler | Video örnekleme gözlemi Lavabodaki kabarcıklar ve kasedeki renkli resimler gibi görsel çalışmaları kodlayın. | Demo |
-| [12 sanat tarzı ile animasyon yapan bir kedi](#case-20) | Üretken sanat ve hareketli grafikler | Yaratıcı, Huashu-art-motion becerisi ile yapılan Opus 5.5 hareket çalışmasını paylaşıyor. | Demo |
-| [Görünür animasyon kontrolü ile parçacık çubuk](#case-21) | Üretken sanat ve hareketli grafikler | Poster, Claude'u p5.js nokta yerleştirme tekniğini tanımlamak için kullandıklarını ve daha sonra ayrı bir çubuk animasyonu yaptılar. | Demo |
-| [Çizgi çiziminden deniz manzarasının yağlıboya resmine adım adım](#case-22) | Üretken sanat ve hareketli grafikler | Opus 5.5, JavaScript'deki her kareyi çizdi. | Demo |
-| [JavaScript'de bir meyve sineğinin hayatı](#case-23) | Kodla işlenmiş anlatım kısaları | Kısa filmde baskı benzeri bir işlem kullanılıyor. | Demo |
-| [Kağıttan kolaj kasabası bir soru soruyor](#case-24) | Kodla işlenmiş anlatım kısaları | Kısa film, kağıttan kesilmiş bir kasabayı canlandırmak için JavaScript'yi kullanıyor. | Demo |
-| [Blender Arka oda kısa filmi](#case-25) | Kodla işlenmiş anlatım kısaları | Blender Arka oda kısa filmi. | Demo |
-| [Tamamen kodla oluşturulmuş kısa bir anlatım](#case-26) | Kodla işlenmiş anlatım kısaları | Oluşturucu, resimleri Fable 5.5 ile ilişkilendirir ve tek bir istemi bildirir. | Demo |
-| [Piyano çalan bir yaratık ve kara bir kedi](#case-27) | Kodla işlenmiş anlatım kısaları | Yaratıcı, piyano parçasını besteleme konusunda Opus 5.5'ye güvenir ve animasyonu çizmek için JavaScript'yi kullanır. | Demo |
-| [Pixel CAD, patlamış bir film haline geldi](#case-28) | 3D ve Blender görselleri | Kaynak, Pixel CAD'den başlayarak ve animasyon, kamera koreografi, aydınlatma ve ses için Gemini 4 Argon'u kullanarak anlatıyor. | Demo |
-| [, 3D lazer kart üretimini bir Beceri olarak paketliyor](#case-29) | 3D ve Blender görselleri | , gerçek hayattaki veya çizgi film görüntülerini destekleyen holografik bir paralaks kart üretim aracıdır. | Demo |
-| [Bir ışık bolt üzerinde bir kamera sürüş](#case-30) | 3D ve Blender görselleri | Yazar Claude Code'da bir fırtına simülasyonunu anlatıyor ve sahne için 182 dakika ve US 17.57'yi anlatıyor. | Demo |
-| [Cep Telefonu Kontrolü Argon Tenisi](#case-31) | 3D ve Blender görselleri | Video Örnekleme Gözlemi: Büyük ekran tenis oyununu ve QR kod bağlantı talimatlarını kontrol etmek için cep telefonunu tutan gerçek kişi. | Demo |
-| [saf Python gün ışığı kitaplığı](#case-32) | 3D ve Blender görselleri | Google, modelin ev yapımı ışın izleme, video ve ses karıştırma araçları yazmak ve Gemini 3.8 TTS ve Lyria 3.5 yardımıyla kütüphane tanıtım videosunu tamamlamak için kullanıldığını söyledi. | Demo |
-| [Kodla yeniden oluşturulmuş, trend olan bir animasyon](#case-33) | Reklam ve stil yeniden yapımları | Yeniden yayında Muse Wonder'ın yeniden kod yapımı olduğu belirtiliyor. | Demo |
-| [After Effects referans hareket rekonstrüksiyonu](#case-34) | Reklam ve stil yeniden yapımları | Referans video zamanlamasına dayalı olarak şeffaf arka planlara sahip, düzenlenebilir, bağımsız kompozisyonlar oluşturur. | Demo |
-| [Yatakhane fotoğrafı, döngüsel bir oda videosuna dönüşüyor](#case-35) | Reklam ve stil yeniden yapımları | Yaratıcı, fotoğrafları referans olarak kullandı, odayı Three.js ve Blender ile oluşturdu ve ayrı bir ekran videosunu dışa aktardı. | Demo |
-| [, Devin Jatho'nun video stilini kopyalamak için Remotion'yi kullanıyor](#case-36) | Reklam ve stil yeniden yapımları | Birkaç ipucuyla oluşturulan video stili reprodüksiyonu. | Demo |
-| [Kaydedilmiş bir düzenlemeyi hareket referansına uyarlama](#case-37) | Reklam ve stil yeniden yapımları | Yaratıcı, referans odaklı hareket tasarımı iş akışı olarak Claude Motion ve Katana'yı gösteriyor. | Demo |
-| [Uzun biçimli bir yapay zeka reklam videosu otomasyon süreci oluşturmak için GPT-6 Astra'yi kullanın](#case-38) | Kodu artı oluşturulan varlıklar | 5 dakikadan uzun, 4K 60 fps uzun biçimli reklam videosu, birden fazla en boy oranını destekler. | Integration |
-| [Blender sahnesi H3 Max işlemeye dönüştürülür](#case-39) | Kodu artı oluşturulan varlıklar | 30 saniyelik sahne videosunun yeni işleme versiyonu. | Integration |
-| [Karakter konseptinden donanım ve animasyona kadar çok aletli üretim](#case-40) | Kodu artı oluşturulan varlıklar | , topoloji, UV, bağlama ve çizgi film animasyonuna erişim dahil olmak üzere karakter üretim sürecini içerir. | Integration |
-| [CapCut'ta yol tabanlı tahminler sona erdi](#case-41) | Kodu artı oluşturulan varlıklar | Kaynak, görüntü portunda kamera ve karakter hareketini kurmayı, ardından Seedance'de performans göstermeyi ve CapCut'ta bitirmeyi anlatıyor. | Integration |
-| [Roadster ön ve üretken sonlandırma](#case-42) | Kodu artı oluşturulan varlıklar | İş akışı, Seedance'de görüntüden videoya son işlemi yönlendirmek için Blender araba ve kamera hareketini kullanır. | Integration |
-| [Üç model üzerinde tek dosya Three.js test](#case-43) | Aynı kısa model karşılaştırmaları | Yaratıcı, Kimi K3.1 Pro, Opus 5.5 ve GPT-6 Astra'nın animasyon çıkışlarını tek bir HTML ve Three.js testinde karşılaştırır. | Evaluation |
-| [BridgeBench lava lambası üzerinde iki model](#case-44) | Aynı kısa model karşılaştırmaları | Kaynak, hareketin aynı kısımdan karşılaştırıldığını ve ayrı çalışma saatleri ve maliyetleri sağladığını gösterir. | Evaluation |
-| [Dört model bisiklet üzerinde bir pelikan çiziyor](#case-45) | Aynı kısa model karşılaştırmaları | Orijinal yazı, Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol ve GPT-6 Astra üzerinden bir SVG bisiklet testi gösteriyor. | Evaluation |
-| [Üç boyutlu sıvı hareket testi için dört model](#case-46) | Aynı kısa model karşılaştırmaları | Yaratıcı, Three.js ile WebGL'yi kullanan dört model üzerinde aynı sloshing etkisini karşılaştırır. | Evaluation |
-| [Astra ve Fable kodlanmış bir animasyon üzerinde test edildi](#case-47) | Aynı kısa model karşılaştırmaları | Yaratıcı iki tarayıcı kodu animasyonu gösterir ve komut dosyaları ile görsel ayrıntıların niteliksel bir karşılaştırmasını sunar. | Evaluation |
+- [🍌 Giriş](#introduction)
+- [⚡ Hızlı başlangıç](#quick-start)
+- [📰 Haberler](#news)
+- [📑 İçindekiler](#menu)
+- [🚀 Lansman filmleri ve ürün tanıtımları](#launch-promo) (29)
+- [🧑‍💻 Depo ve geliştirici ürün videoları](#dev-product) (2)
+- [📚 Açıklayıcılar ve öğreticiler](#explainer) (8)
+- [📊 Veri ve rapor animasyonu](#data-report) (7)
+- [🎨 Üretken sanat ve hareketli grafikler](#generative-motion) (48)
+- [🎬 Kodla işlenmiş anlatım kısaları](#code-film) (28)
+- [🧊 3D ve Blender görselleri](#3d-render) (47)
+- [🔁 Reklam ve stil yeniden yapımları](#remake) (11)
+- [🧩 Kodu artı oluşturulan varlıklar](#code-plus-ai-assets) (41)
+- [⚔️ Aynı kısa model karşılaştırmaları](#model-arena) (16)
+- [🔗 İlgili depolar](#related-repositories)
+- [🙏 Teşekkür](#acknowledge)
 
-| Bölüm | Amaç |
-| --- | --- |
-| [İlgili depolar](#related-repositories) | Hareket araçları, videolar ve yeniden yapımlarla ilgili bitişik koleksiyonları bulun |
-| [Hızlı başlangıç](#quick-start) | Bir örnek seçin ve iş akışını inceleyin |
-| [Teşekkür](#acknowledge) | Yaratıcının jeneriklerini okuyun ve düzeltme talebinde bulunun |
+<a id="launch-promo"></a>
 
 ## 🚀 Lansman filmleri ve ürün tanıtımları
 
-[Kategori galerisini aç](gallery/tr/01-launch-promo.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-1"></a><a href="prompts/tr/ctv-0002.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="Marka Remotion Pazarlama Videosu" width="100%"></a><br><a href="https://x.com/bridgemindai/status/2095963477542056143"><b>Marka Remotion Pazarlama Videosu</b></a><br><sub><a href="https://x.com/bridgemindai">@bridgemindai</a> · <a href="prompts/tr/ctv-0002.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-2"></a><a href="prompts/tr/ctv-0264.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="Remotion Video yayınlamada olağandışı sonuçlar" width="100%"></a><br><a href="https://x.com/ThomasKanze/status/2106049609072320803"><b>Remotion Video yayınlamada olağandışı sonuçlar</b></a><br><sub><a href="https://x.com/ThomasKanze">@ThomasKanze</a> · <a href="prompts/tr/ctv-0264.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-3"></a><a href="prompts/tr/ctv-0570.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="Blender&#x27;de 1990&#x27;lardan kalma bir oyuncak reklamı" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><b>Blender&#x27;de 1990&#x27;lardan kalma bir oyuncak reklamı</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/tr/ctv-0570.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-4"></a><a href="prompts/tr/ctv-0025.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="HTML, Machine Age tarzı yeniden yapım videosunu yayınladı" width="100%"></a><br><a href="https://x.com/liu8in/status/2096120563156779229"><b>HTML, Machine Age tarzı yeniden yapım videosunu yayınladı</b></a><br><sub><a href="https://x.com/liu8in">@liu8in</a> · <a href="prompts/tr/ctv-0025.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-5"></a><a href="prompts/tr/ctv-0044.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="HyperFrames&#x27;te altı çizgi başlatma filmi kısa" width="100%"></a><br><a href="https://x.com/athrix_codes/status/2096209514248958161"><b>HyperFrames&#x27;te altı çizgi başlatma filmi kısa</b></a><br><sub><a href="https://x.com/athrix_codes">@athrix_codes</a> · <a href="prompts/tr/ctv-0044.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-48"></a><a href="prompts/tr/ctv-0627.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0627-1-frame-7efd07d77b6b18f5.webp" alt="Kodla işlenmiş otomotiv reklamı" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108312022429602298"><b>Kodla işlenmiş otomotiv reklamı</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0627.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-49"></a><a href="prompts/tr/ctv-0630.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0630-1-739be855f4695d32.webp" alt="Başlık kartları, bilgi grafikleri ve kapanış animasyonu" width="100%"></a><br><a href="https://x.com/burkenstocks/status/2108297521114271997"><b>Başlık kartları, bilgi grafikleri ve kapanış animasyonu</b></a><br><sub><a href="https://x.com/burkenstocks">@burkenstocks</a> · <a href="prompts/tr/ctv-0630.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-50"></a><a href="prompts/tr/ctv-0027.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0027-1-c137519b747c9f21.webp" alt="Bir HyperFrames yerel anlatım ile başlatıldı" width="100%"></a><br><a href="https://x.com/SuguruKun_ai/status/2096133389107769703"><b>Bir HyperFrames yerel anlatım ile başlatıldı</b></a><br><sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · <a href="prompts/tr/ctv-0027.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-51"></a><a href="prompts/tr/ctv-0612.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0612-1-frame-af1e4e1060fd92ea.webp" alt="Referans odaklı, kodlanmış lansman filmi" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108370085178138694"><b>Referans odaklı, kodlanmış lansman filmi</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0612.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-52"></a><a href="prompts/tr/ctv-0303.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0303-1-frame-5d3b325ad5380636.webp" alt="Tahrik malzemesi HyperFrames römork" width="100%"></a><br><a href="https://x.com/genevieve__h/status/2110133407351017847"><b>Tahrik malzemesi HyperFrames römork</b></a><br><sub><a href="https://x.com/genevieve__h">@genevieve__h</a> · <a href="prompts/tr/ctv-0303.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-53"></a><a href="prompts/tr/ctv-0464.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0464-1-fcee9b099efc5c96.webp" alt="Kimi K3.1, Three.js&#x27;de lansman videosu" width="100%"></a><br><a href="https://x.com/Bhavani_00007/status/2113683399680700591"><b>Kimi K3.1, Three.js&#x27;de lansman videosu</b></a><br><sub><a href="https://x.com/Bhavani_00007">@Bhavani_00007</a> · <a href="prompts/tr/ctv-0464.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-54"></a><a href="prompts/tr/ctv-0455.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0455-1-frame-0866f2e9c3a34c7c.webp" alt="Netflix&#x27;ten ilham alan marka videosu" width="100%"></a><br><a href="https://x.com/zentalksai/status/2113710465797009464"><b>Netflix&#x27;ten ilham alan marka videosu</b></a><br><sub><a href="https://x.com/zentalksai">@zentalksai</a> · <a href="prompts/tr/ctv-0455.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-55"></a><a href="prompts/tr/ctv-0615.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0615-1-e30be4094cad7358.webp" alt="Tek bir çalışma alanında üretilen lansman videosu" width="100%"></a><br><a href="https://x.com/axultan/status/2108339788701126724"><b>Tek bir çalışma alanında üretilen lansman videosu</b></a><br><sub><a href="https://x.com/axultan">@axultan</a> · <a href="prompts/tr/ctv-0615.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-56"></a><a href="prompts/tr/ctv-0613.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0613-1-frame-76c445a4992ddad7.webp" alt="Çekimden bitirmeye kadar bir lansman iş akışı" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108362169163358365"><b>Çekimden bitirmeye kadar bir lansman iş akışı</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0613.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-57"></a><a href="prompts/tr/ctv-0062.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0062-1-6d375816effc3842.webp" alt="Blender Haber programı açılış animasyonu" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096320620862841139"><b>Blender Haber programı açılış animasyonu</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0062.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-58"></a><a href="prompts/tr/ctv-0623.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0623-1-frame-65f2e25b41eac9b3.webp" alt="Animasyonlu marka maskotu" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108322424492339297"><b>Animasyonlu marka maskotu</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0623.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-59"></a><a href="prompts/tr/ctv-0364.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0364-1-081278a44ab037ce.webp" alt="Kişisel tanıtım ve kayan medya kiti" width="100%"></a><br><a href="https://x.com/chasen_liao/status/2114194687959740679"><b>Kişisel tanıtım ve kayan medya kiti</b></a><br><sub><a href="https://x.com/chasen_liao">@chasen_liao</a> · <a href="prompts/tr/ctv-0364.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-60"></a><a href="prompts/tr/ctv-0622.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0622-1-8969b0f5eaa7c7cb.webp" alt="3D olarak ayrılmış bir ürün arayüzü" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108324188100686223"><b>3D olarak ayrılmış bir ürün arayüzü</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0622.md">İstem</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-61"></a><a href="prompts/tr/ctv-0616.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0616-1-8d9aa91869d7a5fb.webp" alt="Tamamen kodla oluşturulmuş bir ticari ürün" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108337982231228481"><b>Tamamen kodla oluşturulmuş bir ticari ürün</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0616.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-62"></a><a href="prompts/tr/ctv-0315.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0315-1-frame-7476fa3e3de1131d.webp" alt="HyperFrames videoyu yayınla" width="100%"></a><br><a href="https://x.com/hanifproduktif/status/2110182874913910978"><b>HyperFrames videoyu yayınla</b></a><br><sub><a href="https://x.com/hanifproduktif">@hanifproduktif</a> · <a href="prompts/tr/ctv-0315.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-63"></a><a href="prompts/tr/ctv-0318.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0318-1-96dd48f6dedb5721.webp" alt="Canvas akıllı saat reklamı ve TTS süreci" width="100%"></a><br><a href="https://x.com/Majin_AppSheet/status/2110267143912837215"><b>Canvas akıllı saat reklamı ve TTS süreci</b></a><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · <a href="prompts/tr/ctv-0318.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-64"></a><a href="prompts/tr/ctv-0450.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0450-1-frame-d9876a77fa6d259d.webp" alt="AntSeed&#x27;in Three.js&#x27;de lansmanı" width="100%"></a><br><a href="https://x.com/AntSeed/status/2113717837168566696"><b>AntSeed&#x27;in Three.js&#x27;de lansmanı</b></a><br><sub><a href="https://x.com/AntSeed">@AntSeed</a> · <a href="prompts/tr/ctv-0450.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-65"></a><a href="prompts/tr/ctv-0619.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0619-1-2e8ddeb31777fe73.webp" alt="Bir promosyon için aksaklık tipografisi" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108330828216565858"><b>Bir promosyon için aksaklık tipografisi</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0619.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-66"></a><a href="prompts/tr/ctv-0049.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0049-1-27680ea742604902.webp" alt="Remotion&#x27;de bir İhale İzci reklamı oluşturun" width="100%"></a><br><a href="https://x.com/Abdullah_Ops1/status/2096249736349024682"><b>Remotion&#x27;de bir İhale İzci reklamı oluşturun</b></a><br><sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · <a href="prompts/tr/ctv-0049.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-67"></a><a href="prompts/tr/ctv-0608.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0608-1-69444db1287b76a0.webp" alt="Bir hareket tasarımcısının brifinginden bir teaser" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108400820198985759"><b>Bir hareket tasarımcısının brifinginden bir teaser</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0608.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-68"></a><a href="prompts/tr/ctv-0459.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0459-1-8eea999f87f94344.webp" alt="Three.js&#x27;de Orchestral lansman öncesi remiksi" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2113702615263359305"><b>Three.js&#x27;de Orchestral lansman öncesi remiksi</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/tr/ctv-0459.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-69"></a><a href="prompts/tr/ctv-0051.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0051-1-frame-cd37190507632e43.webp" alt="AdCar TV için 30 ila 60 saniyelik bir tanıtım videosu oluşturun" width="100%"></a><br><a href="https://x.com/d4m1n/status/2096258259459964963"><b>AdCar TV için 30 ila 60 saniyelik bir tanıtım videosu oluşturun</b></a><br><sub><a href="https://x.com/d4m1n">@d4m1n</a> · <a href="prompts/tr/ctv-0051.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-70"></a><a href="prompts/tr/ctv-0109.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0109-1-d7e5c3d71d1bdf67.webp" alt="J-POP 3.0 kitapları için 3D e-kitap reklamları oluşturun" width="100%"></a><br><a href="https://x.com/TeKe0824/status/2096563405041889687"><b>J-POP 3.0 kitapları için 3D e-kitap reklamları oluşturun</b></a><br><sub><a href="https://x.com/TeKe0824">@TeKe0824</a> · <a href="prompts/tr/ctv-0109.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-71"></a><a href="prompts/tr/ctv-0016.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0016-1-frame-2c66710e1c1523a0.webp" alt="24 saniyelik uzay temalı yayın kutlaması kısa filmi" width="100%"></a><br><a href="https://x.com/takamasa045/status/2096068927415849406"><b>24 saniyelik uzay temalı yayın kutlaması kısa filmi</b></a><br><sub><a href="https://x.com/takamasa045">@takamasa045</a> · <a href="prompts/tr/ctv-0016.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-1"></a>
-### Örnek 1: [Marka Remotion Pazarlama Videosu](https://x.com/bridgemindai/status/2095963477542056143) (yazan [@bridgemindai](https://x.com/bridgemindai))
-
-**markası Remotion pazarlama videosu.**
-
-BridgeMind hesap adı Python Platformunun kendi kendine çalıştırdığı demo tarafından oluşturulan tek seferlik film müziği Film müziği, proje doğrulaması veya marka kabulü için bağımsız inceleme yoktur.
-
-<a href="https://x.com/bridgemindai/status/2095963477542056143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0002-1-4d79e298b62dcda2.webp" alt="Önizleme · Marka Remotion Pazarlama Videosu" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Remotion, Python
-- Varlıklar · Müzik ve ses (Python)
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 1,212 beğeniler, 57,055 görüntülemeler
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-2"></a>
-### Örnek 2: [Remotion Video yayınlamada olağandışı sonuçlar](https://x.com/ThomasKanze/status/2106049609072320803) (yazan [@ThomasKanze](https://x.com/ThomasKanze))
-
-**İstek, videonun başlangıç arayüzünde görüntülenir ve ardından kağıt üzerinde elle çizilmiş bir atın animasyonu görüntülenir.**
-
-<a href="https://x.com/ThomasKanze/status/2106049609072320803"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0264-1-0124f7ad8681aea1.webp" alt="Önizleme · Remotion Video yayınlamada olağandışı sonuçlar" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · Remotion
-- Kaynak metriklerinin anlık görüntüsü (2026-10-04) · 1,080 beğeniler, 121,047 görüntülemeler
-
-Type: Demo | Date: 2026-10-02
-
----
-
-<a id="case-3"></a>
-### Örnek 3: [Blender'de 1990'lardan kalma bir oyuncak reklamı](https://x.com/kevin_t_ngo/status/2119972124211454139) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**Yaratıcı, retro reklamı Python ile canlandırdığını ve onu Blender'de oluşturduğunu bildiriyor.**
-
-<a href="https://x.com/kevin_t_ngo/status/2119972124211454139"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0570-1-035998084ba1bee1.webp" alt="Önizleme · Blender&#x27;de 1990&#x27;lardan kalma bir oyuncak reklamı" width="520"></a>
-
-- Bildirilen modeller · Fable 5.2
-- Araçlar · Blender, Python
-- Kaynak metriklerinin anlık görüntüsü (2026-11-10) · 756 beğeniler, 28,717 görüntülemeler
-
-Type: Demo | Date: 2026-11-10
-
----
-
-<a id="case-4"></a>
-### Örnek 4: [HTML, Machine Age tarzı yeniden yapım videosunu yayınladı](https://x.com/liu8in/status/2096120563156779229) (yazan [@liu8in](https://x.com/liu8in))
-
-**Yazar, Astra'yı kendi HyperFrames donanımı üzerinde çalıştırdı ve a16z Machine Age videosunu yalnızca HTML kullanarak bir model sürümü olarak yeniden üretti.**
-
-Yazar, Astra'yı kendi HyperFrames donanımıyla çalıştırdı ve a16z Machine Age videosunu yalnızca HTML kullanarak bir model sürümü olarak yeniden üretti.
-
-<a href="https://x.com/liu8in/status/2096120563156779229"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0025-1-frame-cf2069a1cd75f583.webp" alt="Önizleme · HTML, Machine Age tarzı yeniden yapım videosunu yayınladı" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · HyperFrames
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 672 beğeniler, 47,097 görüntülemeler
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-5"></a>
-### Örnek 5: [HyperFrames'te altı çizgi başlatma filmi kısa](https://x.com/athrix_codes/status/2096209514248958161) (yazan [@athrix_codes](https://x.com/athrix_codes))
-
-**Yaratıcı, HyperFrames'in başlatılması için kısa bir prompt ve referans filmi kullanarak, ElevenLabs sesli bir sesle raporlar.**
-
-<a href="https://x.com/athrix_codes/status/2096209514248958161"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0044-1-97e17c626c34f0d9.webp" alt="Önizleme · HyperFrames&#x27;te altı çizgi başlatma filmi kısa" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · HyperFrames
-- Varlıklar · Ses (elevenLabs)
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 556 beğeniler, 30,462 görüntülemeler
-
-Type: Demo | Date: 2026-09-05
-
----
+<a id="dev-product"></a>
 
 ## 🧑‍💻 Depo ve geliştirici ürün videoları
 
-[Kategori galerisini aç](gallery/tr/02-dev-product.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-6"></a><a href="prompts/tr/ctv-0618.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0618-1-frame-4f6075a63f4d7594.webp" alt="Üç depo özelliği için görsel değişiklik günlüğü" width="100%"></a><br><a href="https://x.com/nateparrott/status/2108331084660592900"><b>Üç depo özelliği için görsel değişiklik günlüğü</b></a><br><sub><a href="https://x.com/nateparrott">@nateparrott</a> · <a href="prompts/tr/ctv-0618.md">İstem</a></sub></td>
+<td width="33%" valign="top"><a id="case-7"></a><a href="prompts/tr/ctv-0103.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp" alt="Atomik Growth yayın videosunu oluşturmak için hareket-tadını kullanma becerisini kullanın" width="100%"></a><br><a href="https://x.com/makwanatejas170/status/2096555742597988400"><b>Atomik Growth yayın videosunu oluşturmak için hareket-tadını kullanma becerisini kullanın</b></a><br><sub><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · <a href="prompts/tr/ctv-0103.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-6"></a>
-### Örnek 6: [Üç depo özelliği için görsel değişiklik günlüğü](https://x.com/nateparrott/status/2108331084660592900) (yazan [@nateparrott](https://x.com/nateparrott))
-
-**Yazar, bir veri havuzundaki en yeni üç özelliği seçip sunmak için bir Claude Motion yapıtını ister.**
-
-<a href="https://x.com/nateparrott/status/2108331084660592900"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0618-1-frame-4f6075a63f4d7594.webp" alt="Önizleme · Üç depo özelliği için görsel değişiklik günlüğü" width="520"></a>
-
-- Bildirilen modeller · Claude Motion
-- Araçlar · Claude Motion
-
-**İstem:**
-
-```
-make a visual changelog of the 3 newest features in this repo, using a Claude Motion artifact
-```
-
-[İstem](prompts/ctv-0618.md)
-
-Type: Demo | Date: 2026-10-08
-
----
-
-<a id="case-7"></a>
-### Örnek 7: [Atomik Growth yayın videosunu oluşturmak için hareket-tadını kullanma becerisini kullanın](https://x.com/makwanatejas170/status/2096555742597988400) (yazan [@makwanatejas170](https://x.com/makwanatejas170))
-
-**Atomik Growth kısa bir video yayınladı.**
-
-Astra, yazarın HyperFrames ve Remotion iş akışındaki hareket-tat becerisiyle oluşturuldu.
-
-<a href="https://x.com/makwanatejas170/status/2096555742597988400"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp" alt="Önizleme · Atomik Growth yayın videosunu oluşturmak için hareket-tadını kullanma becerisini kullanın" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Remotion, HyperFrames
-- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 59 beğeniler, 4,566 görüntülemeler
-
-Type: Demo | Date: 2026-09-06
-
----
+<a id="explainer"></a>
 
 ## 📚 Açıklayıcılar ve öğreticiler
 
-[Kategori galerisini aç](gallery/tr/03-explainer.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-8"></a><a href="prompts/tr/ctv-0624.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="Bir makale iki animasyonlu açıklayıcıya dönüştü" width="100%"></a><br><a href="https://x.com/koumei_ai5566/status/2108319598735130977"><b>Bir makale iki animasyonlu açıklayıcıya dönüştü</b></a><br><sub><a href="https://x.com/koumei_ai5566">@koumei_ai5566</a> · <a href="prompts/tr/ctv-0624.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-9"></a><a href="prompts/tr/ctv-0377.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="Animasyonlu OpenDesign API açıklayıcısı" width="100%"></a><br><a href="https://x.com/tuturetom/status/2111442747999789204"><b>Animasyonlu OpenDesign API açıklayıcısı</b></a><br><sub><a href="https://x.com/tuturetom">@tuturetom</a> · <a href="prompts/tr/ctv-0377.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-10"></a><a href="prompts/tr/ctv-0310.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="Canvas dinamik görselleri ve TTS anlatımı" width="100%"></a><br><a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><b>Canvas dinamik görselleri ve TTS anlatımı</b></a><br><sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · <a href="prompts/tr/ctv-0310.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-11"></a><a href="prompts/tr/ctv-0180.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2097054300614856823"><b>Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0180.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-12"></a><a href="prompts/tr/ctv-0603.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="İstemden yanıta yedi adım" width="100%"></a><br><a href="https://x.com/Aprilzz423/status/2108527288610590728"><b>İstemden yanıta yedi adım</b></a><br><sub><a href="https://x.com/Aprilzz423">@Aprilzz423</a> · <a href="prompts/tr/ctv-0603.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-72"></a><a href="prompts/tr/ctv-0148.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0148-1-frame-f7815aa99548d962.webp" alt="Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun" width="100%"></a><br><a href="https://x.com/akira_papa_IT/status/2096918149350457778"><b>Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun</b></a><br><sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · <a href="prompts/tr/ctv-0148.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-73"></a><a href="prompts/tr/ctv-0152.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0152-1-08de6c909cef550e.webp" alt="Beş kuvvet antrenmanı üç boyutlu açıklama videosu" width="100%"></a><br><a href="https://x.com/akira_papa_IT/status/2096939041354658303"><b>Beş kuvvet antrenmanı üç boyutlu açıklama videosu</b></a><br><sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · <a href="prompts/tr/ctv-0152.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-74"></a><a href="prompts/tr/ctv-0077.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0077-1-66e7c7ae2dc700ed.webp" alt="Sentezlenmiş anlatımla Excalidraw açıklayıcı" width="100%"></a><br><a href="https://x.com/wshuyi/status/2096393490439749875"><b>Sentezlenmiş anlatımla Excalidraw açıklayıcı</b></a><br><sub><a href="https://x.com/wshuyi">@wshuyi</a> · <a href="prompts/tr/ctv-0077.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-8"></a>
-### Örnek 8: [Bir makale iki animasyonlu açıklayıcıya dönüştü](https://x.com/koumei_ai5566/status/2108319598735130977) (yazan [@koumei_ai5566](https://x.com/koumei_ai5566))
-
-**Yazar aynı makaleyi kullanarak Claude Motion'den dışa aktarılan MP4 açıklayıcıları ile Claude Code artı HyperFrames iş akışını karşılaştırıyor.**
-
-<a href="https://x.com/koumei_ai5566/status/2108319598735130977"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0624-1-8c10e16248f34fd8.webp" alt="Önizleme · Bir makale iki animasyonlu açıklayıcıya dönüştü" width="520"></a>
-
-- Araçlar · HyperFrames
-
-Type: Tutorial | Date: 2026-10-08
-
----
-
-<a id="case-9"></a>
-### Örnek 9: [Animasyonlu OpenDesign API açıklayıcısı](https://x.com/tuturetom/status/2111442747999789204) (yazan [@tuturetom](https://x.com/tuturetom))
-
-**Yazar, bir aracı entegrasyonunu açıklamak için OpenDesign'ın Hareket Tasarımı iş akışında DeepSeek V4.1 Flash'ı kullandı.**
-
-Görüntüler OpenDesign projesine atfediliyor.
-
-<a href="https://x.com/OpenDesignHQ/status/2111440345032790310"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0377-1-daa37f3a89767c1a.webp" alt="Önizleme · Animasyonlu OpenDesign API açıklayıcısı" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5, DeepSeek V4.1 Flash
-- Kaynak metriklerinin anlık görüntüsü (2026-10-18) · 469 beğeniler, 34,659 görüntülemeler
-
-Type: Tutorial | Date: 2026-10-17
-
----
-
-<a id="case-10"></a>
-### Örnek 10: [Canvas dinamik görselleri ve TTS anlatımı](https://x.com/Majin_AppSheet/status/2110160290088382522) (yazan [@Majin_AppSheet](https://x.com/Majin_AppSheet))
-
-**Video Örnekleme Gözlemi Dördüncü nesil Canvas, hareket efektlerini ve dijital grafikleri sunar.**
-
-Anlatım yazar tarafından imzalanmıştır 2.5 FlashTTS. Gemini Canvas ve Gemini TTS 2.5 Flash'ın belirli parametreleri ve tam adımları orijinal metne tabidir. Bilinmeyen parçalar.
-
-<a href="https://x.com/Majin_AppSheet/status/2110160290088382522"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0310-1-9b01abbb8c33ec5f.webp" alt="Önizleme · Canvas dinamik görselleri ve TTS anlatımı" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · Canvas
-- Varlıklar · Ses (Gemini TTS)
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 228 beğeniler, 23,718 görüntülemeler
-
-Type: Tutorial | Date: 2026-10-14
-
----
-
-<a id="case-11"></a>
-### Örnek 11: [Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi](https://x.com/higgsfield_ai/status/2097054300614856823) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Öğreticiler, proje dosyaları ve yeniden kullanılabilir ön ayarlar.**
-
-Astra animasyonlu fontlar, ifade yazma, anlatım oluşturma ve düzenleme.
-
-<a href="https://x.com/higgsfield_ai/status/2097054300614856823"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0180-1-fa547b9ac157f2fb.webp" alt="Önizleme · Otomatik olarak After Effects yazı tipi animasyonu oluşturma eğitimi" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · After Effects
-- Kaynak metriklerinin anlık görüntüsü (2026-09-09) · 115 beğeniler, 12,529 görüntülemeler
-
-Type: Tutorial | Date: 2026-09-07
-
----
-
-<a id="case-12"></a>
-### Örnek 12: [İstemden yanıta yedi adım](https://x.com/Aprilzz423/status/2108527288610590728) (yazan [@Aprilzz423](https://x.com/Aprilzz423))
-
-**Yazar, gönderilen istem ile yanıt arasındaki aşamaları canlandırmak için Claude Motion ile ISO-GLOW becerisini kullandı.**
-
-<a href="https://x.com/Aprilzz423/status/2108527288610590728"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0603-1-564dfdf68d464314.webp" alt="Önizleme · İstemden yanıta yedi adım" width="520"></a>
-
-- Bildirilen modeller · Claude Motion
-- Araçlar · Claude Motion
-
-Type: Tutorial | Date: 2026-10-09
-
----
+<a id="data-report"></a>
 
 ## 📊 Veri ve rapor animasyonu
 
-[Kategori galerisini aç](gallery/tr/04-data-report.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-13"></a><a href="prompts/tr/ctv-0583.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="LilyPond notasyonu sonata senkronize edildi" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2119919644836347926"><b>LilyPond notasyonu sonata senkronize edildi</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/tr/ctv-0583.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-14"></a><a href="prompts/tr/ctv-0188.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="LIGO verilerine dayalı olarak çift kara delik birleşme animasyonu üretir" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097121609723351206"><b>LIGO verilerine dayalı olarak çift kara delik birleşme animasyonu üretir</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/tr/ctv-0188.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-15"></a><a href="prompts/tr/ctv-0015.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="Ölçü bazında koro uygulama puanı" width="100%"></a><br><a href="https://x.com/Gonnector/status/2096064375870333249"><b>Ölçü bazında koro uygulama puanı</b></a><br><sub><a href="https://x.com/Gonnector">@Gonnector</a> · <a href="prompts/tr/ctv-0015.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-16"></a><a href="prompts/tr/ctv-0142.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="Ekipman ve üst animasyonla bir yapay zeka veri merkezi konsept sahnesi oluşturun" width="100%"></a><br><a href="https://x.com/Acoramaa/status/2096862948601819410"><b>Ekipman ve üst animasyonla bir yapay zeka veri merkezi konsept sahnesi oluşturun</b></a><br><sub><a href="https://x.com/Acoramaa">@Acoramaa</a> · <a href="prompts/tr/ctv-0142.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-17"></a><a href="prompts/tr/ctv-0598.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="Hareket halindeki film türlerinin yüzyılı" width="100%"></a><br><a href="https://x.com/gavinpurcell/status/2108932593911816392"><b>Hareket halindeki film türlerinin yüzyılı</b></a><br><sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · <a href="prompts/tr/ctv-0598.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-75"></a><a href="prompts/tr/ctv-0108.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0108-1-aeb1e9d0eda2a9a3.webp" alt="Fenerler bir konçerto notasından canlandırılmıştır" width="100%"></a><br><a href="https://x.com/mhmazur/status/2096563272665211268"><b>Fenerler bir konçerto notasından canlandırılmıştır</b></a><br><sub><a href="https://x.com/mhmazur">@mhmazur</a> · <a href="prompts/tr/ctv-0108.md">İstem</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-76"></a><a href="prompts/tr/ctv-0249.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp" alt="Direct3D 12 Render&#x27;da USD mutfak sahnesi" width="100%"></a><br><a href="https://x.com/masafumi/status/2097662568265555973"><b>Direct3D 12 Render&#x27;da USD mutfak sahnesi</b></a><br><sub><a href="https://x.com/masafumi">@masafumi</a> · <a href="prompts/tr/ctv-0249.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-13"></a>
-### Örnek 13: [LilyPond notasyonu sonata senkronize edildi](https://x.com/imjustnewatai/status/2119919644836347926) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
-
-**Video, LilyPond ile yazılmış bir partisyonu takip ediyor ve ekrandaki müzik notaları bu partisyon dosyasından türetilmiş durumda.**
-
-<a href="https://x.com/imjustnewatai/status/2119919644836347926"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0583-1-8c614455518a1faf.webp" alt="Önizleme · LilyPond notasyonu sonata senkronize edildi" width="520"></a>
-
-- Bildirilen modeller · Fable 5.2
-- Kaynak metriklerinin anlık görüntüsü (2026-11-10) · 308 beğeniler, 25,820 görüntülemeler
-
-Type: Demo | Date: 2026-11-09
-
----
-
-<a id="case-14"></a>
-### Örnek 14: [LIGO verilerine dayalı olarak çift kara delik birleşme animasyonu üretir](https://x.com/higgsfield/status/2097121609723351206) (yazan [@higgsfield](https://x.com/higgsfield))
-
-**, Dünya ölçeğinde referansa sahip 360 karelik bir kara delik birleşme animasyonu içerir.**
-
-Astra, fiziği işlemek ve Higgsfield tarafından oluşturulan Blender komut dosyasını yazmak için 2015 LIGO birleşme verilerini kullandı. Platform, çift kara delik birleşme sürecini ve Dünya ölçeğinde karşılaştırmayı gösteriyor.
-
-<a href="https://x.com/higgsfield/status/2097121609723351206"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0188-1-57f2bac45edba0b1.webp" alt="Önizleme · LIGO verilerine dayalı olarak çift kara delik birleşme animasyonu üretir" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Blender
-- Kaynak metriklerinin anlık görüntüsü (2026-09-09) · 139 beğeniler, 11,677 görüntülemeler
-
-Type: Demo | Date: 2026-09-08
-
----
-
-<a id="case-15"></a>
-### Örnek 15: [Ölçü bazında koro uygulama puanı](https://x.com/Gonnector/status/2096064375870333249) (yazan [@Gonnector](https://x.com/Gonnector))
-
-**İş akışı, notaları düzenlenebilir müzik verilerine dönüştürür ve bir prova parçası çalınırken her nota ölçüsünü vurgular.**
-
-<a href="https://x.com/Gonnector/status/2096064375870333249"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0015-1-45e99d2cb2265887.webp" alt="Önizleme · Ölçü bazında koro uygulama puanı" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 92 beğeniler, 9,752 görüntülemeler
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-16"></a>
-### Örnek 16: [Ekipman ve üst animasyonla bir yapay zeka veri merkezi konsept sahnesi oluşturun](https://x.com/Acoramaa/status/2096862948601819410) (yazan [@Acoramaa](https://x.com/Acoramaa))
-
-**24 raf, soğutma, yedek güç, kanallar, kanal ve operasyon koridorlarıyla düzenlenebilir .blend sahnesi.**
-
-Blender sahnesini yinelemek için Astra'yı kullanın ve tavanın yükselişini ve fanların dönmesini gösteren 16 saniyelik bir çekim yapın. Yazarın, rafları ayarlamaya devam edebilen düzenlenebilir bir konsept görselleştirmesi vardır.
-
-<a href="https://x.com/Acoramaa/status/2096862948601819410"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0142-1-477454fff0cf940d.webp" alt="Önizleme · Ekipman ve üst animasyonla bir yapay zeka veri merkezi konsept sahnesi oluşturun" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Blender
-- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 77 beğeniler, 3,512 görüntülemeler
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-17"></a>
-### Örnek 17: [Hareket halindeki film türlerinin yüzyılı](https://x.com/gavinpurcell/status/2108932593911816392) (yazan [@gavinpurcell](https://x.com/gavinpurcell))
-
-**İçerik oluşturucu, zaman içindeki film türleri anketini animasyonlu grafiklere dönüştürmek için Claude Motion ve Opus 5.5'yi kullanıyor.**
-
-<a href="https://x.com/gavinpurcell/status/2108932593911816392"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0598-1-4aff75d66c0a2efb.webp" alt="Önizleme · Hareket halindeki film türlerinin yüzyılı" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5, Claude Motion
-- Araçlar · Claude Motion
-
-Type: Demo | Date: 2026-10-10
-
----
+<a id="generative-motion"></a>
 
 ## 🎨 Üretken sanat ve hareketli grafikler
 
-[Kategori galerisini aç](gallery/tr/05-generative-motion.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-18"></a><a href="prompts/tr/ctv-0662.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="nokta baskı tarzı denizanası, deniz feneri, yüzük" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><b>nokta baskı tarzı denizanası, deniz feneri, yüzük</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/tr/ctv-0662.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-19"></a><a href="prompts/tr/ctv-0271.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="Kod Boyama Portföyü" width="100%"></a><br><a href="https://x.com/kickingkeys/status/2110037855452180633"><b>Kod Boyama Portföyü</b></a><br><sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · <a href="prompts/tr/ctv-0271.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-20"></a><a href="prompts/tr/ctv-0665.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="12 sanat tarzı ile animasyon yapan bir kedi" width="100%"></a><br><a href="https://x.com/Voxyz_ai/status/2109690569563746755"><b>12 sanat tarzı ile animasyon yapan bir kedi</b></a><br><sub><a href="https://x.com/Voxyz_ai">@Voxyz_ai</a> · <a href="prompts/tr/ctv-0665.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-21"></a><a href="prompts/tr/ctv-0666.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="Görünür animasyon kontrolü ile parçacık çubuk" width="100%"></a><br><a href="https://x.com/ann_nnng/status/2091753971761430717"><b>Görünür animasyon kontrolü ile parçacık çubuk</b></a><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · <a href="prompts/tr/ctv-0666.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-22"></a><a href="prompts/tr/ctv-0668.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="Çizgi çiziminden deniz manzarasının yağlıboya resmine adım adım" width="100%"></a><br><a href="https://x.com/strawhatsu4/status/2102457111787745405"><b>Çizgi çiziminden deniz manzarasının yağlıboya resmine adım adım</b></a><br><sub><a href="https://x.com/strawhatsu4">@strawhatsu4</a> · <a href="prompts/tr/ctv-0668.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-77"></a><a href="prompts/tr/ctv-0610.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0610-1-2f175b0c08301a0c.webp" alt="Piksel piksel oluşturulmuş düzenlenebilir hareketli grafikler" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108378429737628038"><b>Piksel piksel oluşturulmuş düzenlenebilir hareketli grafikler</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0610.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-78"></a><a href="prompts/tr/ctv-0628.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0628-1-63ff20ac2c5c5fec.webp" alt="Kodla yazılmış bir Katana dizisi" width="100%"></a><br><a href="https://x.com/adilinthewild/status/2108311819660177652"><b>Kodla yazılmış bir Katana dizisi</b></a><br><sub><a href="https://x.com/adilinthewild">@adilinthewild</a> · <a href="prompts/tr/ctv-0628.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-79"></a><a href="prompts/tr/ctv-0633.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0633-1-frame-ea4281a557186167.webp" alt="Gemini&#x27;nin çizdiği hareketli bir manzara" width="100%"></a><br><a href="https://x.com/Google/status/2121004369617485896"><b>Gemini&#x27;nin çizdiği hareketli bir manzara</b></a><br><sub><a href="https://x.com/Google">@Google</a> · <a href="prompts/tr/ctv-0633.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-80"></a><a href="prompts/tr/ctv-0269.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0269-1-f56f0de1d22ef89c.webp" alt="JavaScript New York silüeti çizimi" width="100%"></a><br><a href="https://x.com/chetaslua/status/2109896242704912818"><b>JavaScript New York silüeti çizimi</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0269.md">İstem</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-81"></a><a href="prompts/tr/ctv-0296.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0296-1-frame-2a8a74a0b98955e7.webp" alt="Devin referans görüntüsü Frieren SVG&#x27;ye aktarıldı" width="100%"></a><br><a href="https://x.com/notjazii/status/2110104441760403923"><b>Devin referans görüntüsü Frieren SVG&#x27;ye aktarıldı</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/tr/ctv-0296.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-82"></a><a href="prompts/tr/ctv-0611.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0611-1-a223f21261667630.webp" alt="Uzun bir koşunun ardından Katana hareket çalışması" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108372803464692139"><b>Uzun bir koşunun ardından Katana hareket çalışması</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0611.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-83"></a><a href="prompts/tr/ctv-0506.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0506-1-frame-c64db2fe7ba8495f.webp" alt="Açık brifingden soyut hareket çalışması" width="100%"></a><br><a href="https://x.com/notjazii/status/2117221957104239010"><b>Açık brifingden soyut hareket çalışması</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/tr/ctv-0506.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-84"></a><a href="prompts/tr/ctv-0490.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0490-1-frame-04e21ca1edafe863.webp" alt="Ağaç animasyonu olarak anlatılan bir yaşam döngüsü" width="100%"></a><br><a href="https://x.com/notjazii/status/2117972258090357164"><b>Ağaç animasyonu olarak anlatılan bir yaşam döngüsü</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/tr/ctv-0490.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-85"></a><a href="prompts/tr/ctv-0009.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0009-1-bc04b7e76e033cd1.webp" alt="Pelikan SVG animasyonu" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2096000334418038940"><b>Pelikan SVG animasyonu</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/tr/ctv-0009.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-86"></a><a href="prompts/tr/ctv-0540.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0540-1-10bafc0ace6114a5.webp" alt="Tek istemde hareket tasarımı çalışması" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2105985484472377531"><b>Tek istemde hareket tasarımı çalışması</b></a><br><sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · <a href="prompts/tr/ctv-0540.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-87"></a><a href="prompts/tr/ctv-0346.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0346-1-e630cc4227f6dc1a.webp" alt="45 saniyelik dinamik grafikler ve genel uyarı sözcükleri" width="100%"></a><br><a href="https://x.com/IamEmily2050/status/2111381391246320012"><b>45 saniyelik dinamik grafikler ve genel uyarı sözcükleri</b></a><br><sub><a href="https://x.com/IamEmily2050">@IamEmily2050</a> · <a href="prompts/tr/ctv-0346.md">İstem</a></sub></td>
+<td width="33%" valign="top"><a id="case-88"></a><a href="prompts/tr/ctv-0567.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0567-1-02634d9e0b69a0a0.webp" alt="Küçük animasyonlu vurgulara sahip, kodla boyanmış görüntüler" width="100%"></a><br><a href="https://x.com/chetaslua/status/2119981510199808368"><b>Küçük animasyonlu vurgulara sahip, kodla boyanmış görüntüler</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0567.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-89"></a><a href="prompts/tr/ctv-0317.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0317-1-frame-72cbce89a9c8829e.webp" alt="Antigravity CLI&#x27;nin SVG&#x27;ye referans videosu" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2110250886706712728"><b>Antigravity CLI&#x27;nin SVG&#x27;ye referans videosu</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="prompts/tr/ctv-0317.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-90"></a><a href="prompts/tr/ctv-0606.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0606-1-1525aa3cfae97924.webp" alt="Katana&#x27;da üç boyutlu hareketli grafikler" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108423513480876234"><b>Katana&#x27;da üç boyutlu hareketli grafikler</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0606.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-91"></a><a href="prompts/tr/ctv-0052.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0052-1-105ea631878bf415.webp" alt="After Effects&#x27;te özel efektler ve hareketli grafikler oluşturun" width="100%"></a><br><a href="https://x.com/icreatelife/status/2096261585249370516"><b>After Effects&#x27;te özel efektler ve hareketli grafikler oluşturun</b></a><br><sub><a href="https://x.com/icreatelife">@icreatelife</a> · <a href="prompts/tr/ctv-0052.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-92"></a><a href="prompts/tr/ctv-0292.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0292-1-058e1fad33e3f96f.webp" alt="Manhattan fotoğrafı yağlı boyayı kodlamak için" width="100%"></a><br><a href="https://x.com/_philschmid/status/2110064538569560107"><b>Manhattan fotoğrafı yağlı boyayı kodlamak için</b></a><br><sub><a href="https://x.com/_philschmid">@_philschmid</a> · <a href="prompts/tr/ctv-0292.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-93"></a><a href="prompts/tr/ctv-0283.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0283-1-76c33e60a4977aba.webp" alt="SVG Model tercihi hiciv animasyonu" width="100%"></a><br><a href="https://x.com/HarshithLucky3/status/2110050746700116479"><b>SVG Model tercihi hiciv animasyonu</b></a><br><sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · <a href="prompts/tr/ctv-0283.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-94"></a><a href="prompts/tr/ctv-0576.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0576-1-frame-fef06fd2132ff0db.webp" alt="Animasyonlu resim ve sentezlenmiş ses" width="100%"></a><br><a href="https://x.com/kickingkeys/status/2119945841997672698"><b>Animasyonlu resim ve sentezlenmiş ses</b></a><br><sub><a href="https://x.com/kickingkeys">@kickingkeys</a> · <a href="prompts/tr/ctv-0576.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-95"></a><a href="prompts/tr/ctv-0494.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0494-1-275184f836c04572.webp" alt="Havai fişekli piksel sanat adası" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2117693193429139965"><b>Havai fişekli piksel sanat adası</b></a><br><sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · <a href="prompts/tr/ctv-0494.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-96"></a><a href="prompts/tr/ctv-0128.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0128-1-17b8973343cbc637.webp" alt="Kara Deliğe Yolculuk animasyon sahnesi" width="100%"></a><br><a href="https://x.com/omarsar0/status/2096692234196283511"><b>Kara Deliğe Yolculuk animasyon sahnesi</b></a><br><sub><a href="https://x.com/omarsar0">@omarsar0</a> · <a href="prompts/tr/ctv-0128.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-97"></a><a href="prompts/tr/ctv-0625.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0625-1-frame-5b8b9fb58f656eff.webp" alt="Kod tabanlı bir hareket sekansını ayarlama" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108318576470089979"><b>Kod tabanlı bir hareket sekansını ayarlama</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0625.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-98"></a><a href="prompts/tr/ctv-0523.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0523-1-e06b85a7b55c6785.webp" alt="SVG olarak çizilen bisikletli bir pelikan" width="100%"></a><br><a href="https://x.com/ItsmeAjayKV/status/2116461400931565791"><b>SVG olarak çizilen bisikletli bir pelikan</b></a><br><sub><a href="https://x.com/ItsmeAjayKV">@ItsmeAjayKV</a> · <a href="prompts/tr/ctv-0523.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-99"></a><a href="prompts/tr/ctv-0617.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0617-1-845471099ed9e019.webp" alt="Claude Motion&#x27;de yapılmış kısa animasyon" width="100%"></a><br><a href="https://x.com/drewfallon12/status/2108335303102537835"><b>Claude Motion&#x27;de yapılmış kısa animasyon</b></a><br><sub><a href="https://x.com/drewfallon12">@drewfallon12</a> · <a href="prompts/tr/ctv-0617.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-100"></a><a href="prompts/tr/ctv-0558.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0558-1-frame-998ddb72f67c3944.webp" alt="SVG&#x27;de Nintendo Switch hareketi" width="100%"></a><br><a href="https://x.com/ishuagra02/status/2105779174921359470"><b>SVG&#x27;de Nintendo Switch hareketi</b></a><br><sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · <a href="prompts/tr/ctv-0558.md">İstem</a></sub></td>
+<td width="33%" valign="top"><a id="case-101"></a><a href="prompts/tr/ctv-0626.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0626-1-8a989422a1f96f69.webp" alt="Düzenlenebilir çerçevelere sahip hareketli grafik" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108318230574227524"><b>Düzenlenebilir çerçevelere sahip hareketli grafik</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0626.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-102"></a><a href="prompts/tr/ctv-0614.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0614-1-07d15d780b51c9d3.webp" alt="Tek zaman çizelgesinde oluşturma ve düzenleme" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2108346535499227448"><b>Tek zaman çizelgesinde oluşturma ve düzenleme</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0614.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-103"></a><a href="prompts/tr/ctv-0469.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0469-1-23879809a7c9dc0a.webp" alt="Ekran kontrol panelli bisiklet pelikanı" width="100%"></a><br><a href="https://x.com/leo114119/status/2113228446398877911"><b>Ekran kontrol panelli bisiklet pelikanı</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="prompts/tr/ctv-0469.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-104"></a><a href="prompts/tr/ctv-0266.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0266-1-520cbc847bc6e19c.webp" alt="SVG kredi kartı makine performans testi" width="100%"></a><br><a href="https://x.com/mirochill/status/2106431107516514517"><b>SVG kredi kartı makine performans testi</b></a><br><sub><a href="https://x.com/mirochill">@mirochill</a> · <a href="prompts/tr/ctv-0266.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-105"></a><a href="prompts/tr/ctv-0399.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0399-1-8e905c8cf6259777.webp" alt="Gemini Carbon ve Flash ile programlanmış animasyon" width="100%"></a><br><a href="https://x.com/AnikaCodes/status/2116055328005685507"><b>Gemini Carbon ve Flash ile programlanmış animasyon</b></a><br><sub><a href="https://x.com/AnikaCodes">@AnikaCodes</a> · <a href="prompts/tr/ctv-0399.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-106"></a><a href="prompts/tr/ctv-0281.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0281-1-b735f8634b79fd7d.webp" alt="Devin SVG Pelikan Sürüşü" width="100%"></a><br><a href="https://x.com/LiuweijiaVip/status/2110048380412199047"><b>Devin SVG Pelikan Sürüşü</b></a><br><sub><a href="https://x.com/LiuweijiaVip">@LiuweijiaVip</a> · <a href="prompts/tr/ctv-0281.md">İstem</a></sub></td>
+<td width="33%" valign="top"><a id="case-107"></a><a href="prompts/tr/ctv-0307.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0307-1-frame-3f89de9c2f11eaee.webp" alt="SVG Pelikan Klasik Testi" width="100%"></a><br><a href="https://x.com/berryxia/status/2110153188192248026"><b>SVG Pelikan Klasik Testi</b></a><br><sub><a href="https://x.com/berryxia">@berryxia</a> · <a href="prompts/tr/ctv-0307.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-108"></a><a href="prompts/tr/ctv-0324.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0324-1-1831f523b6f95864.webp" alt="Pelican animasyonu, SVG için takım seçimi testini atlıyor" width="100%"></a><br><a href="https://x.com/GKev1n/status/2110346623847170289"><b>Pelican animasyonu, SVG için takım seçimi testini atlıyor</b></a><br><sub><a href="https://x.com/GKev1n">@GKev1n</a> · <a href="prompts/tr/ctv-0324.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-109"></a><a href="prompts/tr/ctv-0034.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0034-1-33c7f042e9c80b5c.webp" alt="Sahne videoları oluşturmak için dört fotoğraf kodlanmıştır" width="100%"></a><br><a href="https://x.com/ai_ai_ailover/status/2096175723614703738"><b>Sahne videoları oluşturmak için dört fotoğraf kodlanmıştır</b></a><br><sub><a href="https://x.com/ai_ai_ailover">@ai_ai_ailover</a> · <a href="prompts/tr/ctv-0034.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-110"></a><a href="prompts/tr/ctv-0335.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0335-1-frame-c67e99699a540493.webp" alt="HyperFrames Dinamik efektli on beş saniyelik metin yığınlama geri bildirimi" width="100%"></a><br><a href="https://x.com/SahilPanhotra/status/2110703103679115541"><b>HyperFrames Dinamik efektli on beş saniyelik metin yığınlama geri bildirimi</b></a><br><sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <a href="prompts/tr/ctv-0335.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-111"></a><a href="prompts/tr/ctv-0193.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0193-1-5eaca9aaf0889873.webp" alt="Astra, Bilgisayar Kullanımı yoluyla Rive durumu makinesi animasyonu yaratıyor" width="100%"></a><br><a href="https://x.com/dashiAIxz/status/2097152855526576253"><b>Astra, Bilgisayar Kullanımı yoluyla Rive durumu makinesi animasyonu yaratıyor</b></a><br><sub><a href="https://x.com/dashiAIxz">@dashiAIxz</a> · <a href="prompts/tr/ctv-0193.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-112"></a><a href="prompts/tr/ctv-0288.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0288-1-df85d552f66b4ed4.webp" alt="SVG JS&#x27;siz Pelikan animasyonu" width="100%"></a><br><a href="https://x.com/procesor_x/status/2110056817728369054"><b>SVG JS&#x27;siz Pelikan animasyonu</b></a><br><sub><a href="https://x.com/procesor_x">@procesor_x</a> · <a href="prompts/tr/ctv-0288.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-113"></a><a href="prompts/tr/ctv-0272.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0272-1-f4bd50e0cd80914a.webp" alt="Daisy Bell SVG Spektrumu" width="100%"></a><br><a href="https://x.com/AdamHoltererer/status/2110039082764280146"><b>Daisy Bell SVG Spektrumu</b></a><br><sub><a href="https://x.com/AdamHoltererer">@AdamHoltererer</a> · <a href="prompts/tr/ctv-0272.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-114"></a><a href="prompts/tr/ctv-0075.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0075-1-857fa79d655d5472.webp" alt="ASCII ve ikili dinamik otoportreler oluşturmak için kodu kullanın" width="100%"></a><br><a href="https://x.com/Skoorbkaz/status/2096390330597736853"><b>ASCII ve ikili dinamik otoportreler oluşturmak için kodu kullanın</b></a><br><sub><a href="https://x.com/Skoorbkaz">@Skoorbkaz</a> · <a href="prompts/tr/ctv-0075.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-115"></a><a href="prompts/tr/ctv-0068.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0068-1-492852a4eeb04362.webp" alt="Yedi katmanlı dinamik geometrik kompozisyon animasyonu" width="100%"></a><br><a href="https://x.com/0xArtix/status/2096359972724527171"><b>Yedi katmanlı dinamik geometrik kompozisyon animasyonu</b></a><br><sub><a href="https://x.com/0xArtix">@0xArtix</a> · <a href="prompts/tr/ctv-0068.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-116"></a><a href="prompts/tr/ctv-0351.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0351-1-b9341fe85796ad4e.webp" alt="Pelikan SVG oluşturma ve animasyon" width="100%"></a><br><a href="https://x.com/simonw/status/2094938927727804684"><b>Pelikan SVG oluşturma ve animasyon</b></a><br><sub><a href="https://x.com/simonw">@simonw</a> · <a href="prompts/tr/ctv-0351.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-117"></a><a href="prompts/tr/ctv-0647.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0647-1-frame-405b0097e6b3ac4d.webp" alt="Hareket halindeki bir kaligrafi makinesi" width="100%"></a><br><a href="https://x.com/lemomo_ai/status/2125250592243155013"><b>Hareket halindeki bir kaligrafi makinesi</b></a><br><sub><a href="https://x.com/lemomo_ai">@lemomo_ai</a> · <a href="prompts/tr/ctv-0647.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-118"></a><a href="prompts/tr/ctv-0655.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0655-1-7979b48a671fcaff.webp" alt="Tek dosyalı müzik animasyonu" width="100%"></a><br><a href="https://x.com/notjazii/status/2125517704031621562"><b>Tek dosyalı müzik animasyonu</b></a><br><sub><a href="https://x.com/notjazii">@notjazii</a> · <a href="prompts/tr/ctv-0655.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-119"></a><a href="prompts/tr/ctv-0657.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0657-1-frame-5cbbe7d899088334.webp" alt="Koşan bir inek animasyon testi" width="100%"></a><br><a href="https://x.com/GKev1n/status/2125159991808061883"><b>Koşan bir inek animasyon testi</b></a><br><sub><a href="https://x.com/GKev1n">@GKev1n</a> · <a href="prompts/tr/ctv-0657.md">Demo</a></sub></td>
+</tr>
+</table>
 
-<a id="case-18"></a>
-### Örnek 18: [nokta baskı tarzı denizanası, deniz feneri, yüzük](https://x.com/kevin_t_ngo/status/2099477219877978289) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**Opus 5 her kareyi JavaScript kullanarak çizdi.**
-
-<a href="https://x.com/kevin_t_ngo/status/2099477219877978289"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0662-1-frame-68203d42dbb03436.webp" alt="Önizleme · nokta baskı tarzı denizanası, deniz feneri, yüzük" width="520"></a>
-
-- Bildirilen modeller · Opus 5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 4,845 beğeniler
-
-Type: Demo | Date: 2026-09-14
-
----
-
-<a id="case-19"></a>
-### Örnek 19: [Kod Boyama Portföyü](https://x.com/kickingkeys/status/2110037855452180633) (yazan [@kickingkeys](https://x.com/kickingkeys))
-
-**Video örnekleme gözlemi Lavabodaki kabarcıklar ve kasedeki renkli resimler gibi görsel çalışmaları kodlayın.**
-
-Google AI Studio'nun belirli parametreleri ve tam adımları orijinal metne tabidir. Bilinmeyen kısımlar doldurulmayacaktır.
-
-<a href="https://x.com/kickingkeys/status/2110037855452180633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0271-1-27dc949cccd98b87.webp" alt="Önizleme · Kod Boyama Portföyü" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 2,453 beğeniler, 165,939 görüntülemeler
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-20"></a>
-### Örnek 20: [12 sanat tarzı ile animasyon yapan bir kedi](https://x.com/Voxyz_ai/status/2109690569563746755) (yazan [@Voxyz_ai](https://x.com/Voxyz_ai))
-
-**Yaratıcı, Huashu-art-motion becerisi ile yapılan Opus 5.5 hareket çalışmasını paylaşıyor.**
-
-<a href="https://x.com/Voxyz_ai/status/2109690569563746755"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0665-1-fcd3915995f1317a.webp" alt="Önizleme · 12 sanat tarzı ile animasyon yapan bir kedi" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 2,121 beğeniler
-
-Type: Demo | Date: 2026-10-12
-
----
-
-<a id="case-21"></a>
-### Örnek 21: [Görünür animasyon kontrolü ile parçacık çubuk](https://x.com/ann_nnng/status/2091753971761430717) (yazan [@ann_nnng](https://x.com/ann_nnng))
-
-**Poster, Claude'u p5.js nokta yerleştirme tekniğini tanımlamak için kullandıklarını ve daha sonra ayrı bir çubuk animasyonu yaptılar.**
-
-<a href="https://x.com/ann_nnng/status/2091753971761430717"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0666-1-8081bb0c1befe473.webp" alt="Önizleme · Görünür animasyon kontrolü ile parçacık çubuk" width="520"></a>
-
-- Araçlar · p5.js
-- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 1,876 beğeniler
-
-Type: Demo | Date: 2026-08-24
-
----
-
-<a id="case-22"></a>
-### Örnek 22: [Çizgi çiziminden deniz manzarasının yağlıboya resmine adım adım](https://x.com/strawhatsu4/status/2102457111787745405) (yazan [@strawhatsu4](https://x.com/strawhatsu4))
-
-**Opus 5.5, JavaScript'deki her kareyi çizdi.**
-
-<a href="https://x.com/strawhatsu4/status/2102457111787745405"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0668-1-frame-ebb5a5c0e3bc3629.webp" alt="Önizleme · Çizgi çiziminden deniz manzarasının yağlıboya resmine adım adım" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 1,516 beğeniler
-
-Type: Demo | Date: 2026-09-22
-
----
+<a id="code-film"></a>
 
 ## 🎬 Kodla işlenmiş anlatım kısaları
 
-[Kategori galerisini aç](gallery/tr/06-code-film.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-23"></a><a href="prompts/tr/ctv-0661.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="JavaScript&#x27;de bir meyve sineğinin hayatı" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><b>JavaScript&#x27;de bir meyve sineğinin hayatı</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/tr/ctv-0661.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-24"></a><a href="prompts/tr/ctv-0663.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="Kağıttan kolaj kasabası bir soru soruyor" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><b>Kağıttan kolaj kasabası bir soru soruyor</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/tr/ctv-0663.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-25"></a><a href="prompts/tr/ctv-0001.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Blender Arka oda kısa filmi" width="100%"></a><br><a href="https://x.com/duncantrussell/status/2096003511104508411"><b>Blender Arka oda kısa filmi</b></a><br><sub><a href="https://x.com/duncantrussell">@duncantrussell</a> · <a href="prompts/tr/ctv-0001.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-26"></a><a href="prompts/tr/ctv-0512.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="Tamamen kodla oluşturulmuş kısa bir anlatım" width="100%"></a><br><a href="https://x.com/chetaslua/status/2117169796290916732"><b>Tamamen kodla oluşturulmuş kısa bir anlatım</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0512.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-27"></a><a href="prompts/tr/ctv-0664.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="Piyano çalan bir yaratık ve kara bir kedi" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><b>Piyano çalan bir yaratık ve kara bir kedi</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/tr/ctv-0664.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-120"></a><a href="prompts/tr/ctv-0533.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0533-1-485aec167e07c68c.webp" alt="İnsanlığın ilerlemesi ve önümüzdeki 30 yıl" width="100%"></a><br><a href="https://x.com/imjustnewatai/status/2106081142143168580"><b>İnsanlığın ilerlemesi ve önümüzdeki 30 yıl</b></a><br><sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · <a href="prompts/tr/ctv-0533.md">İstem</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-121"></a><a href="prompts/tr/ctv-0660.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0660-1-70e3521f980e99f5.webp" alt="Dinozorların pastel boya tarihi" width="100%"></a><br><a href="https://x.com/kevin_t_ngo/status/2104638743634391408"><b>Dinozorların pastel boya tarihi</b></a><br><sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · <a href="prompts/tr/ctv-0660.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-122"></a><a href="prompts/tr/ctv-0488.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0488-1-frame-129eaf5067c72f82.webp" alt="Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon" width="100%"></a><br><a href="https://x.com/0xMovez/status/2117987052419428576"><b>Temsilci ekipleri tarafından hazırlanan 83 saniyelik kısa animasyon</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/tr/ctv-0488.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-123"></a><a href="prompts/tr/ctv-0504.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0504-1-fa9ff2ba4421c2a4.webp" alt="Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses" width="100%"></a><br><a href="https://x.com/chetaslua/status/2117224839010459987"><b>Tilkiler, kağıttan kuşlar ve Python ile yazılmış ses</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0504.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-124"></a><a href="prompts/tr/ctv-0547.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0547-1-frame-6ecd8d88acb1b1a2.webp" alt="Hayali bir Sarılma Yüzü olayı" width="100%"></a><br><a href="https://x.com/chetaslua/status/2105884276864782557"><b>Hayali bir Sarılma Yüzü olayı</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0547.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-125"></a><a href="prompts/tr/ctv-0479.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0479-1-1353f3839646a8c6.webp" alt="Dev bir robot meteor yakalıyor" width="100%"></a><br><a href="https://x.com/seeconvm/status/2119052317227987018"><b>Dev bir robot meteor yakalıyor</b></a><br><sub><a href="https://x.com/seeconvm">@seeconvm</a> · <a href="prompts/tr/ctv-0479.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-126"></a><a href="prompts/tr/ctv-0493.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0493-1-frame-074fbc1fd99b6d9f.webp" alt="Bir HTML oluşturucuda 42 saniyelik animasyon" width="100%"></a><br><a href="https://x.com/0xMovez/status/2117700681867903169"><b>Bir HTML oluşturucuda 42 saniyelik animasyon</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/tr/ctv-0493.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-127"></a><a href="prompts/tr/ctv-0486.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0486-1-2e1f83164dedf913.webp" alt="JavaScript ve Python ile birleştirilmiş kısa bir model" width="100%"></a><br><a href="https://x.com/devteamdrew/status/2118008142403649662"><b>JavaScript ve Python ile birleştirilmiş kısa bir model</b></a><br><sub><a href="https://x.com/devteamdrew">@devteamdrew</a> · <a href="prompts/tr/ctv-0486.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-128"></a><a href="prompts/tr/ctv-0566.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0566-1-1e14d0e2bacdd279.webp" alt="İki dakikalık kısa Three.js&#x27;de sekiz dünya" width="100%"></a><br><a href="https://x.com/0xMovez/status/2121001440470577157"><b>İki dakikalık kısa Three.js&#x27;de sekiz dünya</b></a><br><sub><a href="https://x.com/0xMovez">@0xMovez</a> · <a href="prompts/tr/ctv-0566.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-129"></a><a href="prompts/tr/ctv-0541.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0541-1-5875d5c58bb310b4.webp" alt="Kodla işlenmiş bir medeniyet tarihi" width="100%"></a><br><a href="https://x.com/ziwenxu_/status/2105983571848741045"><b>Kodla işlenmiş bir medeniyet tarihi</b></a><br><sub><a href="https://x.com/ziwenxu_">@ziwenxu_</a> · <a href="prompts/tr/ctv-0541.md">İstem</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-130"></a><a href="prompts/tr/ctv-0568.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0568-1-5b3c8abca44b9b8b.webp" alt="Bilimin sinematik tarihi" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2119974354260013293"><b>Bilimin sinematik tarihi</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/tr/ctv-0568.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-131"></a><a href="prompts/tr/ctv-0474.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0474-1-87ebf04134e9270c.webp" alt="Three.js&#x27;de oluşturulan anime tarzı aksiyon" width="100%"></a><br><a href="https://x.com/anstapnever/status/2119772039037014524"><b>Three.js&#x27;de oluşturulan anime tarzı aksiyon</b></a><br><sub><a href="https://x.com/anstapnever">@anstapnever</a> · <a href="prompts/tr/ctv-0474.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-132"></a><a href="prompts/tr/ctv-0496.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0496-1-65974bde594a5750.webp" alt="Otomatik bir kuş hayat buluyor" width="100%"></a><br><a href="https://x.com/camperaigg/status/2117666378174050352"><b>Otomatik bir kuş hayat buluyor</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/tr/ctv-0496.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-133"></a><a href="prompts/tr/ctv-0536.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0536-1-frame-1c811be80cbe7992.webp" alt="Prosedürel sahnelerde insanlık tarihi" width="100%"></a><br><a href="https://x.com/blueemi99/status/2106041578204655748"><b>Prosedürel sahnelerde insanlık tarihi</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="prompts/tr/ctv-0536.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-134"></a><a href="prompts/tr/ctv-0586.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0586-1-f2ec8ccce8581afb.webp" alt="Bombay pazarında altı çekim" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2119918834841010320"><b>Bombay pazarında altı çekim</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0586.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-135"></a><a href="prompts/tr/ctv-0492.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0492-1-d79ec8e00595a4ef.webp" alt="Çubuk figürlü kısa darbe çerçeveleri" width="100%"></a><br><a href="https://x.com/camperaigg/status/2117717189059026969"><b>Çubuk figürlü kısa darbe çerçeveleri</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/tr/ctv-0492.md">İstem</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-136"></a><a href="prompts/tr/ctv-0594.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0594-1-c68269fbe5661952.webp" alt="Ayrı planlama ve uygulamayla pençe kısa" width="100%"></a><br><a href="https://x.com/kloss_xyz/status/2119910613828980846"><b>Ayrı planlama ve uygulamayla pençe kısa</b></a><br><sub><a href="https://x.com/kloss_xyz">@kloss_xyz</a> · <a href="prompts/tr/ctv-0594.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-137"></a><a href="prompts/tr/ctv-0094.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0094-1-430bbd5f511bbf94.webp" alt="Terkedilmiş Şehirdeki Son Tren&#x27;in kısa filmini oluşturmak için Blender&#x27;yi kullanın" width="100%"></a><br><a href="https://x.com/pankajkumar_dev/status/2096523790884987199"><b>Terkedilmiş Şehirdeki Son Tren&#x27;in kısa filmini oluşturmak için Blender&#x27;yi kullanın</b></a><br><sub><a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · <a href="prompts/tr/ctv-0094.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-138"></a><a href="prompts/tr/ctv-0074.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0074-1-e5b02c45f4c58d7f.webp" alt="Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin" width="100%"></a><br><a href="https://x.com/Firisis_/status/2096389164279214456"><b>Japonya seyahat fotoğraflarını Remotion videoları halinde düzenleyin</b></a><br><sub><a href="https://x.com/Firisis_">@Firisis_</a> · <a href="prompts/tr/ctv-0074.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-139"></a><a href="prompts/tr/ctv-0003.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0003-1-frame-f2151b2b7ce270fa.webp" alt="Brittany sokak sahnesi kısa filmi" width="100%"></a><br><a href="https://x.com/thomas_guilcher/status/2095845691373351276"><b>Brittany sokak sahnesi kısa filmi</b></a><br><sub><a href="https://x.com/thomas_guilcher">@thomas_guilcher</a> · <a href="prompts/tr/ctv-0003.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-140"></a><a href="prompts/tr/ctv-0642.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0642-1-7f66fb04ef805a49.webp" alt="Three.js&#x27;de Çay Gezisi" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125253343480275008"><b>Three.js&#x27;de Çay Gezisi</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0642.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-141"></a><a href="prompts/tr/ctv-0649.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0649-1-6767f189310a7e4e.webp" alt="Kodla oluşturulmuş kısa anime" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125331978891461023"><b>Kodla oluşturulmuş kısa anime</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0649.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-142"></a><a href="prompts/tr/ctv-0656.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp" alt="Voksellerle New York&#x27;un dört yüzyılı" width="100%"></a><br><a href="https://x.com/LeeLinAI123/status/2125362983278682164"><b>Voksellerle New York&#x27;un dört yüzyılı</b></a><br><sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · <a href="prompts/tr/ctv-0656.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-23"></a>
-### Örnek 23: [JavaScript'de bir meyve sineğinin hayatı](https://x.com/kevin_t_ngo/status/2099858454043349342) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**Kısa filmde baskı benzeri bir işlem kullanılıyor.**
-
-Yazar Opus 5'e atıfta bulunuyor ve her karenin JavaScript'de çizildiğini söylüyor.
-
-<a href="https://x.com/kevin_t_ngo/status/2099858454043349342"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0661-1-4add765832420624.webp" alt="Önizleme · JavaScript&#x27;de bir meyve sineğinin hayatı" width="520"></a>
-
-- Bildirilen modeller · Opus 5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 6,837 beğeniler
-
-Type: Demo | Date: 2026-09-15
-
----
-
-<a id="case-24"></a>
-### Örnek 24: [Kağıttan kolaj kasabası bir soru soruyor](https://x.com/kevin_t_ngo/status/2102437977435893771) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**Kısa film, kağıttan kesilmiş bir kasabayı canlandırmak için JavaScript'yi kullanıyor.**
-
-Bir kızın sorusu hikayeyi diğer karakterlerin isteklerinden ayırır.
-
-<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0663-1-824f34ed6fbb668d.webp" alt="Önizleme · Kağıttan kolaj kasabası bir soru soruyor" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 6,186 beğeniler
-
-Type: Demo | Date: 2026-09-22
-
----
-
-<a id="case-25"></a>
-### Örnek 25: [Blender Arka oda kısa filmi](https://x.com/duncantrussell/status/2096003511104508411) (yazan [@duncantrussell](https://x.com/duncantrussell))
-
-**Blender Arka oda kısa filmi.**
-
-Sahne oluşturma, VHS efektleri, ses efektleri. Yaklaşık 5 istem. Üretimi 30 dakika, ihracatı 20 dakika. Yazar açıkça Blender için render alıyor. Vincent video modelinin doğrudan bir çıktısı değildir.
-
-<a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0001-1-030a9fd5b3d1770e.webp" alt="Önizleme · Blender Arka oda kısa filmi" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Blender
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 5,143 beğeniler, 2,158,261 görüntülemeler
-
-Type: Demo | Date: 2026-09-04
-
----
-
-<a id="case-26"></a>
-### Örnek 26: [Tamamen kodla oluşturulmuş kısa bir anlatım](https://x.com/chetaslua/status/2117169796290916732) (yazan [@chetaslua](https://x.com/chetaslua))
-
-**Oluşturucu, resimleri Fable 5.5 ile ilişkilendirir ve tek bir istemi bildirir.**
-
-Kaynak, diğer çalıştırmaların onu yeniden ürettiğini kanıtlamıyor.
-
-<a href="https://x.com/chetaslua/status/2117169796290916732"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0512-1-frame-30b46db05197ad6b.webp" alt="Önizleme · Tamamen kodla oluşturulmuş kısa bir anlatım" width="520"></a>
-
-- Bildirilen modeller · Fable 5.5, Fable 5.1, Opus 5.5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-02) · 3,692 beğeniler, 406,661 görüntülemeler
-
-Type: Demo | Date: 2026-11-02
-
----
-
-<a id="case-27"></a>
-### Örnek 27: [Piyano çalan bir yaratık ve kara bir kedi](https://x.com/kevin_t_ngo/status/2103482164193165711) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
-
-**Yaratıcı, piyano parçasını besteleme konusunda Opus 5.5'ye güvenir ve animasyonu çizmek için JavaScript'yi kullanır.**
-
-<a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0664-1-2a0ced2a77cfa991.webp" alt="Önizleme · Piyano çalan bir yaratık ve kara bir kedi" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-09) · 3,110 beğeniler
-
-Type: Demo | Date: 2026-09-25
-
----
+<a id="3d-render"></a>
 
 ## 🧊 3D ve Blender görselleri
 
-[Kategori galerisini aç](gallery/tr/07-3d-render.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-28"></a><a href="prompts/tr/ctv-0291.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="Pixel CAD, patlamış bir film haline geldi" width="100%"></a><br><a href="https://x.com/sundarpichai/status/2110059840957768027"><b>Pixel CAD, patlamış bir film haline geldi</b></a><br><sub><a href="https://x.com/sundarpichai">@sundarpichai</a> · <a href="prompts/tr/ctv-0291.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-29"></a><a href="prompts/tr/ctv-0134.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt=", 3D lazer kart üretimini bir Beceri olarak paketliyor" width="100%"></a><br><a href="https://x.com/everettfish0408/status/2096765359282061544"><b>, 3D lazer kart üretimini bir Beceri olarak paketliyor</b></a><br><sub><a href="https://x.com/everettfish0408">@everettfish0408</a> · <a href="prompts/tr/ctv-0134.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-30"></a><a href="prompts/tr/ctv-0480.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="Bir ışık bolt üzerinde bir kamera sürüş" width="100%"></a><br><a href="https://x.com/camperaigg/status/2119052253982306393"><b>Bir ışık bolt üzerinde bir kamera sürüş</b></a><br><sub><a href="https://x.com/camperaigg">@camperaigg</a> · <a href="prompts/tr/ctv-0480.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-31"></a><a href="prompts/tr/ctv-0289.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="Cep Telefonu Kontrolü Argon Tenisi" width="100%"></a><br><a href="https://x.com/ammaar/status/2110057926799073462"><b>Cep Telefonu Kontrolü Argon Tenisi</b></a><br><sub><a href="https://x.com/ammaar">@ammaar</a> · <a href="prompts/tr/ctv-0289.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-32"></a><a href="prompts/tr/ctv-0332.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="saf Python gün ışığı kitaplığı" width="100%"></a><br><a href="https://x.com/Google/status/2110525636884259180"><b>saf Python gün ışığı kitaplığı</b></a><br><sub><a href="https://x.com/Google">@Google</a> · <a href="prompts/tr/ctv-0332.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-143"></a><a href="prompts/tr/ctv-0572.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0572-1-frame-15c8444f8c1b02f4.webp" alt="Fable 5.2, Blender&#x27;de bir Bugatti Tourbillon üretti" width="100%"></a><br><a href="https://x.com/xikhar/status/2119966147328299284"><b>Fable 5.2, Blender&#x27;de bir Bugatti Tourbillon üretti</b></a><br><sub><a href="https://x.com/xikhar">@xikhar</a> · <a href="prompts/tr/ctv-0572.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-144"></a><a href="prompts/tr/ctv-0198.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0198-1-f498743f6ce6ab2c.webp" alt="Blender&#x27;da yeniden inşa edilen bir yaz saray bayrağı" width="100%"></a><br><a href="https://x.com/Saccc_c/status/2097225315089256814"><b>Blender&#x27;da yeniden inşa edilen bir yaz saray bayrağı</b></a><br><sub><a href="https://x.com/Saccc_c">@Saccc_c</a> · <a href="prompts/tr/ctv-0198.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-145"></a><a href="prompts/tr/ctv-0008.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0008-1-55c9b6aa5c7a3ddb.webp" alt="Blender Kale ve Video" width="100%"></a><br><a href="https://x.com/nemumusitocha/status/2095989696094720158"><b>Blender Kale ve Video</b></a><br><sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · <a href="prompts/tr/ctv-0008.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-146"></a><a href="prompts/tr/ctv-0460.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0460-1-db3d880cd20d51a9.webp" alt="Changi Havaalanı Sahnesi" width="100%"></a><br><a href="https://x.com/crystalsssup/status/2113698280991580577"><b>Changi Havaalanı Sahnesi</b></a><br><sub><a href="https://x.com/crystalsssup">@crystalsssup</a> · <a href="prompts/tr/ctv-0460.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-147"></a><a href="prompts/tr/ctv-0378.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0378-1-c5d033f3a72efa4d.webp" alt="Blender ve Three.js ile oluşturulmuş kısa bir ürün" width="100%"></a><br><a href="https://x.com/superalesha/status/2111411889217651196"><b>Blender ve Three.js ile oluşturulmuş kısa bir ürün</b></a><br><sub><a href="https://x.com/superalesha">@superalesha</a> · <a href="prompts/tr/ctv-0378.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-148"></a><a href="prompts/tr/ctv-0058.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0058-1-7e4d79331854a374.webp" alt="Tuğlalar tasarlamak ve 4K videoyu işlemek için Bricklink Studio&#x27;yu kullanın" width="100%"></a><br><a href="https://x.com/dkundel/status/2096297005924729240"><b>Tuğlalar tasarlamak ve 4K videoyu işlemek için Bricklink Studio&#x27;yu kullanın</b></a><br><sub><a href="https://x.com/dkundel">@dkundel</a> · <a href="prompts/tr/ctv-0058.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-149"></a><a href="prompts/tr/ctv-0097.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0097-1-27e72ae341618536.webp" alt="Tac Mahal sahnesinin Blender ile işlenmesi" width="100%"></a><br><a href="https://x.com/senthilnayagam/status/2096543077917986823"><b>Tac Mahal sahnesinin Blender ile işlenmesi</b></a><br><sub><a href="https://x.com/senthilnayagam">@senthilnayagam</a> · <a href="prompts/tr/ctv-0097.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-150"></a><a href="prompts/tr/ctv-0187.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0187-1-1ba2c4c0dd9418e7.webp" alt="Notre Dame&#x27;ı 22.874 yapı taşıyla yeniden inşa etmek" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097116143022669928"><b>Notre Dame&#x27;ı 22.874 yapı taşıyla yeniden inşa etmek</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/tr/ctv-0187.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-151"></a><a href="prompts/tr/ctv-0371.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0371-1-1cd8ab6bdaeacec6.webp" alt="Blender&#x27;de 32 saniyelik roket sahnesi" width="100%"></a><br><a href="https://x.com/superalesha/status/2111807210976379052"><b>Blender&#x27;de 32 saniyelik roket sahnesi</b></a><br><sub><a href="https://x.com/superalesha">@superalesha</a> · <a href="prompts/tr/ctv-0371.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-152"></a><a href="prompts/tr/ctv-0311.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0311-1-3e8a694c61906a85.webp" alt="Fusion Blender Kurumsal uzay gemisi" width="100%"></a><br><a href="https://x.com/DeryaTR_/status/2110166300622471434"><b>Fusion Blender Kurumsal uzay gemisi</b></a><br><sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · <a href="prompts/tr/ctv-0311.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-153"></a><a href="prompts/tr/ctv-0183.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0183-1-9837208486b0e798.webp" alt="Fotoğraf ve videolara dayalı olarak Blender&#x27;deki OP-XY&#x27;yi yeniden yapılandırır ve canlandırır" width="100%"></a><br><a href="https://x.com/mrblackstudio/status/2097082023990960277"><b>Fotoğraf ve videolara dayalı olarak Blender&#x27;deki OP-XY&#x27;yi yeniden yapılandırır ve canlandırır</b></a><br><sub><a href="https://x.com/mrblackstudio">@mrblackstudio</a> · <a href="prompts/tr/ctv-0183.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-154"></a><a href="prompts/tr/ctv-0244.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0244-1-frame-2b92ba3783383ffe.webp" alt="GPT-6 Astra ile videoyu Three.js sahnesinde yeniden oluşturun" width="100%"></a><br><a href="https://x.com/henry19840301/status/2097588270171660321"><b>GPT-6 Astra ile videoyu Three.js sahnesinde yeniden oluşturun</b></a><br><sub><a href="https://x.com/henry19840301">@henry19840301</a> · <a href="prompts/tr/ctv-0244.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-155"></a><a href="prompts/tr/ctv-0588.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0588-1-2ab7c41978b2e79e.webp" alt="Blender&#x27;de prosedürel uçak montajı" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2119918248955392431"><b>Blender&#x27;de prosedürel uçak montajı</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0588.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-156"></a><a href="prompts/tr/ctv-0095.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0095-1-12cf5d3d6f1d3c90.webp" alt="Video karakterlerini ve ortamlarını Blender animasyonlarına yeniden yapılandırır" width="100%"></a><br><a href="https://x.com/IsekaiBardGuild/status/2096526691674054700"><b>Video karakterlerini ve ortamlarını Blender animasyonlarına yeniden yapılandırır</b></a><br><sub><a href="https://x.com/IsekaiBardGuild">@IsekaiBardGuild</a> · <a href="prompts/tr/ctv-0095.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-157"></a><a href="prompts/tr/ctv-0119.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0119-1-ae44df89a5255947.webp" alt="Gerilim dolu kısa film The Last Second&#x27;ın beş çekimlik storyboard&#x27;unu kontrol etmek için dinamik beyaz modelleri kullanın" width="100%"></a><br><a href="https://x.com/YuanA41755085/status/2096632198539710721"><b>Gerilim dolu kısa film The Last Second&#x27;ın beş çekimlik storyboard&#x27;unu kontrol etmek için dinamik beyaz modelleri kullanın</b></a><br><sub><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · <a href="prompts/tr/ctv-0119.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-158"></a><a href="prompts/tr/ctv-0194.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0194-1-397de0c45141e21f.webp" alt="Çiçek evinin patlama görünümü animasyonunu oluşturmak için Blender MCP&#x27;yi kullanın" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097153139795468365"><b>Çiçek evinin patlama görünümü animasyonunu oluşturmak için Blender MCP&#x27;yi kullanın</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/tr/ctv-0194.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-159"></a><a href="prompts/tr/ctv-0565.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0565-1-frame-4bfef5e38e11b3b8.webp" alt="Oyun motoru olmayan açık dünya şehir fragmanı" width="100%"></a><br><a href="https://x.com/hanghuang_/status/2121361932456427644"><b>Oyun motoru olmayan açık dünya şehir fragmanı</b></a><br><sub><a href="https://x.com/hanghuang_">@hanghuang_</a> · <a href="prompts/tr/ctv-0565.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-160"></a><a href="prompts/tr/ctv-0017.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0017-1-082f81adee6d2074.webp" alt="Donut modelleme ve donma düşen gösterim animasyonu" width="100%"></a><br><a href="https://x.com/op7418/status/2096077414157922681"><b>Donut modelleme ve donma düşen gösterim animasyonu</b></a><br><sub><a href="https://x.com/op7418">@op7418</a> · <a href="prompts/tr/ctv-0017.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-161"></a><a href="prompts/tr/ctv-0043.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0043-1-e8c43f4a323addd5.webp" alt="MacBook Pro modelini oluşturun ve Blender&#x27;de video oluşturun" width="100%"></a><br><a href="https://x.com/blueemi99/status/2096206007193976876"><b>MacBook Pro modelini oluşturun ve Blender&#x27;de video oluşturun</b></a><br><sub><a href="https://x.com/blueemi99">@blueemi99</a> · <a href="prompts/tr/ctv-0043.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-162"></a><a href="prompts/tr/ctv-0286.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0286-1-frame-8e453f7dbea9ceec.webp" alt="tek Python kara delik oluşturma" width="100%"></a><br><a href="https://x.com/abhinavflac/status/2110052226844791094"><b>tek Python kara delik oluşturma</b></a><br><sub><a href="https://x.com/abhinavflac">@abhinavflac</a> · <a href="prompts/tr/ctv-0286.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-163"></a><a href="prompts/tr/ctv-0164.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0164-1-bff35ccff8387989.webp" alt="Viyana&#x27;daki Aziz Stephen Katedrali&#x27;nin tarihsel verilere dayanarak yeniden inşası" width="100%"></a><br><a href="https://x.com/benedictk__/status/2097004822645837938"><b>Viyana&#x27;daki Aziz Stephen Katedrali&#x27;nin tarihsel verilere dayanarak yeniden inşası</b></a><br><sub><a href="https://x.com/benedictk__">@benedictk__</a> · <a href="prompts/tr/ctv-0164.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-164"></a><a href="prompts/tr/ctv-0306.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0306-1-7c71a2c93105f80b.webp" alt="Blender Python sesli animasyon" width="100%"></a><br><a href="https://x.com/aicreataro/status/2110148938636611865"><b>Blender Python sesli animasyon</b></a><br><sub><a href="https://x.com/aicreataro">@aicreataro</a> · <a href="prompts/tr/ctv-0306.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-165"></a><a href="prompts/tr/ctv-0172.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0172-1-f33daa96a89d518f.webp" alt="Kara delik modeli ve sinematik uçuş" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2097029957130272784"><b>Kara delik modeli ve sinematik uçuş</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0172.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-166"></a><a href="prompts/tr/ctv-0026.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0026-1-01c5cf857254ed30.webp" alt="T-rex modeli ciltleme ve animasyonu" width="100%"></a><br><a href="https://x.com/majidmanzarpour/status/2096133339329536249"><b>T-rex modeli ciltleme ve animasyonu</b></a><br><sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · <a href="prompts/tr/ctv-0026.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-167"></a><a href="prompts/tr/ctv-0030.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0030-1-frame-5be1b0b58c8294a8.webp" alt="Blender Denizde mahsur kalan bir geminin animasyonu" width="100%"></a><br><a href="https://x.com/Ananth7e/status/2096159964247277835"><b>Blender Denizde mahsur kalan bir geminin animasyonu</b></a><br><sub><a href="https://x.com/Ananth7e">@Ananth7e</a> · <a href="prompts/tr/ctv-0030.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-168"></a><a href="prompts/tr/ctv-0102.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0102-1-e97558c95a92ee0e.webp" alt="Centaur bağlama ve animasyonu başarısız oldu" width="100%"></a><br><a href="https://x.com/andrestaltz/status/2096552362802315747"><b>Centaur bağlama ve animasyonu başarısız oldu</b></a><br><sub><a href="https://x.com/andrestaltz">@andrestaltz</a> · <a href="prompts/tr/ctv-0102.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-169"></a><a href="prompts/tr/ctv-0084.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0084-1-edcab769e9a001a0.webp" alt="1025 demonte parçadan oluşan bir 3D kamera oluşturun" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096441158465683634"><b>1025 demonte parçadan oluşan bir 3D kamera oluşturun</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0084.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-170"></a><a href="prompts/tr/ctv-0312.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0312-1-f405267ed6613abc.webp" alt="Tripo Blender Feilong süreci" width="100%"></a><br><a href="https://x.com/ashen_one/status/2110192210964521388"><b>Tripo Blender Feilong süreci</b></a><br><sub><a href="https://x.com/ashen_one">@ashen_one</a> · <a href="prompts/tr/ctv-0312.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-171"></a><a href="prompts/tr/ctv-0295.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0295-1-b44af98b6281e3ec.webp" alt="Mixar Blender Uzay İstasyonu" width="100%"></a><br><a href="https://x.com/_satyam_ai/status/2110097633922662752"><b>Mixar Blender Uzay İstasyonu</b></a><br><sub><a href="https://x.com/_satyam_ai">@_satyam_ai</a> · <a href="prompts/tr/ctv-0295.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-172"></a><a href="prompts/tr/ctv-0083.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0083-1-623a64ef7eb9bd37.webp" alt="Okulda koşan fil figürlerinin animasyonunu oluşturmak için Blender&#x27;yi kullanın" width="100%"></a><br><a href="https://x.com/Yuupapa_free/status/2096432585111216201"><b>Okulda koşan fil figürlerinin animasyonunu oluşturmak için Blender&#x27;yi kullanın</b></a><br><sub><a href="https://x.com/Yuupapa_free">@Yuupapa_free</a> · <a href="prompts/tr/ctv-0083.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-173"></a><a href="prompts/tr/ctv-0029.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0029-1-ff32ca6d786bf6e2.webp" alt="kahve dükkanı fotoğrafını Blender dolaşımına aktarın" width="100%"></a><br><a href="https://x.com/harrisonitsme/status/2096143359505269079"><b>kahve dükkanı fotoğrafını Blender dolaşımına aktarın</b></a><br><sub><a href="https://x.com/harrisonitsme">@harrisonitsme</a> · <a href="prompts/tr/ctv-0029.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-174"></a><a href="prompts/tr/ctv-0126.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0126-1-dcb4b9a0b239fcae.webp" alt=", temel ağdan hileli sopaya kadar Blender sürecini gösteriyor" width="100%"></a><br><a href="https://x.com/Asteri_eth/status/2096667808494989579"><b>, temel ağdan hileli sopaya kadar Blender sürecini gösteriyor</b></a><br><sub><a href="https://x.com/Asteri_eth">@Asteri_eth</a> · <a href="prompts/tr/ctv-0126.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-175"></a><a href="prompts/tr/ctv-0140.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0140-1-313dd2faeccdba83.webp" alt="Taiga karakter çizimlerini 3D videolara dönüştürün ve üretim sürecini kaydedin" width="100%"></a><br><a href="https://x.com/taiga_aii/status/2096856029657268545"><b>Taiga karakter çizimlerini 3D videolara dönüştürün ve üretim sürecini kaydedin</b></a><br><sub><a href="https://x.com/taiga_aii">@taiga_aii</a> · <a href="prompts/tr/ctv-0140.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-176"></a><a href="prompts/tr/ctv-0082.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0082-1-41562f8493c67ffc.webp" alt="Blender&#x27;de Strandbeest tarzı bir mekanik yürüme yapısı oluşturun" width="100%"></a><br><a href="https://x.com/aiclass_g2/status/2096432472695418931"><b>Blender&#x27;de Strandbeest tarzı bir mekanik yürüme yapısı oluşturun</b></a><br><sub><a href="https://x.com/aiclass_g2">@aiclass_g2</a> · <a href="prompts/tr/ctv-0082.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-177"></a><a href="prompts/tr/ctv-0199.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0199-1-ad74ccbb36d26d4b.webp" alt="Renoise ile birleştirilen 3D sahne ve soundtrack" width="100%"></a><br><a href="https://x.com/renoiseai/status/2097250512030892290"><b>Renoise ile birleştirilen 3D sahne ve soundtrack</b></a><br><sub><a href="https://x.com/renoiseai">@renoiseai</a> · <a href="prompts/tr/ctv-0199.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-178"></a><a href="prompts/tr/ctv-0234.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0234-1-fd407aa030bb4880.webp" alt="Fotoğraflardan dans edilebilir 3D karakterler yaratın" width="100%"></a><br><a href="https://x.com/SoyKokii/status/2097451599119749543"><b>Fotoğraflardan dans edilebilir 3D karakterler yaratın</b></a><br><sub><a href="https://x.com/SoyKokii">@SoyKokii</a> · <a href="prompts/tr/ctv-0234.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-179"></a><a href="prompts/tr/ctv-0349.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0349-1-5bfaf5bcc403379e.webp" alt="Parti fotoğraflarından ev turu videosuna" width="100%"></a><br><a href="https://x.com/alexalbert__/status/2094860187743986169"><b>Parti fotoğraflarından ev turu videosuna</b></a><br><sub><a href="https://x.com/alexalbert__">@alexalbert__</a> · <a href="prompts/tr/ctv-0349.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-180"></a><a href="prompts/tr/ctv-0643.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0643-1-2204379e384df358.webp" alt="Phoenix bulutların üstünde" width="100%"></a><br><a href="https://x.com/chetaslua/status/2125226204764733481"><b>Phoenix bulutların üstünde</b></a><br><sub><a href="https://x.com/chetaslua">@chetaslua</a> · <a href="prompts/tr/ctv-0643.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-181"></a><a href="prompts/tr/ctv-0646.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0646-1-818faba5c4c9ee96.webp" alt="Python gözlemevi animasyonu" width="100%"></a><br><a href="https://x.com/LeeLinAI123/status/2125403314221142191"><b>Python gözlemevi animasyonu</b></a><br><sub><a href="https://x.com/LeeLinAI123">@LeeLinAI123</a> · <a href="prompts/tr/ctv-0646.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-182"></a><a href="prompts/tr/ctv-0648.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0648-1-frame-7bb4f4f26dd8ddbb.webp" alt="Patlatılmış mekanik saat animasyonu" width="100%"></a><br><a href="https://x.com/lucian__03/status/2125364841858953393"><b>Patlatılmış mekanik saat animasyonu</b></a><br><sub><a href="https://x.com/lucian__03">@lucian__03</a> · <a href="prompts/tr/ctv-0648.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-183"></a><a href="prompts/tr/ctv-0650.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0650-1-f55769422a504d40.webp" alt="Buzlu dağ manzarası" width="100%"></a><br><a href="https://x.com/Mr_Salio/status/2125255537122046339"><b>Buzlu dağ manzarası</b></a><br><sub><a href="https://x.com/Mr_Salio">@Mr_Salio</a> · <a href="prompts/tr/ctv-0650.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-184"></a><a href="prompts/tr/ctv-0654.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0654-1-fb8563d836efa196.webp" alt="Saatin içindeki minyatür dünya" width="100%"></a><br><a href="https://x.com/RezAIT00/status/2125285225769164985"><b>Saatin içindeki minyatür dünya</b></a><br><sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · <a href="prompts/tr/ctv-0654.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-28"></a>
-### Örnek 28: [Pixel CAD, patlamış bir film haline geldi](https://x.com/sundarpichai/status/2110059840957768027) (yazan [@sundarpichai](https://x.com/sundarpichai))
-
-**Kaynak, Pixel CAD'den başlayarak ve animasyon, kamera koreografi, aydınlatma ve ses için Gemini 4 Argon'u kullanarak anlatıyor.**
-
-<a href="https://x.com/sundarpichai/status/2110059840957768027"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0291-1-c60841ed60fda6a6.webp" alt="Önizleme · Pixel CAD, patlamış bir film haline geldi" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · Blender
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 6,945 beğeniler, 408,549 görüntülemeler
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-29"></a>
-### Örnek 29: [, 3D lazer kart üretimini bir Beceri olarak paketliyor](https://x.com/everettfish0408/status/2096765359282061544) (yazan [@everettfish0408](https://x.com/everettfish0408))
-
-**, gerçek hayattaki veya çizgi film görüntülerini destekleyen holografik bir paralaks kart üretim aracıdır.**
-
-Görüntüleri, paralaksı, lazeri ve yanıp sönen yıldızları parçalara ayırma süreci holo-kart stüdyosunda kapsüllenmiştir.
-
-<a href="https://x.com/everettfish0408/status/2096765359282061544"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0134-1-746bfb64309630b3.webp" alt="Önizleme · , 3D lazer kart üretimini bir Beceri olarak paketliyor" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Blender
-- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 2,924 beğeniler, 277,447 görüntülemeler
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-30"></a>
-### Örnek 30: [Bir ışık bolt üzerinde bir kamera sürüş](https://x.com/camperaigg/status/2119052253982306393) (yazan [@camperaigg](https://x.com/camperaigg))
-
-**Yazar Claude Code'da bir fırtına simülasyonunu anlatıyor ve sahne için 182 dakika ve US 17.57'yi anlatıyor.**
-
-<a href="https://x.com/camperaigg/status/2119052253982306393"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0480-1-5b6e946ba03aba8c.webp" alt="Önizleme · Bir ışık bolt üzerinde bir kamera sürüş" width="520"></a>
-
-- Bildirilen modeller · Fable 5.5
-- Kaynak metriklerinin anlık görüntüsü (2026-11-14) · 2,198 beğeniler, 108,554 görüntülemeler
-
-Type: Demo | Date: 2026-11-07
-
----
-
-<a id="case-31"></a>
-### Örnek 31: [Cep Telefonu Kontrolü Argon Tenisi](https://x.com/ammaar/status/2110057926799073462) (yazan [@ammaar](https://x.com/ammaar))
-
-**Video Örnekleme Gözlemi: Büyük ekran tenis oyununu ve QR kod bağlantı talimatlarını kontrol etmek için cep telefonunu tutan gerçek kişi.**
-
-Three.js'nin spesifik parametreleri ve tam adımları orijinal metne tabidir. Bilinmeyen kısımlar doldurulmayacaktır Ev yapımı işleme hattına sahip.
-
-<a href="https://x.com/ammaar/status/2110057926799073462"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0289-1-dee2f766051013da.webp" alt="Önizleme · Cep Telefonu Kontrolü Argon Tenisi" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · Three.js
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 1,495 beğeniler, 133,148 görüntülemeler
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-32"></a>
-### Örnek 32: [saf Python gün ışığı kitaplığı](https://x.com/Google/status/2110525636884259180) (yazan [@Google](https://x.com/Google))
-
-**Google, modelin ev yapımı ışın izleme, video ve ses karıştırma araçları yazmak ve Gemini 3.8 TTS ve Lyria 3.5 yardımıyla kütüphane tanıtım videosunu tamamlamak için kullanıldığını söyledi.**
-
-<a href="https://x.com/Google/status/2110525636884259180"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0332-1-a81f17d05d6b9a94.webp" alt="Önizleme · saf Python gün ışığı kitaplığı" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Araçlar · Python
-- Varlıklar · Müzik ve ses (Python)
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 1,362 beğeniler, 177,102 görüntülemeler
-
-Type: Demo | Date: 2026-10-15
-
----
+<a id="remake"></a>
 
 ## 🔁 Reklam ve stil yeniden yapımları
 
-[Kategori galerisini aç](gallery/tr/08-remake.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-33"></a><a href="prompts/tr/ctv-0360.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="Kodla yeniden oluşturulmuş, trend olan bir animasyon" width="100%"></a><br><a href="https://x.com/alexandr_wang/status/2109904717027627374"><b>Kodla yeniden oluşturulmuş, trend olan bir animasyon</b></a><br><sub><a href="https://x.com/alexandr_wang">@alexandr_wang</a> · <a href="prompts/tr/ctv-0360.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-34"></a><a href="prompts/tr/ctv-0059.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="After Effects referans hareket rekonstrüksiyonu" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096306588978196786"><b>After Effects referans hareket rekonstrüksiyonu</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0059.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-35"></a><a href="prompts/tr/ctv-0031.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="Yatakhane fotoğrafı, döngüsel bir oda videosuna dönüşüyor" width="100%"></a><br><a href="https://x.com/rionaifantasy/status/2096163579925770671"><b>Yatakhane fotoğrafı, döngüsel bir oda videosuna dönüşüyor</b></a><br><sub><a href="https://x.com/rionaifantasy">@rionaifantasy</a> · <a href="prompts/tr/ctv-0031.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-36"></a><a href="prompts/tr/ctv-0169.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt=", Devin Jatho&#x27;nun video stilini kopyalamak için Remotion&#x27;yi kullanıyor" width="100%"></a><br><a href="https://x.com/makwanatejas170/status/2097021022574883036"><b>, Devin Jatho&#x27;nun video stilini kopyalamak için Remotion&#x27;yi kullanıyor</b></a><br><sub><a href="https://x.com/makwanatejas170">@makwanatejas170</a> · <a href="prompts/tr/ctv-0169.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-37"></a><a href="prompts/tr/ctv-0620.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="Kaydedilmiş bir düzenlemeyi hareket referansına uyarlama" width="100%"></a><br><a href="https://x.com/rewind02/status/2108325561508434397"><b>Kaydedilmiş bir düzenlemeyi hareket referansına uyarlama</b></a><br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/tr/ctv-0620.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-185"></a><a href="prompts/tr/ctv-0046.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0046-1-52079a55ab2784a9.webp" alt=", DJ tema animasyonunu yeniden oluşturmak için Codex ve Remotion&#x27;yi kullanıyor" width="100%"></a><br><a href="https://x.com/369Serena/status/2096238284351447502"><b>, DJ tema animasyonunu yeniden oluşturmak için Codex ve Remotion&#x27;yi kullanıyor</b></a><br><sub><a href="https://x.com/369Serena">@369Serena</a> · <a href="prompts/tr/ctv-0046.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-186"></a><a href="prompts/tr/ctv-0098.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0098-1-cccbb6ef124de2dd.webp" alt="Canvas&#x27;ta yayınlanan videonun düzenlenebilir animasyonunu yeniden oluşturun" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096543590159880342"><b>Canvas&#x27;ta yayınlanan videonun düzenlenebilir animasyonunu yeniden oluşturun</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0098.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-187"></a><a href="prompts/tr/ctv-0048.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0048-1-frame-d96ccc6978a945f9.webp" alt=", HyperFrames Yayın Videosunda Astra&#x27;yı Yeniden Oluşturuyor" width="100%"></a><br><a href="https://x.com/WaterrrMiao/status/2096240164138004729"><b>, HyperFrames Yayın Videosunda Astra&#x27;yı Yeniden Oluşturuyor</b></a><br><sub><a href="https://x.com/WaterrrMiao">@WaterrrMiao</a> · <a href="prompts/tr/ctv-0048.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-188"></a><a href="prompts/tr/ctv-0151.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0151-1-b123771568aa2eb7.webp" alt="iPhone 17 Pro reklamını kare kare yeniden üretin ve düzenlenebilir zaman çizelgesi sunun" width="100%"></a><br><a href="https://x.com/chatcutapp/status/2096925943575330908"><b>iPhone 17 Pro reklamını kare kare yeniden üretin ve düzenlenebilir zaman çizelgesi sunun</b></a><br><sub><a href="https://x.com/chatcutapp">@chatcutapp</a> · <a href="prompts/tr/ctv-0151.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-189"></a><a href="prompts/tr/ctv-0478.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0478-1-frame-c79af28acdecc5ae.webp" alt="Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı" width="100%"></a><br><a href="https://x.com/anstapnever/status/2119082173387137034"><b>Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı</b></a><br><sub><a href="https://x.com/anstapnever">@anstapnever</a> · <a href="prompts/tr/ctv-0478.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-190"></a><a href="prompts/tr/ctv-0267.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0267-1-2949fc522b8cd3cb.webp" alt="Referans animasyonunun kod yeniden yapılandırması" width="100%"></a><br><a href="https://x.com/Inmerson/status/2107090731630244285"><b>Referans animasyonunun kod yeniden yapılandırması</b></a><br><sub><a href="https://x.com/Inmerson">@Inmerson</a> · <a href="prompts/tr/ctv-0267.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-33"></a>
-### Örnek 33: [Kodla yeniden oluşturulmuş, trend olan bir animasyon](https://x.com/alexandr_wang/status/2109904717027627374) (yazan [@alexandr_wang](https://x.com/alexandr_wang))
-
-**Yeniden yayında Muse Wonder'ın yeniden kod yapımı olduğu belirtiliyor.**
-
-Bağlantılı görüntüler ve orijinal kayıt hesabı bağımsız olarak kaydedilir.
-
-<a href="https://x.com/chetaslua/status/2109753969685983672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0360-1-c5a28a91aa730bb3.webp" alt="Önizleme · Kodla yeniden oluşturulmuş, trend olan bir animasyon" width="520"></a>
-
-- Bildirilen modeller · Muse Wonder
-- Kaynak metriklerinin anlık görüntüsü (2026-10-14) · 477 beğeniler, 60,858 görüntülemeler
-
-Type: Demo | Date: 2026-10-13
-
----
-
-<a id="case-34"></a>
-### Örnek 34: [After Effects referans hareket rekonstrüksiyonu](https://x.com/higgsfield_ai/status/2096306588978196786) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**Referans video zamanlamasına dayalı olarak şeffaf arka planlara sahip, düzenlenebilir, bağımsız kompozisyonlar oluşturur.**
-
-Video hareketini ve zamanlamasını analiz edin ve ardından öğe öğe kompozisyonlar oluşturun.
-
-<a href="https://x.com/higgsfield_ai/status/2096306588978196786"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0059-1-61ecd4d78e2626ab.webp" alt="Önizleme · After Effects referans hareket rekonstrüksiyonu" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · After Effects
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 325 beğeniler, 25,126 görüntülemeler
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-35"></a>
-### Örnek 35: [Yatakhane fotoğrafı, döngüsel bir oda videosuna dönüşüyor](https://x.com/rionaifantasy/status/2096163579925770671) (yazan [@rionaifantasy](https://x.com/rionaifantasy))
-
-**Yaratıcı, fotoğrafları referans olarak kullandı, odayı Three.js ve Blender ile oluşturdu ve ayrı bir ekran videosunu dışa aktardı.**
-
-<a href="https://x.com/rionaifantasy/status/2096163579925770671"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0031-1-891d60741aa84ca8.webp" alt="Önizleme · Yatakhane fotoğrafı, döngüsel bir oda videosuna dönüşüyor" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Three.js, Blender
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 125 beğeniler, 29,191 görüntülemeler
-
-Type: Demo | Date: 2026-09-05
-
----
-
-<a id="case-36"></a>
-### Örnek 36: [, Devin Jatho'nun video stilini kopyalamak için Remotion'yi kullanıyor](https://x.com/makwanatejas170/status/2097021022574883036) (yazan [@makwanatejas170](https://x.com/makwanatejas170))
-
-**Birkaç ipucuyla oluşturulan video stili reprodüksiyonu.**
-
-Yazar referansa yakın olduğunu ancak henüz mükemmel olmadığını söylüyor.
-
-<a href="https://x.com/makwanatejas170/status/2097021022574883036"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0169-1-0c0191b19573c2ea.webp" alt="Önizleme · , Devin Jatho&#x27;nun video stilini kopyalamak için Remotion&#x27;yi kullanıyor" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Remotion
-- Kaynak metriklerinin anlık görüntüsü (2026-09-09) · 94 beğeniler, 9,306 görüntülemeler
-
-Type: Demo | Date: 2026-09-07
-
----
-
-<a id="case-37"></a>
-### Örnek 37: [Kaydedilmiş bir düzenlemeyi hareket referansına uyarlama](https://x.com/rewind02/status/2108325561508434397) (yazan [@rewind02](https://x.com/rewind02))
-
-**Yaratıcı, referans odaklı hareket tasarımı iş akışı olarak Claude Motion ve Katana'yı gösteriyor.**
-
-<a href="https://x.com/rewind02/status/2108325561508434397"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0620-1-frame-754204f359c69704.webp" alt="Önizleme · Kaydedilmiş bir düzenlemeyi hareket referansına uyarlama" width="520"></a>
-
-- Bildirilen modeller · Claude Motion
-- Araçlar · Claude Motion, Higgsfield Katana
-
-Type: Demo | Date: 2026-10-08
-
----
+<a id="code-plus-ai-assets"></a>
 
 ## 🧩 Kodu artı oluşturulan varlıklar
 
-[Kategori galerisini aç](gallery/tr/09-code-plus-ai-assets.md)
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-38"></a><a href="prompts/tr/ctv-0254.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="Uzun biçimli bir yapay zeka reklam videosu otomasyon süreci oluşturmak için GPT-6 Astra&#x27;yi kullanın" width="100%"></a><br><a href="https://x.com/EXM7777/status/2097713112250253528"><b>Uzun biçimli bir yapay zeka reklam videosu otomasyon süreci oluşturmak için GPT-6 Astra&#x27;yi kullanın</b></a><br><sub><a href="https://x.com/EXM7777">@EXM7777</a> · <a href="prompts/tr/ctv-0254.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-39"></a><a href="prompts/tr/ctv-0127.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="Blender sahnesi H3 Max işlemeye dönüştürülür" width="100%"></a><br><a href="https://x.com/ailker/status/2096686034691952874"><b>Blender sahnesi H3 Max işlemeye dönüştürülür</b></a><br><sub><a href="https://x.com/ailker">@ailker</a> · <a href="prompts/tr/ctv-0127.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-40"></a><a href="prompts/tr/ctv-0065.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="Karakter konseptinden donanım ve animasyona kadar çok aletli üretim" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096342420543660277"><b>Karakter konseptinden donanım ve animasyona kadar çok aletli üretim</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0065.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-41"></a><a href="prompts/tr/ctv-0159.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="CapCut&#x27;ta yol tabanlı tahminler sona erdi" width="100%"></a><br><a href="https://x.com/AmControo/status/2096985316607291672"><b>CapCut&#x27;ta yol tabanlı tahminler sona erdi</b></a><br><sub><a href="https://x.com/AmControo">@AmControo</a> · <a href="prompts/tr/ctv-0159.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-42"></a><a href="prompts/tr/ctv-0419.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="Roadster ön ve üretken sonlandırma" width="100%"></a><br><a href="https://x.com/mattworkman/status/2114825275167175105"><b>Roadster ön ve üretken sonlandırma</b></a><br><sub><a href="https://x.com/mattworkman">@mattworkman</a> · <a href="prompts/tr/ctv-0419.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-191"></a><a href="prompts/tr/ctv-0113.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0113-1-e69bedb65bec9f5b.webp" alt="Seedance çekimlerini 3 boyutlu kanyon arabası önizlemesiyle sınırlandırma" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2096577565695598727"><b>Seedance çekimlerini 3 boyutlu kanyon arabası önizlemesiyle sınırlandırma</b></a><br><sub><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · <a href="prompts/tr/ctv-0113.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-192"></a><a href="prompts/tr/ctv-0175.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0175-1-e09646d1ff588c7e.webp" alt="Antik Hint krallıklarının 3 boyutlu dünyasını videoya dönüştürün" width="100%"></a><br><a href="https://x.com/karankendre/status/2097035475899064618"><b>Antik Hint krallıklarının 3 boyutlu dünyasını videoya dönüştürün</b></a><br><sub><a href="https://x.com/karankendre">@karankendre</a> · <a href="prompts/tr/ctv-0175.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-193"></a><a href="prompts/tr/ctv-0019.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0019-1-a5dd3ad70048fad5.webp" alt="Kodlanmış bir piramit Giza&#x27;nın son atışını yönlendiriyor" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096088339548115037"><b>Kodlanmış bir piramit Giza&#x27;nın son atışını yönlendiriyor</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0019.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-194"></a><a href="prompts/tr/ctv-0214.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0214-1-f6d4a9ca18b8a146.webp" alt="Blender geometrisinden Dreamina video işleme sürecine" width="100%"></a><br><a href="https://x.com/nrqa__/status/2097365909858082950"><b>Blender geometrisinden Dreamina video işleme sürecine</b></a><br><sub><a href="https://x.com/nrqa__">@nrqa__</a> · <a href="prompts/tr/ctv-0214.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-195"></a><a href="prompts/tr/ctv-0163.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0163-1-62f51bea54474b4d.webp" alt="Blender yönetmeni ve Seedance filmini WaveSpeed MCP aracılığıyla bağlayın" width="100%"></a><br><a href="https://x.com/wavespeed_ai/status/2097000693194170429"><b>Blender yönetmeni ve Seedance filmini WaveSpeed MCP aracılığıyla bağlayın</b></a><br><sub><a href="https://x.com/wavespeed_ai">@wavespeed_ai</a> · <a href="prompts/tr/ctv-0163.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-196"></a><a href="prompts/tr/ctv-0213.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0213-1-9ca96773bb44179a.webp" alt="Geometrik modelleri bitmiş filmlere dönüştürmek için Astra ve Dreamina&#x27;yı kullanın" width="100%"></a><br><a href="https://x.com/Parul_Gautam7/status/2097358081336410559"><b>Geometrik modelleri bitmiş filmlere dönüştürmek için Astra ve Dreamina&#x27;yı kullanın</b></a><br><sub><a href="https://x.com/Parul_Gautam7">@Parul_Gautam7</a> · <a href="prompts/tr/ctv-0213.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-197"></a><a href="prompts/tr/ctv-0631.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0631-1-frame-1b5c795f630ed3da.webp" alt="Kodlanmış grafiklere ve oluşturulmuş çekimlere sahip bir video içi promosyon" width="100%"></a><br><a href="https://x.com/invideoOfficial/status/2108294359854489728"><b>Kodlanmış grafiklere ve oluşturulmuş çekimlere sahip bir video içi promosyon</b></a><br><sub><a href="https://x.com/invideoOfficial">@invideoOfficial</a> · <a href="prompts/tr/ctv-0631.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-198"></a><a href="prompts/tr/ctv-0205.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0205-1-8076a4711d0c1dac.webp" alt="Tokyo sokak sahneleri ve havadan çarpışma sahneleri oluşturmak için GPT-6 Astra ve Blender&#x27;yi kullanın" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097308830627733974"><b>Tokyo sokak sahneleri ve havadan çarpışma sahneleri oluşturmak için GPT-6 Astra ve Blender&#x27;yi kullanın</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/tr/ctv-0205.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-199"></a><a href="prompts/tr/ctv-0170.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0170-1-23bc7c7d3ceb38ac.webp" alt="Canlı yayın sırasında ayrıntılı model ve blok video ön izlemesinin karşılaştırılması" width="100%"></a><br><a href="https://x.com/RealDavidIsrael/status/2097028838249079149"><b>Canlı yayın sırasında ayrıntılı model ve blok video ön izlemesinin karşılaştırılması</b></a><br><sub><a href="https://x.com/RealDavidIsrael">@RealDavidIsrael</a> · <a href="prompts/tr/ctv-0170.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-200"></a><a href="prompts/tr/ctv-0118.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0118-1-411aea633323c9c1.webp" alt=", kavisli beyaz bina modelini hindistan cevizi korusu binasına dönüştürüyor" width="100%"></a><br><a href="https://x.com/atulkumarzz/status/2096631667188457630"><b>, kavisli beyaz bina modelini hindistan cevizi korusu binasına dönüştürüyor</b></a><br><sub><a href="https://x.com/atulkumarzz">@atulkumarzz</a> · <a href="prompts/tr/ctv-0118.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-201"></a><a href="prompts/tr/ctv-0189.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0189-1-289f168d9bb928fe.webp" alt="İnsan vücudu kimyasının katmanlarında dolaşan otuz saniyelik bir video oluşturun" width="100%"></a><br><a href="https://x.com/higgsfield/status/2097126175458181151"><b>İnsan vücudu kimyasının katmanlarında dolaşan otuz saniyelik bir video oluşturun</b></a><br><sub><a href="https://x.com/higgsfield">@higgsfield</a> · <a href="prompts/tr/ctv-0189.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-202"></a><a href="prompts/tr/ctv-0196.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0196-1-3c446f6231049e83.webp" alt="Fosil verilerinden bir pterozoru geri yükleyin ve canlandırın" width="100%"></a><br><a href="https://x.com/KanaWorks_AI/status/2097190860685500769"><b>Fosil verilerinden bir pterozoru geri yükleyin ve canlandırın</b></a><br><sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · <a href="prompts/tr/ctv-0196.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-203"></a><a href="prompts/tr/ctv-0226.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0226-1-77e3a37567544403.webp" alt="Astra, yapay zekalı film yapımında alan planlamasını yönlendiriyor" width="100%"></a><br><a href="https://x.com/Marco_Exito/status/2097379633255854482"><b>Astra, yapay zekalı film yapımında alan planlamasını yönlendiriyor</b></a><br><sub><a href="https://x.com/Marco_Exito">@Marco_Exito</a> · <a href="prompts/tr/ctv-0226.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-204"></a><a href="prompts/tr/ctv-0165.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0165-1-a5b68addc62ca0e8.webp" alt="Dreamina&#x27;nın kaba modelini tam video mücadelesine kadar test edin" width="100%"></a><br><a href="https://x.com/Nozelcode/status/2097006404582457627"><b>Dreamina&#x27;nın kaba modelini tam video mücadelesine kadar test edin</b></a><br><sub><a href="https://x.com/Nozelcode">@Nozelcode</a> · <a href="prompts/tr/ctv-0165.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-205"></a><a href="prompts/tr/ctv-0209.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0209-1-e46b0112667936db.webp" alt="GPT-6 Astra Dreamina ile Blender ile geometri yazın ve 3D video oluşturun" width="100%"></a><br><a href="https://x.com/riyazmd774/status/2097347162636218630"><b>GPT-6 Astra Dreamina ile Blender ile geometri yazın ve 3D video oluşturun</b></a><br><sub><a href="https://x.com/riyazmd774">@riyazmd774</a> · <a href="prompts/tr/ctv-0209.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-206"></a><a href="prompts/tr/ctv-0210.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0210-1-7ac3eada13fd9327.webp" alt="GPT-6 Astra, Seedance video işleme için Blender geometrisi oluşturmaya yönelik uzamsal iş akışı" width="100%"></a><br><a href="https://x.com/Div_pradeep/status/2097355403172749353"><b>GPT-6 Astra, Seedance video işleme için Blender geometrisi oluşturmaya yönelik uzamsal iş akışı</b></a><br><sub><a href="https://x.com/Div_pradeep">@Div_pradeep</a> · <a href="prompts/tr/ctv-0210.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-207"></a><a href="prompts/tr/ctv-0138.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0138-1-a78b5438c22711ac.webp" alt="Video oluşturmada kaba model eylemlerinin kısıtlamalarını test eder" width="100%"></a><br><a href="https://x.com/YuanA41755085/status/2096828107512787243"><b>Video oluşturmada kaba model eylemlerinin kısıtlamalarını test eder</b></a><br><sub><a href="https://x.com/YuanA41755085">@YuanA41755085</a> · <a href="prompts/tr/ctv-0138.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-208"></a><a href="prompts/tr/ctv-0600.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0600-1-c6a37c467d0f5b49.webp" alt="DaVinci Resolve&#x27;de birleştirilmiş şeffaf hareketli grafikler" width="100%"></a><br><a href="https://x.com/AIWarper/status/2108742919607972053"><b>DaVinci Resolve&#x27;de birleştirilmiş şeffaf hareketli grafikler</b></a><br><sub><a href="https://x.com/AIWarper">@AIWarper</a> · <a href="prompts/tr/ctv-0600.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-209"></a><a href="prompts/tr/ctv-0047.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0047-1-349aef2dac607d94.webp" alt=", Blender&#x27;nin kaba düzeninden sinema lensine doğru ilerliyor" width="100%"></a><br><a href="https://x.com/TopviewAIhq/status/2096239357586010498"><b>, Blender&#x27;nin kaba düzeninden sinema lensine doğru ilerliyor</b></a><br><sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · <a href="prompts/tr/ctv-0047.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-210"></a><a href="prompts/tr/ctv-0207.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0207-1-e533ccb940ffacd4.webp" alt="Blender ve video oluşturma hattı aracılığıyla prosedürel 3D sahneler oluşturun" width="100%"></a><br><a href="https://x.com/rewind02/status/2097318867777224824"><b>Blender ve video oluşturma hattı aracılığıyla prosedürel 3D sahneler oluşturun</b></a><br><sub><a href="https://x.com/rewind02">@rewind02</a> · <a href="prompts/tr/ctv-0207.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-211"></a><a href="prompts/tr/ctv-0230.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0230-1-56b23d6b6faec8af.webp" alt="Çok sahneli ve çok tarzlı video klipleri Blender&#x27;de oluşturma" width="100%"></a><br><a href="https://x.com/gokayfem/status/2097388624178250123"><b>Çok sahneli ve çok tarzlı video klipleri Blender&#x27;de oluşturma</b></a><br><sub><a href="https://x.com/gokayfem">@gokayfem</a> · <a href="prompts/tr/ctv-0230.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-212"></a><a href="prompts/tr/ctv-0050.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0050-1-82c08b9844249920.webp" alt="Batı sahnesi geometrisini bir film klibine dönüştürün Blender" width="100%"></a><br><a href="https://x.com/TopviewAIhq/status/2096252019329716464"><b>Batı sahnesi geometrisini bir film klibine dönüştürün Blender</b></a><br><sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · <a href="prompts/tr/ctv-0050.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-213"></a><a href="prompts/tr/ctv-0067.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0067-1-426379ea73564beb.webp" alt="Hikaye taslağından düzenlemeye kadar animasyonlu kılıç dövüşü" width="100%"></a><br><a href="https://x.com/higgsfield_ai/status/2096352124754104618"><b>Hikaye taslağından düzenlemeye kadar animasyonlu kılıç dövüşü</b></a><br><sub><a href="https://x.com/higgsfield_ai">@higgsfield_ai</a> · <a href="prompts/tr/ctv-0067.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-214"></a><a href="prompts/tr/ctv-0220.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0220-1-89ce734a7bd22d6c.webp" alt="Astra geometriyi kodladı ve Blender aracılığıyla videoya dönüştürüldü" width="100%"></a><br><a href="https://x.com/Itx_amelia1/status/2097368252951458030"><b>Astra geometriyi kodladı ve Blender aracılığıyla videoya dönüştürüldü</b></a><br><sub><a href="https://x.com/Itx_amelia1">@Itx_amelia1</a> · <a href="prompts/tr/ctv-0220.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-215"></a><a href="prompts/tr/ctv-0221.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0221-1-6bfa2f432754e77c.webp" alt="Astra geometriyi kodladı ve Blender ve Dreamina ile oluşturuldu" width="100%"></a><br><a href="https://x.com/Jackson_00jk/status/2097368601972154755"><b>Astra geometriyi kodladı ve Blender ve Dreamina ile oluşturuldu</b></a><br><sub><a href="https://x.com/Jackson_00jk">@Jackson_00jk</a> · <a href="prompts/tr/ctv-0221.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-216"></a><a href="prompts/tr/ctv-0212.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0212-1-17650aaaa0b019a6.webp" alt="Blender beyaz modelini bitmiş bir filme dönüştürmek için Astra ve Dreamina&#x27;yı kullanın" width="100%"></a><br><a href="https://x.com/socialwithaayan/status/2097357944149155908"><b>Blender beyaz modelini bitmiş bir filme dönüştürmek için Astra ve Dreamina&#x27;yı kullanın</b></a><br><sub><a href="https://x.com/socialwithaayan">@socialwithaayan</a> · <a href="prompts/tr/ctv-0212.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-217"></a><a href="prompts/tr/ctv-0217.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0217-1-d0c3122bc9326c49.webp" alt="Astra geometrik modelleme ve Seedance video işleme iş akışı" width="100%"></a><br><a href="https://x.com/Hacknaut/status/2097366918474924180"><b>Astra geometrik modelleme ve Seedance video işleme iş akışı</b></a><br><sub><a href="https://x.com/Hacknaut">@Hacknaut</a> · <a href="prompts/tr/ctv-0217.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-218"></a><a href="prompts/tr/ctv-0004.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0004-1-4bfcd5420962bef2.webp" alt="Blender Gri modelden film benzeri videoya" width="100%"></a><br><a href="https://x.com/Deevid_AI/status/2095919830423498910"><b>Blender Gri modelden film benzeri videoya</b></a><br><sub><a href="https://x.com/Deevid_AI">@Deevid_AI</a> · <a href="prompts/tr/ctv-0004.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-219"></a><a href="prompts/tr/ctv-0251.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0251-1-89454729168140a8.webp" alt="Astra kullanarak Blender&#x27;deki savaş sahnelerini önceden görselleştirme" width="100%"></a><br><a href="https://x.com/JSFILMZ0412/status/2097701958400323722"><b>Astra kullanarak Blender&#x27;deki savaş sahnelerini önceden görselleştirme</b></a><br><sub><a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a> · <a href="prompts/tr/ctv-0251.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-220"></a><a href="prompts/tr/ctv-0066.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0066-1-40455708459ce699.webp" alt="Blender animasyonundan Muhteşem videoya" width="100%"></a><br><a href="https://x.com/jerrod_lew/status/2096344802371703116"><b>Blender animasyonundan Muhteşem videoya</b></a><br><sub><a href="https://x.com/jerrod_lew">@jerrod_lew</a> · <a href="prompts/tr/ctv-0066.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-221"></a><a href="prompts/tr/ctv-0116.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0116-1-4a9ee8be66e352ed.webp" alt="Dreamina Kaba Model İşleme Hattını Test Ediyor Dreamina aracılığıyla" width="100%"></a><br><a href="https://x.com/heytafsirul/status/2096628093209510143"><b>Dreamina Kaba Model İşleme Hattını Test Ediyor Dreamina aracılığıyla</b></a><br><sub><a href="https://x.com/heytafsirul">@heytafsirul</a> · <a href="prompts/tr/ctv-0116.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-222"></a><a href="prompts/tr/ctv-0215.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0215-1-7da7f1be7bb4329f.webp" alt="Blender geometrisi" width="100%"></a><br><a href="https://x.com/ayniikapoor/status/2097366179639927081"><b>Blender geometrisi</b></a><br><sub><a href="https://x.com/ayniikapoor">@ayniikapoor</a> · <a href="prompts/tr/ctv-0215.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-223"></a><a href="prompts/tr/ctv-0255.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0255-1-689f428c16dfef31.webp" alt=", Blender blokajını Five Cats Neon konser videosuna dönüştürüyor" width="100%"></a><br><a href="https://x.com/PixVerse/status/2097716985077576159"><b>, Blender blokajını Five Cats Neon konser videosuna dönüştürüyor</b></a><br><sub><a href="https://x.com/PixVerse">@PixVerse</a> · <a href="prompts/tr/ctv-0255.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-224"></a><a href="prompts/tr/ctv-0260.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0260-1-a209bfcda84f1a5b.webp" alt="Alanı ve merceği önceden ayarlamak ve video oluşturmak için Blender&#x27;yi kullanın" width="100%"></a><br><a href="https://x.com/Chengzilhy/status/2097842854467117446"><b>Alanı ve merceği önceden ayarlamak ve video oluşturmak için Blender&#x27;yi kullanın</b></a><br><sub><a href="https://x.com/Chengzilhy">@Chengzilhy</a> · <a href="prompts/tr/ctv-0260.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-225"></a><a href="prompts/tr/ctv-0054.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0054-1-4976037f7d2801c3.webp" alt="Şeftali Bahçesi&#x27;ni modelledi ve 30 saniyelik kısa filmi kurgu sırasında tamamladı" width="100%"></a><br><a href="https://x.com/nicekate8888/status/2096280438717448531"><b>Şeftali Bahçesi&#x27;ni modelledi ve 30 saniyelik kısa filmi kurgu sırasında tamamladı</b></a><br><sub><a href="https://x.com/nicekate8888">@nicekate8888</a> · <a href="prompts/tr/ctv-0054.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-226"></a><a href="prompts/tr/ctv-0247.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0247-1-8ff05316828ceb5c.webp" alt=", Blender video lensi hareket tasarımına yardımcı olmak için Astra&#x27;yı kullanıyor" width="100%"></a><br><a href="https://x.com/opener_ai/status/2097480803605418307"><b>, Blender video lensi hareket tasarımına yardımcı olmak için Astra&#x27;yı kullanıyor</b></a><br><sub><a href="https://x.com/opener_ai">@opener_ai</a> · <a href="prompts/tr/ctv-0247.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
-<a id="case-38"></a>
-### Örnek 38: [Uzun biçimli bir yapay zeka reklam videosu otomasyon süreci oluşturmak için GPT-6 Astra'yi kullanın](https://x.com/EXM7777/status/2097713112250253528) (yazan [@EXM7777](https://x.com/EXM7777))
-
-**5 dakikadan uzun, 4K 60 fps uzun biçimli reklam videosu, birden fazla en boy oranını destekler.**
-
-Astra, Codex'te reklam araştırmalarını, senaryoları ve sahne haritalarını düzenler ve içerik oluşturmak için görüntü, video ve müzik modellerini çağırır. Uzun biçimli bir reklam videosu oluşturma süreci oluşturduk.
-
-<a href="https://x.com/EXM7777/status/2097713112250253528"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0254-1-f32294c1d181fea7.webp" alt="Önizleme · Uzun biçimli bir yapay zeka reklam videosu otomasyon süreci oluşturmak için GPT-6 Astra&#x27;yi kullanın" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Kaynak metriklerinin anlık görüntüsü (2026-09-10) · 710 beğeniler, 71,359 görüntülemeler
-
-Type: Integration | Date: 2026-09-09
-
----
-
-<a id="case-39"></a>
-### Örnek 39: [Blender sahnesi H3 Max işlemeye dönüştürülür](https://x.com/ailker/status/2096686034691952874) (yazan [@ailker](https://x.com/ailker))
-
-**30 saniyelik sahne videosunun yeni işleme versiyonu.**
-
-Astra ve PATINA sahneyi hazırladı. Blender sabit atış. H3 Max animasyon sunumunu takip etti. Yazar, 30 saniyenin 30 saniyelik bir film ürettiğini söyledi. 5000x karşılaştırması, gerçek ölçüm yerine tahmini M4 görüntülemeye dayanmaktadır.
-
-<a href="https://x.com/ailker/status/2096686034691952874"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0127-1-1f575d01d3058c06.webp" alt="Önizleme · Blender sahnesi H3 Max işlemeye dönüştürülür" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Blender
-- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 687 beğeniler, 53,636 görüntülemeler
-
-Type: Integration | Date: 2026-09-06
-
----
-
-<a id="case-40"></a>
-### Örnek 40: [Karakter konseptinden donanım ve animasyona kadar çok aletli üretim](https://x.com/higgsfield_ai/status/2096342420543660277) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
-
-**, topoloji, UV, bağlama ve çizgi film animasyonuna erişim dahil olmak üzere karakter üretim sürecini içerir.**
-
-Kavramları ve dokuları 3D'ye dönüştürün Blender Video oluşturmaya başlamadan önce topolojiyi, UV'yi, bağlamayı tamamlayın ve yeniden çalışmayı kontrol edin.
-
-<a href="https://x.com/higgsfield_ai/status/2096342420543660277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0065-1-591d6460e05a8117.webp" alt="Önizleme · Karakter konseptinden donanım ve animasyona kadar çok aletli üretim" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Araçlar · Blender
-- Varlıklar · Görseller (Soul)
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 617 beğeniler, 40,102 görüntülemeler
-
-Type: Integration | Date: 2026-09-05
-
----
-
-<a id="case-41"></a>
-### Örnek 41: [CapCut'ta yol tabanlı tahminler sona erdi](https://x.com/AmControo/status/2096985316607291672) (yazan [@AmControo](https://x.com/AmControo))
-
-**Kaynak, görüntü portunda kamera ve karakter hareketini kurmayı, ardından Seedance'de performans göstermeyi ve CapCut'ta bitirmeyi anlatıyor.**
-
-<a href="https://x.com/AmControo/status/2096985316607291672"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0159-1-86cddde7a823c629.webp" alt="Önizleme · CapCut&#x27;ta yol tabanlı tahminler sona erdi" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 536 beğeniler, 42,365 görüntülemeler
-
-Type: Integration | Date: 2026-09-07
-
----
-
-<a id="case-42"></a>
-### Örnek 42: [Roadster ön ve üretken sonlandırma](https://x.com/mattworkman/status/2114825275167175105) (yazan [@mattworkman](https://x.com/mattworkman))
-
-**İş akışı, Seedance'de görüntüden videoya son işlemi yönlendirmek için Blender araba ve kamera hareketini kullanır.**
-
-<a href="https://x.com/mattworkman/status/2114825275167175105"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0419-1-07883a41698da2e3.webp" alt="Önizleme · Roadster ön ve üretken sonlandırma" width="520"></a>
-
-- Bildirilen modeller · GPT-6.1 Terra
-- Araçlar · Blender
-- Varlıklar · Video çekimleri (Seedance 2.5)
-- Kaynak metriklerinin anlık görüntüsü (2026-10-27) · 518 beğeniler, 51,071 görüntülemeler
-
-Type: Integration | Date: 2026-10-26
-
----
+<a id="model-arena"></a>
 
 ## ⚔️ Aynı kısa model karşılaştırmaları
 
-[Kategori galerisini aç](gallery/tr/arena.md)
-
-<a id="case-43"></a>
-### Örnek 43: [Üç model üzerinde tek dosya Three.js test](https://x.com/AI_Screening/status/2113688082474221830) (yazan [@AI_Screening](https://x.com/AI_Screening))
-
-**Yaratıcı, Kimi K3.1 Pro, Opus 5.5 ve GPT-6 Astra'nın animasyon çıkışlarını tek bir HTML ve Three.js testinde karşılaştırır.**
-
-<a href="https://x.com/AI_Screening/status/2113688082474221830"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0463-1-ce08510f8b627e43.webp" alt="Önizleme · Üç model üzerinde tek dosya Three.js test" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5, GPT-6 Astra, Kimi K3.1
-- Araçlar · Three.js
-- Kaynak metriklerinin anlık görüntüsü (2026-10-25) · 2,934 beğeniler, 353,942 görüntülemeler
-
-Type: Evaluation | Date: 2026-10-23
-
----
-
-<a id="case-44"></a>
-### Örnek 44: [BridgeBench lava lambası üzerinde iki model](https://x.com/bridgemindai/status/2095962388503679133) (yazan [@bridgemindai](https://x.com/bridgemindai))
-
-**Kaynak, hareketin aynı kısımdan karşılaştırıldığını ve ayrı çalışma saatleri ve maliyetleri sağladığını gösterir.**
-
-<a href="https://x.com/bridgemindai/status/2095962388503679133"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0007-1-40860c9eff777ad8.webp" alt="Önizleme · BridgeBench lava lambası üzerinde iki model" width="520"></a>
-
-- Bildirilen modeller · GPT-6 Astra
-- Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 1,288 beğeniler, 43,789 görüntülemeler
-
-Type: Evaluation | Date: 2026-09-04
-
----
-
-<a id="case-45"></a>
-### Örnek 45: [Dört model bisiklet üzerinde bir pelikan çiziyor](https://x.com/rubenssoto_ai/status/2110192618269221048) (yazan [@rubenssoto_ai](https://x.com/rubenssoto_ai))
-
-**Orijinal yazı, Opus 5.5, Gemini 4 Argon, GPT-6.1 Sol ve GPT-6 Astra üzerinden bir SVG bisiklet testi gösteriyor.**
-
-<a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="Önizleme · Dört model bisiklet üzerinde bir pelikan çiziyor" width="520"></a>
-
-- Bildirilen modeller · Gemini 4
-- Kaynak metriklerinin anlık görüntüsü (2026-10-15) · 637 beğeniler, 111,880 görüntülemeler
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-46"></a>
-### Örnek 46: [Üç boyutlu sıvı hareket testi için dört model](https://x.com/ann_nnng/status/2110234900616126769) (yazan [@ann_nnng](https://x.com/ann_nnng))
-
-**Yaratıcı, Three.js ile WebGL'yi kullanan dört model üzerinde aynı sloshing etkisini karşılaştırır.**
-
-<a href="https://x.com/ann_nnng/status/2110234900616126769"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0358-1-6968b41cff90f4ad.webp" alt="Önizleme · Üç boyutlu sıvı hareket testi için dört model" width="520"></a>
-
-- Bildirilen modeller · Opus 5.5, GPT-6 Astra, Gemini 4 Argon, Muse Wonder
-- Araçlar · Three.js
-- Kaynak metriklerinin anlık görüntüsü (2026-10-14) · 423 beğeniler, 39,338 görüntülemeler
-
-Type: Evaluation | Date: 2026-10-14
-
----
-
-<a id="case-47"></a>
-### Örnek 47: [Astra ve Fable kodlanmış bir animasyon üzerinde test edildi](https://x.com/leo114119/status/2117209849842761983) (yazan [@leo114119](https://x.com/leo114119))
-
-**Yaratıcı iki tarayıcı kodu animasyonu gösterir ve komut dosyaları ile görsel ayrıntıların niteliksel bir karşılaştırmasını sunar.**
-
-<a href="https://x.com/leo114119/status/2117209849842761983"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0507-1-bdf80dd838a25155.webp" alt="Önizleme · Astra ve Fable kodlanmış bir animasyon üzerinde test edildi" width="520"></a>
-
-- Bildirilen modeller · Fable 5.5, GPT-6 Astra
-- Kaynak metriklerinin anlık görüntüsü (2026-11-02) · 308 beğeniler, 43,084 görüntülemeler
-
-Type: Evaluation | Date: 2026-11-02
-
----
+<table>
+<tr>
+<td width="33%" valign="top"><a id="case-43"></a><a href="prompts/tr/ctv-0463.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0463-1-ce08510f8b627e43.webp" alt="Üç model üzerinde tek dosya Three.js test" width="100%"></a><br><a href="https://x.com/AI_Screening/status/2113688082474221830"><b>Üç model üzerinde tek dosya Three.js test</b></a><br><sub><a href="https://x.com/AI_Screening">@AI_Screening</a> · <a href="prompts/tr/ctv-0463.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-44"></a><a href="prompts/tr/ctv-0007.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0007-1-40860c9eff777ad8.webp" alt="BridgeBench lava lambası üzerinde iki model" width="100%"></a><br><a href="https://x.com/bridgemindai/status/2095962388503679133"><b>BridgeBench lava lambası üzerinde iki model</b></a><br><sub><a href="https://x.com/bridgemindai">@bridgemindai</a> · <a href="prompts/tr/ctv-0007.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-45"></a><a href="prompts/tr/ctv-0313.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0313-1-9320dceae208fc06.webp" alt="Dört model bisiklet üzerinde bir pelikan çiziyor" width="100%"></a><br><a href="https://x.com/rubenssoto_ai/status/2110192618269221048"><b>Dört model bisiklet üzerinde bir pelikan çiziyor</b></a><br><sub><a href="https://x.com/rubenssoto_ai">@rubenssoto_ai</a> · <a href="prompts/tr/ctv-0313.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-46"></a><a href="prompts/tr/ctv-0358.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0358-1-6968b41cff90f4ad.webp" alt="Üç boyutlu sıvı hareket testi için dört model" width="100%"></a><br><a href="https://x.com/ann_nnng/status/2110234900616126769"><b>Üç boyutlu sıvı hareket testi için dört model</b></a><br><sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · <a href="prompts/tr/ctv-0358.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-47"></a><a href="prompts/tr/ctv-0507.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0507-1-bdf80dd838a25155.webp" alt="Astra ve Fable kodlanmış bir animasyon üzerinde test edildi" width="100%"></a><br><a href="https://x.com/leo114119/status/2117209849842761983"><b>Astra ve Fable kodlanmış bir animasyon üzerinde test edildi</b></a><br><sub><a href="https://x.com/leo114119">@leo114119</a> · <a href="prompts/tr/ctv-0507.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-227"></a><a href="prompts/tr/ctv-0602.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0602-1-frame-8b55562b71fb9494.webp" alt="İkinci Dünya Savaşı özetinde iki açıklayıcı araç" width="100%"></a><br><a href="https://x.com/motion_so/status/2108614312684380287"><b>İkinci Dünya Savaşı özetinde iki açıklayıcı araç</b></a><br><sub><a href="https://x.com/motion_so">@motion_so</a> · <a href="prompts/tr/ctv-0602.md">İstem</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-228"></a><a href="prompts/tr/ctv-0308.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0308-1-58482c8e9da71fc6.webp" alt="New York yağmurlu gece ve sonbahar manzaralarının karşılaştırması" width="100%"></a><br><a href="https://x.com/thehypedotnews/status/2110153216772202945"><b>New York yağmurlu gece ve sonbahar manzaralarının karşılaştırması</b></a><br><sub><a href="https://x.com/thehypedotnews">@thehypedotnews</a> · <a href="prompts/tr/ctv-0308.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-229"></a><a href="prompts/tr/ctv-0641.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0641-1-811ca5288487501d.webp" alt="İki SVG pelikanı beş sezon boyunca yolculuk yapıyor" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2120151349924938083"><b>İki SVG pelikanı beş sezon boyunca yolculuk yapıyor</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/tr/ctv-0641.md">İstem</a></sub></td>
+<td width="33%" valign="top"><a id="case-230"></a><a href="prompts/tr/ctv-0498.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0498-1-0ff85e74233547ac.webp" alt="Farklı varlık seçenekleriyle iki animasyon çalışması" width="100%"></a><br><a href="https://x.com/SahilPanhotra/status/2117591930100195752"><b>Farklı varlık seçenekleriyle iki animasyon çalışması</b></a><br><sub><a href="https://x.com/SahilPanhotra">@SahilPanhotra</a> · <a href="prompts/tr/ctv-0498.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-231"></a><a href="prompts/tr/ctv-0338.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0338-1-2331d133302c7fa8.webp" alt="Yağmurlu gecede Tokyo sokaklarında ikili model testi" width="100%"></a><br><a href="https://x.com/anxuanng/status/2110833108228706461"><b>Yağmurlu gecede Tokyo sokaklarında ikili model testi</b></a><br><sub><a href="https://x.com/anxuanng">@anxuanng</a> · <a href="prompts/tr/ctv-0338.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-232"></a><a href="prompts/tr/ctv-0596.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0596-1-frame-c5fbf68334a2909f.webp" alt="İstemlerle ilgili paylaşılan bir bilgi istemi" width="100%"></a><br><a href="https://x.com/motion_so/status/2109412370175115294"><b>İstemlerle ilgili paylaşılan bir bilgi istemi</b></a><br><sub><a href="https://x.com/motion_so">@motion_so</a> · <a href="prompts/tr/ctv-0596.md">İstem</a></sub></td>
+<td width="33%" valign="top"><a id="case-233"></a><a href="prompts/tr/ctv-0301.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0301-1-93172d51493d459f.webp" alt="Himeji Kalesi ve Beş Görev Dörtlü Model Deneyi" width="100%"></a><br><a href="https://x.com/petergyang/status/2110116795516661832"><b>Himeji Kalesi ve Beş Görev Dörtlü Model Deneyi</b></a><br><sub><a href="https://x.com/petergyang">@petergyang</a> · <a href="prompts/tr/ctv-0301.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-234"></a><a href="prompts/tr/ctv-0323.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0323-1-9277a9d77a31de2c.webp" alt="Dört kod resminin ikili model animasyon testi" width="100%"></a><br><a href="https://x.com/ThatSalariedGuy/status/2110340959338971611"><b>Dört kod resminin ikili model animasyon testi</b></a><br><sub><a href="https://x.com/ThatSalariedGuy">@ThatSalariedGuy</a> · <a href="prompts/tr/ctv-0323.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-235"></a><a href="prompts/tr/ctv-0341.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0341-1-frame-9ba5df0a4beb0043.webp" alt="Remotion&#x27;da iki kez gösterilen bir ürün-film kısa" width="100%"></a><br><a href="https://x.com/HelloVyom/status/2110991617423454328"><b>Remotion&#x27;da iki kez gösterilen bir ürün-film kısa</b></a><br><sub><a href="https://x.com/HelloVyom">@HelloVyom</a> · <a href="prompts/tr/ctv-0341.md">Demo</a></sub></td>
+<td width="33%" valign="top"><a id="case-236"></a><a href="prompts/tr/ctv-0135.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0135-1-cc0af345a48106d6.webp" alt="Dörtlü Model Bisiklet Pelican SVG&#x27;nin Ters Kinematik ile Karşılaştırılması" width="100%"></a><br><a href="https://x.com/Lonely__MH/status/2096786035623748083"><b>Dörtlü Model Bisiklet Pelican SVG&#x27;nin Ters Kinematik ile Karşılaştırılması</b></a><br><sub><a href="https://x.com/Lonely__MH">@Lonely__MH</a> · <a href="prompts/tr/ctv-0135.md">Demo</a></sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a id="case-237"></a><a href="prompts/tr/ctv-0644.md"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0644-1-6f16635e0490668c.webp" alt="Fox SVG döngü karşılaştırması" width="100%"></a><br><a href="https://x.com/marcthecreatorr/status/2125254550416175477"><b>Fox SVG döngü karşılaştırması</b></a><br><sub><a href="https://x.com/marcthecreatorr">@marcthecreatorr</a> · <a href="prompts/tr/ctv-0644.md">Demo</a></sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
 
 <a id="related-repositories"></a>
-## İlgili depolar
+
+## 🔗 İlgili depolar
 
 - [Hareket ve animasyon araçlarını keşfedin](https://github.com/cheercheung/awesome-motion-animation)
 - [Opus 5.6 video ve animasyon örneklerine göz atın](https://github.com/cheercheung/awesome-opus-5-6-video-and-3d-games)
 - [Reklam yeniden yapımı iş akışlarına göz atın](https://github.com/cheercheung/awesome-ads-clone)
 
 <a id="acknowledge"></a>
+
 ## 🙏 Teşekkür
 
 Koleksiyon, aşağıda adı geçen kişiler ve ekipler tarafından kamuya açık olarak paylaşılan çalışmalardan oluşturulmuştur. Kayıt hesapları her durumda alacaklandırılır. Bir klip farklı bir kaynak gönderiden geliyorsa önizlemesinin yanındaki bağlantı o kaynağa yönlendirir.
 
-[@Acoramaa](https://x.com/Acoramaa), [@AI_Screening](https://x.com/AI_Screening), [@ailker](https://x.com/ailker), [@alexandr_wang](https://x.com/alexandr_wang), [@AmControo](https://x.com/AmControo), [@ammaar](https://x.com/ammaar), [@ann_nnng](https://x.com/ann_nnng), [@Aprilzz423](https://x.com/Aprilzz423), [@athrix_codes](https://x.com/athrix_codes), [@bridgemindai](https://x.com/bridgemindai), [@camperaigg](https://x.com/camperaigg), [@chetaslua](https://x.com/chetaslua), [@duncantrussell](https://x.com/duncantrussell), [@everettfish0408](https://x.com/everettfish0408), [@EXM7777](https://x.com/EXM7777), [@gavinpurcell](https://x.com/gavinpurcell), [@Gonnector](https://x.com/Gonnector), [@Google](https://x.com/Google), [@higgsfield](https://x.com/higgsfield), [@higgsfield_ai](https://x.com/higgsfield_ai), [@imjustnewatai](https://x.com/imjustnewatai), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@kickingkeys](https://x.com/kickingkeys), [@koumei_ai5566](https://x.com/koumei_ai5566), [@leo114119](https://x.com/leo114119), [@liu8in](https://x.com/liu8in), [@Majin_AppSheet](https://x.com/Majin_AppSheet), [@makwanatejas170](https://x.com/makwanatejas170), [@mattworkman](https://x.com/mattworkman), [@nateparrott](https://x.com/nateparrott), [@OpenDesignHQ](https://x.com/OpenDesignHQ), [@rewind02](https://x.com/rewind02), [@rionaifantasy](https://x.com/rionaifantasy), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@strawhatsu4](https://x.com/strawhatsu4), [@sundarpichai](https://x.com/sundarpichai), [@ThomasKanze](https://x.com/ThomasKanze), [@tuturetom](https://x.com/tuturetom), [@Voxyz_ai](https://x.com/Voxyz_ai)
+[@0xArtix](https://x.com/0xArtix), [@0xMovez](https://x.com/0xMovez), [@369Serena](https://x.com/369Serena), [@_philschmid](https://x.com/_philschmid), [@_satyam_ai](https://x.com/_satyam_ai), [@Abdullah_Ops1](https://x.com/Abdullah_Ops1), [@abhinavflac](https://x.com/abhinavflac), [@Acoramaa](https://x.com/Acoramaa), [@AdamHoltererer](https://x.com/AdamHoltererer), [@adilinthewild](https://x.com/adilinthewild), [@ai_ai_ailover](https://x.com/ai_ai_ailover), [@AI_Screening](https://x.com/AI_Screening), [@aiclass_g2](https://x.com/aiclass_g2), [@aicreataro](https://x.com/aicreataro), [@ailker](https://x.com/ailker), [@AIWarper](https://x.com/AIWarper), [@akira_papa_IT](https://x.com/akira_papa_IT), [@alexalbert__](https://x.com/alexalbert__), [@alexandr_wang](https://x.com/alexandr_wang), [@AmControo](https://x.com/AmControo), [@ammaar](https://x.com/ammaar), [@Ananth7e](https://x.com/Ananth7e), [@andrestaltz](https://x.com/andrestaltz), [@AnikaCodes](https://x.com/AnikaCodes), [@ann_nnng](https://x.com/ann_nnng), [@anstapnever](https://x.com/anstapnever), [@AntSeed](https://x.com/AntSeed), [@anxuanng](https://x.com/anxuanng), [@Aprilzz423](https://x.com/Aprilzz423), [@ashen_one](https://x.com/ashen_one), [@Asteri_eth](https://x.com/Asteri_eth), [@athrix_codes](https://x.com/athrix_codes), [@atulkumarzz](https://x.com/atulkumarzz), [@axultan](https://x.com/axultan), [@ayniikapoor](https://x.com/ayniikapoor), [@benedictk__](https://x.com/benedictk__), [@berryxia](https://x.com/berryxia), [@Bhavani_00007](https://x.com/Bhavani_00007), [@blueemi99](https://x.com/blueemi99), [@bridgemindai](https://x.com/bridgemindai), [@burkenstocks](https://x.com/burkenstocks), [@camperaigg](https://x.com/camperaigg), [@chasen_liao](https://x.com/chasen_liao), [@chatcutapp](https://x.com/chatcutapp), [@Chengzilhy](https://x.com/Chengzilhy), [@chetaslua](https://x.com/chetaslua), [@crystalsssup](https://x.com/crystalsssup), [@d4m1n](https://x.com/d4m1n), [@DanielZambrini](https://x.com/DanielZambrini), [@dashiAIxz](https://x.com/dashiAIxz), [@Deevid_AI](https://x.com/Deevid_AI), [@DeryaTR_](https://x.com/DeryaTR_), [@devteamdrew](https://x.com/devteamdrew), [@Div_pradeep](https://x.com/Div_pradeep), [@dkundel](https://x.com/dkundel), [@drewfallon12](https://x.com/drewfallon12), [@duncantrussell](https://x.com/duncantrussell), [@everettfish0408](https://x.com/everettfish0408), [@EXM7777](https://x.com/EXM7777), [@Firisis_](https://x.com/Firisis_), [@gavinpurcell](https://x.com/gavinpurcell), [@genevieve__h](https://x.com/genevieve__h), [@GKev1n](https://x.com/GKev1n), [@gokayfem](https://x.com/gokayfem), [@Gonnector](https://x.com/Gonnector), [@Google](https://x.com/Google), [@Hacknaut](https://x.com/Hacknaut), [@hanghuang_](https://x.com/hanghuang_), [@hanifproduktif](https://x.com/hanifproduktif), [@harrisonitsme](https://x.com/harrisonitsme), [@HarshithLucky3](https://x.com/HarshithLucky3), [@HelloVyom](https://x.com/HelloVyom), [@henry19840301](https://x.com/henry19840301), [@heytafsirul](https://x.com/heytafsirul), [@higgsfield](https://x.com/higgsfield), [@higgsfield_ai](https://x.com/higgsfield_ai), [@IamEmily2050](https://x.com/IamEmily2050), [@icreatelife](https://x.com/icreatelife), [@imjustnewatai](https://x.com/imjustnewatai), [@Inmerson](https://x.com/Inmerson), [@invideoOfficial](https://x.com/invideoOfficial), [@IsekaiBardGuild](https://x.com/IsekaiBardGuild), [@ishuagra02](https://x.com/ishuagra02), [@ItsmeAjayKV](https://x.com/ItsmeAjayKV), [@Itx_amelia1](https://x.com/Itx_amelia1), [@Jackson_00jk](https://x.com/Jackson_00jk), [@jerrod_lew](https://x.com/jerrod_lew), [@JSFILMZ0412](https://x.com/JSFILMZ0412), [@KanaWorks_AI](https://x.com/KanaWorks_AI), [@karankendre](https://x.com/karankendre), [@kevin_t_ngo](https://x.com/kevin_t_ngo), [@kickingkeys](https://x.com/kickingkeys), [@kloss_xyz](https://x.com/kloss_xyz), [@koumei_ai5566](https://x.com/koumei_ai5566), [@LeeLinAI123](https://x.com/LeeLinAI123), [@lemomo_ai](https://x.com/lemomo_ai), [@leo114119](https://x.com/leo114119), [@liu8in](https://x.com/liu8in), [@LiuweijiaVip](https://x.com/LiuweijiaVip), [@Lonely__MH](https://x.com/Lonely__MH), [@lucian__03](https://x.com/lucian__03), [@majidmanzarpour](https://x.com/majidmanzarpour), [@Majin_AppSheet](https://x.com/Majin_AppSheet), [@makwanatejas170](https://x.com/makwanatejas170), [@Marco_Exito](https://x.com/Marco_Exito), [@marcthecreatorr](https://x.com/marcthecreatorr), [@marmaduke091](https://x.com/marmaduke091), [@masafumi](https://x.com/masafumi), [@mattworkman](https://x.com/mattworkman), [@mhmazur](https://x.com/mhmazur), [@mirochill](https://x.com/mirochill), [@motion_so](https://x.com/motion_so), [@Mr_Salio](https://x.com/Mr_Salio), [@mrblackstudio](https://x.com/mrblackstudio), [@nateparrott](https://x.com/nateparrott), [@nemumusitocha](https://x.com/nemumusitocha), [@nicekate8888](https://x.com/nicekate8888), [@notjazii](https://x.com/notjazii), [@Nozelcode](https://x.com/Nozelcode), [@nrqa__](https://x.com/nrqa__), [@omarsar0](https://x.com/omarsar0), [@op7418](https://x.com/op7418), [@OpenDesignHQ](https://x.com/OpenDesignHQ), [@opener_ai](https://x.com/opener_ai), [@pankajkumar_dev](https://x.com/pankajkumar_dev), [@Parul_Gautam7](https://x.com/Parul_Gautam7), [@petergyang](https://x.com/petergyang), [@PixVerse](https://x.com/PixVerse), [@procesor_x](https://x.com/procesor_x), [@RealDavidIsrael](https://x.com/RealDavidIsrael), [@renoiseai](https://x.com/renoiseai), [@rewind02](https://x.com/rewind02), [@RezAIT00](https://x.com/RezAIT00), [@rionaifantasy](https://x.com/rionaifantasy), [@riyazmd774](https://x.com/riyazmd774), [@rubenssoto_ai](https://x.com/rubenssoto_ai), [@Saccc_c](https://x.com/Saccc_c), [@SahilPanhotra](https://x.com/SahilPanhotra), [@seeconvm](https://x.com/seeconvm), [@senthilnayagam](https://x.com/senthilnayagam), [@simonw](https://x.com/simonw), [@Skoorbkaz](https://x.com/Skoorbkaz), [@socialwithaayan](https://x.com/socialwithaayan), [@SoyKokii](https://x.com/SoyKokii), [@strawhatsu4](https://x.com/strawhatsu4), [@SuguruKun_ai](https://x.com/SuguruKun_ai), [@sundarpichai](https://x.com/sundarpichai), [@superalesha](https://x.com/superalesha), [@taiga_aii](https://x.com/taiga_aii), [@takamasa045](https://x.com/takamasa045), [@TeKe0824](https://x.com/TeKe0824), [@ThatSalariedGuy](https://x.com/ThatSalariedGuy), [@thehypedotnews](https://x.com/thehypedotnews), [@thomas_guilcher](https://x.com/thomas_guilcher), [@ThomasKanze](https://x.com/ThomasKanze), [@TopviewAIhq](https://x.com/TopviewAIhq), [@tuturetom](https://x.com/tuturetom), [@Voxyz_ai](https://x.com/Voxyz_ai), [@WaterrrMiao](https://x.com/WaterrrMiao), [@wavespeed_ai](https://x.com/wavespeed_ai), [@wshuyi](https://x.com/wshuyi), [@xikhar](https://x.com/xikhar), [@YuanA41755085](https://x.com/YuanA41755085), [@Yuupapa_free](https://x.com/Yuupapa_free), [@zentalksai](https://x.com/zentalksai), [@ziwenxu_](https://x.com/ziwenxu_)
 
 Orijinal videolar, önizlemeler, istemler ve işaretler ilgili hak sahiplerine aittir. İlişkilendirmeyi düzeltmek veya kaldırma talebinde bulunmak için bir sorun açın.

@@ -67,26 +67,53 @@ def check_inventory(data, rows):
         require(all(line[k] == str(row[k] or "") for k in line),
                 f'CSV differs from inventory on {row["id"]}')
 
-def check_readme(path, lang, rows, banner, full_count):
+def check_video_readme(path, lang, rows, banner, manifest):
     text = path.read_text()
-    raw = FENCE.sub("", text)
     require(text.startswith('<div align="center">') and f'src="{banner}"' in text,
             f"{path.name}: shared centered banner missing")
     require(BADGES.findall(text) == README_FILES, f"{path.name}: language badge order")
-    require("[!NOTE]" in text and text.index("[!NOTE]") < text.index('id="quick-start"') < text.index('id="case-1"'),
-            f"{path.name}: overview and quick start order")
-    check_case_page(path, lang, rows)
-    require(f"**{full_count}**" in text[:text.index('id="quick-start"')]
-            and f"**{len(rows)}**" in text[:text.index('id="quick-start"')], f"{path.name}: overview counts")
-    end = raw[raw.index('id="acknowledge"'):]
-    credit = [line for line in end.splitlines() if line.startswith("[@")]
-    require(len(credit)==1, f"{path.name}: creator credit is not a single paragraph")
-    posted_creators = {r["author_handle"] for r in rows}
-    playback_creators = {"@"+POST.fullmatch(m["play_at"])[1] for r in rows for m in r["media"]
-                         if POST.fullmatch(m["play_at"])[1] != "i"}
-    expected_credits = Counter(posted_creators | playback_creators)
-    require(Counter(re.findall(r'\[(@[A-Za-z0-9_]+)\]', credit[0]))==expected_credits,
-            f"{path.name}: creator credit coverage")
+    requires = ['id="introduction"', 'id="quick-start"', 'id="news"', 'id="menu"',
+                'id="related-repositories"', 'id="acknowledge"']
+    indices = [text.find(anchor) for anchor in requires]
+    require(all(i >= 0 for i in indices) and indices == sorted(indices), f"{path.name}: Prompt layout section order")
+    require(not PROMPT_BYTES.search(text), f"{path.name}: original prompts belong on separate detail pages")
+    require(f"**{len(rows)}**" in text[:indices[1]], f"{path.name}: published case count")
+    section_pattern = r'<a id="([a-z0-9-]+)"></a>\s*\n## [^\n]+\s*\n(<table>.*?</table>)'
+    sections = re.findall(section_pattern, text, re.S)
+    require([section for section, _ in sections] == manifest["categories"], f"{path.name}: category order")
+    observed = {item["number"]: item for item in rows}
+    for category, table in sections:
+        group = [row for row in manifest["cases"] if row["category"] == category]
+        require(re.search(rf"(?m)^- \[[^\n]+\]\(#{category}\) \({len(group)}\)$", text),
+                f"{path.name}: missing category Menu count for {category}")
+        card_rows = [re.findall(r"<td\b[^>]*>(.*?)</td>", row, re.S)
+                     for row in re.findall(r"<tr>(.*?)</tr>", table, re.S)]
+        require(all(len(row) == 3 for row in card_rows), f"{path.name}: expected three cards per row")
+        flattened = [cell for row in card_rows for cell in row]
+        require(len(flattened) == ((len(group)+2)//3)*3 and not any(flattened[len(group):]),
+                f"{path.name}: card or padding counts differ")
+        for entry, cell in zip(group, flattened):
+            number = entry["number"]
+            item = observed[number]
+            detail = f'prompts/{"" if lang == "en" else lang+"/"}{entry["slug"]}.md'
+            require(ANCHOR.findall(cell) == [f"case-{number}"], f"{path.name}: case {number} anchor")
+            require([href for _,href in LINKS.findall(cell) if href] == [detail,item["source_url"],item["author_url"],detail],
+                    f"{path.name}: case {number} title, detail or author link")
+            require(IMAGES.findall(cell) == [entry["preview"]], f"{path.name}: case {number} preview")
+            check_detail(ROOT/detail, path.name, lang, item)
+
+def check_detail(path, readme, lang, item):
+    body = path.read_text()
+    prefix = "../" if lang == "en" else "../../"
+    number = item["number"]
+    require(ANCHOR.findall(body) == [f"case-{number}"], f"{path}: missing stable detail anchor")
+    refs = {ref for pair in LINKS.findall(FENCE.sub("",body)) for ref in pair if ref}
+    require({item["source_url"],item["author_url"],f"{prefix}{readme}#case-{number}"} <= refs,
+            f"{path}: invalid original post, creator or back link")
+    require(IMAGES.findall(body) == [m["preview_url"] for m in item["media"]], f"{path}: media mismatch")
+    require(all(m["play_at"] in refs for m in item["media"]), f"{path}: source playback missing")
+    require(PROMPT_BYTES.findall(body) == ([item["prompt_text"]] if item["prompt_text"] else []),
+            f"{path}: original prompt bytes changed")
 
 def check_case_page(path, lang, rows):
     text = path.read_text()
@@ -146,13 +173,14 @@ def main():
     presentation = json.loads((ROOT/"data/presentation.json").read_text())
     check_inventory(data,rows)
     require(set(p.name for p in ROOT.glob("README*.md")) == set(README_FILES), "Incorrect collection of README editions")
-    featured = [row for row in rows if row["featured"]]
+    manifest = json.loads((ROOT/"data/content-layout.json").read_text())
+    require(manifest["layout"] == "video-gallery" and len(manifest["cases"]) == len(rows), "Incorrect video-gallery routing")
     for lang,name in zip(LOCALES,README_FILES):
-        check_readme(ROOT/name, lang, featured, presentation["banner_url"],len(rows))
+        check_video_readme(ROOT/name, lang, rows, presentation["banner_url"], manifest)
         check_gallery(lang,data["categories"],rows)
     links = check_links(sorted(ROOT.rglob("*.md")))
     print(f'PASS: {len(rows)} source-linked cases, {len(LOCALES)} editions, '
-          f'{len(LOCALES)*len(data["categories"])} galleries, {len(featured)} featured cases and {links} internal references.')
+          f'{len(LOCALES)*len(rows)} video details, {len(LOCALES)*len(data["categories"])} category galleries, {links} internal references.')
 
 if __name__ == "__main__":
     main()
