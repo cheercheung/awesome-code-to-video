@@ -4,6 +4,8 @@
 
 [Launch films and product promos](01-launch-promo.md) · [Repository and developer product videos](02-dev-product.md) · [Explainers and tutorials](03-explainer.md) · [Data and report animation](04-data-report.md) · [Generative art and motion graphics](05-generative-motion.md) · [Code-rendered narrative shorts](06-code-film.md) · [3D and Blender renders](07-3d-render.md) · [Ad and style remakes](08-remake.md) · [Code plus generated assets](09-code-plus-ai-assets.md) · [Same-brief model comparisons](arena.md)
 
+Workflow: [rebuild a reference shot in pure code and present it side by side](../docs/pure-code-remake.md) (when it works, a copy-ready prompt, and one worked result).
+
 | Case | Type |
 | --- | --- |
 | [A trending animation rebuilt with code](#case-33) | Demo |

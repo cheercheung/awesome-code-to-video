@@ -1,0 +1,11 @@
+{
+  "width": 916,
+  "height": 736,
+  "fps": 30,
+  "frames": 78,
+  "sceneLabel": "01 / 01",
+  "sceneName": "SCENE NAME",
+  "codeTitle": "100% CODE",
+  "codeFiles": ["src/Scene.tsx"],
+  "registrationMaskTop": 0.45
+}
