@@ -175,6 +175,15 @@ def main():
     require(set(p.name for p in ROOT.glob("README*.md")) == set(README_FILES), "Incorrect collection of README editions")
     manifest = json.loads((ROOT/"data/content-layout.json").read_text())
     require(manifest["layout"] == "video-gallery" and len(manifest["cases"]) == len(rows), "Incorrect video-gallery routing")
+    if presentation.get("card_media_type") == "animated-gif":
+        previews = {row["id"]: row.get("preview_gif") for row in rows}
+        for asset in manifest["cases"]:
+            url = asset["preview"]
+            require(url == previews.get(asset["slug"]), f'{asset["slug"]}: GIF differs from inventory')
+            parsed = urlsplit(url)
+            require(parsed.scheme == "https" and parsed.hostname and parsed.hostname.endswith(".r2.dev")
+                    and parsed.path.startswith(OBJECT_NAMESPACE + "gif/") and parsed.path.endswith(".gif"),
+                    f'{asset["slug"]}: invalid GIF preview location')
     for lang,name in zip(LOCALES,README_FILES):
         check_video_readme(ROOT/name, lang, rows, presentation["banner_url"], manifest)
         check_gallery(lang,data["categories"],rows)

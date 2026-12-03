@@ -9,7 +9,7 @@
 3. Deduplicate by post ID and check for identical footage shared by multiple accounts. Credit any separate media source.
 4. Record the model, stack, and voice, music, image, or shot tooling as reported where the evidence supports it. Date any captured engagement metrics and attribute cost, timing, and effort to the source.
 5. Copy a prompt verbatim only if it can be verified in a public creator source. Preserve any dependencies or references necessary to interpret it.
-6. Use an image preview hosted at the same public object origin as the existing previews. Link it to the author's post so that the full video plays at the source.
+6. Use a short animated GIF sourced from the original video for the README card. Keep it at or below 3 MB and 10 fps. Use a separate poster on the detail page and link it to the original post so the full video plays at the source.
 
 ## Update the catalog
 
@@ -17,4 +17,4 @@ Keep the numeric case anchor, the source-linked heading, a practical takeaway, e
 
 Use the canonical language order in the README badges. Translate titles and visible prose and preserve source URLs, media references, stable anchors, dates and exact prompt bytes.
 
-Run `python3 scripts/audit.py` before opening a pull request. It checks the eleven README editions, the 3-column video cards, matching case details, and consistency with the inventory. Also follow any changed source links and preview images, and inspect the GitHub rendering at desktop and narrow widths. If the repository reaches ten stars, add the Star History chart as the last section of every README.
+Run `python3 scripts/audit.py` before opening a pull request. It checks the eleven README editions, the 3-column video cards, matching case details, and consistency with the inventory. Also follow any changed source links, verify the GIF decodes with multiple frames, and check that it animates in the rendered GitHub gallery at desktop and narrow widths. If the repository reaches ten stars, add the Star History chart as the last section of every README.
