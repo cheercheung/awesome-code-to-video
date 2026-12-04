@@ -37,6 +37,9 @@
 | [Court métrage de 24 secondes sur le thème de la sortie sur le thème de l'espace](#case-70) | Demo |
 | [Un spot d'interface rendu par code](#case-256) | Demo |
 | [Film de marque MiniMax M4](#case-261) | Demo |
+| [Présentation de John Ternus avec HyperFrames](#case-268) | Demo |
+| [Un bâtiment commercial enregistré dans Blender](#case-269) | Demo |
+| [Un film de recrutement en atelier de 18 secondes](#case-270) | Demo |
 
 <a id="case-1"></a>
 ### Cas 1: [Remotion Vidéo marketing de la marque](https://x.com/bridgemindai/status/2095963477542056143) (par [@bridgemindai](https://x.com/bridgemindai))
@@ -523,5 +526,65 @@ MiniMax décrit le rendu des scènes image par image et l'application d'effets p
 [Source sur la production](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-268"></a>
+### Cas 268: [Présentation de John Ternus avec HyperFrames](https://x.com/makwanatejas170/status/2096719338850165179) (par [@makwanatejas170](https://x.com/makwanatejas170))
+
+**Un court profil présente John Ternus à travers du texte et des graphiques animés.**
+
+L'auteur attribue à GPT-6 Astra et HyperFrames l'introduction terminée.
+
+<a href="https://x.com/makwanatejas170/status/2096719338850165179"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0130-1-3ccbd4564b77211d.webp" alt="Aperçu · Présentation de John Ternus avec HyperFrames" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · HyperFrames
+- Instantané des métriques sources (2026-12-04) · 142 aime, 18,580 vues
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-269"></a>
+### Cas 269: [Un bâtiment commercial enregistré dans Blender](https://x.com/chihaya_369/status/2097277631666573408) (par [@chihaya_369](https://x.com/chihaya_369))
+
+**Astra utilise Blender MCP pour créer à la fois le bâtiment et ses intérieurs avant d'enregistrer une publicité.**
+
+Le créateur signale que le processus s'est exécuté en un seul passage et souhaitait un résultat différent de celui affiché.
+
+<a href="https://x.com/chihaya_369/status/2097277631666573408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0200-1-d787e25abcaaa8f1.webp" alt="Aperçu · Un bâtiment commercial enregistré dans Blender" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · Blender MCP
+- Instantané des métriques sources (2026-12-04) · 73 aime, 22,844 vues
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-270"></a>
+### Cas 270: [Un film de recrutement en atelier de 18 secondes](https://x.com/takamasa045/status/2096214997785616775) (par [@takamasa045](https://x.com/takamasa045))
+
+**Le code Web contrôle le placement, le mouvement et le timing de coupe d'une vidéo de recrutement de douze plans.**
+
+Le créateur a utilisé le site de l'atelier comme référence de conception, itéré dans Tsugite et ajouté de la musique et des effets sonores d'ElevenLabs.
+
+<a href="https://x.com/takamasa045/status/2096214997785616775"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0045-1-1eb9f9710fe8fd79.webp" alt="Aperçu · Un film de recrutement en atelier de 18 secondes" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · HyperFrames, Tsugite
+- Actifs · Musique et son (ElevenLabs)
+- Instantané des métriques sources (2026-12-04) · 12 aime, 953 vues
+
+**Prompt:**
+
+```
+このページのデザインを参考に、募集告知の動画を作って
+```
+
+[Prompt](../../prompts/ctv-0045.md)
+
+Type: Demo | Date: 2026-09-05
 
 ---

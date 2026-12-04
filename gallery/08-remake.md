@@ -20,6 +20,8 @@ Workflow: [rebuild a reference shot in pure code and present it side by side](..
 | [An anime reference rebuilt as a Three.js short](#case-180) | Demo |
 | [Code reconstruction of reference animation](#case-181) | Demo |
 | [A dumpling chase in 3D voxels](#case-235) | Demo |
+| [A Seedance buggy shot rebuilt in Blender](#case-299) | Demo |
+| [Rebuilding a MiniMax H3 title animation in Blender](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### Case 33: [A trending animation rebuilt with code](https://x.com/alexandr_wang/status/2109904717027627374) (by [@alexandr_wang](https://x.com/alexandr_wang))
@@ -210,5 +212,41 @@ The public comparison displays different timing and character movement. The plat
 - Source metrics snapshot (2026-12-04) · 36 likes, 1,836 views
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### Case 299: [A Seedance buggy shot rebuilt in Blender](https://x.com/ish_creative/status/2096867076967407640) (by [@ish_creative](https://x.com/ish_creative))
+
+**Astra rebuilds a dune buggy and its motion in Blender using a Seedance clip as reference.**
+
+The creator uses Poly Haven CC0 assets for the forest and rocks and adjusts the camera, lighting and depth of field by shot.
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="Preview · A Seedance buggy shot rebuilt in Blender" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Assets · Video shots (Seedance)
+- Source metrics snapshot (2026-12-04) · 62 likes, 6,169 views
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### Case 300: [Rebuilding a MiniMax H3 title animation in Blender](https://x.com/ish_creative/status/2097317337049555311) (by [@ish_creative](https://x.com/ish_creative))
+
+**An Astra-assisted Blender version recreates the timing and movement of a MiniMax H3 title clip.**
+
+The original and the recreation appear together. The creator notes that the rebuilt typography still needs refinement.
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="Preview · Rebuilding a MiniMax H3 title animation in Blender" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Assets · Video shots (MiniMax H3)
+- Source metrics snapshot (2026-12-04) · 68 likes, 7,136 views
+
+Type: Demo | Date: 2026-09-08
 
 ---

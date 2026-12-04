@@ -47,6 +47,21 @@
 | [Blender를 사용하여 공간과 렌즈를 사전 설정하고 비디오를 생성합니다.](#case-215) | Integration |
 | [복숭아 정원을 모델로 하고 편집 중 30초짜리 단편영화를 완성했습니다.](#case-216) | Integration |
 | [는 Astra를 사용하여 Blender 비디오 렌즈 모션 설계를 지원합니다.](#case-217) | Integration |
+| [Seedance를 위한 제우스 동상 재구성](#case-290) | Integration |
+| [Astra Viewport에 계획된 거리 풍경](#case-291) | Integration |
+| [내부를 통한 카메라 경로 계획](#case-292) | Integration |
+| [공간 레이아웃을 편집에 포함](#case-293) | Integration |
+| [MiniMax H3로 스타일이 변경된 Escher 플라이쓰루](#case-294) | Integration |
+| [가려진 공간을 통과하는 카메라 경로](#case-295) | Integration |
+| [기울어진 카메라가 구조물을 따라 움직인다](#case-297) | Integration |
+| [방 레이아웃을 사용하여 프레임 정의](#case-298) | Integration |
+| [3D로 계획된 나선형 카메라 움직임](#case-301) | Integration |
+| [사전 시각화에서 렌더링까지 동일한 스테이징 유지](#case-302) | Integration |
+| [3D 장면으로 기획된 설원샷](#case-303) | Integration |
+| [긴 카메라가 전송 허브를 통해 이동합니다.](#case-304) | Integration |
+| [구절에 있는 사람을 미리 시각화하기](#case-305) | Integration |
+| [우주 장면을 위한 회색 3D 프리비즈](#case-306) | Integration |
+| [고정된 공간 레이아웃을 갖춘 복도 산책](#case-307) | Integration |
 
 <a id="case-38"></a>
 ### 사례 38: [GPT-6 Astra를 사용하여 장문의 AI 광고 비디오 자동화 프로세스 구축](https://x.com/EXM7777/status/2097713112250253528) (작성자 [@EXM7777](https://x.com/EXM7777))
@@ -729,5 +744,278 @@ Type: Integration | Date: 2026-09-05
 - 소스 측정항목 스냅샷 (2026-09-10) · 13 가 좋아요, 962 조회수
 
 Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-290"></a>
+### 사례 290: [Seedance를 위한 제우스 동상 재구성](https://x.com/higgsfield_ai/status/2096112876360790493) (작성자 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Astra는 Seedance가 장면을 렌더링하기 전에 올림피아의 제우스 동상을 위한 3차원 형상을 구축합니다.**
+
+Higgsfield는 살아남은 설명을 바탕으로 재구성한 내용을 보고하고 첨부 파일에 생산 단계를 보여줍니다.
+
+<a href="https://x.com/higgsfield_ai/status/2096112876360790493"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0022-1-3db230750645a3a4.webp" alt="미리보기 · Seedance를 위한 제우스 동상 재구성" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Higgsfield 3D Jutsu
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 238 가 좋아요, 25,616 조회수
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-291"></a>
+### 사례 291: [Astra Viewport에 계획된 거리 풍경](https://x.com/Alifkhanzxx/status/2097368016816333277) (작성자 [@Alifkhanzxx](https://x.com/Alifkhanzxx))
+
+**Seedance에서 거리 장면을 렌더링하기 전에 Astra Viewport에서 카메라와 캐릭터 경로가 설정됩니다.**
+
+클립은 계획된 형상과 렌더링된 프레임을 보여줍니다. 작성자는 렌더링 및 편집을 위해 장면을 CapCut으로 이동합니다.
+
+<a href="https://x.com/Alifkhanzxx/status/2097368016816333277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0219-1-fc89e8f4b8c7e9ec.webp" alt="미리보기 · Astra Viewport에 계획된 거리 풍경" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 74 가 좋아요, 89,181 조회수
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-292"></a>
+### 사례 292: [내부를 통한 카메라 경로 계획](https://x.com/heysajib/status/2097385176603242935) (작성자 [@heysajib](https://x.com/heysajib))
+
+**Astra Viewport는 실내 촬영을 위한 공간 형상과 카메라 이동을 설정합니다.**
+
+제작자는 CapCut 내부의 Seedance 2.5에 사전 시각화를 전달하고 공간 계획을 렌더링된 내부와 비교합니다.
+
+<a href="https://x.com/heysajib/status/2097385176603242935"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0229-1-120c011906e30f06.webp" alt="미리보기 · 내부를 통한 카메라 경로 계획" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 33 가 좋아요, 41,075 조회수
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-293"></a>
+### 사례 293: [공간 레이아웃을 편집에 포함](https://x.com/qwh75/status/2097536271312707761) (작성자 [@qwh75](https://x.com/qwh75))
+
+**Astra는 구도를 Seedance 렌더로 전달할 수 있도록 샷의 형상을 준비합니다.**
+
+첨부 파일은 소스 레이아웃과 결과를 연결합니다. 제작자는 Edit Pilot을 사용하여 CapCut에서 조립하는 방법을 설명합니다.
+
+<a href="https://x.com/qwh75/status/2097536271312707761"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0241-1-39a872a2a58e96df.webp" alt="미리보기 · 공간 레이아웃을 편집에 포함" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut, Edit Pilot
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 44 가 좋아요, 69,352 조회수
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-294"></a>
+### 사례 294: [MiniMax H3로 스타일이 변경된 Escher 플라이쓰루](https://x.com/bennash/status/2096998733367886216) (작성자 [@bennash](https://x.com/bennash))
+
+**Astra는 Escher에서 영감을 받은 장면을 회색 점토 카메라 플라이쓰루로 바꾸고 MiniMax H3는 렌더링 스타일을 다시 지정합니다.**
+
+제작자는 사전 시각화를 렌더링하기 전에 배경 형상을 추가한 다음 MiniMax Design에서 텍스처 참조 이미지를 사용합니다. 게시물은 두 비디오를 모두 제공합니다.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-1-9a5d707546c2341e.webp" alt="미리보기 · MiniMax H3로 스타일이 변경된 Escher 플라이쓰루" width="520"></a></td>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-2-1b89adc65e842659.webp" alt="미리보기 · MiniMax H3로 스타일이 변경된 Escher 플라이쓰루" width="520"></a></td>
+</tr></table>
+
+- 보고된 모델 · GPT-6 Astra, MiniMax H3
+- 스택 · MiniMax Design
+- 자산 · 이미지, 비디오 촬영 (MiniMax H3)
+- 소스 측정항목 스냅샷 (2026-12-04) · 95 가 좋아요, 58,568 조회수
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-295"></a>
+### 사례 295: [가려진 공간을 통과하는 카메라 경로](https://x.com/Handllex/status/2097285962816500012) (작성자 [@Handllex](https://x.com/Handllex))
+
+**Astra는 장면이 Seedance로 이동하기 전에 3D 레이아웃에서 카메라 이동과 배우 위치를 유지합니다.**
+
+작성자가 사전 시각화를 CapCut으로 수동으로 가져오는 중이라고 보고합니다. 두 가지 버전은 형상이 움직이는 프레임에 어떻게 정보를 제공하는지 보여줍니다.
+
+<a href="https://x.com/Handllex/status/2097285962816500012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0202-1-14894ce0879e4547.webp" alt="미리보기 · 가려진 공간을 통과하는 카메라 경로" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 56 가 좋아요, 46,105 조회수
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-297"></a>
+### 사례 297: [기울어진 카메라가 구조물을 따라 움직인다](https://x.com/heyalexmoore/status/2097377912949465143) (작성자 [@heyalexmoore](https://x.com/heyalexmoore))
+
+**Astra는 기하학적 표면과 기울어진 카메라 경로를 배치한 다음 Seedance가 CapCut에서 장면을 렌더링합니다.**
+
+소스 비디오는 회색 사전 시각화와 완성된 각도를 모두 보여줍니다.
+
+<a href="https://x.com/heyalexmoore/status/2097377912949465143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0224-1-14dc2060c092aea4.webp" alt="미리보기 · 기울어진 카메라가 구조물을 따라 움직인다" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 11 가 좋아요, 35,304 조회수
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-298"></a>
+### 사례 298: [방 레이아웃을 사용하여 프레임 정의](https://x.com/code_bykuti/status/2097378332648329238) (작성자 [@code_bykuti](https://x.com/code_bykuti))
+
+**Astra Viewport에 구축된 평면도는 생성 전 내부 장면의 구조를 정의합니다.**
+
+작성자는 계획된 장면을 CapCut으로 가져오고 최종 Seedance 렌더링과의 비교를 게시합니다.
+
+<a href="https://x.com/code_bykuti/status/2097378332648329238"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0225-1-26802e0e4b483221.webp" alt="미리보기 · 방 레이아웃을 사용하여 프레임 정의" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 24 가 좋아요, 34,540 조회수
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-301"></a>
+### 사례 301: [3D로 계획된 나선형 카메라 움직임](https://x.com/manishkumar_dev/status/2096991859193364515) (작성자 [@manishkumar_dev](https://x.com/manishkumar_dev))
+
+**Astra의 회색 프리비즈는 계층화된 원형 모양을 통해 회전 경로를 설정합니다.**
+
+제작자는 구조화된 샷을 CapCut으로 가져오고 Seedance 2.5를 사용하여 계획된 모션을 렌더링합니다.
+
+<a href="https://x.com/manishkumar_dev/status/2096991859193364515"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0160-1-94d7c15940788658.webp" alt="미리보기 · 3D로 계획된 나선형 카메라 움직임" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 99 가 좋아요, 42,357 조회수
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-302"></a>
+### 사례 302: [사전 시각화에서 렌더링까지 동일한 스테이징 유지](https://x.com/supressedvoic/status/2096971236161024498) (작성자 [@supressedvoic](https://x.com/supressedvoic))
+
+**Astra는 Seedance가 최종 클립을 생성하기 전에 긴 건축 공간 내에서 카메라와 캐릭터를 계획합니다.**
+
+쌍을 이루는 샷은 장면이 CapCut에서 렌더링된 후 레이아웃과 카메라 배치가 어떻게 유지되는지 보여줍니다.
+
+<a href="https://x.com/supressedvoic/status/2096971236161024498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0156-1-b91d0ef9e7fbcb1a.webp" alt="미리보기 · 사전 시각화에서 렌더링까지 동일한 스테이징 유지" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 84 가 좋아요, 85,350 조회수
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-303"></a>
+### 사례 303: [3D 장면으로 기획된 설원샷](https://x.com/raj89694/status/2097540852981841996) (작성자 [@raj89694](https://x.com/raj89694))
+
+**Astra는 Seedance가 완성된 장면을 만들기 전에 눈밭 프리비즈에 피사체와 카메라의 위치를 지정합니다.**
+
+제작자는 전후 보기를 공유하고 마무리 작업을 위해 CapCut 및 Edit Pilot을 사용합니다.
+
+<a href="https://x.com/raj89694/status/2097540852981841996"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0242-1-882253d50a741727.webp" alt="미리보기 · 3D 장면으로 기획된 설원샷" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut, Edit Pilot
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 27 가 좋아요, 6,661 조회수
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-304"></a>
+### 사례 304: [긴 카메라가 전송 허브를 통해 이동합니다.](https://x.com/Shohan_Tech_AI/status/2097013020593652162) (작성자 [@Shohan_Tech_AI](https://x.com/Shohan_Tech_AI))
+
+**Astra는 Seedance가 긴 이동 장면을 렌더링하기 전에 장면을 매핑하고 움직임을 계획합니다.**
+
+분할 보기는 전송 설정을 회색 사전 시각화와 비교합니다. 작성자는 CapCut에서 렌더링 및 편집을 수행합니다.
+
+<a href="https://x.com/Shohan_Tech_AI/status/2097013020593652162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0190-1-dbb18c508c2be829.webp" alt="미리보기 · 긴 카메라가 전송 허브를 통해 이동합니다." width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 19 가 좋아요, 11,739 조회수
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-305"></a>
+### 사례 305: [구절에 있는 사람을 미리 시각화하기](https://x.com/SimslearnAi/status/2096996280325255315) (작성자 [@SimslearnAi](https://x.com/SimslearnAi))
+
+**Astra Viewport는 최종 시각 처리 전 좁은 통로에 사람과 카메라를 배치합니다.**
+
+제작자는 Seedance 2.5를 통해 연출된 장면을 전송하고 카메라 위치를 최종 샷과 비교합니다.
+
+<a href="https://x.com/SimslearnAi/status/2096996280325255315"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0161-1-e71e00d9aba24e81.webp" alt="미리보기 · 구절에 있는 사람을 미리 시각화하기" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 22 가 좋아요, 20,064 조회수
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-306"></a>
+### 사례 306: [우주 장면을 위한 회색 3D 프리비즈](https://x.com/SphereSuc32514/status/2097032955600519542) (작성자 [@SphereSuc32514](https://x.com/SphereSuc32514))
+
+**Astra는 Seedance가 완성된 영상을 처리하기 전에 SF 장면과 그 움직임을 3D로 배치합니다.**
+
+게시된 조합은 일반 기하학과 질감이 있는 공간 장면을 보여줍니다. 저자는 CapCut에서 어셈블리를 완료하는 방법을 설명합니다.
+
+<a href="https://x.com/SphereSuc32514/status/2097032955600519542"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0191-1-186b3a6daa8aa6a7.webp" alt="미리보기 · 우주 장면을 위한 회색 3D 프리비즈" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 14 가 좋아요, 6,984 조회수
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-307"></a>
+### 사례 307: [고정된 공간 레이아웃을 갖춘 복도 산책](https://x.com/details_with_ai/status/2097008542385623162) (작성자 [@details_with_ai](https://x.com/details_with_ai))
+
+**Astra는 복도 내에서 캐릭터가 걷는 위치와 카메라가 따라가는 방식을 설정합니다.**
+
+이 게시물은 레이아웃과 완성된 샷을 비교하고 CapCut에서 Seedance 2.5를 통해 장면을 전달하는 방법을 설명합니다.
+
+<a href="https://x.com/details_with_ai/status/2097008542385623162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0167-1-eed3a1e1dfbaef56.webp" alt="미리보기 · 고정된 공간 레이아웃을 갖춘 복도 산책" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Seedance 2.5
+- 스택 · Astra Viewport, CapCut
+- 자산 · 비디오 촬영 (Seedance 2.5)
+- 소스 측정항목 스냅샷 (2026-12-04) · 17 가 좋아요, 8,549 조회수
+
+Type: Integration | Date: 2026-09-07
 
 ---

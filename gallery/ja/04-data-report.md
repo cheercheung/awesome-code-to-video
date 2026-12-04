@@ -14,6 +14,7 @@
 | [協奏曲のスコアからアニメーション化されたランタン](#case-74) | Demo |
 | [ディレクト3D12のキッチンシーン](#case-75) | Demo |
 | [1秒でわかるインターネット](#case-259) | Demo |
+| [Blenderで可視化した分子遷移](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### ケース 13: [LilyPond ソナタに同期した記譜法](https://x.com/imjustnewatai/status/2119919644836347926) (投稿者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -152,5 +153,22 @@ Make a cinematic video showing everything that happens on the internet in one se
 [プロンプト](../../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### ケース 271: [Blenderで可視化した分子遷移](https://x.com/EvgenyKirilin/status/2097758340105506917) (投稿者 [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra は、2 つの分子間の変換を Blender アニメーションに変換するのに役立ちます。**
+
+作成者は、サンプルのソースとして OpenBind データセットを特定し、アニメーションの作成に約 20 分かかると報告しています。
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="プレビュー · Blenderで可視化した分子遷移" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-12-04) · 147 の「いいね！」, 11,802 再生数
+
+Type: Demo | Date: 2026-09-09
 
 ---

@@ -24,6 +24,12 @@
 | [모션 디자인 개요에 관한 세 가지 모델](#case-246) | Evaluation |
 | [코드로 애니메이션된 폐허 속의 로봇](#case-253) | Evaluation |
 | [단일 파일 HTML 스노우 글로브 3개](#case-254) | Evaluation |
+| [애니메이션 SVG로 하츠네 미쿠 그리기](#case-308) | Evaluation |
+| [에스컬레이터 위 슬링키 무지개](#case-309) | Evaluation |
+| [하나의 요약에서 나온 프런트엔드 모션 그래픽](#case-310) | Evaluation |
+| [Three.js에서 애니메이션 로드스터 출시](#case-311) | Evaluation |
+| [프런트엔드 코드로 애니메이션된 두 개의 콜라병](#case-312) | Evaluation |
+| [로봇 상어가 스스로 분해됩니다](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### 사례 43: [단일 파일 Three.js 테스트 세 가지 모델](https://x.com/AI_Screening/status/2113688082474221830) (작성자 [@AI_Screening](https://x.com/AI_Screening))
@@ -309,5 +315,122 @@ Type: Evaluation | Date: 2026-12-03
 - 소스 측정항목 스냅샷 (2026-12-04) · 47 가 좋아요, 1,701 조회수
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### 사례 308: [애니메이션 SVG로 하츠네 미쿠 그리기](https://x.com/leo114119/status/2111508406217658697) (작성자 [@leo114119](https://x.com/leo114119))
+
+**두 모델은 동일한 SVG 피사체에 대해 서로 다른 획 순서와 그리기 스타일을 애니메이션으로 표현합니다.**
+
+제작자는 DeepSeek V4.1 Flash 및 Gemini 4 Argon의 분할 화면 결과를 게시합니다.
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="미리보기 · 애니메이션 SVG로 하츠네 미쿠 그리기" width="520"></a>
+
+- 보고된 모델 · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- 스택 · SVG
+- 소스 측정항목 스냅샷 (2026-12-04) · 196 가 좋아요, 21,182 조회수
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### 사례 309: [에스컬레이터 위 슬링키 무지개](https://x.com/reddmachine/status/2096392638455026150) (작성자 [@reddmachine](https://x.com/reddmachine))
+
+**단일 파일 캔버스 시뮬레이션은 움직이는 계단에서 반복적으로 넘어지는 스프링을 테스트합니다.**
+
+작성자는 Astra와 Fable 5.1에 동일한 개요를 제공하고 프롬프트와 함께 브라우저에서 렌더링된 애니메이션을 모두 게시합니다.
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="미리보기 · 에스컬레이터 위 슬링키 무지개" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra, Fable 5.1
+- 스택 · HTML, Canvas
+- 소스 측정항목 스냅샷 (2026-12-04) · 321 가 좋아요, 1,054,683 조회수
+
+**프롬프트:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[프롬프트](../../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### 사례 310: [하나의 요약에서 나온 프런트엔드 모션 그래픽](https://x.com/NFT_Chen/status/2113740284077175009) (작성자 [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kimi와 DeepSeek는 프런트엔드 코드를 사용하여 동일한 프롬프트에서 모션 그래픽을 생성합니다.**
+
+제작자는 두 개의 영상 결과를 공유하며 특정 프레임워크를 식별하지 않습니다.
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="미리보기 · 하나의 요약에서 나온 프런트엔드 모션 그래픽" width="520"></a>
+
+- 보고된 모델 · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- 소스 측정항목 스냅샷 (2026-12-04) · 79 가 좋아요, 22,873 조회수
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### 사례 311: [Three.js에서 애니메이션 로드스터 출시](https://x.com/slash1sol/status/2114333062506930187) (작성자 [@slash1sol](https://x.com/slash1sol))
+
+**Three.js는 로드스터와 발사 플랫폼을 구축하고 GLSL과 트윈은 모션과 효과를 구현합니다.**
+
+제작자는 Opus 및 Kimi와 동일한 6단계 브리핑을 실행하고 분할 화면 렌더링을 공유합니다. 비용과 관찰은 해당 실행에서 비롯됩니다.
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="미리보기 · Three.js에서 애니메이션 로드스터 출시" width="520"></a>
+
+- 보고된 모델 · Opus 5.5, Kimi K3.1 Pro
+- 스택 · Three.js, GLSL
+- 소스 측정항목 스냅샷 (2026-12-04) · 85 가 좋아요, 2,280 조회수
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### 사례 312: [프런트엔드 코드로 애니메이션된 두 개의 콜라병](https://x.com/leo114119/status/2117198197160546435) (작성자 [@leo114119](https://x.com/leo114119))
+
+**Fable과 Gemini는 유리, 액체 및 조명에 대한 독특한 접근 방식을 사용하여 프런트엔드 렌더링된 3D 콜라 비주얼을 만듭니다.**
+
+저자는 Gemini 결과의 응축을 강조하고 두 애니메이션을 함께 제시합니다.
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="미리보기 · 프런트엔드 코드로 애니메이션된 두 개의 콜라병" width="520"></a>
+
+- 보고된 모델 · Fable 5.5, Gemini 4 Carbon
+- 소스 측정항목 스냅샷 (2026-12-04) · 38 가 좋아요, 3,195 조회수
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### 사례 313: [로봇 상어가 스스로 분해됩니다](https://x.com/0xPorterio/status/2116548548334321967) (작성자 [@0xPorterio](https://x.com/0xPorterio))
+
+**두 개의 단일 파일 HTML 빌드는 동일한 상어 분해 개요를 나란히 애니메이션합니다.**
+
+제작자는 두 렌더에 대해 동일한 카메라 배치를 사용하여 기계 부품, 관절, 모션 및 사운드트랙에 대한 코드를 사용하는 방법을 설명합니다.
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="미리보기 · 로봇 상어가 스스로 분해됩니다" width="520"></a>
+
+- 보고된 모델 · Opus 5.5, Gemini 4 Carbon
+- 스택 · HTML, JavaScript
+- 자산 · 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 34 가 좋아요, 16,895 조회수
+
+**프롬프트:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[프롬프트](../../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

@@ -24,6 +24,12 @@
 | [Three models on a motion-design brief](#case-246) | Evaluation |
 | [A robot in the ruins animated in code](#case-253) | Evaluation |
 | [Three single-file HTML snow globes](#case-254) | Evaluation |
+| [Drawing Hatsune Miku with animated SVG](#case-308) | Evaluation |
+| [A rainbow slinky on an escalator](#case-309) | Evaluation |
+| [Frontend motion graphics from one brief](#case-310) | Evaluation |
+| [A Roadster launch animated in Three.js](#case-311) | Evaluation |
+| [Two cola bottles animated in frontend code](#case-312) | Evaluation |
+| [A robotic shark takes itself apart](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### Case 43: [A single-file Three.js test across three models](https://x.com/AI_Screening/status/2113688082474221830) (by [@AI_Screening](https://x.com/AI_Screening))
@@ -321,5 +327,122 @@ The creator compares MiniMax M4, Opus 5.5 and Gemini 4 Neon, and discloses early
 - Source metrics snapshot (2026-12-04) · 47 likes, 1,701 views
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### Case 308: [Drawing Hatsune Miku with animated SVG](https://x.com/leo114119/status/2111508406217658697) (by [@leo114119](https://x.com/leo114119))
+
+**Two models animate different stroke orders and drawing styles for the same SVG subject.**
+
+The creator publishes the split-screen results from DeepSeek V4.1 Flash and Gemini 4 Argon.
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="Preview · Drawing Hatsune Miku with animated SVG" width="520"></a>
+
+- Reported models · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- Stack · SVG
+- Source metrics snapshot (2026-12-04) · 196 likes, 21,182 views
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### Case 309: [A rainbow slinky on an escalator](https://x.com/reddmachine/status/2096392638455026150) (by [@reddmachine](https://x.com/reddmachine))
+
+**A single-file Canvas simulation tests a spring that tumbles repeatedly on the moving stairs.**
+
+The author gives Astra and Fable 5.1 the same brief and publishes both browser-rendered animations alongside the prompt.
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="Preview · A rainbow slinky on an escalator" width="520"></a>
+
+- Reported models · GPT-6 Astra, Fable 5.1
+- Stack · HTML, Canvas
+- Source metrics snapshot (2026-12-04) · 321 likes, 1,054,683 views
+
+**Prompt:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[Prompt](../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### Case 310: [Frontend motion graphics from one brief](https://x.com/NFT_Chen/status/2113740284077175009) (by [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kimi and DeepSeek use frontend code to produce motion graphics from the same prompt.**
+
+The creator shares two video results and does not identify a particular framework.
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="Preview · Frontend motion graphics from one brief" width="520"></a>
+
+- Reported models · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- Source metrics snapshot (2026-12-04) · 79 likes, 22,873 views
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### Case 311: [A Roadster launch animated in Three.js](https://x.com/slash1sol/status/2114333062506930187) (by [@slash1sol](https://x.com/slash1sol))
+
+**Three.js builds the Roadster and launch platform, while GLSL and tweens implement the motion and effects.**
+
+The creator runs the same six-step brief with Opus and Kimi and shares the split-screen render. The costs and observations come from that run.
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="Preview · A Roadster launch animated in Three.js" width="520"></a>
+
+- Reported models · Opus 5.5, Kimi K3.1 Pro
+- Stack · Three.js, GLSL
+- Source metrics snapshot (2026-12-04) · 85 likes, 2,280 views
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### Case 312: [Two cola bottles animated in frontend code](https://x.com/leo114119/status/2117198197160546435) (by [@leo114119](https://x.com/leo114119))
+
+**Fable and Gemini create frontend-rendered 3D cola visuals with distinct approaches to glass, liquid and lighting.**
+
+The author highlights condensation in the Gemini result and presents the two animations together.
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="Preview · Two cola bottles animated in frontend code" width="520"></a>
+
+- Reported models · Fable 5.5, Gemini 4 Carbon
+- Source metrics snapshot (2026-12-04) · 38 likes, 3,195 views
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### Case 313: [A robotic shark takes itself apart](https://x.com/0xPorterio/status/2116548548334321967) (by [@0xPorterio](https://x.com/0xPorterio))
+
+**Two single-file HTML builds animate the same shark disassembly brief side by side.**
+
+The creator describes using code for the mechanical parts, joints, motion and soundtrack, with the same camera placement for both renders.
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="Preview · A robotic shark takes itself apart" width="520"></a>
+
+- Reported models · Opus 5.5, Gemini 4 Carbon
+- Stack · HTML, JavaScript
+- Assets · Music and sound
+- Source metrics snapshot (2026-12-04) · 34 likes, 16,895 views
+
+**Prompt:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[Prompt](../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

@@ -18,6 +18,8 @@
 | [动画参考重建为 Three.js 短片](#case-180) | Demo |
 | [参考动画的代码重构](#case-181) | Demo |
 | [用 3D 体素重做抢饺子片段](#case-235) | Demo |
+| [用 Blender 复现 Seedance 越野车镜头](#case-299) | Demo |
+| [用 Blender 重做 MiniMax H3 文字动效](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### 案例 33: [用代码重建的流行动画](https://x.com/alexandr_wang/status/2109904717027627374) (作者 [@alexandr_wang](https://x.com/alexandr_wang))
@@ -208,5 +210,41 @@ Type: Demo | Date: 2026-10-05
 - 源指标快照 (2026-12-04) · 36 喜欢, 1,836 浏览次数
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### 案例 299: [用 Blender 复现 Seedance 越野车镜头](https://x.com/ish_creative/status/2096867076967407640) (作者 [@ish_creative](https://x.com/ish_creative))
+
+**Astra 使用 Seedance 剪辑作为参考在 Blender 中重建沙丘越野车及其运动。**
+
+创作者将 Poly Haven CC0 资源用于森林和岩石，并按镜头调整相机、灯光和景深。
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="预览 · 用 Blender 复现 Seedance 越野车镜头" width="520"></a>
+
+- 报告型号 · GPT-6 Astra
+- 技术栈 · Blender
+- 资产 · 视频截图 (Seedance)
+- 源指标快照 (2026-12-04) · 62 喜欢, 6,169 浏览次数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### 案例 300: [用 Blender 重做 MiniMax H3 文字动效](https://x.com/ish_creative/status/2097317337049555311) (作者 [@ish_creative](https://x.com/ish_creative))
+
+**Astra 辅助的 Blender 版本重现了 MiniMax H3 标题剪辑的计时和运动。**
+
+原版和游戏一起出现。创建者指出，重建的版式仍然需要完善。
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="预览 · 用 Blender 重做 MiniMax H3 文字动效" width="520"></a>
+
+- 报告型号 · GPT-6 Astra
+- 技术栈 · Blender
+- 资产 · 视频截图 (MiniMax H3)
+- 源指标快照 (2026-12-04) · 68 喜欢, 7,136 浏览次数
+
+Type: Demo | Date: 2026-09-08
 
 ---

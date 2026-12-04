@@ -24,6 +24,12 @@
 | [モーション デザインの概要に関する 3 つのモデル](#case-246) | Evaluation |
 | [コードでアニメーション化された廃墟のロボット](#case-253) | Evaluation |
 | [シングルファイル HTML スノー グローブ 3 個](#case-254) | Evaluation |
+| [アニメーション SVG で初音ミクを描く](#case-308) | Evaluation |
+| [エスカレーターに輝く虹](#case-309) | Evaluation |
+| [1 つの概要からのフロントエンド モーション グラフィックス](#case-310) | Evaluation |
+| [Three.js でアニメーション化されたロードスターの発売](#case-311) | Evaluation |
+| [フロントエンド コードでアニメーション化された 2 つのコーラのボトル](#case-312) | Evaluation |
+| [ロボットサメが自らを分解する](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### ケース 43: [シングルファイル Three.js テスト 3 つのモデル](https://x.com/AI_Screening/status/2113688082474221830) (投稿者 [@AI_Screening](https://x.com/AI_Screening))
@@ -321,5 +327,122 @@ Type: Evaluation | Date: 2026-12-03
 - ソースメトリクスのスナップショット (2026-12-04) · 47 の「いいね！」, 1,701 再生数
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### ケース 308: [アニメーション SVG で初音ミクを描く](https://x.com/leo114119/status/2111508406217658697) (投稿者 [@leo114119](https://x.com/leo114119))
+
+**2 つのモデルは、同じ SVG 主題に対して異なる筆順と描画スタイルをアニメーション化します。**
+
+作成者は、DeepSeek V4.1 Flash および Gemini 4 Argon からの分割画面の結果を公開しています。
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="プレビュー · アニメーション SVG で初音ミクを描く" width="520"></a>
+
+- 報告されたモデル · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- スタック · SVG
+- ソースメトリクスのスナップショット (2026-12-04) · 196 の「いいね！」, 21,182 再生数
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### ケース 309: [エスカレーターに輝く虹](https://x.com/reddmachine/status/2096392638455026150) (投稿者 [@reddmachine](https://x.com/reddmachine))
+
+**単一ファイルの Canvas シミュレーションは、動く階段上で繰り返し転倒するバネをテストします。**
+
+作成者は Astra と Fable 5.1 に同じ概要を提供し、ブラウザでレンダリングされた両方のアニメーションをプロンプトとともに公開します。
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="プレビュー · エスカレーターに輝く虹" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Fable 5.1
+- スタック · HTML, Canvas
+- ソースメトリクスのスナップショット (2026-12-04) · 321 の「いいね！」, 1,054,683 再生数
+
+**プロンプト:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[プロンプト](../../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### ケース 310: [1 つの概要からのフロントエンド モーション グラフィックス](https://x.com/NFT_Chen/status/2113740284077175009) (投稿者 [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kim と DeepSeek は、フロントエンド コードを使用して、同じプロンプトからモーション グラフィックスを生成します。**
+
+作成者は 2 つのビデオ結果を共有していますが、特定のフレームワークを特定していません。
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="プレビュー · 1 つの概要からのフロントエンド モーション グラフィックス" width="520"></a>
+
+- 報告されたモデル · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- ソースメトリクスのスナップショット (2026-12-04) · 79 の「いいね！」, 22,873 再生数
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### ケース 311: [Three.js でアニメーション化されたロードスターの発売](https://x.com/slash1sol/status/2114333062506930187) (投稿者 [@slash1sol](https://x.com/slash1sol))
+
+**Three.js はロードスターと起動プラットフォームを構築し、GLSL とトゥイーンはモーションとエフェクトを実装します。**
+
+作成者は、Opus と Kim で同じ 6 ステップの概要を実行し、分割画面レンダリングを共有します。コストと観察はその実行から得られます。
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="プレビュー · Three.js でアニメーション化されたロードスターの発売" width="520"></a>
+
+- 報告されたモデル · Opus 5.5, Kimi K3.1 Pro
+- スタック · Three.js, GLSL
+- ソースメトリクスのスナップショット (2026-12-04) · 85 の「いいね！」, 2,280 再生数
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### ケース 312: [フロントエンド コードでアニメーション化された 2 つのコーラのボトル](https://x.com/leo114119/status/2117198197160546435) (投稿者 [@leo114119](https://x.com/leo114119))
+
+**Fable と Gemini は、ガラス、液体、照明に対する独特のアプローチを使用して、フロントエンドでレンダリングされた 3D コーラ ビジュアルを作成します。**
+
+著者は、Gemini 結果の凝縮を強調し、2 つのアニメーションを一緒に表示します。
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="プレビュー · フロントエンド コードでアニメーション化された 2 つのコーラのボトル" width="520"></a>
+
+- 報告されたモデル · Fable 5.5, Gemini 4 Carbon
+- ソースメトリクスのスナップショット (2026-12-04) · 38 の「いいね！」, 3,195 再生数
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### ケース 313: [ロボットサメが自らを分解する](https://x.com/0xPorterio/status/2116548548334321967) (投稿者 [@0xPorterio](https://x.com/0xPorterio))
+
+**2 つの単一ファイル HTML ビルドは、同じ Shark 分解概要を並べてアニメーション化します。**
+
+作成者は、両方のレンダリングで同じカメラ配置で、機械部品、ジョイント、モーション、サウンドトラックのコードを使用することについて説明しています。
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="プレビュー · ロボットサメが自らを分解する" width="520"></a>
+
+- 報告されたモデル · Opus 5.5, Gemini 4 Carbon
+- スタック · HTML, JavaScript
+- アセット · 音楽とサウンド
+- ソースメトリクスのスナップショット (2026-12-04) · 34 の「いいね！」, 16,895 再生数
+
+**プロンプト:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[プロンプト](../../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

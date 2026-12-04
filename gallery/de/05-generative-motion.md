@@ -51,6 +51,10 @@
 | [Ein Maskottchen in ASCII und 3D](#case-248) | Demo |
 | [Eine Pixelstadt von der Dämmerung bis zum Regen](#case-252) | Demo |
 | [Die 24 Solarbegriffe](#case-262) | Demo |
+| [Eine Codesimulation sich entwickelnder Zellen](#case-272) | Demo |
+| [Mehrschichtige Bewegung in einem SVG-Symbolblatt](#case-273) | Demo |
+| [Ein Argon-Visual, gerendert in JavaScript](#case-274) | Demo |
+| [Ein codiertes Bewegungs- und Klangexperiment](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### Fall 18: [Punktdruck-Stil: Qualle, Leuchtturm, Ring](https://x.com/kevin_t_ngo/status/2099477219877978289) (von [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -746,5 +750,72 @@ MiniMax beschreibt die Erstellung von 3D-Landschaften für die 24 Sonnenbegriffe
 [Quelle zur Produktion](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### Fall 272: [Eine Codesimulation sich entwickelnder Zellen](https://x.com/Angaisb_/status/2096165078877835491) (von [@Angaisb_](https://x.com/Angaisb_))
+
+**Eine regelbasierte Animation zeigt, wie sich einfache Zellen bewegen, teilen und zu größeren Clustern wachsen.**
+
+Der Autor schreibt Astra die Simulation zu, benennt die resultierenden Kreaturen und bearbeitet das Demonstrationsvideo. Der Beitrag identifiziert die Simulation und die bearbeitete Demonstration.
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="Vorschau · Eine Codesimulation sich entwickelnder Zellen" width="520"></a>
+
+- Gemeldete Modelle · GPT-6 Astra
+- Quellmetrik-Snapshot (2026-12-04) · 253 gefällt, 12,120 -Ansichten
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### Fall 273: [Mehrschichtige Bewegung in einem SVG-Symbolblatt](https://x.com/ryoma_nakajima/status/2096429264241602999) (von [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra weist den gezeichneten Symbolebenen in einem SVG eine unabhängige Bewegung zu.**
+
+Das beigefügte Video zeigt, wie sich mehrere Symbole über zwei Layouts hinweg bewegen.
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="Vorschau · Mehrschichtige Bewegung in einem SVG-Symbolblatt" width="520"></a>
+
+- Gemeldete Modelle · GPT-6 Astra
+- Werkzeuge · SVG
+- Quellmetrik-Snapshot (2026-12-04) · 1,187 gefällt, 111,904 -Ansichten
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### Fall 274: [Ein Argon-Visual, gerendert in JavaScript](https://x.com/HarshithLucky3/status/2110042135127109754) (von [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript animiert prismenartiges Licht und das chemische Symbol für Argon.**
+
+Der Ersteller bezeichnet dies als Early-Access-Experiment Gemini 4 Argon JavaScript.
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="Vorschau · Ein Argon-Visual, gerendert in JavaScript" width="520"></a>
+
+- Gemeldete Modelle · Gemini 4 Argon
+- Werkzeuge · JavaScript
+- Quellmetrik-Snapshot (2026-12-04) · 135 gefällt, 4,222 -Ansichten
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### Fall 275: [Ein codiertes Bewegungs- und Klangexperiment](https://x.com/pey_74/status/2110107977621418146) (von [@pey_74](https://x.com/pey_74))
+
+**Programmierte Bilder und Audio werden in einem kurzen Bewegungstest für Gemini 4 Argon kombiniert.**
+
+Der Ersteller beschreibt die Durchführung des Tests mit Code im ursprünglichen persischen Beitrag und gibt keinen Renderer an.
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="Vorschau · Ein codiertes Bewegungs- und Klangexperiment" width="520"></a>
+
+- Gemeldete Modelle · Gemini 4 Argon
+- Vermögenswerte · Musik und Ton
+- Quellmetrik-Snapshot (2026-12-04) · 55 gefällt, 6,485 -Ansichten
+
+Type: Demo | Date: 2026-10-13
 
 ---

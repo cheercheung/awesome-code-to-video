@@ -24,6 +24,12 @@
 | [Trois modèles sur un brief motion-design](#case-246) | Evaluation |
 | [Un robot dans les ruines animé en code](#case-253) | Evaluation |
 | [Trois boules à neige HTML à file unique](#case-254) | Evaluation |
+| [Dessin Hatsune Miku avec SVG animé](#case-308) | Evaluation |
+| [Un slinky arc-en-ciel sur un escalator](#case-309) | Evaluation |
+| [Graphiques animés frontend à partir d'un seul brief](#case-310) | Evaluation |
+| [Un lancement de Roadster animé en Three.js](#case-311) | Evaluation |
+| [Deux bouteilles de cola animées dans le code frontend](#case-312) | Evaluation |
+| [Un requin robot se démonte](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### Cas 43: [Un fichier unique Three.js test sur trois modèles](https://x.com/AI_Screening/status/2113688082474221830) (par [@AI_Screening](https://x.com/AI_Screening))
@@ -319,5 +325,122 @@ Le créateur compare MiniMax M4, Opus 5.5 et Gemini 4 Neon et divulgue un accès
 - Instantané des métriques sources (2026-12-04) · 47 aime, 1,701 vues
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### Cas 308: [Dessin Hatsune Miku avec SVG animé](https://x.com/leo114119/status/2111508406217658697) (par [@leo114119](https://x.com/leo114119))
+
+**Deux modèles animent différents ordres de traits et styles de dessin pour le même sujet SVG.**
+
+Le créateur publie les résultats en écran partagé de DeepSeek V4.1 Flash et Gemini 4 Argon .
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="Aperçu · Dessin Hatsune Miku avec SVG animé" width="520"></a>
+
+- Modèles signalés · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- Outils · SVG
+- Instantané des métriques sources (2026-12-04) · 196 aime, 21,182 vues
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### Cas 309: [Un slinky arc-en-ciel sur un escalator](https://x.com/reddmachine/status/2096392638455026150) (par [@reddmachine](https://x.com/reddmachine))
+
+**Une simulation Canvas à fichier unique teste un ressort qui bascule à plusieurs reprises dans les escaliers en mouvement.**
+
+L'auteur donne à Astra et Fable 5.1 le même brief et publie les deux animations rendues par le navigateur à côté de l'invite.
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="Aperçu · Un slinky arc-en-ciel sur un escalator" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra, Fable 5.1
+- Outils · HTML, Canvas
+- Instantané des métriques sources (2026-12-04) · 321 aime, 1,054,683 vues
+
+**Prompt:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[Prompt](../../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### Cas 310: [Graphiques animés frontend à partir d'un seul brief](https://x.com/NFT_Chen/status/2113740284077175009) (par [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kimi et DeepSeek utilisent du code frontal pour produire des graphiques animés à partir de la même invite.**
+
+Le créateur partage deux résultats vidéo et n'identifie pas de framework particulier.
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="Aperçu · Graphiques animés frontend à partir d&#x27;un seul brief" width="520"></a>
+
+- Modèles signalés · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- Instantané des métriques sources (2026-12-04) · 79 aime, 22,873 vues
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### Cas 311: [Un lancement de Roadster animé en Three.js](https://x.com/slash1sol/status/2114333062506930187) (par [@slash1sol](https://x.com/slash1sol))
+
+**Three.js construit le Roadster et la plate-forme de lancement, tandis que GLSL et les préadolescents mettent en œuvre le mouvement et les effets.**
+
+Le créateur exécute le même brief en six étapes avec Opus et Kimi et partage le rendu en écran partagé. Les coûts et les observations proviennent de cette analyse.
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="Aperçu · Un lancement de Roadster animé en Three.js" width="520"></a>
+
+- Modèles signalés · Opus 5.5, Kimi K3.1 Pro
+- Outils · Three.js, GLSL
+- Instantané des métriques sources (2026-12-04) · 85 aime, 2,280 vues
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### Cas 312: [Deux bouteilles de cola animées dans le code frontend](https://x.com/leo114119/status/2117198197160546435) (par [@leo114119](https://x.com/leo114119))
+
+**Fable et Gemini créent des visuels de cola 3D rendus en front-end avec des approches distinctes du verre, du liquide et de l'éclairage.**
+
+L'auteur met en évidence la condensation dans le résultat Gemini et présente les deux animations ensemble.
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="Aperçu · Deux bouteilles de cola animées dans le code frontend" width="520"></a>
+
+- Modèles signalés · Fable 5.5, Gemini 4 Carbon
+- Instantané des métriques sources (2026-12-04) · 38 aime, 3,195 vues
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### Cas 313: [Un requin robot se démonte](https://x.com/0xPorterio/status/2116548548334321967) (par [@0xPorterio](https://x.com/0xPorterio))
+
+**Deux versions HTML à fichier unique animent côte à côte le même briefing de démontage de requin.**
+
+Le créateur décrit l'utilisation du code pour les pièces mécaniques, les articulations, le mouvement et la bande sonore, avec le même placement de caméra pour les deux rendus.
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="Aperçu · Un requin robot se démonte" width="520"></a>
+
+- Modèles signalés · Opus 5.5, Gemini 4 Carbon
+- Outils · HTML, JavaScript
+- Actifs · Musique et son
+- Instantané des métriques sources (2026-12-04) · 34 aime, 16,895 vues
+
+**Prompt:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[Prompt](../../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

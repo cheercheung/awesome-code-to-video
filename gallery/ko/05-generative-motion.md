@@ -51,6 +51,10 @@
 | [ASCII와 3D를 아우르는 하나의 마스코트](#case-248) | Demo |
 | [황혼에서 비까지 픽셀 도시](#case-252) | Demo |
 | [24절기](#case-262) | Demo |
+| [진화하는 세포의 코드 시뮬레이션](#case-272) | Demo |
+| [SVG 아이콘 시트의 레이어 모션](#case-273) | Demo |
+| [JavaScript에서 렌더링된 아르곤 비주얼](#case-274) | Demo |
+| [코딩된 모션 및 사운드 실험](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### 사례 18: [도트 프린팅 스타일 해파리, 등대, 반지](https://x.com/kevin_t_ngo/status/2099477219877978289) (작성자 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -730,5 +734,72 @@ MiniMax에서는 24절기에 대한 3D 풍경을 생성하고 렌더러에서 �
 [제작 자료](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### 사례 272: [진화하는 세포의 코드 시뮬레이션](https://x.com/Angaisb_/status/2096165078877835491) (작성자 [@Angaisb_](https://x.com/Angaisb_))
+
+**규칙 기반 애니메이션은 단순한 세포가 이동하고, 분할되고, 더 큰 클러스터로 성장하는 것을 보여줍니다.**
+
+저자는 결과 생물의 이름을 지정하고 데모 비디오를 편집하는 시뮬레이션을 Astra에게 맡겼습니다. 게시물은 시뮬레이션과 편집된 데모를 식별합니다.
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="미리보기 · 진화하는 세포의 코드 시뮬레이션" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 소스 측정항목 스냅샷 (2026-12-04) · 253 가 좋아요, 12,120 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### 사례 273: [SVG 아이콘 시트의 레이어 모션](https://x.com/ryoma_nakajima/status/2096429264241602999) (작성자 [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra는 SVG에 그려진 아이콘 레이어에 독립적인 모션을 할당합니다.**
+
+첨부된 비디오는 두 레이아웃에 걸쳐 제자리에서 이동하는 여러 아이콘을 보여줍니다.
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="미리보기 · SVG 아이콘 시트의 레이어 모션" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · SVG
+- 소스 측정항목 스냅샷 (2026-12-04) · 1,187 가 좋아요, 111,904 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### 사례 274: [JavaScript에서 렌더링된 아르곤 비주얼](https://x.com/HarshithLucky3/status/2110042135127109754) (작성자 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript는 프리즘 같은 빛과 아르곤의 화학 기호에 애니메이션을 적용합니다.**
+
+제작자는 이것을 초기 액세스 Gemini 4 Argon JavaScript 실험이라고 표시합니다.
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="미리보기 · JavaScript에서 렌더링된 아르곤 비주얼" width="520"></a>
+
+- 보고된 모델 · Gemini 4 Argon
+- 스택 · JavaScript
+- 소스 측정항목 스냅샷 (2026-12-04) · 135 가 좋아요, 4,222 조회수
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### 사례 275: [코딩된 모션 및 사운드 실험](https://x.com/pey_74/status/2110107977621418146) (작성자 [@pey_74](https://x.com/pey_74))
+
+**프로그래밍된 영상과 오디오는 Gemini 4 Argon에 대한 짧은 동작 테스트에 결합됩니다.**
+
+작성자는 원본 페르시아 게시물에서 코드를 사용하여 테스트하는 방법을 설명하고 렌더러를 지정하지 않습니다.
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="미리보기 · 코딩된 모션 및 사운드 실험" width="520"></a>
+
+- 보고된 모델 · Gemini 4 Argon
+- 자산 · 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 55 가 좋아요, 6,485 조회수
+
+Type: Demo | Date: 2026-10-13
 
 ---

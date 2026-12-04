@@ -14,6 +14,7 @@
 | [협주곡 악보에서 애니메이션으로 제작된 랜턴](#case-74) | Demo |
 | [Direct3D 12 렌더에서 USD 부엌 장면](#case-75) | Demo |
 | [1초만에 인터넷](#case-259) | Demo |
+| [Blender에서 시각화된 분자 전이](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### 사례 13: [LilyPond 표기법](https://x.com/imjustnewatai/status/2119919644836347926) (작성자 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -152,5 +153,22 @@ Make a cinematic video showing everything that happens on the internet in one se
 [프롬프트](../../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### 사례 271: [Blender에서 시각화된 분자 전이](https://x.com/EvgenyKirilin/status/2097758340105506917) (작성자 [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra는 두 분자 간의 변환을 Blender 애니메이션으로 전환하는 데 도움을 줍니다.**
+
+저자는 OpenBind 데이터 세트를 예제의 소스로 식별하고 애니메이션을 만드는 데 약 20분을 보고합니다.
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="미리보기 · Blender에서 시각화된 분자 전이" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 147 가 좋아요, 11,802 조회수
+
+Type: Demo | Date: 2026-09-09
 
 ---

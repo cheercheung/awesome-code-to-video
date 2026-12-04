@@ -24,6 +24,12 @@
 | [Hareket tasarımı özetinde üç model](#case-246) | Evaluation |
 | [Harabelerdeki kodla canlandırılan bir robot](#case-253) | Evaluation |
 | [Üç adet tek dosyalı HTML kar küresi](#case-254) | Evaluation |
+| [Animasyonlu SVG ile Hatsune Miku Çizimi](#case-308) | Evaluation |
+| [Yürüyen merdivende sinsi bir gökkuşağı](#case-309) | Evaluation |
+| [Tek bir özetten ön uç hareketli grafikler](#case-310) | Evaluation |
+| [Three.js'de animasyonlu bir Roadster lansmanı](#case-311) | Evaluation |
+| [Ön uç kodunda animasyonlu iki kola şişesi](#case-312) | Evaluation |
+| [Robot köpekbalığı kendini parçalara ayırıyor](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### Örnek 43: [Üç model üzerinde tek dosya Three.js test](https://x.com/AI_Screening/status/2113688082474221830) (yazan [@AI_Screening](https://x.com/AI_Screening))
@@ -317,5 +323,122 @@ Yaratıcı, MiniMax M4, Opus 5.5 ve Gemini 4 Neon'u karşılaştırıyor ve Mini
 - Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 47 beğeniler, 1,701 görüntülemeler
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### Örnek 308: [Animasyonlu SVG ile Hatsune Miku Çizimi](https://x.com/leo114119/status/2111508406217658697) (yazan [@leo114119](https://x.com/leo114119))
+
+**İki model, aynı SVG konusu için farklı vuruş sıralarını ve çizim stillerini canlandırıyor.**
+
+Yaratıcı, DeepSeek V4.1 Flash ve Gemini 4 Argon'den bölünmüş ekran sonuçlarını yayınlıyor.
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="Önizleme · Animasyonlu SVG ile Hatsune Miku Çizimi" width="520"></a>
+
+- Bildirilen modeller · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- Araçlar · SVG
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 196 beğeniler, 21,182 görüntülemeler
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### Örnek 309: [Yürüyen merdivende sinsi bir gökkuşağı](https://x.com/reddmachine/status/2096392638455026150) (yazan [@reddmachine](https://x.com/reddmachine))
+
+**Tek dosyalı bir Canvas simülasyonu, hareketli merdivenlerde tekrar tekrar yuvarlanan bir yayı test eder.**
+
+Yazar, Astra ve Fable 5.1'ye aynı özeti veriyor ve istemin yanında tarayıcı tarafından oluşturulan animasyonları da yayınlıyor.
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="Önizleme · Yürüyen merdivende sinsi bir gökkuşağı" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Fable 5.1
+- Araçlar · HTML, Canvas
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 321 beğeniler, 1,054,683 görüntülemeler
+
+**İstem:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[İstem](../../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### Örnek 310: [Tek bir özetten ön uç hareketli grafikler](https://x.com/NFT_Chen/status/2113740284077175009) (yazan [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kimi ve DeepSeek, aynı istemden hareketli grafikler oluşturmak için ön uç kodunu kullanıyor.**
+
+İçerik oluşturucu iki video sonucunu paylaşıyor ve belirli bir çerçeve tanımlamıyor.
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="Önizleme · Tek bir özetten ön uç hareketli grafikler" width="520"></a>
+
+- Bildirilen modeller · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 79 beğeniler, 22,873 görüntülemeler
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### Örnek 311: [Three.js'de animasyonlu bir Roadster lansmanı](https://x.com/slash1sol/status/2114333062506930187) (yazan [@slash1sol](https://x.com/slash1sol))
+
+**Three.js, Roadster'ı ve fırlatma platformunu oluştururken, GLSL ve aralar hareketi ve efektleri uygular.**
+
+Yaratıcı, Opus ve Kimi ile aynı altı adımlı brifingi çalıştırıyor ve bölünmüş ekran görüntüsünü paylaşıyor. Maliyetler ve gözlemler bu çalışmadan geliyor.
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="Önizleme · Three.js&#x27;de animasyonlu bir Roadster lansmanı" width="520"></a>
+
+- Bildirilen modeller · Opus 5.5, Kimi K3.1 Pro
+- Araçlar · Three.js, GLSL
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 85 beğeniler, 2,280 görüntülemeler
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### Örnek 312: [Ön uç kodunda animasyonlu iki kola şişesi](https://x.com/leo114119/status/2117198197160546435) (yazan [@leo114119](https://x.com/leo114119))
+
+**Fable ve Gemini, cam, sıvı ve aydınlatmaya farklı yaklaşımlarla ön uçtan oluşturulmuş 3D kola görselleri yaratıyor.**
+
+Yazar, Gemini sonucundaki yoğunlaşmayı vurguluyor ve iki animasyonu bir arada sunuyor.
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="Önizleme · Ön uç kodunda animasyonlu iki kola şişesi" width="520"></a>
+
+- Bildirilen modeller · Fable 5.5, Gemini 4 Carbon
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 38 beğeniler, 3,195 görüntülemeler
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### Örnek 313: [Robot köpekbalığı kendini parçalara ayırıyor](https://x.com/0xPorterio/status/2116548548334321967) (yazan [@0xPorterio](https://x.com/0xPorterio))
+
+**İki tek dosyalı HTML yapısı, aynı köpekbalığı sökme özetini yan yana canlandırıyor.**
+
+Yaratıcı, her iki görüntü için de aynı kamera yerleşimiyle mekanik parçalar, bağlantılar, hareket ve film müziği için kod kullanmayı anlatıyor.
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="Önizleme · Robot köpekbalığı kendini parçalara ayırıyor" width="520"></a>
+
+- Bildirilen modeller · Opus 5.5, Gemini 4 Carbon
+- Araçlar · HTML, JavaScript
+- Varlıklar · Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 34 beğeniler, 16,895 görüntülemeler
+
+**İstem:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[İstem](../../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

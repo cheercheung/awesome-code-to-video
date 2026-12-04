@@ -69,6 +69,21 @@
 | [A Grinch model that moves in Blender](#case-264) | Demo |
 | [A looping Blender sword pose](#case-265) | Demo |
 | [Inside St Paul's Cathedral](#case-266) | Demo |
+| [A GLB character rigged for motion](#case-276) | Demo |
+| [A horse rig animated from video reference](#case-277) | Demo |
+| [A parkour animatic built in Remotion](#case-278) | Demo |
+| [A televised confrontation reenacted in 3D](#case-279) | Demo |
+| [From a Tripo mesh to character animation](#case-280) | Demo |
+| [A reference image becomes a cat turntable](#case-281) | Demo |
+| [A virtual drone flight over Jerusalem](#case-282) | Demo |
+| [Animating a workshop from a photograph](#case-283) | Demo |
+| [An animated diagram for SyncueSong](#case-284) | Demo |
+| [A Blender scene rendered as a short test](#case-285) | Demo |
+| [An editable church walkthrough](#case-286) | Demo |
+| [A comet and solar-system animation](#case-287) | Demo |
+| [A golden-hour film of the Colosseum](#case-288) | Demo |
+| [Two Blender walkthroughs from one floor plan](#case-289) | Evaluation |
+| [A Blender flythrough of a city block](#case-296) | Demo |
 
 <a id="case-28"></a>
 ### Case 28: [Pixel CAD turned into an exploded-view film](https://x.com/sundarpichai/status/2110059840957768027) (by [@sundarpichai](https://x.com/sundarpichai))
@@ -1126,5 +1141,378 @@ MiniMax describes combining procedural arches and fittings with real 3D scans. T
 [Production source](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-276"></a>
+### Case 276: [A GLB character rigged for motion](https://x.com/Gorden_Sun/status/2096600967378813329) (by [@Gorden_Sun](https://x.com/Gorden_Sun))
+
+**Astra separates a generated GLB mesh into parts in Blender and adds a skeleton for animation.**
+
+The author uses image-to-3D generation for the starting mesh and shares the rigged character in motion.
+
+<a href="https://x.com/Gorden_Sun/status/2096600967378813329"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0114-1-d3fb3a6d3b7a4703.webp" alt="Preview · A GLB character rigged for motion" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender, GLB
+- Source metrics snapshot (2026-12-04) · 419 likes, 52,838 views
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-277"></a>
+### Case 277: [A horse rig animated from video reference](https://x.com/kiyoshi_shin/status/2096663033452118366) (by [@kiyoshi_shin](https://x.com/kiyoshi_shin))
+
+**Astra adds bones to a Hi3D horse in Blender and uses a running reference to guide motion.**
+
+The author notes that the anatomical accuracy of the gait was not confirmed.
+
+<a href="https://x.com/kiyoshi_shin/status/2096663033452118366"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0125-1-9739191985767e03.webp" alt="Preview · A horse rig animated from video reference" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Assets · Images (Hi3D)
+- Source metrics snapshot (2026-12-04) · 257 likes, 40,742 views
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-278"></a>
+### Case 278: [A parkour animatic built in Remotion](https://x.com/Kashiko_AIart/status/2096096560690209130) (by [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**TypeScript, Remotion and WebGL lay out a fifteen-second obstacle course with timed camera moves.**
+
+The creator publishes the detailed animatic prompt. The preview places the code-rendered layout alongside the motion reference.
+
+<a href="https://x.com/Kashiko_AIart/status/2096096560690209130"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0021-1-aba62762a26c00ae.webp" alt="Preview · A parkour animatic built in Remotion" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · TypeScript, Remotion, WebGL
+- Source metrics snapshot (2026-12-04) · 250 likes, 34,158 views
+
+**Prompt:**
+
+```
+Remotionを使い、高低差と多彩なカメラワークを備えた、高速パルクールのモーションコンテを実装・レンダーしてください。計画や静止画だけで終わらず、実際に動くMP4を完成させてください。
+
+【制作条件】
+題材は「遊園地のアトラクションを渡り歩く高速パルクール」。題材の指定があれば、その舞台へ置き換えてください。
+尺・画面指定がなければ、15秒、横長、SD程度、30fps、無音を初期値とします。軽量で動きを確認しやすい解像度を選んでください。
+外部素材がなくても、単純な立体形状で制作を完結できる構成にしてください。
+
+【必須技術】
+TypeScriptとRemotionを使用し、useCurrentFrame()を時間の基準として、人物、背景、動く足場、カメラの状態を決定してください。
+背景と人物は共通の3D座標系に置き、WebGLで奥行きと遮蔽を描画します。RemotionでプレビューとMP4のレンダーを行ってください。
+
+コース形状、人物の移動経路、姿勢、動く足場、カメラ、描画処理を分離し、後から動作とカメラを編集できる構成にしてください。同じフレーム番号からは常に同じ状態が得られるようにします。
+
+【人物の形と動き】
+人物は1体。球形の頭と縦長のカプセル状の胴体からなる、単純な「i型」にしてください。頭と胴体は少し離し、背景から見分けやすい色にします。
+
+四肢や衣装を作り込まず、位置移動、前傾、左右の傾き、軽い上下動、踏み切り前の圧縮、着地時の沈み込みで動作を伝えてください。
+走行では短周期の接地感を入れ、加速、跳躍、着地、再加速をつなぎます。
+宙返りは身体の向きが空間内で実際に回転するようにし、移動軌道と回転を別々に制御してください。
+
+【コースとアクション】
+遊具を、実際に通過・接地できる一続きの立体コースとして配置してください。
+
+基本の流れ：
+・ジェットコースターの上りレールを高速で駆け上がる
+・曲線レールを急降下する
+・レール間の隙間を横宙返りで越える
+・ひねり跳躍で動く観覧車のゴンドラ屋根へ飛び移る
+・ゴンドラから外周の足場へ跳び、観覧車上部のアーチを走る
+・一段低いメリーゴーランドの屋根へ前宙で降りる
+・着地ロールから起き上がり、方向転換する
+・振り子アトラクションの動く平台へ飛び乗る
+・平台からさらに低い屋根へ後宙で降りる
+・障害物を跳び越え、曲がる水路沿いを走る
+・水路を宙返りで越え、そのまま出口へ疾走する
+
+尺に応じて動作を整理し、各動作の踏み切り、空中移動、接地が読み取れる時間を確保してください。
+
+移動する足場は独立して動かし、接地中の人物は足場の移動へ追従させます。離れた瞬間から人物自身の跳躍軌道へ移行してください。
+高さ、距離、足場の幅、回転速度は、接触が成立し、映像でも読める値を設計してください。
+
+背景には支柱、隣接する遊具、屋根、水路、地面などを配置し、人物の移動距離とカメラの視差が分かるようにします。形状は簡素でも、遊具の種類を識別できる輪郭を持たせてください。
+
+【カメラ演出】
+次の構図を、アクションの意味に合わせて組み合わせてください。
+
+・真後ろから、進行方向へ伸びるレール越しに追走
+・やや斜め後ろから、高低差と次の足場を見せる追走
+・横から並走し、跳躍距離や身体の回転を見せる構図
+・着地点側に先回りし、こちらへ飛び込んでくる人物を正面で迎える構図
+・高所で周囲の地形と落差を見せる広い構図
+・次の足場を見る意図を伝える、短い頭部のアップ
+・踏み切りや着地の接触を伝える、短い接地部のアップ
+
+正面の迎えでは、カメラを着地点側の一定位置に構える区間を設けてください。人物とカメラの距離が実際に縮まり、人物が画面内で大きくなるようにします。
+
+空中の回転や遊具間の移動では、全身と着地点が読める画角を確保してください。接地部のアップは接触成立後に入れ、次の移動へ素早くつなぎます。
+
+カメラ位置、注視点、画角は連続した軌道でつないでください。背後から正面へ移る際は、人物の周囲を弧を描いて回り込みます。人物を挟んだ2地点を単純に直線補間して、カメラが人物を突き抜けることのない設計にしてください。
+
+構図の名称だけを増やすのではなく、実際の進行方向に対するカメラ位置と、完成映像の見え方に変化を作ってください。
+
+【見た目と速度感】
+人物と遊具の形状が読みやすい、簡素な色と照明で仕上げてください。
+高速感は、大きな位置変化、短い踏み切り、着地直後の再加速、前景の通過、カメラへの接近で表現します。
+映像面は人物と環境で構成し、説明文や制作メモは別資料へまとめてください。
+
+【検証と提出】
+レンダー前に、以下を確認・修正してください。
+・着地点に支持面があり、接地中の人物が足場へ追従する
+・意図しない床抜け、支柱や遊具へのめり込みがない
+・人物とカメラの位置、姿勢、画角に不連続や非数値がない
+・広い構図では人物全体が画面内に収まる
+・頭部と接地部のアップが対象を正しく捉える
+・背後、斜め後方、側方、正面の構図が実際に成立する
+・正面の迎えで人物がカメラへ接近する
+
+MP4をレンダーした後、ffprobeで尺、解像度、fps、フレーム数、音声の有無を確認し、ffmpegで最後までデコードしてください。
+完成動画から各動作とカメラ移行の代表フレームを取り出して目視確認し、可能なら通常速度でも通し再生してください。数値検査と映像の見やすさは別々に検証します。
+
+提出物：
+1. 完成したモーションコンテMP4
+2. 編集可能なRemotion／TypeScriptソース
+3. 動作区間、開始・終了フレーム、カメラ、出力仕様を記載したJSON
+4. 再レンダー手順
+5. 実施した検証と未確認事項の短い記録
+
+最後に、完成MP4をすぐ開けるリンクを提示してください。
+```
+
+[Prompt](../prompts/ctv-0021.md)
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-279"></a>
+### Case 279: [A televised confrontation reenacted in 3D](https://x.com/AlanDaitch/status/2097371721515114615) (by [@AlanDaitch](https://x.com/AlanDaitch))
+
+**Astra generates 3D figures and keyframed motion for a reconstruction of the Samid and Viale television confrontation.**
+
+The clip compares the recreation with the televised footage. The creator reports the project and animation keyframe counts.
+
+<a href="https://x.com/AlanDaitch/status/2097371721515114615"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0222-1-6611c8ed44603749.webp" alt="Preview · A televised confrontation reenacted in 3D" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Assets · Video shots
+- Source metrics snapshot (2026-12-04) · 164 likes, 31,374 views
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-280"></a>
+### Case 280: [From a Tripo mesh to character animation](https://x.com/mocchimocchi991/status/2096187582837293520) (by [@mocchimocchi991](https://x.com/mocchimocchi991))
+
+**A concept image becomes a Tripo mesh, then Astra refines and rigs it in Blender for animation.**
+
+The creator describes choosing and supervising the steps and publishes the resulting motion sample.
+
+<a href="https://x.com/mocchimocchi991/status/2096187582837293520"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0039-1-c842efbd7193637e.webp" alt="Preview · From a Tripo mesh to character animation" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender, Tripo
+- Assets · Images
+- Source metrics snapshot (2026-12-04) · 180 likes, 34,256 views
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-281"></a>
+### Case 281: [A reference image becomes a cat turntable](https://x.com/npaka123/status/2110990860192219385) (by [@npaka123](https://x.com/npaka123))
+
+**Gemini 4 Argon uses Blender through Antigravity to build a reference-based cat model and make a short turntable.**
+
+The creator publishes the brief and presents the turntable with the reference image.
+
+<a href="https://x.com/npaka123/status/2110990860192219385"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0340-1-905a8b1b5cc22446.webp" alt="Preview · A reference image becomes a cat turntable" width="520"></a>
+
+- Reported models · Gemini 4 Argon
+- Stack · Antigravity, Blender
+- Assets · Images
+- Source metrics snapshot (2026-12-04) · 145 likes, 16,037 views
+
+**Prompt:**
+
+```
+添付画像を参考にBlenderで3Dモデルを作成して
+完成したら3Dモデル良さを表現する動画を生成して
+```
+
+[Prompt](../prompts/ctv-0340.md)
+
+Type: Demo | Date: 2026-10-16
+
+---
+
+<a id="case-282"></a>
+### Case 282: [A virtual drone flight over Jerusalem](https://x.com/danbodanbod/status/2097044880232993016) (by [@danbodanbod](https://x.com/danbodanbod))
+
+**Astra models Jerusalem in Blender and then flies a virtual camera over the city.**
+
+The creator shares the resulting aerial-style clip and describes it as an experiment with a simulated drone camera.
+
+<a href="https://x.com/danbodanbod/status/2097044880232993016"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0177-1-3b9ae8786e635eaa.webp" alt="Preview · A virtual drone flight over Jerusalem" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-12-04) · 56 likes, 19,451 views
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-283"></a>
+### Case 283: [Animating a workshop from a photograph](https://x.com/neka_nat/status/2096184394507866425) (by [@neka_nat](https://x.com/neka_nat))
+
+**Astra reconstructs a photographed indoor scene in Blender and adds animation.**
+
+The reference establishes the composition, and the author shares the animated result.
+
+<a href="https://x.com/neka_nat/status/2096184394507866425"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0038-1-fd53e87e3069cc36.webp" alt="Preview · Animating a workshop from a photograph" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Assets · Images
+- Source metrics snapshot (2026-12-04) · 22 likes, 2,735 views
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-284"></a>
+### Case 284: [An animated diagram for SyncueSong](https://x.com/patsupyon/status/2096534341568569779) (by [@patsupyon](https://x.com/patsupyon))
+
+**Blender animates a diagram of the SyncueSong audio-processing workflow.**
+
+The creator credits Astra with the diagram and animation and notes that the extra visual detail may be harder to follow.
+
+<a href="https://x.com/patsupyon/status/2096534341568569779"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0096-1-5b96eed5069b36c9.webp" alt="Preview · An animated diagram for SyncueSong" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-12-04) · 16 likes, 902 views
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-285"></a>
+### Case 285: [A Blender scene rendered as a short test](https://x.com/ria_aicreator/status/2096205626477338792) (by [@ria_aicreator](https://x.com/ria_aicreator))
+
+**A first-hand test pairs GPT-6 Astra with Blender to create an animated scene of an interior.**
+
+The creator posts the rendered result as an example of experimenting with the workflow.
+
+<a href="https://x.com/ria_aicreator/status/2096205626477338792"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0042-1-2b1b2e4981880cf3.webp" alt="Preview · A Blender scene rendered as a short test" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-12-04) · 14 likes, 2,229 views
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-286"></a>
+### Case 286: [An editable church walkthrough](https://x.com/noel_ai_lab/status/2096181084405047767) (by [@noel_ai_lab](https://x.com/noel_ai_lab))
+
+**Astra reconstructs a church interior from photos and animates a camera through its columns, stained glass and furnishings.**
+
+The author shares a 23-second video and highlights that the underlying 3D scene and camera remain editable.
+
+<a href="https://x.com/noel_ai_lab/status/2096181084405047767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0037-1-b7c1aa3a9fffdc8f.webp" alt="Preview · An editable church walkthrough" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Assets · Images
+- Source metrics snapshot (2026-12-04) · 13 likes, 1,244 views
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-287"></a>
+### Case 287: [A comet and solar-system animation](https://x.com/AltairLLC/status/2096508317241840022) (by [@AltairLLC](https://x.com/AltairLLC))
+
+**Blender animates the solar system and the path and particle tail of Comet Swift–Tuttle.**
+
+The creator credits Astra with the generated model and shares one of the camera passes.
+
+<a href="https://x.com/AltairLLC/status/2096508317241840022"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0092-1-6d3e5cc83e02d2fa.webp" alt="Preview · A comet and solar-system animation" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-12-04) · 11 likes, 599 views
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-288"></a>
+### Case 288: [A golden-hour film of the Colosseum](https://x.com/SPAC89/status/2096661221164351839) (by [@SPAC89](https://x.com/SPAC89))
+
+**Astra uses Blender MCP to stage a sequence of camera views around the Colosseum.**
+
+The creator asked for eight views in a 30-second brief. The original post includes a shorter clip.
+
+<a href="https://x.com/SPAC89/status/2096661221164351839"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0124-1-fd2fd0272a096080.webp" alt="Preview · A golden-hour film of the Colosseum" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender MCP
+- Source metrics snapshot (2026-12-04) · 103 likes, 12,126 views
+
+**Prompt:**
+
+```
+30 second video, 1440p, golden hour, 8 views: facade, side, entrance, gallery, arena, hypogeum, exit, and a full aerial view.
+```
+
+[Prompt](../prompts/ctv-0124.md)
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-289"></a>
+### Case 289: [Two Blender walkthroughs from one floor plan](https://x.com/ctgptlb/status/2094925117344428232) (by [@ctgptlb](https://x.com/ctgptlb))
+
+**Two models use the same floor plan and prompt to produce an editable scene, stills and a camera walkthrough.**
+
+The creator compares GPT-5.6 Sol with Fable 5.1 and reports run times of 30 and 111 minutes respectively.
+
+<a href="https://x.com/ctgptlb/status/2094925117344428232"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0352-1-35b8d917e5cddcf7.webp" alt="Preview · Two Blender walkthroughs from one floor plan" width="520"></a>
+
+- Reported models · GPT-5.6 Sol, Fable 5.1
+- Stack · Blender
+- Assets · Images
+- Source metrics snapshot (2026-12-04) · 418 likes, 168,572 views
+
+Type: Evaluation | Date: 2026-09-01
+
+---
+
+<a id="case-296"></a>
+### Case 296: [A Blender flythrough of a city block](https://x.com/MiraMusic_AI/status/2096441679847006358) (by [@MiraMusic_AI](https://x.com/MiraMusic_AI))
+
+**Astra builds a city block in Blender for an animated camera pass.**
+
+The creator shares an early workflow test and reports spending about 15 minutes making the clip.
+
+<a href="https://x.com/MiraMusic_AI/status/2096441679847006358"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0085-1-306db44baf03d34b.webp" alt="Preview · A Blender flythrough of a city block" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-12-04) · 731 likes, 43,004 views
+
+Type: Demo | Date: 2026-09-06
 
 ---

@@ -14,6 +14,7 @@
 | [Фонарики, анимированные по партитуре концерта](#case-74) | Demo |
 | [Кухонная сцена USD в Direct3D 12 рендере](#case-75) | Demo |
 | [Интернет за одну секунду](#case-259) | Demo |
+| [Молекулярный переход, визуализированный в Blender](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### Пример 13: [LilyPond синхронизирована с сонатой](https://x.com/imjustnewatai/status/2119919644836347926) (автор [@imjustnewatai](https://x.com/imjustnewatai))
@@ -152,5 +153,22 @@ Make a cinematic video showing everything that happens on the internet in one se
 [Промпт](../../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### Пример 271: [Молекулярный переход, визуализированный в Blender](https://x.com/EvgenyKirilin/status/2097758340105506917) (автор [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra помогает превратить трансформацию двух молекул в анимацию Blender.**
+
+Автор указывает набор данных OpenBind в качестве источника примера и сообщает, что на создание анимации ушло около 20 минут.
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="Кадр из видео · Молекулярный переход, визуализированный в Blender" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · Blender
+- Источник метрики snapshot (2026-12-04) · 147 Любим, 11,802 взгляды
+
+Type: Demo | Date: 2026-09-09
 
 ---

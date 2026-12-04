@@ -51,6 +51,10 @@
 | [ASCII と 3D にわたる 1 つのマスコット](#case-248) | Demo |
 | [夕暮れから雨までのピクセルシティ](#case-252) | Demo |
 | [二十四節気](#case-262) | Demo |
+| [進化する細胞のコードシミュレーション](#case-272) | Demo |
+| [SVG アイコンシートのレイヤーモーション](#case-273) | Demo |
+| [JavaScript でレンダリングされたアルゴンのビジュアル](#case-274) | Demo |
+| [コード化された動きと音の実験](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### ケース 18: [ドットプリント風クラゲ、灯台、リング](https://x.com/kevin_t_ngo/status/2099477219877978289) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -746,5 +750,72 @@ MiniMax では、24 節気の 3D 風景を生成し、レンダラーでカス�
 [制作資料](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### ケース 272: [進化する細胞のコードシミュレーション](https://x.com/Angaisb_/status/2096165078877835491) (投稿者 [@Angaisb_](https://x.com/Angaisb_))
+
+**ルールベースのアニメーションは、単純な細胞が移動し、分裂し、より大きなクラスターに成長する様子を示します。**
+
+著者は、シミュレーション、結果として得られる生き物の名前の付け、デモンストレーション ビデオの編集を Astra が行ったと認めています。この投稿では、シミュレーションと編集されたデモが特定されています。
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="プレビュー · 進化する細胞のコードシミュレーション" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- ソースメトリクスのスナップショット (2026-12-04) · 253 の「いいね！」, 12,120 再生数
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### ケース 273: [SVG アイコンシートのレイヤーモーション](https://x.com/ryoma_nakajima/status/2096429264241602999) (投稿者 [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra は、SVG で描画されたアイコン レイヤーに独立したモーションを割り当てます。**
+
+添付のビデオでは、複数のアイコンが 2 つのレイアウト上で移動する様子が示されています。
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="プレビュー · SVG アイコンシートのレイヤーモーション" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · SVG
+- ソースメトリクスのスナップショット (2026-12-04) · 1,187 の「いいね！」, 111,904 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### ケース 274: [JavaScript でレンダリングされたアルゴンのビジュアル](https://x.com/HarshithLucky3/status/2110042135127109754) (投稿者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript は、プリズムのような光とアルゴンの元素記号をアニメーション化します。**
+
+作成者はこれを早期アクセス Gemini 4 Argon JavaScript 実験とラベル付けしています。
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="プレビュー · JavaScript でレンダリングされたアルゴンのビジュアル" width="520"></a>
+
+- 報告されたモデル · Gemini 4 Argon
+- スタック · JavaScript
+- ソースメトリクスのスナップショット (2026-12-04) · 135 の「いいね！」, 4,222 再生数
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### ケース 275: [コード化された動きと音の実験](https://x.com/pey_74/status/2110107977621418146) (投稿者 [@pey_74](https://x.com/pey_74))
+
+**プログラムされたビジュアルとオーディオは、Gemini 4 Argon の短いモーション テストで結合されます。**
+
+作成者は、元のペルシア語の投稿でコードを使用してテストを行うと説明していますが、レンダラを指定していません。
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="プレビュー · コード化された動きと音の実験" width="520"></a>
+
+- 報告されたモデル · Gemini 4 Argon
+- アセット · 音楽とサウンド
+- ソースメトリクスのスナップショット (2026-12-04) · 55 の「いいね！」, 6,485 再生数
+
+Type: Demo | Date: 2026-10-13
 
 ---

@@ -51,6 +51,10 @@
 | [One mascot across ASCII and 3D](#case-248) | Demo |
 | [A pixel city from dusk to rain](#case-252) | Demo |
 | [The 24 Solar Terms](#case-262) | Demo |
+| [A code simulation of evolving cells](#case-272) | Demo |
+| [Layered motion in an SVG icon sheet](#case-273) | Demo |
+| [An argon visual rendered in JavaScript](#case-274) | Demo |
+| [A coded motion and sound experiment](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### Case 18: [dot printing style jellyfish, lighthouse, ring](https://x.com/kevin_t_ngo/status/2099477219877978289) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -744,5 +748,72 @@ MiniMax describes generating 3D landscapes for the 24 solar terms and using cust
 [Production source](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### Case 272: [A code simulation of evolving cells](https://x.com/Angaisb_/status/2096165078877835491) (by [@Angaisb_](https://x.com/Angaisb_))
+
+**A rule-based animation shows simple cells moving, dividing and growing into larger clusters.**
+
+The author credits Astra with the simulation, naming the resulting creatures and editing the demonstration video. The post identifies the simulation and the edited demonstration.
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="Preview · A code simulation of evolving cells" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Source metrics snapshot (2026-12-04) · 253 likes, 12,120 views
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### Case 273: [Layered motion in an SVG icon sheet](https://x.com/ryoma_nakajima/status/2096429264241602999) (by [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra assigns independent motion to drawn icon layers in an SVG.**
+
+The attached video shows multiple icons moving in place across two layouts.
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="Preview · Layered motion in an SVG icon sheet" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · SVG
+- Source metrics snapshot (2026-12-04) · 1,187 likes, 111,904 views
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### Case 274: [An argon visual rendered in JavaScript](https://x.com/HarshithLucky3/status/2110042135127109754) (by [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript animates prism-like light and the chemical symbol for argon.**
+
+The creator labels this an early-access Gemini 4 Argon JavaScript experiment.
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="Preview · An argon visual rendered in JavaScript" width="520"></a>
+
+- Reported models · Gemini 4 Argon
+- Stack · JavaScript
+- Source metrics snapshot (2026-12-04) · 135 likes, 4,222 views
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### Case 275: [A coded motion and sound experiment](https://x.com/pey_74/status/2110107977621418146) (by [@pey_74](https://x.com/pey_74))
+
+**Programmed visuals and audio are combined in a short motion test for Gemini 4 Argon.**
+
+The creator describes making the test with code in the original Persian post and does not specify a renderer.
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="Preview · A coded motion and sound experiment" width="520"></a>
+
+- Reported models · Gemini 4 Argon
+- Assets · Music and sound
+- Source metrics snapshot (2026-12-04) · 55 likes, 6,485 views
+
+Type: Demo | Date: 2026-10-13
 
 ---

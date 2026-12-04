@@ -51,6 +51,10 @@
 | [Um mascote em ASCII e 3D](#case-248) | Demo |
 | [Uma cidade de pixels do anoitecer à chuva](#case-252) | Demo |
 | [Os 24 termos solares](#case-262) | Demo |
+| [Uma simulação de código de células em evolução](#case-272) | Demo |
+| [Movimento em camadas em uma folha de ícones SVG](#case-273) | Demo |
+| [Um visual de argônio renderizado em JavaScript](#case-274) | Demo |
+| [Um experimento codificado de movimento e som](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### Caso 18: [estilo de impressão de pontos água-viva, farol, anel](https://x.com/kevin_t_ngo/status/2099477219877978289) (por [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -744,5 +748,72 @@ MiniMax descreve a geração de paisagens 3D para os 24 termos solares e o uso d
 [Fonte de produção](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### Caso 272: [Uma simulação de código de células em evolução](https://x.com/Angaisb_/status/2096165078877835491) (por [@Angaisb_](https://x.com/Angaisb_))
+
+**Uma animação baseada em regras mostra células simples se movendo, se dividindo e crescendo em clusters maiores.**
+
+O autor credita Astra pela simulação, nomeando as criaturas resultantes e editando o vídeo de demonstração. A postagem identifica a simulação e a demonstração editada.
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="Prévia · Uma simulação de código de células em evolução" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Fonte Métrique snapshot (2026-12-04) · 253 Gosto de, 12,120 Visão
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### Caso 273: [Movimento em camadas em uma folha de ícones SVG](https://x.com/ryoma_nakajima/status/2096429264241602999) (por [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra atribui movimento independente às camadas de ícones desenhadas em um SVG.**
+
+O vídeo anexado mostra vários ícones movendo-se em dois layouts.
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="Prévia · Movimento em camadas em uma folha de ícones SVG" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · SVG
+- Fonte Métrique snapshot (2026-12-04) · 1,187 Gosto de, 111,904 Visão
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### Caso 274: [Um visual de argônio renderizado em JavaScript](https://x.com/HarshithLucky3/status/2110042135127109754) (por [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript anima luz semelhante a um prisma e o símbolo químico do argônio.**
+
+O criador chama isso de experimento Gemini 4 Argon JavaScript de acesso antecipado.
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="Prévia · Um visual de argônio renderizado em JavaScript" width="520"></a>
+
+- Modelos relatados · Gemini 4 Argon
+- Ferramentas · JavaScript
+- Fonte Métrique snapshot (2026-12-04) · 135 Gosto de, 4,222 Visão
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### Caso 275: [Um experimento codificado de movimento e som](https://x.com/pey_74/status/2110107977621418146) (por [@pey_74](https://x.com/pey_74))
+
+**Imagens e áudio programados são combinados em um breve teste de movimento para Gemini 4 Argon.**
+
+O criador descreve como fazer o teste com código na postagem original em persa e não especifica um renderizador.
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="Prévia · Um experimento codificado de movimento e som" width="520"></a>
+
+- Modelos relatados · Gemini 4 Argon
+- Ativos · Música e som
+- Fonte Métrique snapshot (2026-12-04) · 55 Gosto de, 6,485 Visão
+
+Type: Demo | Date: 2026-10-13
 
 ---

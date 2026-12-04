@@ -37,6 +37,9 @@
 | [24秒太空主题发布庆祝短片](#case-70) | Demo |
 | [用代码制作的界面宣传片](#case-256) | Demo |
 | [MiniMax M4 品牌短片](#case-261) | Demo |
+| [用 HyperFrames 制作约翰·特纳斯介绍片](#case-268) | Demo |
+| [用 Blender 建模并录制建筑广告](#case-269) | Demo |
+| [工房招募片的 18 秒与 12 个镜头](#case-270) | Demo |
 
 <a id="case-1"></a>
 ### 案例 1: [品牌 Remotion 营销视频](https://x.com/bridgemindai/status/2095963477542056143) (作者 [@bridgemindai](https://x.com/bridgemindai))
@@ -523,5 +526,65 @@ MiniMax 描述了逐帧渲染场景并应用自定义胶片颗粒、发光和漏
 [制作资料](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-268"></a>
+### 案例 268: [用 HyperFrames 制作约翰·特纳斯介绍片](https://x.com/makwanatejas170/status/2096719338850165179) (作者 [@makwanatejas170](https://x.com/makwanatejas170))
+
+**简短的简介通过文本和动态图形介绍了 John Ternus。**
+
+作者将完成的介绍归功于 GPT-6 Astra 和 HyperFrames。
+
+<a href="https://x.com/makwanatejas170/status/2096719338850165179"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0130-1-3ccbd4564b77211d.webp" alt="预览 · 用 HyperFrames 制作约翰·特纳斯介绍片" width="520"></a>
+
+- 报告型号 · GPT-6 Astra
+- 技术栈 · HyperFrames
+- 源指标快照 (2026-12-04) · 142 喜欢, 18,580 浏览次数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-269"></a>
+### 案例 269: [用 Blender 建模并录制建筑广告](https://x.com/chihaya_369/status/2097277631666573408) (作者 [@chihaya_369](https://x.com/chihaya_369))
+
+**Astra 在录制广告之前使用 Blender MCP 创建建筑物及其内部。**
+
+创建者报告说，该过程一次性运行，并希望得到与所示结果不同的结果。
+
+<a href="https://x.com/chihaya_369/status/2097277631666573408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0200-1-d787e25abcaaa8f1.webp" alt="预览 · 用 Blender 建模并录制建筑广告" width="520"></a>
+
+- 报告型号 · GPT-6 Astra
+- 技术栈 · Blender MCP
+- 源指标快照 (2026-12-04) · 73 喜欢, 22,844 浏览次数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-270"></a>
+### 案例 270: [工房招募片的 18 秒与 12 个镜头](https://x.com/takamasa045/status/2096214997785616775) (作者 [@takamasa045](https://x.com/takamasa045))
+
+**Web 代码控制十二镜头招聘视频的位置、移动和剪辑时间。**
+
+创建者以工作室的场地作为设计参考，在 Tsugite 中进行迭代，并添加了来自 ElevenLabs 的音乐和音效。
+
+<a href="https://x.com/takamasa045/status/2096214997785616775"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0045-1-1eb9f9710fe8fd79.webp" alt="预览 · 工房招募片的 18 秒与 12 个镜头" width="520"></a>
+
+- 报告型号 · GPT-6 Astra
+- 技术栈 · HyperFrames, Tsugite
+- 资产 · 音乐和声音 (ElevenLabs)
+- 源指标快照 (2026-12-04) · 12 喜欢, 953 浏览次数
+
+**提示词:**
+
+```
+このページのデザインを参考に、募集告知の動画を作って
+```
+
+[提示词](../../prompts/ctv-0045.md)
+
+Type: Demo | Date: 2026-09-05
 
 ---

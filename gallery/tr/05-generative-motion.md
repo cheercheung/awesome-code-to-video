@@ -51,6 +51,10 @@
 | [ASCII ve 3D'de tek maskot](#case-248) | Demo |
 | [Gün batımından yağmura kadar piksel bir şehir](#case-252) | Demo |
 | [24 Güneş Terimi](#case-262) | Demo |
+| [Gelişen hücrelerin kod simülasyonu](#case-272) | Demo |
+| [SVG simge sayfasında katmanlı hareket](#case-273) | Demo |
+| [JavaScript'de oluşturulmuş bir argon görseli](#case-274) | Demo |
+| [Kodlanmış bir hareket ve ses deneyi](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### Örnek 18: [nokta baskı tarzı denizanası, deniz feneri, yüzük](https://x.com/kevin_t_ngo/status/2099477219877978289) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -744,5 +748,72 @@ MiniMax, 24 güneş terimi için 3 boyutlu manzaralar oluşturmayı ve oluşturu
 [Yapım kaynağı](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### Örnek 272: [Gelişen hücrelerin kod simülasyonu](https://x.com/Angaisb_/status/2096165078877835491) (yazan [@Angaisb_](https://x.com/Angaisb_))
+
+**Kural tabanlı bir animasyon, basit hücrelerin hareket ettiğini, bölündüğünü ve daha büyük kümeler halinde büyüdüğünü gösterir.**
+
+Yazar, simülasyonun sorumluluğunu Astra'ya atfeder, ortaya çıkan yaratıklara isim verir ve tanıtım videosunu düzenler. Gönderi, simülasyonu ve düzenlenmiş gösterimi tanımlar.
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="Önizleme · Gelişen hücrelerin kod simülasyonu" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 253 beğeniler, 12,120 görüntülemeler
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### Örnek 273: [SVG simge sayfasında katmanlı hareket](https://x.com/ryoma_nakajima/status/2096429264241602999) (yazan [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra, SVG'de çizilen simge katmanlarına bağımsız hareket atar.**
+
+Ekteki videoda iki düzende yerinde hareket eden birden fazla simge gösterilmektedir.
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="Önizleme · SVG simge sayfasında katmanlı hareket" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · SVG
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 1,187 beğeniler, 111,904 görüntülemeler
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### Örnek 274: [JavaScript'de oluşturulmuş bir argon görseli](https://x.com/HarshithLucky3/status/2110042135127109754) (yazan [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript prizma benzeri ışığı ve argonun kimyasal sembolünü canlandırır.**
+
+Yaratıcı bunu bir erken erişim Gemini 4 Argon JavaScript denemesi olarak adlandırıyor.
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="Önizleme · JavaScript&#x27;de oluşturulmuş bir argon görseli" width="520"></a>
+
+- Bildirilen modeller · Gemini 4 Argon
+- Araçlar · JavaScript
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 135 beğeniler, 4,222 görüntülemeler
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### Örnek 275: [Kodlanmış bir hareket ve ses deneyi](https://x.com/pey_74/status/2110107977621418146) (yazan [@pey_74](https://x.com/pey_74))
+
+**Programlanan görseller ve ses, Gemini 4 Argon için kısa hareket testinde birleştirildi.**
+
+Oluşturucu, testin kodla yapılmasını orijinal Farsça gönderisinde açıklıyor ve bir oluşturucu belirtmiyor.
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="Önizleme · Kodlanmış bir hareket ve ses deneyi" width="520"></a>
+
+- Bildirilen modeller · Gemini 4 Argon
+- Varlıklar · Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 55 beğeniler, 6,485 görüntülemeler
+
+Type: Demo | Date: 2026-10-13
 
 ---

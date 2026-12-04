@@ -47,6 +47,21 @@
 | [Используйте Blender для настройки пространства и объектива и создания видео.](#case-215) | Integration |
 | [Смоделировал персиковый сад и завершил 30-секундный короткометражный фильм во время монтажа. Сцена](#case-216) | Integration |
 | [использует Astra для помощи в проектировании движения видеообъектива Blender.](#case-217) | Integration |
+| [Реконструкция статуи Зевса для Seedance](#case-290) | Integration |
+| [Уличная сцена запланирована в смотровом экране Astra.](#case-291) | Integration |
+| [Планирование пути камеры внутри помещения](#case-292) | Integration |
+| [Перенос пространственного макета в редактирование](#case-293) | Integration |
+| [Прохождение Эшера в обновленном стиле с помощью MiniMax H3](#case-294) | Integration |
+| [Путь камеры через крытое пространство](#case-295) | Integration |
+| [Наклоненная камера движется вдоль конструкции.](#case-297) | Integration |
+| [Использование плана помещения для определения каркаса](#case-298) | Integration |
+| [Спиральное перемещение камеры планируется в 3D.](#case-301) | Integration |
+| [Сохранение той же постановки от превиза до рендеринга](#case-302) | Integration |
+| [Снимок снежного поля, запланированный как 3D-сцена.](#case-303) | Integration |
+| [Длинная камера движется по транспортному узлу.](#case-304) | Integration |
+| [Предварительное представление человека в отрывке](#case-305) | Integration |
+| [Серый 3D-превиз для космической сцены.](#case-306) | Integration |
+| [Коридор фиксированной планировки.](#case-307) | Integration |
 
 <a id="case-38"></a>
 ### Пример 38: [Используйте GPT-6 Astra для создания развернутого процесса автоматизации рекламного видео с использованием искусственного интеллекта.](https://x.com/EXM7777/status/2097713112250253528) (автор [@EXM7777](https://x.com/EXM7777))
@@ -743,5 +758,278 @@ Type: Integration | Date: 2026-09-05
 - Источник метрики snapshot (2026-09-10) · 13 Любим, 962 взгляды
 
 Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-290"></a>
+### Пример 290: [Реконструкция статуи Зевса для Seedance](https://x.com/higgsfield_ai/status/2096112876360790493) (автор [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Astra создает трехмерную геометрию для статуи Зевса в Олимпии, прежде чем Seedance выполняет рендеринг снимков.**
+
+Хиггсфилд сообщает, что реконструкция основана на сохранившихся описаниях, и показывает этапы производства во вложении.
+
+<a href="https://x.com/higgsfield_ai/status/2096112876360790493"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0022-1-3db230750645a3a4.webp" alt="Кадр из видео · Реконструкция статуи Зевса для Seedance" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Higgsfield 3D Jutsu
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 238 Любим, 25,616 взгляды
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-291"></a>
+### Пример 291: [Уличная сцена запланирована в смотровом экране Astra.](https://x.com/Alifkhanzxx/status/2097368016816333277) (автор [@Alifkhanzxx](https://x.com/Alifkhanzxx))
+
+**Пути камеры и персонажей устанавливаются в Astra Viewport до того, как уличная сцена будет визуализирована в Seedance.**
+
+В клипе показаны запланированная геометрия и визуализированный кадр. Автор перемещает сцену в CapCut для рендеринга и редактирования.
+
+<a href="https://x.com/Alifkhanzxx/status/2097368016816333277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0219-1-fc89e8f4b8c7e9ec.webp" alt="Кадр из видео · Уличная сцена запланирована в смотровом экране Astra." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 74 Любим, 89,181 взгляды
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-292"></a>
+### Пример 292: [Планирование пути камеры внутри помещения](https://x.com/heysajib/status/2097385176603242935) (автор [@heysajib](https://x.com/heysajib))
+
+**Astra Viewport определяет геометрию комнаты и движение камеры для съемки в помещении.**
+
+Создатель передает превиз в Seedance 2.5 внутри CapCut и сравнивает пространственный план с визуализированным интерьером.
+
+<a href="https://x.com/heysajib/status/2097385176603242935"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0229-1-120c011906e30f06.webp" alt="Кадр из видео · Планирование пути камеры внутри помещения" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 33 Любим, 41,075 взгляды
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-293"></a>
+### Пример 293: [Перенос пространственного макета в редактирование](https://x.com/qwh75/status/2097536271312707761) (автор [@qwh75](https://x.com/qwh75))
+
+**Astra готовит геометрию для кадра, чтобы композицию можно было перенести в рендеринг Seedance.**
+
+Вложение соединяет исходный макет с результатом. Создатель описывает сборку его в CapCut с помощью Edit Pilot.
+
+<a href="https://x.com/qwh75/status/2097536271312707761"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0241-1-39a872a2a58e96df.webp" alt="Кадр из видео · Перенос пространственного макета в редактирование" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut, Edit Pilot
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 44 Любим, 69,352 взгляды
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-294"></a>
+### Пример 294: [Прохождение Эшера в обновленном стиле с помощью MiniMax H3](https://x.com/bennash/status/2096998733367886216) (автор [@bennash](https://x.com/bennash))
+
+**Astra превращает сцену, вдохновленную Эшером, в пролет камеры из серой глины, а MiniMax H3 меняет стиль рендеринга.**
+
+Создатель добавляет геометрию фона перед отрисовкой превиза, а затем использует текстурированное эталонное изображение в MiniMax Design. В посте представлены оба видео.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-1-9a5d707546c2341e.webp" alt="Кадр из видео · Прохождение Эшера в обновленном стиле с помощью MiniMax H3" width="520"></a></td>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-2-1b89adc65e842659.webp" alt="Кадр из видео · Прохождение Эшера в обновленном стиле с помощью MiniMax H3" width="520"></a></td>
+</tr></table>
+
+- Опубликованные модели · GPT-6 Astra, MiniMax H3
+- Инструменты · MiniMax Design
+- активы · Изображения, Видео Стрельбы (MiniMax H3)
+- Источник метрики snapshot (2026-12-04) · 95 Любим, 58,568 взгляды
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-295"></a>
+### Пример 295: [Путь камеры через крытое пространство](https://x.com/Handllex/status/2097285962816500012) (автор [@Handllex](https://x.com/Handllex))
+
+**Astra сохраняет движение камеры и положение актеров в трехмерном макете до того, как сцена перейдет в Seedance.**
+
+Создатель сообщает, что превиз был импортирован в CapCut вручную. Обе версии показывают, как геометрия влияет на движущийся кадр.
+
+<a href="https://x.com/Handllex/status/2097285962816500012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0202-1-14894ce0879e4547.webp" alt="Кадр из видео · Путь камеры через крытое пространство" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 56 Любим, 46,105 взгляды
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-297"></a>
+### Пример 297: [Наклоненная камера движется вдоль конструкции.](https://x.com/heyalexmoore/status/2097377912949465143) (автор [@heyalexmoore](https://x.com/heyalexmoore))
+
+**Astra выкладывает геометрические поверхности и наклонную траекторию камеры, а затем Seedance визуализирует кадр в CapCut.**
+
+Исходное видео показывает как серый превиз, так и готовый ракурс.
+
+<a href="https://x.com/heyalexmoore/status/2097377912949465143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0224-1-14dc2060c092aea4.webp" alt="Кадр из видео · Наклоненная камера движется вдоль конструкции." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 11 Любим, 35,304 взгляды
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-298"></a>
+### Пример 298: [Использование плана помещения для определения каркаса](https://x.com/code_bykuti/status/2097378332648329238) (автор [@code_bykuti](https://x.com/code_bykuti))
+
+**План этажа, построенный в Astra Viewport, определяет структуру внутреннего кадра перед его созданием.**
+
+Автор импортирует запланированную сцену в CapCut и публикует сравнение с финальным рендером Seedance.
+
+<a href="https://x.com/code_bykuti/status/2097378332648329238"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0225-1-26802e0e4b483221.webp" alt="Кадр из видео · Использование плана помещения для определения каркаса" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 24 Любим, 34,540 взгляды
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-301"></a>
+### Пример 301: [Спиральное перемещение камеры планируется в 3D.](https://x.com/manishkumar_dev/status/2096991859193364515) (автор [@manishkumar_dev](https://x.com/manishkumar_dev))
+
+**Серый превиз в Astra создает вращающийся путь через многослойные круглые формы.**
+
+Создатель переносит структурированный кадр в CapCut и использует Seedance 2.5 для рендеринга запланированного движения.
+
+<a href="https://x.com/manishkumar_dev/status/2096991859193364515"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0160-1-94d7c15940788658.webp" alt="Кадр из видео · Спиральное перемещение камеры планируется в 3D." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 99 Любим, 42,357 взгляды
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-302"></a>
+### Пример 302: [Сохранение той же постановки от превиза до рендеринга](https://x.com/supressedvoic/status/2096971236161024498) (автор [@supressedvoic](https://x.com/supressedvoic))
+
+**Астра планирует камеру и персонажа в длинном архитектурном пространстве, прежде чем Seedance создаст финальный клип.**
+
+Парные снимки показывают, как макет и расположение камеры сохраняются после рендеринга сцены в CapCut.
+
+<a href="https://x.com/supressedvoic/status/2096971236161024498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0156-1-b91d0ef9e7fbcb1a.webp" alt="Кадр из видео · Сохранение той же постановки от превиза до рендеринга" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 84 Любим, 85,350 взгляды
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-303"></a>
+### Пример 303: [Снимок снежного поля, запланированный как 3D-сцена.](https://x.com/raj89694/status/2097540852981841996) (автор [@raj89694](https://x.com/raj89694))
+
+**Астра позиционирует объект и камеру в превизуале снежного поля, прежде чем Seedance создаст готовый снимок.**
+
+Автор делится видами «до» и «после» и использует CapCut и Edit Pilot для финишной работы.
+
+<a href="https://x.com/raj89694/status/2097540852981841996"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0242-1-882253d50a741727.webp" alt="Кадр из видео · Снимок снежного поля, запланированный как 3D-сцена." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut, Edit Pilot
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 27 Любим, 6,661 взгляды
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-304"></a>
+### Пример 304: [Длинная камера движется по транспортному узлу.](https://x.com/Shohan_Tech_AI/status/2097013020593652162) (автор [@Shohan_Tech_AI](https://x.com/Shohan_Tech_AI))
+
+**Astra составляет карту сцены и планирует движение, прежде чем Seedance визуализирует длинный движущийся кадр.**
+
+В разделенном представлении параметры транспорта сравниваются с серым превизом. Создатель выполняет рендеринг и редактирование в CapCut.
+
+<a href="https://x.com/Shohan_Tech_AI/status/2097013020593652162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0190-1-dbb18c508c2be829.webp" alt="Кадр из видео · Длинная камера движется по транспортному узлу." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 19 Любим, 11,739 взгляды
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-305"></a>
+### Пример 305: [Предварительное представление человека в отрывке](https://x.com/SimslearnAi/status/2096996280325255315) (автор [@SimslearnAi](https://x.com/SimslearnAi))
+
+**Astra Viewport показывает человека и камеру в узком проходе перед финальной визуальной обработкой.**
+
+Создатель отправляет постановочную сцену через Seedance 2.5 и сравнивает положение камеры с финальным снимком.
+
+<a href="https://x.com/SimslearnAi/status/2096996280325255315"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0161-1-e71e00d9aba24e81.webp" alt="Кадр из видео · Предварительное представление человека в отрывке" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 22 Любим, 20,064 взгляды
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-306"></a>
+### Пример 306: [Серый 3D-превиз для космической сцены.](https://x.com/SphereSuc32514/status/2097032955600519542) (автор [@SphereSuc32514](https://x.com/SphereSuc32514))
+
+**Астра демонстрирует научно-фантастический кадр и его движение в 3D, прежде чем Seedance обработает готовые визуальные эффекты.**
+
+Опубликованная комбинация демонстрирует простую геометрию и текстурированную космическую сцену. Автор описывает завершение сборки в CapCut.
+
+<a href="https://x.com/SphereSuc32514/status/2097032955600519542"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0191-1-186b3a6daa8aa6a7.webp" alt="Кадр из видео · Серый 3D-превиз для космической сцены." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 14 Любим, 6,984 взгляды
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-307"></a>
+### Пример 307: [Коридор фиксированной планировки.](https://x.com/details_with_ai/status/2097008542385623162) (автор [@details_with_ai](https://x.com/details_with_ai))
+
+**Астра показывает, где ходит персонаж и как камера следует по коридору.**
+
+В посте сравнивается макет и готовый кадр, а также описывается прохождение сцены через Seedance 2.5 в CapCut.
+
+<a href="https://x.com/details_with_ai/status/2097008542385623162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0167-1-eed3a1e1dfbaef56.webp" alt="Кадр из видео · Коридор фиксированной планировки." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Seedance 2.5
+- Инструменты · Astra Viewport, CapCut
+- активы · Видео Стрельбы (Seedance 2.5)
+- Источник метрики snapshot (2026-12-04) · 17 Любим, 8,549 взгляды
+
+Type: Integration | Date: 2026-09-07
 
 ---

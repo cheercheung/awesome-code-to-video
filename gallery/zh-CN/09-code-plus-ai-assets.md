@@ -47,6 +47,21 @@
 | [使用Blender预设空间和镜头并生成视频](#case-215) | Integration |
 | [模仿桃园并在剪辑过程中完成了30秒的短片](#case-216) | Integration |
 | [使用Astra辅助Blender视频镜头运动设计](#case-217) | Integration |
+| [用三维结构引导宙斯神像成片](#case-290) | Integration |
+| [用 Astra Viewport 预演街景镜头](#case-291) | Integration |
+| [用三维预演规划室内运镜](#case-292) | Integration |
+| [把三维构图沿用到成片](#case-293) | Integration |
+| [先搭埃舍尔式场景，再用 MiniMax H3 重绘](#case-294) | Integration |
+| [先确定有顶空间的镜头路径](#case-295) | Integration |
+| [先规划倾斜运镜再交给 Seedance 渲染](#case-297) | Integration |
+| [先做房间布局，再定成片构图](#case-298) | Integration |
+| [用三维预演规划螺旋运镜](#case-301) | Integration |
+| [从预演到成片保持同一空间构图](#case-302) | Integration |
+| [把雪地预演转为成片](#case-303) | Integration |
+| [用三维空间规划交通场站长镜头](#case-304) | Integration |
+| [先在通道内规划人物走位和机位](#case-305) | Integration |
+| [用灰模预演科幻场景](#case-306) | Integration |
+| [先定走廊空间，再拍人物行走镜头](#case-307) | Integration |
 
 <a id="case-38"></a>
 ### 案例 38: [使用GPT-6 Astra构建长篇AI广告视频自动化流程](https://x.com/EXM7777/status/2097713112250253528) (作者 [@EXM7777](https://x.com/EXM7777))
@@ -743,5 +758,278 @@ Type: Integration | Date: 2026-09-05
 - 源指标快照 (2026-09-10) · 13 喜欢, 962 浏览次数
 
 Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-290"></a>
+### 案例 290: [用三维结构引导宙斯神像成片](https://x.com/higgsfield_ai/status/2096112876360790493) (作者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**在 Seedance 渲染镜头之前，Astra 为奥林匹亚的宙斯雕像构建了三维几何结构。**
+
+Higgsfield 根据幸存的描述进行了重建，并在附件中显示了生产阶段。
+
+<a href="https://x.com/higgsfield_ai/status/2096112876360790493"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0022-1-3db230750645a3a4.webp" alt="预览 · 用三维结构引导宙斯神像成片" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Higgsfield 3D Jutsu
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 238 喜欢, 25,616 浏览次数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-291"></a>
+### 案例 291: [用 Astra Viewport 预演街景镜头](https://x.com/Alifkhanzxx/status/2097368016816333277) (作者 [@Alifkhanzxx](https://x.com/Alifkhanzxx))
+
+**在 Seedance 中渲染街道场景之前，在 Astra 视口中建立摄像机和角色路径。**
+
+该剪辑显示了计划的几何形状和渲染的框架。作者将场景移至 CapCut 中进行渲染和编辑。
+
+<a href="https://x.com/Alifkhanzxx/status/2097368016816333277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0219-1-fc89e8f4b8c7e9ec.webp" alt="预览 · 用 Astra Viewport 预演街景镜头" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 74 喜欢, 89,181 浏览次数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-292"></a>
+### 案例 292: [用三维预演规划室内运镜](https://x.com/heysajib/status/2097385176603242935) (作者 [@heysajib](https://x.com/heysajib))
+
+**Astra Viewport 建立室内拍摄的房间几何形状和运镜。**
+
+创建者将预览传递到 CapCut 内的 Seedance 2.5，并将空间平面图与渲染的内部进行比较。
+
+<a href="https://x.com/heysajib/status/2097385176603242935"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0229-1-120c011906e30f06.webp" alt="预览 · 用三维预演规划室内运镜" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 33 喜欢, 41,075 浏览次数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-293"></a>
+### 案例 293: [把三维构图沿用到成片](https://x.com/qwh75/status/2097536271312707761) (作者 [@qwh75](https://x.com/qwh75))
+
+**Astra 对镜头的几何体进行暂存，以便可以将合成带入 Seedance 渲染中。**
+
+该附件将源布局与结果配对。创建者描述了如何使用 Edit Pilot 在 CapCut 中组装它。
+
+<a href="https://x.com/qwh75/status/2097536271312707761"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0241-1-39a872a2a58e96df.webp" alt="预览 · 把三维构图沿用到成片" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut, Edit Pilot
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 44 喜欢, 69,352 浏览次数
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-294"></a>
+### 案例 294: [先搭埃舍尔式场景，再用 MiniMax H3 重绘](https://x.com/bennash/status/2096998733367886216) (作者 [@bennash](https://x.com/bennash))
+
+**Astra 将埃舍尔风格的场景转变为灰土相机飞越，MiniMax H3 重新设计了渲染样式。**
+
+创建者在渲染预览之前添加背景几何图形，然后在 MiniMax Design 中使用纹理参考图像。该帖子提供了两个视频。
+
+<table><tr>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-1-9a5d707546c2341e.webp" alt="预览 · 先搭埃舍尔式场景，再用 MiniMax H3 重绘" width="520"></a></td>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-2-1b89adc65e842659.webp" alt="预览 · 先搭埃舍尔式场景，再用 MiniMax H3 重绘" width="520"></a></td>
+</tr></table>
+
+- 报告型号 · GPT-6 Astra, MiniMax H3
+- 技术栈 · MiniMax Design
+- 资产 · 图片, 视频截图 (MiniMax H3)
+- 源指标快照 (2026-12-04) · 95 喜欢, 58,568 浏览次数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-295"></a>
+### 案例 295: [先确定有顶空间的镜头路径](https://x.com/Handllex/status/2097285962816500012) (作者 [@Handllex](https://x.com/Handllex))
+
+**Astra 在场景进入 Seedance 之前将运镜和演员位置保持在 3D 布局中。**
+
+创建者报告手动将预览导入到 CapCut 中。这两个版本显示了几何形状如何通知移动框架。
+
+<a href="https://x.com/Handllex/status/2097285962816500012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0202-1-14894ce0879e4547.webp" alt="预览 · 先确定有顶空间的镜头路径" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 56 喜欢, 46,105 浏览次数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-297"></a>
+### 案例 297: [先规划倾斜运镜再交给 Seedance 渲染](https://x.com/heyalexmoore/status/2097377912949465143) (作者 [@heyalexmoore](https://x.com/heyalexmoore))
+
+**Astra 布置几何表面和倾斜的摄像机路径，然后 Seedance 在 CapCut 中渲染镜头。**
+
+源视频显示灰色预览和完成的角度。
+
+<a href="https://x.com/heyalexmoore/status/2097377912949465143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0224-1-14dc2060c092aea4.webp" alt="预览 · 先规划倾斜运镜再交给 Seedance 渲染" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 11 喜欢, 35,304 浏览次数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-298"></a>
+### 案例 298: [先做房间布局，再定成片构图](https://x.com/code_bykuti/status/2097378332648329238) (作者 [@code_bykuti](https://x.com/code_bykuti))
+
+**Astra Viewport 中构建的平面图定义了生成之前的内部镜头的结构。**
+
+作者将规划的场景导入 CapCut 并发布与最终 Seedance 渲染的比较。
+
+<a href="https://x.com/code_bykuti/status/2097378332648329238"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0225-1-26802e0e4b483221.webp" alt="预览 · 先做房间布局，再定成片构图" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 24 喜欢, 34,540 浏览次数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-301"></a>
+### 案例 301: [用三维预演规划螺旋运镜](https://x.com/manishkumar_dev/status/2096991859193364515) (作者 [@manishkumar_dev](https://x.com/manishkumar_dev))
+
+**Astra 中的灰色预览通过分层圆形形状建立了一条旋转路径。**
+
+创建者将结构化镜头引入 CapCut 并使用 Seedance 2.5 对计划的运动进行渲染。
+
+<a href="https://x.com/manishkumar_dev/status/2096991859193364515"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0160-1-94d7c15940788658.webp" alt="预览 · 用三维预演规划螺旋运镜" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 99 喜欢, 42,357 浏览次数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-302"></a>
+### 案例 302: [从预演到成片保持同一空间构图](https://x.com/supressedvoic/status/2096971236161024498) (作者 [@supressedvoic](https://x.com/supressedvoic))
+
+**Astra 在 Seedance 生成最终剪辑之前在一个长的建筑空间内规划摄像机和角色。**
+
+配对的镜头显示了在 CapCut 中渲染场景后布局和摄像机位置如何延续。
+
+<a href="https://x.com/supressedvoic/status/2096971236161024498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0156-1-b91d0ef9e7fbcb1a.webp" alt="预览 · 从预演到成片保持同一空间构图" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 84 喜欢, 85,350 浏览次数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-303"></a>
+### 案例 303: [把雪地预演转为成片](https://x.com/raj89694/status/2097540852981841996) (作者 [@raj89694](https://x.com/raj89694))
+
+**Astra 在 Seedance 创建最终镜头之前将拍摄对象和相机定位在雪地预览中。**
+
+创建者分享前后视图，并使用 CapCut 和 Edit Pilot 进行收尾工作。
+
+<a href="https://x.com/raj89694/status/2097540852981841996"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0242-1-882253d50a741727.webp" alt="预览 · 把雪地预演转为成片" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut, Edit Pilot
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 27 喜欢, 6,661 浏览次数
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-304"></a>
+### 案例 304: [用三维空间规划交通场站长镜头](https://x.com/Shohan_Tech_AI/status/2097013020593652162) (作者 [@Shohan_Tech_AI](https://x.com/Shohan_Tech_AI))
+
+**Astra 在 Seedance 渲染长距离移动镜头之前绘制场景并规划移动。**
+
+分割视图将传输设置与其灰色预览进行比较。创建者在 CapCut 中执行渲染和编辑。
+
+<a href="https://x.com/Shohan_Tech_AI/status/2097013020593652162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0190-1-dbb18c508c2be829.webp" alt="预览 · 用三维空间规划交通场站长镜头" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 19 喜欢, 11,739 浏览次数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-305"></a>
+### 案例 305: [先在通道内规划人物走位和机位](https://x.com/SimslearnAi/status/2096996280325255315) (作者 [@SimslearnAi](https://x.com/SimslearnAi))
+
+**Astra Viewport 在最终视觉处理之前将人和相机布置在狭窄的通道中。**
+
+创作者通过 Seedance 2.5 发送舞台场景，并将摄像机位置与最终镜头进行比较。
+
+<a href="https://x.com/SimslearnAi/status/2096996280325255315"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0161-1-e71e00d9aba24e81.webp" alt="预览 · 先在通道内规划人物走位和机位" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 22 喜欢, 20,064 浏览次数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-306"></a>
+### 案例 306: [用灰模预演科幻场景](https://x.com/SphereSuc32514/status/2097032955600519542) (作者 [@SphereSuc32514](https://x.com/SphereSuc32514))
+
+**Astra 在 Seedance 处理完成的视觉效果之前以 3D 形式展示科幻镜头及其运动。**
+
+发布的组合展示了简单的几何形状和纹理的空间场景。作者描述了在 CapCut 中完成组装的情况。
+
+<a href="https://x.com/SphereSuc32514/status/2097032955600519542"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0191-1-186b3a6daa8aa6a7.webp" alt="预览 · 用灰模预演科幻场景" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 14 喜欢, 6,984 浏览次数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-307"></a>
+### 案例 307: [先定走廊空间，再拍人物行走镜头](https://x.com/details_with_ai/status/2097008542385623162) (作者 [@details_with_ai](https://x.com/details_with_ai))
+
+**Astra 确定角色行走的位置以及摄像机在走廊内的跟随方式。**
+
+这篇文章比较了布局和完成的镜头，并描述了通过 CapCut 中的 Seedance 2.5 传递场景。
+
+<a href="https://x.com/details_with_ai/status/2097008542385623162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0167-1-eed3a1e1dfbaef56.webp" alt="预览 · 先定走廊空间，再拍人物行走镜头" width="520"></a>
+
+- 报告型号 · GPT-6 Astra, Seedance 2.5
+- 技术栈 · Astra Viewport, CapCut
+- 资产 · 视频截图 (Seedance 2.5)
+- 源指标快照 (2026-12-04) · 17 喜欢, 8,549 浏览次数
+
+Type: Integration | Date: 2026-09-07
 
 ---

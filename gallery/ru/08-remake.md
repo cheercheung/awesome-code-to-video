@@ -18,6 +18,8 @@
 | [Отсылка к аниме, переработанная в короткометражку Three.js.](#case-180) | Demo |
 | [Реконструкция кода эталонной анимации](#case-181) | Demo |
 | [Погоня за пельменями в 3D-вокселях](#case-235) | Demo |
+| [Багги Seedance, переделанный в Blender.](#case-299) | Demo |
+| [Восстановление анимации заголовка MiniMax H3 в Blender](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### Пример 33: [Популярная анимация, переработанная с помощью кода.](https://x.com/alexandr_wang/status/2109904717027627374) (автор [@alexandr_wang](https://x.com/alexandr_wang))
@@ -208,5 +210,41 @@ Type: Demo | Date: 2026-10-05
 - Источник метрики snapshot (2026-12-04) · 36 Любим, 1,836 взгляды
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### Пример 299: [Багги Seedance, переделанный в Blender.](https://x.com/ish_creative/status/2096867076967407640) (автор [@ish_creative](https://x.com/ish_creative))
+
+**Astra восстанавливает багги и его движение в Blender, используя в качестве образца клип Seedance.**
+
+Автор использует ресурсы Poly Haven CC0 для леса и скал и настраивает камеру, освещение и глубину резкости для каждого кадра.
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="Кадр из видео · Багги Seedance, переделанный в Blender." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · Blender
+- активы · Видео Стрельбы (Seedance)
+- Источник метрики snapshot (2026-12-04) · 62 Любим, 6,169 взгляды
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### Пример 300: [Восстановление анимации заголовка MiniMax H3 в Blender](https://x.com/ish_creative/status/2097317337049555311) (автор [@ish_creative](https://x.com/ish_creative))
+
+**Версия Blender с поддержкой Astra воссоздает синхронизацию и движение титрового клипа MiniMax H3.**
+
+Оригинал и воссозданная версия появляются вместе. Создатель отмечает, что перестроенная типографика еще нуждается в доработке.
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="Кадр из видео · Восстановление анимации заголовка MiniMax H3 в Blender" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · Blender
+- активы · Видео Стрельбы (MiniMax H3)
+- Источник метрики snapshot (2026-12-04) · 68 Любим, 7,136 взгляды
+
+Type: Demo | Date: 2026-09-08
 
 ---

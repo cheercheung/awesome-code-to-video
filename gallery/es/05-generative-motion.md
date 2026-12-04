@@ -51,6 +51,10 @@
 | [Una mascota en ASCII y 3D](#case-248) | Demo |
 | [Una ciudad de píxeles desde el anochecer hasta la lluvia](#case-252) | Demo |
 | [Los 24 Términos Solares](#case-262) | Demo |
+| [Una simulación de código de células en evolución.](#case-272) | Demo |
+| [Movimiento en capas en una hoja de iconos SVG](#case-273) | Demo |
+| [Una imagen de argón renderizada en JavaScript](#case-274) | Demo |
+| [Un experimento codificado de movimiento y sonido.](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### Caso 18: [medusa, faro y anillo con estampado de puntos](https://x.com/kevin_t_ngo/status/2099477219877978289) (por [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -778,5 +782,76 @@ MiniMax describe la generación de paisajes 3D para los 24 términos solares y e
 [Fuente de producción](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### Caso 272: [Una simulación de código de células en evolución.](https://x.com/Angaisb_/status/2096165078877835491) (por [@Angaisb_](https://x.com/Angaisb_))
+
+**Una animación basada en reglas muestra células simples moviéndose, dividiéndose y creciendo en grupos más grandes.**
+
+El autor le da crédito a Astra por la simulación, nombra las criaturas resultantes y edita el video de demostración. La publicación identifica la simulación y la demostración editada.
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="Vista previa · Una simulación de código de células en evolución." width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Instantánea de métricas de origen
+A (2026-12-04) · 253 le gusta, 12,120 vistas
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### Caso 273: [Movimiento en capas en una hoja de iconos SVG](https://x.com/ryoma_nakajima/status/2096429264241602999) (por [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra asigna movimiento independiente a capas de iconos dibujados en un SVG.**
+
+El vídeo adjunto muestra varios iconos moviéndose en dos diseños.
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="Vista previa · Movimiento en capas en una hoja de iconos SVG" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · SVG
+- Instantánea de métricas de origen
+A (2026-12-04) · 1,187 le gusta, 111,904 vistas
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### Caso 274: [Una imagen de argón renderizada en JavaScript](https://x.com/HarshithLucky3/status/2110042135127109754) (por [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript anima la luz similar a un prisma y el símbolo químico del argón.**
+
+El creador etiqueta esto como un experimento de acceso temprano Gemini 4 Argon JavaScript.
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="Vista previa · Una imagen de argón renderizada en JavaScript" width="520"></a>
+
+- Modelos reportados · Gemini 4 Argon
+- Herramientas · JavaScript
+- Instantánea de métricas de origen
+A (2026-12-04) · 135 le gusta, 4,222 vistas
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### Caso 275: [Un experimento codificado de movimiento y sonido.](https://x.com/pey_74/status/2110107977621418146) (por [@pey_74](https://x.com/pey_74))
+
+**Las imágenes y el audio programados se combinan en una prueba de movimiento breve para Gemini 4 Argon.**
+
+El creador describe cómo realizar la prueba con código en la publicación persa original y no especifica un renderizador.
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="Vista previa · Un experimento codificado de movimiento y sonido." width="520"></a>
+
+- Modelos reportados · Gemini 4 Argon
+- Activos · Música y sonido
+- Instantánea de métricas de origen
+A (2026-12-04) · 55 le gusta, 6,485 vistas
+
+Type: Demo | Date: 2026-10-13
 
 ---

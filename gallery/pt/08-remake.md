@@ -18,6 +18,8 @@
 | [Uma referência de anime reconstruída como um curta Three.js](#case-180) | Demo |
 | [Reconstrução de código de animação de referência](#case-181) | Demo |
 | [Uma perseguição de bolinhos de massa em voxels 3D](#case-235) | Demo |
+| [Um buggy Seedance reconstruído em Blender](#case-299) | Demo |
+| [Reconstruindo uma animação de título MiniMax H3 em Blender](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### Caso 33: [Uma animação de tendências reconstruída com código](https://x.com/alexandr_wang/status/2109904717027627374) (por [@alexandr_wang](https://x.com/alexandr_wang))
@@ -208,5 +210,41 @@ A comparação pública exibe diferentes tempos e movimentos dos personagens. A 
 - Fonte Métrique snapshot (2026-12-04) · 36 Gosto de, 1,836 Visão
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### Caso 299: [Um buggy Seedance reconstruído em Blender](https://x.com/ish_creative/status/2096867076967407640) (por [@ish_creative](https://x.com/ish_creative))
+
+**Astra reconstrói um buggy e seu movimento no Blender usando um clipe Seedance como referência.**
+
+O criador usa recursos Poly Haven CC0 para florestas e rochas e ajusta a câmera, a iluminação e a profundidade de campo por foto.
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="Prévia · Um buggy Seedance reconstruído em Blender" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (Seedance)
+- Fonte Métrique snapshot (2026-12-04) · 62 Gosto de, 6,169 Visão
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### Caso 300: [Reconstruindo uma animação de título MiniMax H3 em Blender](https://x.com/ish_creative/status/2097317337049555311) (por [@ish_creative](https://x.com/ish_creative))
+
+**Uma versão Blender assistida pelo Astra recria o tempo e o movimento de um clipe de título do MiniMax H3.**
+
+O original e a recriação aparecem juntos. O criador observa que a tipografia reconstruída ainda precisa de refinamentos.
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="Prévia · Reconstruindo uma animação de título MiniMax H3 em Blender" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra
+- Ferramentas · Blender
+- Ativos · Vídeo de tiro (MiniMax H3)
+- Fonte Métrique snapshot (2026-12-04) · 68 Gosto de, 7,136 Visão
+
+Type: Demo | Date: 2026-09-08
 
 ---

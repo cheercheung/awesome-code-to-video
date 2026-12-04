@@ -18,6 +18,8 @@
 | [Eine Anime-Referenz, die als Three.js-Kurzfilm umgebaut wurde](#case-180) | Demo |
 | [Code-Rekonstruktion der Referenzanimation](#case-181) | Demo |
 | [Eine Knödeljagd in 3D-Voxeln](#case-235) | Demo |
+| [Ein Seedance-Buggy-Shot, umgebaut in Blender](#case-299) | Demo |
+| [Neuaufbau einer MiniMax H3-Titelanimation in Blender](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### Fall 33: [Eine mit Code neu erstellte Trendanimation](https://x.com/alexandr_wang/status/2109904717027627374) (von [@alexandr_wang](https://x.com/alexandr_wang))
@@ -208,5 +210,41 @@ Der öffentliche Vergleich zeigt unterschiedliche Zeitabläufe und Zeichenbewegu
 - Quellmetrik-Snapshot (2026-12-04) · 36 gefällt, 1,836 -Ansichten
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### Fall 299: [Ein Seedance-Buggy-Shot, umgebaut in Blender](https://x.com/ish_creative/status/2096867076967407640) (von [@ish_creative](https://x.com/ish_creative))
+
+**Astra baut einen Dünenbuggy und seine Bewegung in Blender nach, wobei ein Seedance-Clip als Referenz verwendet wird.**
+
+Der Ersteller verwendet Poly Haven CC0-Elemente für den Wald und die Felsen und passt Kamera, Beleuchtung und Schärfentiefe für jede Aufnahme an.
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="Vorschau · Ein Seedance-Buggy-Shot, umgebaut in Blender" width="520"></a>
+
+- Gemeldete Modelle · GPT-6 Astra
+- Werkzeuge · Blender
+- Vermögenswerte · Videoaufnahmen (Seedance)
+- Quellmetrik-Snapshot (2026-12-04) · 62 gefällt, 6,169 -Ansichten
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### Fall 300: [Neuaufbau einer MiniMax H3-Titelanimation in Blender](https://x.com/ish_creative/status/2097317337049555311) (von [@ish_creative](https://x.com/ish_creative))
+
+**Eine von Astra unterstützte Blender-Version reproduziert das Timing und die Bewegung eines MiniMax H3-Titelclips.**
+
+Das Original und die Nachbildung erscheinen zusammen. Der Autor stellt fest, dass die neu erstellte Typografie noch verfeinert werden muss.
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="Vorschau · Neuaufbau einer MiniMax H3-Titelanimation in Blender" width="520"></a>
+
+- Gemeldete Modelle · GPT-6 Astra
+- Werkzeuge · Blender
+- Vermögenswerte · Videoaufnahmen (MiniMax H3)
+- Quellmetrik-Snapshot (2026-12-04) · 68 gefällt, 7,136 -Ansichten
+
+Type: Demo | Date: 2026-09-08
 
 ---

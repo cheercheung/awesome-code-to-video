@@ -18,6 +18,8 @@
 | [Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı](#case-180) | Demo |
 | [Referans animasyonunun kod yeniden yapılandırması](#case-181) | Demo |
 | [3D voksellerde hamur tatlısı takibi](#case-235) | Demo |
+| [Blender'de yeniden oluşturulmuş bir Seedance arabası atışı](#case-299) | Demo |
+| [Blender'de MiniMax H3 başlık animasyonunu yeniden oluşturma](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### Örnek 33: [Kodla yeniden oluşturulmuş, trend olan bir animasyon](https://x.com/alexandr_wang/status/2109904717027627374) (yazan [@alexandr_wang](https://x.com/alexandr_wang))
@@ -206,5 +208,41 @@ Genel karşılaştırma farklı zamanlama ve karakter hareketlerini gösteriyor.
 - Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 36 beğeniler, 1,836 görüntülemeler
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### Örnek 299: [Blender'de yeniden oluşturulmuş bir Seedance arabası atışı](https://x.com/ish_creative/status/2096867076967407640) (yazan [@ish_creative](https://x.com/ish_creative))
+
+**Astra, referans olarak bir Seedance klipsi kullanarak bir kumul arabasını ve onun hareketini Blender'de yeniden oluşturuyor.**
+
+Yaratıcı, orman ve kayalar için Poly Haven CC0 varlıklarını kullanıyor ve kamerayı, aydınlatmayı ve alan derinliğini çekime göre ayarlıyor.
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="Önizleme · Blender&#x27;de yeniden oluşturulmuş bir Seedance arabası atışı" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender
+- Varlıklar · Video çekimleri (Seedance)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 62 beğeniler, 6,169 görüntülemeler
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### Örnek 300: [Blender'de MiniMax H3 başlık animasyonunu yeniden oluşturma](https://x.com/ish_creative/status/2097317337049555311) (yazan [@ish_creative](https://x.com/ish_creative))
+
+**Astra destekli Blender versiyonu, MiniMax H3 başlık klibinin zamanlamasını ve hareketini yeniden yaratır.**
+
+Orijinal ve rekreasyon bir arada görünüyor. Yaratıcı, yeniden oluşturulan tipografinin hâlâ geliştirilmeye ihtiyaç duyduğunu belirtiyor.
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="Önizleme · Blender&#x27;de MiniMax H3 başlık animasyonunu yeniden oluşturma" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender
+- Varlıklar · Video çekimleri (MiniMax H3)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 68 beğeniler, 7,136 görüntülemeler
+
+Type: Demo | Date: 2026-09-08
 
 ---

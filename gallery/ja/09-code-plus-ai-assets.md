@@ -47,6 +47,21 @@
 | [Blender を使用して空間とレンズをプリセットし、ビデオを生成します](#case-215) | Integration |
 | [桃園をモデル化し、編集中に 30 秒の短編映画を完成させました](#case-216) | Integration |
 | [は Astra を使用して Blender ビデオ レンズ モーション設計を支援します](#case-217) | Integration |
+| [Seedance のゼウス像の再構築](#case-290) | Integration |
+| [Astra Viewport で計画されたストリート シーン](#case-291) | Integration |
+| [内部を通るカメラ パスの計画](#case-292) | Integration |
+| [空間レイアウトを編集に持ち込む](#case-293) | Integration |
+| [MiniMax H3 でスタイル変更された Escher フライスルー](#case-294) | Integration |
+| [覆われた空間を通るカメラ パス](#case-295) | Integration |
+| [傾斜したカメラが構造物に沿って移動する](#case-297) | Integration |
+| [部屋のレイアウトを使用してフレームを定義する](#case-298) | Integration |
+| [3D で計画されたスパイラルカメラの動き](#case-301) | Integration |
+| [プリビズからレンダリングまで同じステージングを維持する](#case-302) | Integration |
+| [3D シーンとして計画された雪原のショット](#case-303) | Integration |
+| [長いカメラが輸送ハブを通過する](#case-304) | Integration |
+| [通路にいる人物の事前視覚化](#case-305) | Integration |
+| [宇宙シーン用のグレーの 3D プリビズ](#case-306) | Integration |
+| [空間レイアウトが固定された回廊ウォーク](#case-307) | Integration |
 
 <a id="case-38"></a>
 ### ケース 38: [GPT-6 Astra を使用して、長編 AI 広告ビデオ自動化プロセスを構築する](https://x.com/EXM7777/status/2097713112250253528) (投稿者 [@EXM7777](https://x.com/EXM7777))
@@ -743,5 +758,278 @@ Type: Integration | Date: 2026-09-05
 - ソースメトリクスのスナップショット (2026-09-10) · 13 の「いいね！」, 962 再生数
 
 Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-290"></a>
+### ケース 290: [Seedance のゼウス像の再構築](https://x.com/higgsfield_ai/status/2096112876360790493) (投稿者 [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Astra は、Seedance がショットをレンダリングする前に、オリンピアのゼウス像の 3 次元ジオメトリを構築します。**
+
+Higgsfield は、現存する記述に基づく復元に基づいて報告しており、添付ファイルには製造段階が示されています。
+
+<a href="https://x.com/higgsfield_ai/status/2096112876360790493"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0022-1-3db230750645a3a4.webp" alt="プレビュー · Seedance のゼウス像の再構築" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Higgsfield 3D Jutsu
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 238 の「いいね！」, 25,616 再生数
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-291"></a>
+### ケース 291: [Astra Viewport で計画されたストリート シーン](https://x.com/Alifkhanzxx/status/2097368016816333277) (投稿者 [@Alifkhanzxx](https://x.com/Alifkhanzxx))
+
+**ストリート シーンが Seedance でレンダリングされる前に、カメラとキャラクターのパスが Astra Viewport で確立されます。**
+
+クリップには、計画されたジオメトリとレンダリングされたフレームが表示されます。作成者は、レンダリングと編集のためにシーンを CapCut に移動します。
+
+<a href="https://x.com/Alifkhanzxx/status/2097368016816333277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0219-1-fc89e8f4b8c7e9ec.webp" alt="プレビュー · Astra Viewport で計画されたストリート シーン" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 74 の「いいね！」, 89,181 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-292"></a>
+### ケース 292: [内部を通るカメラ パスの計画](https://x.com/heysajib/status/2097385176603242935) (投稿者 [@heysajib](https://x.com/heysajib))
+
+**Astra Viewport は、室内ショットのための部屋のジオメトリとカメラの動きを確立します。**
+
+作成者は、CapCut 内の Seedance 2.5 にプリビズを渡し、空間計画とレンダリングされた内部を比較します。
+
+<a href="https://x.com/heysajib/status/2097385176603242935"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0229-1-120c011906e30f06.webp" alt="プレビュー · 内部を通るカメラ パスの計画" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 33 の「いいね！」, 41,075 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-293"></a>
+### ケース 293: [空間レイアウトを編集に持ち込む](https://x.com/qwh75/status/2097536271312707761) (投稿者 [@qwh75](https://x.com/qwh75))
+
+**Astra は、ショットのジオメトリをステージングして、その構成を Seedance レンダリングに持ち込むことができます。**
+
+添付ファイルは、ソース レイアウトと結果を組み合わせます。作成者は、Edit Pilot を使用して CapCut で組み立てる方法を説明しています。
+
+<a href="https://x.com/qwh75/status/2097536271312707761"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0241-1-39a872a2a58e96df.webp" alt="プレビュー · 空間レイアウトを編集に持ち込む" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut, Edit Pilot
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 44 の「いいね！」, 69,352 再生数
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-294"></a>
+### ケース 294: [MiniMax H3 でスタイル変更された Escher フライスルー](https://x.com/bennash/status/2096998733367886216) (投稿者 [@bennash](https://x.com/bennash))
+
+**Astra は、エッシャーにインスピレーションを得たシーンをグレークレイ カメラのフライスルーに変換し、MiniMax H3 はレンダリングのスタイルを変更します。**
+
+作成者は、プリビズをレンダリングする前に背景ジオメトリを追加し、MiniMax Design でテクスチャ付き参照イメージを使用します。この投稿では両方のビデオを提供しています。
+
+<table><tr>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-1-9a5d707546c2341e.webp" alt="プレビュー · MiniMax H3 でスタイル変更された Escher フライスルー" width="520"></a></td>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-2-1b89adc65e842659.webp" alt="プレビュー · MiniMax H3 でスタイル変更された Escher フライスルー" width="520"></a></td>
+</tr></table>
+
+- 報告されたモデル · GPT-6 Astra, MiniMax H3
+- スタック · MiniMax Design
+- アセット · 画像, ビデオショット (MiniMax H3)
+- ソースメトリクスのスナップショット (2026-12-04) · 95 の「いいね！」, 58,568 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-295"></a>
+### ケース 295: [覆われた空間を通るカメラ パス](https://x.com/Handllex/status/2097285962816500012) (投稿者 [@Handllex](https://x.com/Handllex))
+
+**Astra は、シーンが Seedance に移行する前に、カメラの移動と俳優の位置を 3D レイアウトで維持します。**
+
+作成者は、プリビズを CapCut に手動でインポートしていると報告しています。 2 つのバージョンは、ジオメトリが移動フレームにどのように情報を与えるかを示しています。
+
+<a href="https://x.com/Handllex/status/2097285962816500012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0202-1-14894ce0879e4547.webp" alt="プレビュー · 覆われた空間を通るカメラ パス" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 56 の「いいね！」, 46,105 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-297"></a>
+### ケース 297: [傾斜したカメラが構造物に沿って移動する](https://x.com/heyalexmoore/status/2097377912949465143) (投稿者 [@heyalexmoore](https://x.com/heyalexmoore))
+
+**Astra は幾何学的サーフェスと傾斜したカメラ パスをレイアウトし、Seedance は CapCut でショットをレンダリングします。**
+
+ソース ビデオには、グレーのプリビズと完成したアングルの両方が表示されます。
+
+<a href="https://x.com/heyalexmoore/status/2097377912949465143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0224-1-14dc2060c092aea4.webp" alt="プレビュー · 傾斜したカメラが構造物に沿って移動する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 11 の「いいね！」, 35,304 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-298"></a>
+### ケース 298: [部屋のレイアウトを使用してフレームを定義する](https://x.com/code_bykuti/status/2097378332648329238) (投稿者 [@code_bykuti](https://x.com/code_bykuti))
+
+**Astra Viewport で構築されたフロア プランは、生成前に内部ショットの構造を定義します。**
+
+作成者は、計画したシーンを CapCut にインポートし、最終的な Seedance レンダリングとの比較を公開します。
+
+<a href="https://x.com/code_bykuti/status/2097378332648329238"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0225-1-26802e0e4b483221.webp" alt="プレビュー · 部屋のレイアウトを使用してフレームを定義する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 24 の「いいね！」, 34,540 再生数
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-301"></a>
+### ケース 301: [3D で計画されたスパイラルカメラの動き](https://x.com/manishkumar_dev/status/2096991859193364515) (投稿者 [@manishkumar_dev](https://x.com/manishkumar_dev))
+
+**Astra のグレーのプレビズは、層状の円形シェイプを通る回転パスを確立します。**
+
+作成者は構造化ショットを CapCut に取り込み、Seedance 2.5 を使用して計画されたモーションをレンダリングします。
+
+<a href="https://x.com/manishkumar_dev/status/2096991859193364515"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0160-1-94d7c15940788658.webp" alt="プレビュー · 3D で計画されたスパイラルカメラの動き" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 99 の「いいね！」, 42,357 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-302"></a>
+### ケース 302: [プリビズからレンダリングまで同じステージングを維持する](https://x.com/supressedvoic/status/2096971236161024498) (投稿者 [@supressedvoic](https://x.com/supressedvoic))
+
+**Astra は、Seedance が最終クリップを生成する前に、長い建築空間内でカメラとキャラクターを計画します。**
+
+ペアのショットは、CapCut でシーンがレンダリングされた後にレイアウトとカメラの配置がどのように引き継がれるかを示しています。
+
+<a href="https://x.com/supressedvoic/status/2096971236161024498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0156-1-b91d0ef9e7fbcb1a.webp" alt="プレビュー · プリビズからレンダリングまで同じステージングを維持する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 84 の「いいね！」, 85,350 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-303"></a>
+### ケース 303: [3D シーンとして計画された雪原のショット](https://x.com/raj89694/status/2097540852981841996) (投稿者 [@raj89694](https://x.com/raj89694))
+
+**Astra は、Seedance が完成したショットを作成する前に、雪原のプリビズに被写体とカメラを配置します。**
+
+作成者は使用前と使用後のビューを共有し、CapCut と Edit Pilot を使用して仕上げ作業を行います。
+
+<a href="https://x.com/raj89694/status/2097540852981841996"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0242-1-882253d50a741727.webp" alt="プレビュー · 3D シーンとして計画された雪原のショット" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut, Edit Pilot
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 27 の「いいね！」, 6,661 再生数
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-304"></a>
+### ケース 304: [長いカメラが輸送ハブを通過する](https://x.com/Shohan_Tech_AI/status/2097013020593652162) (投稿者 [@Shohan_Tech_AI](https://x.com/Shohan_Tech_AI))
+
+**Astra はシーンをマッピングし、Seedance が長い動きのあるショットをレンダリングする前に動きを計画します。**
+
+分割ビューはトランスポート設定をグレーのプリビズと比較します。作成者は CapCut でレンダリングと編集を実行します。
+
+<a href="https://x.com/Shohan_Tech_AI/status/2097013020593652162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0190-1-dbb18c508c2be829.webp" alt="プレビュー · 長いカメラが輸送ハブを通過する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 19 の「いいね！」, 11,739 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-305"></a>
+### ケース 305: [通路にいる人物の事前視覚化](https://x.com/SimslearnAi/status/2096996280325255315) (投稿者 [@SimslearnAi](https://x.com/SimslearnAi))
+
+**Astra Viewport は、最終的な視覚処理の前に、人物とカメラを狭い通路に配置します。**
+
+クリエーターは、ステージングされたシーンを Seedance 2.5 経由で送信し、カメラの位置を最終ショットと比較します。
+
+<a href="https://x.com/SimslearnAi/status/2096996280325255315"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0161-1-e71e00d9aba24e81.webp" alt="プレビュー · 通路にいる人物の事前視覚化" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 22 の「いいね！」, 20,064 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-306"></a>
+### ケース 306: [宇宙シーン用のグレーの 3D プリビズ](https://x.com/SphereSuc32514/status/2097032955600519542) (投稿者 [@SphereSuc32514](https://x.com/SphereSuc32514))
+
+**Astra は、Seedance が完成したビジュアルを処理する前に、SF ショットとその動きを 3D でレイアウトします。**
+
+公開された組み合わせは、プレーンなジオメトリとテクスチャ付きの空間シーンを示しています。著者は、CapCut でのアセンブリの完了について説明しています。
+
+<a href="https://x.com/SphereSuc32514/status/2097032955600519542"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0191-1-186b3a6daa8aa6a7.webp" alt="プレビュー · 宇宙シーン用のグレーの 3D プリビズ" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 14 の「いいね！」, 6,984 再生数
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-307"></a>
+### ケース 307: [空間レイアウトが固定された回廊ウォーク](https://x.com/details_with_ai/status/2097008542385623162) (投稿者 [@details_with_ai](https://x.com/details_with_ai))
+
+**Astra は、キャラクターがどこを歩き、カメラが廊下内でどのように追跡するかを設定します。**
+
+この投稿では、レイアウトと完成したショットを比較し、CapCut で Seedance 2.5 にシーンを渡す方法について説明します。
+
+<a href="https://x.com/details_with_ai/status/2097008542385623162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0167-1-eed3a1e1dfbaef56.webp" alt="プレビュー · 空間レイアウトが固定された回廊ウォーク" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra, Seedance 2.5
+- スタック · Astra Viewport, CapCut
+- アセット · ビデオショット (Seedance 2.5)
+- ソースメトリクスのスナップショット (2026-12-04) · 17 の「いいね！」, 8,549 再生数
+
+Type: Integration | Date: 2026-09-07
 
 ---

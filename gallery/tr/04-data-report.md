@@ -14,6 +14,7 @@
 | [Fenerler bir konçerto notasından canlandırılmıştır](#case-74) | Demo |
 | [Direct3D 12 Render'da USD mutfak sahnesi](#case-75) | Demo |
 | [Bir saniyede internet](#case-259) | Demo |
+| [Blender'de görselleştirilen bir moleküler geçiş](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### Örnek 13: [LilyPond notasyonu sonata senkronize edildi](https://x.com/imjustnewatai/status/2119919644836347926) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
@@ -152,5 +153,22 @@ Make a cinematic video showing everything that happens on the internet in one se
 [İstem](../../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### Örnek 271: [Blender'de görselleştirilen bir moleküler geçiş](https://x.com/EvgenyKirilin/status/2097758340105506917) (yazan [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra, iki molekül arasındaki dönüşümün Blender animasyonuna dönüştürülmesine yardımcı olur.**
+
+Yazar, örneğin kaynağı olarak OpenBind veri kümesini tanımlıyor ve animasyonun yapımının yaklaşık 20 dakika sürdüğünü bildiriyor.
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="Önizleme · Blender&#x27;de görselleştirilen bir moleküler geçiş" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 147 beğeniler, 11,802 görüntülemeler
+
+Type: Demo | Date: 2026-09-09
 
 ---

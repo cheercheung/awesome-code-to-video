@@ -14,6 +14,7 @@
 | [Lanterns animated from a concerto score](#case-74) | Demo |
 | [A USD kitchen scene in a Direct3D 12 render](#case-75) | Demo |
 | [The internet in one second](#case-259) | Demo |
+| [A molecular transition visualized in Blender](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### Case 13: [LilyPond notation synchronized to a sonata](https://x.com/imjustnewatai/status/2119919644836347926) (by [@imjustnewatai](https://x.com/imjustnewatai))
@@ -152,5 +153,22 @@ Make a cinematic video showing everything that happens on the internet in one se
 [Prompt](../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### Case 271: [A molecular transition visualized in Blender](https://x.com/EvgenyKirilin/status/2097758340105506917) (by [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra helps turn a transformation between two molecules into a Blender animation.**
+
+The author identifies the OpenBind dataset as the source of the example and reports about 20 minutes to make the animation.
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="Preview · A molecular transition visualized in Blender" width="520"></a>
+
+- Reported models · GPT-6 Astra
+- Stack · Blender
+- Source metrics snapshot (2026-12-04) · 147 likes, 11,802 views
+
+Type: Demo | Date: 2026-09-09
 
 ---

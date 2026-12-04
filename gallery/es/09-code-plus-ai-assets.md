@@ -47,6 +47,21 @@
 | [Utilice Blender para preestablecer el espacio y la lente y generar vídeo](#case-215) | Integration |
 | [Modeló Peach Garden y completó el cortometraje de 30 segundos durante la edición. Escena](#case-216) | Integration |
 | [utiliza Astra para ayudar en el diseño de movimiento de la lente de vídeo Blender](#case-217) | Integration |
+| [Reconstrucción de la estatua de Zeus para Seedance](#case-290) | Integration |
+| [Una escena callejera planeada en Astra Viewport](#case-291) | Integration |
+| [Planificación de recorridos de cámara a través de un interior](#case-292) | Integration |
+| [Llevar un diseño espacial a la edición](#case-293) | Integration |
+| [Un recorrido elevado de Escher rediseñado con MiniMax H3](#case-294) | Integration |
+| [El recorrido de una cámara a través de un espacio cubierto](#case-295) | Integration |
+| [Una cámara inclinada se mueve a lo largo de una estructura.](#case-297) | Integration |
+| [Uso de un diseño de habitación para definir el marco](#case-298) | Integration |
+| [Un movimiento de cámara en espiral planeado en 3D](#case-301) | Integration |
+| [Manteniendo la misma puesta en escena desde la vista previa hasta el renderizado](#case-302) | Integration |
+| [Una toma de un campo nevado planificada como una escena en 3D](#case-303) | Integration |
+| [Un largo movimiento de cámara a través de un centro de transporte](#case-304) | Integration |
+| [Previsualizando a una persona en un pasaje](#case-305) | Integration |
+| [Un previo gris en 3D para una escena espacial.](#case-306) | Integration |
+| [Un pasillo con distribución espacial fija](#case-307) | Integration |
 
 <a id="case-38"></a>
 ### Caso 38: [Utilice GPT-6 Astra para crear un proceso de automatización de vídeo publicitario con IA de formato largo](https://x.com/EXM7777/status/2097713112250253528) (por [@EXM7777](https://x.com/EXM7777))
@@ -780,5 +795,293 @@ Activos importados a Hedra y renderizados usando Seedance 2.5. El movimiento de 
 A (2026-09-10) · 13 le gusta, 962 vistas
 
 Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-290"></a>
+### Caso 290: [Reconstrucción de la estatua de Zeus para Seedance](https://x.com/higgsfield_ai/status/2096112876360790493) (por [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Astra construye geometría tridimensional para la Estatua de Zeus en Olimpia antes de que Seedance renderice las tomas.**
+
+Higgsfield informa basando la reconstrucción en descripciones sobrevivientes y muestra las etapas de producción en su archivo adjunto.
+
+<a href="https://x.com/higgsfield_ai/status/2096112876360790493"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0022-1-3db230750645a3a4.webp" alt="Vista previa · Reconstrucción de la estatua de Zeus para Seedance" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Higgsfield 3D Jutsu
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 238 le gusta, 25,616 vistas
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-291"></a>
+### Caso 291: [Una escena callejera planeada en Astra Viewport](https://x.com/Alifkhanzxx/status/2097368016816333277) (por [@Alifkhanzxx](https://x.com/Alifkhanzxx))
+
+**Las rutas de cámara y personajes se establecen en Astra Viewport antes de renderizar una escena callejera en Seedance.**
+
+El clip muestra la geometría planificada y el marco renderizado. El autor mueve la escena a CapCut para renderizarla y editarla.
+
+<a href="https://x.com/Alifkhanzxx/status/2097368016816333277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0219-1-fc89e8f4b8c7e9ec.webp" alt="Vista previa · Una escena callejera planeada en Astra Viewport" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 74 le gusta, 89,181 vistas
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-292"></a>
+### Caso 292: [Planificación de recorridos de cámara a través de un interior](https://x.com/heysajib/status/2097385176603242935) (por [@heysajib](https://x.com/heysajib))
+
+**Astra Viewport establece la geometría de la habitación y el movimiento de la cámara para una toma en interiores.**
+
+El creador pasa la vista previa a Seedance 2.5 dentro de CapCut y compara el plano espacial con el interior renderizado.
+
+<a href="https://x.com/heysajib/status/2097385176603242935"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0229-1-120c011906e30f06.webp" alt="Vista previa · Planificación de recorridos de cámara a través de un interior" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 33 le gusta, 41,075 vistas
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-293"></a>
+### Caso 293: [Llevar un diseño espacial a la edición](https://x.com/qwh75/status/2097536271312707761) (por [@qwh75](https://x.com/qwh75))
+
+**Astra prepara la geometría para una toma para que la composición pueda trasladarse a un render Seedance.**
+
+El archivo adjunto empareja el diseño de origen con el resultado. El creador describe cómo ensamblarlo en CapCut con Edit Pilot.
+
+<a href="https://x.com/qwh75/status/2097536271312707761"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0241-1-39a872a2a58e96df.webp" alt="Vista previa · Llevar un diseño espacial a la edición" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut, Edit Pilot
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 44 le gusta, 69,352 vistas
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-294"></a>
+### Caso 294: [Un recorrido elevado de Escher rediseñado con MiniMax H3](https://x.com/bennash/status/2096998733367886216) (por [@bennash](https://x.com/bennash))
+
+**Astra convierte una escena inspirada en Escher en un recorrido de cámara de arcilla gris y MiniMax H3 rediseña el renderizado.**
+
+El creador agrega geometría de fondo antes de renderizar la vista previa y luego usa una imagen de referencia texturizada en MiniMax Design. La publicación proporciona ambos videos.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-1-9a5d707546c2341e.webp" alt="Vista previa · Un recorrido elevado de Escher rediseñado con MiniMax H3" width="520"></a></td>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-2-1b89adc65e842659.webp" alt="Vista previa · Un recorrido elevado de Escher rediseñado con MiniMax H3" width="520"></a></td>
+</tr></table>
+
+- Modelos reportados · GPT-6 Astra, MiniMax H3
+- Herramientas · MiniMax Design
+- Activos · Imágenes, Tomas de vídeo (MiniMax H3)
+- Instantánea de métricas de origen
+A (2026-12-04) · 95 le gusta, 58,568 vistas
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-295"></a>
+### Caso 295: [El recorrido de una cámara a través de un espacio cubierto](https://x.com/Handllex/status/2097285962816500012) (por [@Handllex](https://x.com/Handllex))
+
+**Astra mantiene la cámara en movimiento y las posiciones de los actores en un diseño 3D antes de que la escena pase a Seedance.**
+
+El creador informa que importó la vista previa a CapCut manualmente. Las dos versiones muestran cómo la geometría informa el marco en movimiento.
+
+<a href="https://x.com/Handllex/status/2097285962816500012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0202-1-14894ce0879e4547.webp" alt="Vista previa · El recorrido de una cámara a través de un espacio cubierto" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 56 le gusta, 46,105 vistas
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-297"></a>
+### Caso 297: [Una cámara inclinada se mueve a lo largo de una estructura.](https://x.com/heyalexmoore/status/2097377912949465143) (por [@heyalexmoore](https://x.com/heyalexmoore))
+
+**Astra presenta superficies geométricas y una trayectoria de cámara inclinada, luego Seedance renderiza la toma en CapCut.**
+
+El vídeo fuente muestra tanto la vista previa gris como el ángulo terminado.
+
+<a href="https://x.com/heyalexmoore/status/2097377912949465143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0224-1-14dc2060c092aea4.webp" alt="Vista previa · Una cámara inclinada se mueve a lo largo de una estructura." width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 11 le gusta, 35,304 vistas
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-298"></a>
+### Caso 298: [Uso de un diseño de habitación para definir el marco](https://x.com/code_bykuti/status/2097378332648329238) (por [@code_bykuti](https://x.com/code_bykuti))
+
+**Un plano de planta construido en Astra Viewport define la estructura de una toma interior antes de la generación.**
+
+El autor importa la escena planificada a CapCut y publica una comparación con el render final Seedance.
+
+<a href="https://x.com/code_bykuti/status/2097378332648329238"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0225-1-26802e0e4b483221.webp" alt="Vista previa · Uso de un diseño de habitación para definir el marco" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 24 le gusta, 34,540 vistas
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-301"></a>
+### Caso 301: [Un movimiento de cámara en espiral planeado en 3D](https://x.com/manishkumar_dev/status/2096991859193364515) (por [@manishkumar_dev](https://x.com/manishkumar_dev))
+
+**Un previs gris en Astra establece un camino giratorio a través de formas circulares en capas.**
+
+El creador incorpora la toma estructurada a CapCut y utiliza Seedance 2.5 para renderizar el movimiento planificado.
+
+<a href="https://x.com/manishkumar_dev/status/2096991859193364515"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0160-1-94d7c15940788658.webp" alt="Vista previa · Un movimiento de cámara en espiral planeado en 3D" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 99 le gusta, 42,357 vistas
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-302"></a>
+### Caso 302: [Manteniendo la misma puesta en escena desde la vista previa hasta el renderizado](https://x.com/supressedvoic/status/2096971236161024498) (por [@supressedvoic](https://x.com/supressedvoic))
+
+**Astra planifica una cámara y un personaje dentro de un largo espacio arquitectónico antes de que Seedance genere el clip final.**
+
+Las tomas emparejadas muestran cómo el diseño y la ubicación de la cámara se mantienen después de renderizar la escena en CapCut.
+
+<a href="https://x.com/supressedvoic/status/2096971236161024498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0156-1-b91d0ef9e7fbcb1a.webp" alt="Vista previa · Manteniendo la misma puesta en escena desde la vista previa hasta el renderizado" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 84 le gusta, 85,350 vistas
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-303"></a>
+### Caso 303: [Una toma de un campo nevado planificada como una escena en 3D](https://x.com/raj89694/status/2097540852981841996) (por [@raj89694](https://x.com/raj89694))
+
+**Astra coloca al sujeto y la cámara en una vista previa de un campo nevado antes de que Seedance cree la toma final.**
+
+El creador comparte las vistas de antes y después y utiliza CapCut y Edit Pilot para el trabajo final.
+
+<a href="https://x.com/raj89694/status/2097540852981841996"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0242-1-882253d50a741727.webp" alt="Vista previa · Una toma de un campo nevado planificada como una escena en 3D" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut, Edit Pilot
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 27 le gusta, 6,661 vistas
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-304"></a>
+### Caso 304: [Un largo movimiento de cámara a través de un centro de transporte](https://x.com/Shohan_Tech_AI/status/2097013020593652162) (por [@Shohan_Tech_AI](https://x.com/Shohan_Tech_AI))
+
+**Astra mapea la escena y planifica el movimiento antes de que Seedance genere una toma larga en movimiento.**
+
+La vista dividida compara la configuración de transporte con su vista previa gris. El creador realiza el renderizado y la edición en CapCut.
+
+<a href="https://x.com/Shohan_Tech_AI/status/2097013020593652162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0190-1-dbb18c508c2be829.webp" alt="Vista previa · Un largo movimiento de cámara a través de un centro de transporte" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 19 le gusta, 11,739 vistas
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-305"></a>
+### Caso 305: [Previsualizando a una persona en un pasaje](https://x.com/SimslearnAi/status/2096996280325255315) (por [@SimslearnAi](https://x.com/SimslearnAi))
+
+**Astra Viewport coloca a la persona y la cámara en un pasaje estrecho antes del tratamiento visual final.**
+
+El creador envía la escena en escena a través de Seedance 2.5 y compara la posición de la cámara con la toma final.
+
+<a href="https://x.com/SimslearnAi/status/2096996280325255315"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0161-1-e71e00d9aba24e81.webp" alt="Vista previa · Previsualizando a una persona en un pasaje" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 22 le gusta, 20,064 vistas
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-306"></a>
+### Caso 306: [Un previo gris en 3D para una escena espacial.](https://x.com/SphereSuc32514/status/2097032955600519542) (por [@SphereSuc32514](https://x.com/SphereSuc32514))
+
+**Astra presenta una toma de ciencia ficción y su movimiento en 3D antes de que Seedance se encargue de las imágenes terminadas.**
+
+La combinación publicada muestra la geometría simple y la escena espacial texturizada. El autor describe cómo completar el ensamblaje en CapCut.
+
+<a href="https://x.com/SphereSuc32514/status/2097032955600519542"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0191-1-186b3a6daa8aa6a7.webp" alt="Vista previa · Un previo gris en 3D para una escena espacial." width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 14 le gusta, 6,984 vistas
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-307"></a>
+### Caso 307: [Un pasillo con distribución espacial fija](https://x.com/details_with_ai/status/2097008542385623162) (por [@details_with_ai](https://x.com/details_with_ai))
+
+**Astra establece por dónde camina el personaje y cómo la cámara lo sigue dentro de un pasillo.**
+
+La publicación compara el diseño y la toma final y describe cómo pasar la escena a través de Seedance 2.5 en CapCut.
+
+<a href="https://x.com/details_with_ai/status/2097008542385623162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0167-1-eed3a1e1dfbaef56.webp" alt="Vista previa · Un pasillo con distribución espacial fija" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra, Seedance 2.5
+- Herramientas · Astra Viewport, CapCut
+- Activos · Tomas de vídeo (Seedance 2.5)
+- Instantánea de métricas de origen
+A (2026-12-04) · 17 le gusta, 8,549 vistas
+
+Type: Integration | Date: 2026-09-07
 
 ---

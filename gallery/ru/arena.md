@@ -24,6 +24,12 @@
 | [Три модели в брифе по моушн-дизайну](#case-246) | Evaluation |
 | [Робот в руинах, анимированный в коде.](#case-253) | Evaluation |
 | [Три однорядных снежных шара HTML](#case-254) | Evaluation |
+| [Рисование Хацунэ Мику с анимированным SVG](#case-308) | Evaluation |
+| [Радуга на эскалаторе](#case-309) | Evaluation |
+| [Анимационная графика внешнего интерфейса из одного брифа](#case-310) | Evaluation |
+| [Запуск родстера, анимированный в Three.js](#case-311) | Evaluation |
+| [Две бутылки колы, анимированные в коде внешнего интерфейса](#case-312) | Evaluation |
+| [Робот-акула разбирает себя на части](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### Пример 43: [Один файл Three.js тестирует на трех моделях](https://x.com/AI_Screening/status/2113688082474221830) (автор [@AI_Screening](https://x.com/AI_Screening))
@@ -319,5 +325,122 @@ Type: Evaluation | Date: 2026-12-03
 - Источник метрики snapshot (2026-12-04) · 47 Любим, 1,701 взгляды
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### Пример 308: [Рисование Хацунэ Мику с анимированным SVG](https://x.com/leo114119/status/2111508406217658697) (автор [@leo114119](https://x.com/leo114119))
+
+**Две модели анимируют разные порядки штрихов и стили рисования для одного и того же объекта SVG.**
+
+Автор публикует результаты разделения экрана с помощью DeepSeek V4.1 Flash и Gemini 4 Argon.
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="Кадр из видео · Рисование Хацунэ Мику с анимированным SVG" width="520"></a>
+
+- Опубликованные модели · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- Инструменты · SVG
+- Источник метрики snapshot (2026-12-04) · 196 Любим, 21,182 взгляды
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### Пример 309: [Радуга на эскалаторе](https://x.com/reddmachine/status/2096392638455026150) (автор [@reddmachine](https://x.com/reddmachine))
+
+**Однофайловое моделирование Canvas тестирует пружину, которая неоднократно падает на движущейся лестнице.**
+
+Автор дает одинаковое описание Astra и Fable 5.1 и публикует обе анимации, отображаемые в браузере, вместе с подсказкой.
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="Кадр из видео · Радуга на эскалаторе" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra, Fable 5.1
+- Инструменты · HTML, Canvas
+- Источник метрики snapshot (2026-12-04) · 321 Любим, 1,054,683 взгляды
+
+**Промпт:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[Промпт](../../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### Пример 310: [Анимационная графика внешнего интерфейса из одного брифа](https://x.com/NFT_Chen/status/2113740284077175009) (автор [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Кими и DeepSeek используют код внешнего интерфейса для создания анимированной графики из одной и той же подсказки.**
+
+Автор делится двумя видеорезультатами и не указывает конкретную структуру.
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="Кадр из видео · Анимационная графика внешнего интерфейса из одного брифа" width="520"></a>
+
+- Опубликованные модели · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- Источник метрики snapshot (2026-12-04) · 79 Любим, 22,873 взгляды
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### Пример 311: [Запуск родстера, анимированный в Three.js](https://x.com/slash1sol/status/2114333062506930187) (автор [@slash1sol](https://x.com/slash1sol))
+
+**Three.js строит родстер и стартовую платформу, а GLSL и аниматоры реализуют движение и эффекты.**
+
+Создатель выполняет тот же шестиэтапный бриф с Опусом и Кими и делится рендерингом с разделенным экраном. Затраты и наблюдения взяты из этого прогона.
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="Кадр из видео · Запуск родстера, анимированный в Three.js" width="520"></a>
+
+- Опубликованные модели · Opus 5.5, Kimi K3.1 Pro
+- Инструменты · Three.js, GLSL
+- Источник метрики snapshot (2026-12-04) · 85 Любим, 2,280 взгляды
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### Пример 312: [Две бутылки колы, анимированные в коде внешнего интерфейса](https://x.com/leo114119/status/2117198197160546435) (автор [@leo114119](https://x.com/leo114119))
+
+**Fable и Gemini создают трехмерную визуализацию колы с использованием различных подходов к стеклу, жидкости и освещению.**
+
+Автор выделяет конденсацию в результате Gemini и представляет две анимации вместе.
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="Кадр из видео · Две бутылки колы, анимированные в коде внешнего интерфейса" width="520"></a>
+
+- Опубликованные модели · Fable 5.5, Gemini 4 Carbon
+- Источник метрики snapshot (2026-12-04) · 38 Любим, 3,195 взгляды
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### Пример 313: [Робот-акула разбирает себя на части](https://x.com/0xPorterio/status/2116548548334321967) (автор [@0xPorterio](https://x.com/0xPorterio))
+
+**Две однофайловые сборки HTML анимируют одно и то же краткое описание разборки акулы рядом.**
+
+Автор описывает использование кода для механических частей, соединений, движения и звукового сопровождения с одинаковым расположением камеры для обоих рендеров.
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="Кадр из видео · Робот-акула разбирает себя на части" width="520"></a>
+
+- Опубликованные модели · Opus 5.5, Gemini 4 Carbon
+- Инструменты · HTML, JavaScript
+- активы · Музыка и звук
+- Источник метрики snapshot (2026-12-04) · 34 Любим, 16,895 взгляды
+
+**Промпт:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[Промпт](../../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

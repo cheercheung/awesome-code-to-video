@@ -69,6 +69,21 @@
 | [Blender에서 움직이는 그린치 모델](#case-264) | Demo |
 | [반복되는 Blender 검 포즈](#case-265) | Demo |
 | [세인트 폴 대성당 내부](#case-266) | Demo |
+| [모션용으로 조작된 GLB 캐릭터](#case-276) | Demo |
+| [비디오 참조에서 애니메이션으로 제작된 말 장비](#case-277) | Demo |
+| [Remotion에 내장된 파쿠르 애니매틱](#case-278) | Demo |
+| [3D로 재현된 TV 대결](#case-279) | Demo |
+| [Tripo 메시에서 캐릭터 애니메이션까지](#case-280) | Demo |
+| [참고 이미지는 고양이 턴테이블이 됩니다](#case-281) | Demo |
+| [예루살렘 상공의 가상 드론 비행](#case-282) | Demo |
+| [사진으로 워크숍 애니메이션 만들기](#case-283) | Demo |
+| [SyncuSong의 애니메이션 다이어그램](#case-284) | Demo |
+| [짧은 테스트로 렌더링된 Blender 장면](#case-285) | Demo |
+| [편집 가능한 교회 연습](#case-286) | Demo |
+| [혜성과 태양계 애니메이션](#case-287) | Demo |
+| [콜로세움의 황금시간대 영화](#case-288) | Demo |
+| [한 평면도에서 두 개의 Blender 연습](#case-289) | Evaluation |
+| [도시 블록의 Blender 플라이쓰루](#case-296) | Demo |
 
 <a id="case-28"></a>
 ### 사례 28: [Pixel CAD가 폭발한 비디오 영화로 변했습니다.](https://x.com/sundarpichai/status/2110059840957768027) (작성자 [@sundarpichai](https://x.com/sundarpichai))
@@ -1096,5 +1111,378 @@ MiniMax는 절차적 아치 및 피팅을 실제 3D 스캔과 결합하는 방�
 [제작 자료](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-276"></a>
+### 사례 276: [모션용으로 조작된 GLB 캐릭터](https://x.com/Gorden_Sun/status/2096600967378813329) (작성자 [@Gorden_Sun](https://x.com/Gorden_Sun))
+
+**Astra는 생성된 GLB 메시를 Blender에서 여러 부분으로 분리하고 애니메이션용 뼈대를 추가합니다.**
+
+저자는 시작 메시에 이미지-3D 생성을 사용하고 리깅된 캐릭터를 모션에서 공유합니다.
+
+<a href="https://x.com/Gorden_Sun/status/2096600967378813329"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0114-1-d3fb3a6d3b7a4703.webp" alt="미리보기 · 모션용으로 조작된 GLB 캐릭터" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender, GLB
+- 소스 측정항목 스냅샷 (2026-12-04) · 419 가 좋아요, 52,838 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-277"></a>
+### 사례 277: [비디오 참조에서 애니메이션으로 제작된 말 장비](https://x.com/kiyoshi_shin/status/2096663033452118366) (작성자 [@kiyoshi_shin](https://x.com/kiyoshi_shin))
+
+**Astra는 Blender의 Hi3D 말에 뼈를 추가하고 실행 참조를 사용하여 모션을 안내합니다.**
+
+저자는 보행의 해부학적 정확성이 확인되지 않았다고 지적합니다.
+
+<a href="https://x.com/kiyoshi_shin/status/2096663033452118366"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0125-1-9739191985767e03.webp" alt="미리보기 · 비디오 참조에서 애니메이션으로 제작된 말 장비" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 자산 · 이미지 (Hi3D)
+- 소스 측정항목 스냅샷 (2026-12-04) · 257 가 좋아요, 40,742 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-278"></a>
+### 사례 278: [Remotion에 내장된 파쿠르 애니매틱](https://x.com/Kashiko_AIart/status/2096096560690209130) (작성자 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**TypeScript, Remotion 및 WebGL는 시간 제한이 있는 카메라 이동으로 15초 장애물 코스를 배치합니다.**
+
+제작자는 상세한 애니메이션 프롬프트를 게시합니다. 미리보기에서는 코드 렌더링된 레이아웃을 모션 참조와 함께 배치합니다.
+
+<a href="https://x.com/Kashiko_AIart/status/2096096560690209130"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0021-1-aba62762a26c00ae.webp" alt="미리보기 · Remotion에 내장된 파쿠르 애니매틱" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · TypeScript, Remotion, WebGL
+- 소스 측정항목 스냅샷 (2026-12-04) · 250 가 좋아요, 34,158 조회수
+
+**프롬프트:**
+
+```
+Remotionを使い、高低差と多彩なカメラワークを備えた、高速パルクールのモーションコンテを実装・レンダーしてください。計画や静止画だけで終わらず、実際に動くMP4を完成させてください。
+
+【制作条件】
+題材は「遊園地のアトラクションを渡り歩く高速パルクール」。題材の指定があれば、その舞台へ置き換えてください。
+尺・画面指定がなければ、15秒、横長、SD程度、30fps、無音を初期値とします。軽量で動きを確認しやすい解像度を選んでください。
+外部素材がなくても、単純な立体形状で制作を完結できる構成にしてください。
+
+【必須技術】
+TypeScriptとRemotionを使用し、useCurrentFrame()を時間の基準として、人物、背景、動く足場、カメラの状態を決定してください。
+背景と人物は共通の3D座標系に置き、WebGLで奥行きと遮蔽を描画します。RemotionでプレビューとMP4のレンダーを行ってください。
+
+コース形状、人物の移動経路、姿勢、動く足場、カメラ、描画処理を分離し、後から動作とカメラを編集できる構成にしてください。同じフレーム番号からは常に同じ状態が得られるようにします。
+
+【人物の形と動き】
+人物は1体。球形の頭と縦長のカプセル状の胴体からなる、単純な「i型」にしてください。頭と胴体は少し離し、背景から見分けやすい色にします。
+
+四肢や衣装を作り込まず、位置移動、前傾、左右の傾き、軽い上下動、踏み切り前の圧縮、着地時の沈み込みで動作を伝えてください。
+走行では短周期の接地感を入れ、加速、跳躍、着地、再加速をつなぎます。
+宙返りは身体の向きが空間内で実際に回転するようにし、移動軌道と回転を別々に制御してください。
+
+【コースとアクション】
+遊具を、実際に通過・接地できる一続きの立体コースとして配置してください。
+
+基本の流れ：
+・ジェットコースターの上りレールを高速で駆け上がる
+・曲線レールを急降下する
+・レール間の隙間を横宙返りで越える
+・ひねり跳躍で動く観覧車のゴンドラ屋根へ飛び移る
+・ゴンドラから外周の足場へ跳び、観覧車上部のアーチを走る
+・一段低いメリーゴーランドの屋根へ前宙で降りる
+・着地ロールから起き上がり、方向転換する
+・振り子アトラクションの動く平台へ飛び乗る
+・平台からさらに低い屋根へ後宙で降りる
+・障害物を跳び越え、曲がる水路沿いを走る
+・水路を宙返りで越え、そのまま出口へ疾走する
+
+尺に応じて動作を整理し、各動作の踏み切り、空中移動、接地が読み取れる時間を確保してください。
+
+移動する足場は独立して動かし、接地中の人物は足場の移動へ追従させます。離れた瞬間から人物自身の跳躍軌道へ移行してください。
+高さ、距離、足場の幅、回転速度は、接触が成立し、映像でも読める値を設計してください。
+
+背景には支柱、隣接する遊具、屋根、水路、地面などを配置し、人物の移動距離とカメラの視差が分かるようにします。形状は簡素でも、遊具の種類を識別できる輪郭を持たせてください。
+
+【カメラ演出】
+次の構図を、アクションの意味に合わせて組み合わせてください。
+
+・真後ろから、進行方向へ伸びるレール越しに追走
+・やや斜め後ろから、高低差と次の足場を見せる追走
+・横から並走し、跳躍距離や身体の回転を見せる構図
+・着地点側に先回りし、こちらへ飛び込んでくる人物を正面で迎える構図
+・高所で周囲の地形と落差を見せる広い構図
+・次の足場を見る意図を伝える、短い頭部のアップ
+・踏み切りや着地の接触を伝える、短い接地部のアップ
+
+正面の迎えでは、カメラを着地点側の一定位置に構える区間を設けてください。人物とカメラの距離が実際に縮まり、人物が画面内で大きくなるようにします。
+
+空中の回転や遊具間の移動では、全身と着地点が読める画角を確保してください。接地部のアップは接触成立後に入れ、次の移動へ素早くつなぎます。
+
+カメラ位置、注視点、画角は連続した軌道でつないでください。背後から正面へ移る際は、人物の周囲を弧を描いて回り込みます。人物を挟んだ2地点を単純に直線補間して、カメラが人物を突き抜けることのない設計にしてください。
+
+構図の名称だけを増やすのではなく、実際の進行方向に対するカメラ位置と、完成映像の見え方に変化を作ってください。
+
+【見た目と速度感】
+人物と遊具の形状が読みやすい、簡素な色と照明で仕上げてください。
+高速感は、大きな位置変化、短い踏み切り、着地直後の再加速、前景の通過、カメラへの接近で表現します。
+映像面は人物と環境で構成し、説明文や制作メモは別資料へまとめてください。
+
+【検証と提出】
+レンダー前に、以下を確認・修正してください。
+・着地点に支持面があり、接地中の人物が足場へ追従する
+・意図しない床抜け、支柱や遊具へのめり込みがない
+・人物とカメラの位置、姿勢、画角に不連続や非数値がない
+・広い構図では人物全体が画面内に収まる
+・頭部と接地部のアップが対象を正しく捉える
+・背後、斜め後方、側方、正面の構図が実際に成立する
+・正面の迎えで人物がカメラへ接近する
+
+MP4をレンダーした後、ffprobeで尺、解像度、fps、フレーム数、音声の有無を確認し、ffmpegで最後までデコードしてください。
+完成動画から各動作とカメラ移行の代表フレームを取り出して目視確認し、可能なら通常速度でも通し再生してください。数値検査と映像の見やすさは別々に検証します。
+
+提出物：
+1. 完成したモーションコンテMP4
+2. 編集可能なRemotion／TypeScriptソース
+3. 動作区間、開始・終了フレーム、カメラ、出力仕様を記載したJSON
+4. 再レンダー手順
+5. 実施した検証と未確認事項の短い記録
+
+最後に、完成MP4をすぐ開けるリンクを提示してください。
+```
+
+[프롬프트](../../prompts/ctv-0021.md)
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-279"></a>
+### 사례 279: [3D로 재현된 TV 대결](https://x.com/AlanDaitch/status/2097371721515114615) (작성자 [@AlanDaitch](https://x.com/AlanDaitch))
+
+**Astra는 Samid와 Viale 텔레비전 대결을 재구성하기 위해 3D 수치와 키프레임 모션을 생성합니다.**
+
+이 클립은 재현된 영상과 방송된 영상을 비교합니다. 제작자는 프로젝트 및 애니메이션 키프레임 수를 보고합니다.
+
+<a href="https://x.com/AlanDaitch/status/2097371721515114615"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0222-1-6611c8ed44603749.webp" alt="미리보기 · 3D로 재현된 TV 대결" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 자산 · 비디오 촬영
+- 소스 측정항목 스냅샷 (2026-12-04) · 164 가 좋아요, 31,374 조회수
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-280"></a>
+### 사례 280: [Tripo 메시에서 캐릭터 애니메이션까지](https://x.com/mocchimocchi991/status/2096187582837293520) (작성자 [@mocchimocchi991](https://x.com/mocchimocchi991))
+
+**컨셉 이미지가 Tripo 메시가 된 후 Astra는 애니메이션을 위해 Blender에서 이를 다듬고 조작합니다.**
+
+작성자는 단계 선택 및 감독을 설명하고 결과 모션 샘플을 게시합니다.
+
+<a href="https://x.com/mocchimocchi991/status/2096187582837293520"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0039-1-c842efbd7193637e.webp" alt="미리보기 · Tripo 메시에서 캐릭터 애니메이션까지" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender, Tripo
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 180 가 좋아요, 34,256 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-281"></a>
+### 사례 281: [참고 이미지는 고양이 턴테이블이 됩니다](https://x.com/npaka123/status/2110990860192219385) (작성자 [@npaka123](https://x.com/npaka123))
+
+**Gemini 4 Argon는 Blender ~ Antigravity를 사용하여 참조 기반 고양이 모델을 구축하고 짧은 턴테이블을 만듭니다.**
+
+제작자는 개요를 게시하고 참조 이미지와 함께 턴테이블을 제시합니다.
+
+<a href="https://x.com/npaka123/status/2110990860192219385"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0340-1-905a8b1b5cc22446.webp" alt="미리보기 · 참고 이미지는 고양이 턴테이블이 됩니다" width="520"></a>
+
+- 보고된 모델 · Gemini 4 Argon
+- 스택 · Antigravity, Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 145 가 좋아요, 16,037 조회수
+
+**프롬프트:**
+
+```
+添付画像を参考にBlenderで3Dモデルを作成して
+完成したら3Dモデル良さを表現する動画を生成して
+```
+
+[프롬프트](../../prompts/ctv-0340.md)
+
+Type: Demo | Date: 2026-10-16
+
+---
+
+<a id="case-282"></a>
+### 사례 282: [예루살렘 상공의 가상 드론 비행](https://x.com/danbodanbod/status/2097044880232993016) (작성자 [@danbodanbod](https://x.com/danbodanbod))
+
+**Astra는 Blender에서 예루살렘을 모델링한 다음 가상 카메라를 도시 위로 날아갑니다.**
+
+제작자는 생성된 공중 스타일 클립을 공유하고 이를 시뮬레이션된 드론 카메라를 사용한 실험이라고 설명합니다.
+
+<a href="https://x.com/danbodanbod/status/2097044880232993016"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0177-1-3b9ae8786e635eaa.webp" alt="미리보기 · 예루살렘 상공의 가상 드론 비행" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 56 가 좋아요, 19,451 조회수
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-283"></a>
+### 사례 283: [사진으로 워크숍 애니메이션 만들기](https://x.com/neka_nat/status/2096184394507866425) (작성자 [@neka_nat](https://x.com/neka_nat))
+
+**Astra는 촬영된 실내 장면을 Blender로 재구성하고 애니메이션을 추가합니다.**
+
+참조는 구성을 설정하고 작성자는 애니메이션 결과를 공유합니다.
+
+<a href="https://x.com/neka_nat/status/2096184394507866425"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0038-1-fd53e87e3069cc36.webp" alt="미리보기 · 사진으로 워크숍 애니메이션 만들기" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 22 가 좋아요, 2,735 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-284"></a>
+### 사례 284: [SyncuSong의 애니메이션 다이어그램](https://x.com/patsupyon/status/2096534341568569779) (작성자 [@patsupyon](https://x.com/patsupyon))
+
+**Blender는 SyncueSong 오디오 처리 워크플로의 다이어그램을 애니메이션으로 보여줍니다.**
+
+제작자는 Astra의 다이어그램과 애니메이션을 인정하고 추가적인 시각적 세부 사항을 따라가기가 더 어려울 수 있다고 지적합니다.
+
+<a href="https://x.com/patsupyon/status/2096534341568569779"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0096-1-5b96eed5069b36c9.webp" alt="미리보기 · SyncuSong의 애니메이션 다이어그램" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 16 가 좋아요, 902 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-285"></a>
+### 사례 285: [짧은 테스트로 렌더링된 Blender 장면](https://x.com/ria_aicreator/status/2096205626477338792) (작성자 [@ria_aicreator](https://x.com/ria_aicreator))
+
+**직접 테스트에서는 GPT-6 Astra와 Blender를 결합하여 실내의 애니메이션 장면을 만듭니다.**
+
+제작자는 워크플로 실험의 예로 렌더링된 결과를 게시합니다.
+
+<a href="https://x.com/ria_aicreator/status/2096205626477338792"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0042-1-2b1b2e4981880cf3.webp" alt="미리보기 · 짧은 테스트로 렌더링된 Blender 장면" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 14 가 좋아요, 2,229 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-286"></a>
+### 사례 286: [편집 가능한 교회 연습](https://x.com/noel_ai_lab/status/2096181084405047767) (작성자 [@noel_ai_lab](https://x.com/noel_ai_lab))
+
+**Astra는 사진을 통해 교회 내부를 재구성하고 기둥, 스테인드 글라스 및 가구를 통해 카메라에 애니메이션을 적용합니다.**
+
+저자는 23초짜리 비디오를 공유하고 기본 3D 장면과 카메라가 편집 가능한 상태로 유지된다는 점을 강조합니다.
+
+<a href="https://x.com/noel_ai_lab/status/2096181084405047767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0037-1-b7c1aa3a9fffdc8f.webp" alt="미리보기 · 편집 가능한 교회 연습" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 13 가 좋아요, 1,244 조회수
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-287"></a>
+### 사례 287: [혜성과 태양계 애니메이션](https://x.com/AltairLLC/status/2096508317241840022) (작성자 [@AltairLLC](https://x.com/AltairLLC))
+
+**Blender는 태양계와 Swift–Tuttle 혜성의 경로 및 입자 꼬리를 애니메이션화합니다.**
+
+제작자는 생성된 모델을 Astra에게 부여하고 카메라 패스 중 하나를 공유합니다.
+
+<a href="https://x.com/AltairLLC/status/2096508317241840022"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0092-1-6d3e5cc83e02d2fa.webp" alt="미리보기 · 혜성과 태양계 애니메이션" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 11 가 좋아요, 599 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-288"></a>
+### 사례 288: [콜로세움의 황금시간대 영화](https://x.com/SPAC89/status/2096661221164351839) (작성자 [@SPAC89](https://x.com/SPAC89))
+
+**Astra는 Blender MCP를 사용하여 콜로세움 주변의 일련의 카메라 뷰를 연출합니다.**
+
+제작자가 30초 브리핑에서 8개의 조회수를 요청했습니다. 원본 게시물에는 더 짧은 클립이 포함되어 있습니다.
+
+<a href="https://x.com/SPAC89/status/2096661221164351839"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0124-1-fd2fd0272a096080.webp" alt="미리보기 · 콜로세움의 황금시간대 영화" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender MCP
+- 소스 측정항목 스냅샷 (2026-12-04) · 103 가 좋아요, 12,126 조회수
+
+**프롬프트:**
+
+```
+30 second video, 1440p, golden hour, 8 views: facade, side, entrance, gallery, arena, hypogeum, exit, and a full aerial view.
+```
+
+[프롬프트](../../prompts/ctv-0124.md)
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-289"></a>
+### 사례 289: [한 평면도에서 두 개의 Blender 연습](https://x.com/ctgptlb/status/2094925117344428232) (작성자 [@ctgptlb](https://x.com/ctgptlb))
+
+**두 모델은 동일한 평면도를 사용하고 편집 가능한 장면, 스틸 및 카메라 워크스루를 생성하라는 메시지를 표시합니다.**
+
+작성자는 GPT-5.6 Sol을 Fable 5.1와 비교하고 각각 30분과 111분의 실행 시간을 보고합니다.
+
+<a href="https://x.com/ctgptlb/status/2094925117344428232"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0352-1-35b8d917e5cddcf7.webp" alt="미리보기 · 한 평면도에서 두 개의 Blender 연습" width="520"></a>
+
+- 보고된 모델 · GPT-5.6 Sol, Fable 5.1
+- 스택 · Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 418 가 좋아요, 168,572 조회수
+
+Type: Evaluation | Date: 2026-09-01
+
+---
+
+<a id="case-296"></a>
+### 사례 296: [도시 블록의 Blender 플라이쓰루](https://x.com/MiraMusic_AI/status/2096441679847006358) (작성자 [@MiraMusic_AI](https://x.com/MiraMusic_AI))
+
+**Astra는 애니메이션 카메라 패스를 위해 Blender에 도시 블록을 구축합니다.**
+
+제작자는 초기 작업 흐름 테스트를 공유하고 클립을 만드는 데 약 15분 정도 소요되었다고 보고합니다.
+
+<a href="https://x.com/MiraMusic_AI/status/2096441679847006358"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0085-1-306db44baf03d34b.webp" alt="미리보기 · 도시 블록의 Blender 플라이쓰루" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 731 가 좋아요, 43,004 조회수
+
+Type: Demo | Date: 2026-09-06
 
 ---

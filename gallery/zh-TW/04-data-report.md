@@ -14,6 +14,7 @@
 | [協奏曲樂譜動畫燈籠](#case-74) | Demo |
 | [在 Direct3D 12 播放中使用 USD 廚房場景](#case-75) | Demo |
 | [網際網路的一秒鐘](#case-259) | Demo |
+| [用 Blender 視覺化分子轉化](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### 案例 13: [LilyPond 記譜與奏鳴曲同步](https://x.com/imjustnewatai/status/2119919644836347926) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -152,5 +153,22 @@ Make a cinematic video showing everything that happens on the internet in one se
 [提示詞](../../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### 案例 271: [用 Blender 視覺化分子轉化](https://x.com/EvgenyKirilin/status/2097758340105506917) (作者 [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra 有助於將兩個分子之間的轉換轉變為 Blender 動畫。**
+
+作者將 OpenBind 資料集確定為示例的來源，並報告製作動畫大約需要 20 分鐘。
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="預覽 · 用 Blender 視覺化分子轉化" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 來源指標快照 (2026-12-04) · 147 喜歡, 11,802 瀏覽次數
+
+Type: Demo | Date: 2026-09-09
 
 ---

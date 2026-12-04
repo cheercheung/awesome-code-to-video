@@ -37,6 +37,9 @@
 | [24-секундный короткометражный фильм, посвящённый выпуску космической тематики](#case-70) | Demo |
 | [Интерфейс, визуализируемый кодом.](#case-256) | Demo |
 | [Фирменная пленка MiniMax M4](#case-261) | Demo |
+| [Представляем Джона Тернуса с HyperFrames](#case-268) | Demo |
+| [Рекламный ролик здания, записанный в Blender.](#case-269) | Demo |
+| [18-секундный фильм о наборе персонала в мастерскую](#case-270) | Demo |
 
 <a id="case-1"></a>
 ### Пример 1: [Рекламный ролик BridgeMind в Remotion](https://x.com/bridgemindai/status/2095963477542056143) (автор [@bridgemindai](https://x.com/bridgemindai))
@@ -525,5 +528,65 @@ MiniMax описывает покадровый рендеринг сцен и �
 [Источник о создании ролика](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-268"></a>
+### Пример 268: [Представляем Джона Тернуса с HyperFrames](https://x.com/makwanatejas170/status/2096719338850165179) (автор [@makwanatejas170](https://x.com/makwanatejas170))
+
+**Короткий профиль знакомит Джона Тернуса с помощью текста и анимированной графики.**
+
+Автор благодарит GPT-6 Astra и HyperFrames за законченное введение.
+
+<a href="https://x.com/makwanatejas170/status/2096719338850165179"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0130-1-3ccbd4564b77211d.webp" alt="Кадр из видео · Представляем Джона Тернуса с HyperFrames" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · HyperFrames
+- Источник метрики snapshot (2026-12-04) · 142 Любим, 18,580 взгляды
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-269"></a>
+### Пример 269: [Рекламный ролик здания, записанный в Blender.](https://x.com/chihaya_369/status/2097277631666573408) (автор [@chihaya_369](https://x.com/chihaya_369))
+
+**Astra использует Blender MCP для создания здания и его интерьеров перед записью рекламы.**
+
+Создатель сообщает, что процесс выполнялся за один проход и требовался результат, отличный от показанного.
+
+<a href="https://x.com/chihaya_369/status/2097277631666573408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0200-1-d787e25abcaaa8f1.webp" alt="Кадр из видео · Рекламный ролик здания, записанный в Blender." width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · Blender MCP
+- Источник метрики snapshot (2026-12-04) · 73 Любим, 22,844 взгляды
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-270"></a>
+### Пример 270: [18-секундный фильм о наборе персонала в мастерскую](https://x.com/takamasa045/status/2096214997785616775) (автор [@takamasa045](https://x.com/takamasa045))
+
+**Веб-код управляет размещением, движением и временем обрезки двенадцатикадрового видео о вербовке.**
+
+Создатель использовал сайт мастерской в ​​качестве образца для дизайна, повторил его в Tsugite и добавил музыку и звуковые эффекты от ElevenLabs.
+
+<a href="https://x.com/takamasa045/status/2096214997785616775"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0045-1-1eb9f9710fe8fd79.webp" alt="Кадр из видео · 18-секундный фильм о наборе персонала в мастерскую" width="520"></a>
+
+- Опубликованные модели · GPT-6 Astra
+- Инструменты · HyperFrames, Tsugite
+- активы · Музыка и звук (ElevenLabs)
+- Источник метрики snapshot (2026-12-04) · 12 Любим, 953 взгляды
+
+**Промпт:**
+
+```
+このページのデザインを参考に、募集告知の動画を作って
+```
+
+[Промпт](../../prompts/ctv-0045.md)
+
+Type: Demo | Date: 2026-09-05
 
 ---

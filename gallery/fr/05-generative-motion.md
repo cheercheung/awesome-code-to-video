@@ -51,6 +51,10 @@
 | [Une mascotte en ASCII et 3D](#case-248) | Demo |
 | [Une ville pixelisée du crépuscule à la pluie](#case-252) | Demo |
 | [Les 24 termes solaires](#case-262) | Demo |
+| [Une simulation de code de cellules en évolution](#case-272) | Demo |
+| [Mouvement en couches dans une feuille d'icônes SVG](#case-273) | Demo |
+| [Un visuel argon rendu dans JavaScript](#case-274) | Demo |
+| [Une expérience codée de mouvement et de son](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### Cas 18: [méduse de style impression par points, phare, anneau](https://x.com/kevin_t_ngo/status/2099477219877978289) (par [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -744,5 +748,72 @@ MiniMax décrit la génération de paysages 3D pour les 24 termes solaires et l'
 [Source sur la production](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### Cas 272: [Une simulation de code de cellules en évolution](https://x.com/Angaisb_/status/2096165078877835491) (par [@Angaisb_](https://x.com/Angaisb_))
+
+**Une animation basée sur des règles montre des cellules simples se déplaçant, se divisant et se développant en groupes plus grands.**
+
+L'auteur attribue à Astra la simulation, nomme les créatures résultantes et édite la vidéo de démonstration. Le message identifie la simulation et la démonstration éditée.
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="Aperçu · Une simulation de code de cellules en évolution" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Instantané des métriques sources (2026-12-04) · 253 aime, 12,120 vues
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### Cas 273: [Mouvement en couches dans une feuille d'icônes SVG](https://x.com/ryoma_nakajima/status/2096429264241602999) (par [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra attribue un mouvement indépendant aux calques d'icônes dessinés dans un SVG.**
+
+La vidéo ci-jointe montre plusieurs icônes se déplaçant sur deux mises en page.
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="Aperçu · Mouvement en couches dans une feuille d&#x27;icônes SVG" width="520"></a>
+
+- Modèles signalés · GPT-6 Astra
+- Outils · SVG
+- Instantané des métriques sources (2026-12-04) · 1,187 aime, 111,904 vues
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### Cas 274: [Un visuel argon rendu dans JavaScript](https://x.com/HarshithLucky3/status/2110042135127109754) (par [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript anime une lumière semblable à un prisme et le symbole chimique de l'argon.**
+
+Le créateur qualifie cela d'expérience Gemini 4 Argon JavaScript à accès anticipé.
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="Aperçu · Un visuel argon rendu dans JavaScript" width="520"></a>
+
+- Modèles signalés · Gemini 4 Argon
+- Outils · JavaScript
+- Instantané des métriques sources (2026-12-04) · 135 aime, 4,222 vues
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### Cas 275: [Une expérience codée de mouvement et de son](https://x.com/pey_74/status/2110107977621418146) (par [@pey_74](https://x.com/pey_74))
+
+**Les visuels et l'audio programmés sont combinés dans un court test de mouvement pour Gemini 4 Argon.**
+
+Le créateur décrit avoir effectué le test avec du code dans le message persan original et ne spécifie pas de moteur de rendu.
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="Aperçu · Une expérience codée de mouvement et de son" width="520"></a>
+
+- Modèles signalés · Gemini 4 Argon
+- Actifs · Musique et son
+- Instantané des métriques sources (2026-12-04) · 55 aime, 6,485 vues
+
+Type: Demo | Date: 2026-10-13
 
 ---

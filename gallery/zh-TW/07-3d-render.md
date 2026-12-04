@@ -69,6 +69,21 @@
 | [在 Blender 裡讓格林奇動起來](#case-264) | Demo |
 | [用 Blender 製作循環揮劍動畫](#case-265) | Demo |
 | [聖保羅大教堂室內漫遊](#case-266) | Demo |
+| [拆分 GLB 模型並繫結骨骼](#case-276) | Demo |
+| [參考跑步影片製作馬的骨骼動畫](#case-277) | Demo |
+| [用 Remotion 製作跑酷動態分鏡](#case-278) | Demo |
+| [用三維動畫重現薩米德與維亞萊的電視交鋒](#case-279) | Demo |
+| [用 Tripo 和 Blender 製作角色動畫](#case-280) | Demo |
+| [從參考圖到 Blender 小貓轉檯動畫](#case-281) | Demo |
+| [用 Blender 製作耶路撒冷模擬航拍](#case-282) | Demo |
+| [用照片重建工作間並製作動畫](#case-283) | Demo |
+| [用 Blender 動畫解說 SyncueSong 音訊流程](#case-284) | Demo |
+| [用 Astra 和 Blender 製作室內場景短片](#case-285) | Demo |
+| [從照片到可編輯的教堂漫遊](#case-286) | Demo |
+| [用 Blender 動畫展示太陽系與彗星](#case-287) | Demo |
+| [用 Blender MCP 製作羅馬鬥獸場短片](#case-288) | Demo |
+| [用同一張平面圖對比兩版 Blender 漫遊](#case-289) | Evaluation |
+| [用 Blender 預覽城市街區漫遊](#case-296) | Demo |
 
 <a id="case-28"></a>
 ### 案例 28: [Pixel CAD 變成一部爆炸影片電影](https://x.com/sundarpichai/status/2110059840957768027) (作者 [@sundarpichai](https://x.com/sundarpichai))
@@ -1126,5 +1141,378 @@ MiniMax 描述了將程式拱門和配件與真實 3D 掃描相結合。官方�
 [製作資料](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-276"></a>
+### 案例 276: [拆分 GLB 模型並繫結骨骼](https://x.com/Gorden_Sun/status/2096600967378813329) (作者 [@Gorden_Sun](https://x.com/Gorden_Sun))
+
+**Astra 將生成的 GLB 網格劃分為 Blender 中的各個部分，並新增動畫骨架。**
+
+作者使用影像到 3D 生成作為起始網格，並分享運動中的繫結角色。
+
+<a href="https://x.com/Gorden_Sun/status/2096600967378813329"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0114-1-d3fb3a6d3b7a4703.webp" alt="預覽 · 拆分 GLB 模型並繫結骨骼" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender, GLB
+- 來源指標快照 (2026-12-04) · 419 喜歡, 52,838 瀏覽次數
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-277"></a>
+### 案例 277: [參考跑步影片製作馬的骨骼動畫](https://x.com/kiyoshi_shin/status/2096663033452118366) (作者 [@kiyoshi_shin](https://x.com/kiyoshi_shin))
+
+**Astra 為 Blender 中的 Hi3D 馬新增骨骼，並使用跑步參考來引導運動。**
+
+作者指出，步態的解剖學準確性尚未得到證實。
+
+<a href="https://x.com/kiyoshi_shin/status/2096663033452118366"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0125-1-9739191985767e03.webp" alt="預覽 · 參考跑步影片製作馬的骨骼動畫" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 資產 · 圖片 (Hi3D)
+- 來源指標快照 (2026-12-04) · 257 喜歡, 40,742 瀏覽次數
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-278"></a>
+### 案例 278: [用 Remotion 製作跑酷動態分鏡](https://x.com/Kashiko_AIart/status/2096096560690209130) (作者 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**TypeScript、Remotion 和 WebGL 佈置了一個 15 秒的障礙訓練場，並帶有定時運鏡。**
+
+建立者釋出詳細的動畫提示。預覽將程式碼渲染的佈局放置在運動參考旁邊。
+
+<a href="https://x.com/Kashiko_AIart/status/2096096560690209130"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0021-1-aba62762a26c00ae.webp" alt="預覽 · 用 Remotion 製作跑酷動態分鏡" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · TypeScript, Remotion, WebGL
+- 來源指標快照 (2026-12-04) · 250 喜歡, 34,158 瀏覽次數
+
+**提示詞:**
+
+```
+Remotionを使い、高低差と多彩なカメラワークを備えた、高速パルクールのモーションコンテを実装・レンダーしてください。計画や静止画だけで終わらず、実際に動くMP4を完成させてください。
+
+【制作条件】
+題材は「遊園地のアトラクションを渡り歩く高速パルクール」。題材の指定があれば、その舞台へ置き換えてください。
+尺・画面指定がなければ、15秒、横長、SD程度、30fps、無音を初期値とします。軽量で動きを確認しやすい解像度を選んでください。
+外部素材がなくても、単純な立体形状で制作を完結できる構成にしてください。
+
+【必須技術】
+TypeScriptとRemotionを使用し、useCurrentFrame()を時間の基準として、人物、背景、動く足場、カメラの状態を決定してください。
+背景と人物は共通の3D座標系に置き、WebGLで奥行きと遮蔽を描画します。RemotionでプレビューとMP4のレンダーを行ってください。
+
+コース形状、人物の移動経路、姿勢、動く足場、カメラ、描画処理を分離し、後から動作とカメラを編集できる構成にしてください。同じフレーム番号からは常に同じ状態が得られるようにします。
+
+【人物の形と動き】
+人物は1体。球形の頭と縦長のカプセル状の胴体からなる、単純な「i型」にしてください。頭と胴体は少し離し、背景から見分けやすい色にします。
+
+四肢や衣装を作り込まず、位置移動、前傾、左右の傾き、軽い上下動、踏み切り前の圧縮、着地時の沈み込みで動作を伝えてください。
+走行では短周期の接地感を入れ、加速、跳躍、着地、再加速をつなぎます。
+宙返りは身体の向きが空間内で実際に回転するようにし、移動軌道と回転を別々に制御してください。
+
+【コースとアクション】
+遊具を、実際に通過・接地できる一続きの立体コースとして配置してください。
+
+基本の流れ：
+・ジェットコースターの上りレールを高速で駆け上がる
+・曲線レールを急降下する
+・レール間の隙間を横宙返りで越える
+・ひねり跳躍で動く観覧車のゴンドラ屋根へ飛び移る
+・ゴンドラから外周の足場へ跳び、観覧車上部のアーチを走る
+・一段低いメリーゴーランドの屋根へ前宙で降りる
+・着地ロールから起き上がり、方向転換する
+・振り子アトラクションの動く平台へ飛び乗る
+・平台からさらに低い屋根へ後宙で降りる
+・障害物を跳び越え、曲がる水路沿いを走る
+・水路を宙返りで越え、そのまま出口へ疾走する
+
+尺に応じて動作を整理し、各動作の踏み切り、空中移動、接地が読み取れる時間を確保してください。
+
+移動する足場は独立して動かし、接地中の人物は足場の移動へ追従させます。離れた瞬間から人物自身の跳躍軌道へ移行してください。
+高さ、距離、足場の幅、回転速度は、接触が成立し、映像でも読める値を設計してください。
+
+背景には支柱、隣接する遊具、屋根、水路、地面などを配置し、人物の移動距離とカメラの視差が分かるようにします。形状は簡素でも、遊具の種類を識別できる輪郭を持たせてください。
+
+【カメラ演出】
+次の構図を、アクションの意味に合わせて組み合わせてください。
+
+・真後ろから、進行方向へ伸びるレール越しに追走
+・やや斜め後ろから、高低差と次の足場を見せる追走
+・横から並走し、跳躍距離や身体の回転を見せる構図
+・着地点側に先回りし、こちらへ飛び込んでくる人物を正面で迎える構図
+・高所で周囲の地形と落差を見せる広い構図
+・次の足場を見る意図を伝える、短い頭部のアップ
+・踏み切りや着地の接触を伝える、短い接地部のアップ
+
+正面の迎えでは、カメラを着地点側の一定位置に構える区間を設けてください。人物とカメラの距離が実際に縮まり、人物が画面内で大きくなるようにします。
+
+空中の回転や遊具間の移動では、全身と着地点が読める画角を確保してください。接地部のアップは接触成立後に入れ、次の移動へ素早くつなぎます。
+
+カメラ位置、注視点、画角は連続した軌道でつないでください。背後から正面へ移る際は、人物の周囲を弧を描いて回り込みます。人物を挟んだ2地点を単純に直線補間して、カメラが人物を突き抜けることのない設計にしてください。
+
+構図の名称だけを増やすのではなく、実際の進行方向に対するカメラ位置と、完成映像の見え方に変化を作ってください。
+
+【見た目と速度感】
+人物と遊具の形状が読みやすい、簡素な色と照明で仕上げてください。
+高速感は、大きな位置変化、短い踏み切り、着地直後の再加速、前景の通過、カメラへの接近で表現します。
+映像面は人物と環境で構成し、説明文や制作メモは別資料へまとめてください。
+
+【検証と提出】
+レンダー前に、以下を確認・修正してください。
+・着地点に支持面があり、接地中の人物が足場へ追従する
+・意図しない床抜け、支柱や遊具へのめり込みがない
+・人物とカメラの位置、姿勢、画角に不連続や非数値がない
+・広い構図では人物全体が画面内に収まる
+・頭部と接地部のアップが対象を正しく捉える
+・背後、斜め後方、側方、正面の構図が実際に成立する
+・正面の迎えで人物がカメラへ接近する
+
+MP4をレンダーした後、ffprobeで尺、解像度、fps、フレーム数、音声の有無を確認し、ffmpegで最後までデコードしてください。
+完成動画から各動作とカメラ移行の代表フレームを取り出して目視確認し、可能なら通常速度でも通し再生してください。数値検査と映像の見やすさは別々に検証します。
+
+提出物：
+1. 完成したモーションコンテMP4
+2. 編集可能なRemotion／TypeScriptソース
+3. 動作区間、開始・終了フレーム、カメラ、出力仕様を記載したJSON
+4. 再レンダー手順
+5. 実施した検証と未確認事項の短い記録
+
+最後に、完成MP4をすぐ開けるリンクを提示してください。
+```
+
+[提示詞](../../prompts/ctv-0021.md)
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-279"></a>
+### 案例 279: [用三維動畫重現薩米德與維亞萊的電視交鋒](https://x.com/AlanDaitch/status/2097371721515114615) (作者 [@AlanDaitch](https://x.com/AlanDaitch))
+
+**Astra 生成 3D 人物和關鍵幀運動，用於重建 Samid 和 Viale 電視對抗。**
+
+該剪輯將遊戲與電視片段進行了比較。建立者報告專案和動畫關鍵幀計數。
+
+<a href="https://x.com/AlanDaitch/status/2097371721515114615"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0222-1-6611c8ed44603749.webp" alt="預覽 · 用三維動畫重現薩米德與維亞萊的電視交鋒" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 資產 · 影片截圖
+- 來源指標快照 (2026-12-04) · 164 喜歡, 31,374 瀏覽次數
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-280"></a>
+### 案例 280: [用 Tripo 和 Blender 製作角色動畫](https://x.com/mocchimocchi991/status/2096187582837293520) (作者 [@mocchimocchi991](https://x.com/mocchimocchi991))
+
+**概念影像變成 Tripo 網格，然後 Astra 在 Blender 中對其進行細化和裝配以實現動畫。**
+
+建立者描述了選擇和監督步驟併發布了生成的運動樣本。
+
+<a href="https://x.com/mocchimocchi991/status/2096187582837293520"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0039-1-c842efbd7193637e.webp" alt="預覽 · 用 Tripo 和 Blender 製作角色動畫" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender, Tripo
+- 資產 · 圖片
+- 來源指標快照 (2026-12-04) · 180 喜歡, 34,256 瀏覽次數
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-281"></a>
+### 案例 281: [從參考圖到 Blender 小貓轉檯動畫](https://x.com/npaka123/status/2110990860192219385) (作者 [@npaka123](https://x.com/npaka123))
+
+**Gemini 4 Argon 使用 Blender 到 Antigravity 構建基於參考的貓模型並製作短轉盤。**
+
+建立者釋出簡介並展示帶有參考影像的轉盤。
+
+<a href="https://x.com/npaka123/status/2110990860192219385"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0340-1-905a8b1b5cc22446.webp" alt="預覽 · 從參考圖到 Blender 小貓轉檯動畫" width="520"></a>
+
+- 報告型號 · Gemini 4 Argon
+- 技術組合 · Antigravity, Blender
+- 資產 · 圖片
+- 來源指標快照 (2026-12-04) · 145 喜歡, 16,037 瀏覽次數
+
+**提示詞:**
+
+```
+添付画像を参考にBlenderで3Dモデルを作成して
+完成したら3Dモデル良さを表現する動画を生成して
+```
+
+[提示詞](../../prompts/ctv-0340.md)
+
+Type: Demo | Date: 2026-10-16
+
+---
+
+<a id="case-282"></a>
+### 案例 282: [用 Blender 製作耶路撒冷模擬航拍](https://x.com/danbodanbod/status/2097044880232993016) (作者 [@danbodanbod](https://x.com/danbodanbod))
+
+**Astra 在 Blender 中模擬耶路撒冷，然後讓虛擬攝像機在城市上空飛行。**
+
+建立者分享了由此產生的空中風格剪輯，並將其描述為使用模擬無人機相機進行的實驗。
+
+<a href="https://x.com/danbodanbod/status/2097044880232993016"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0177-1-3b9ae8786e635eaa.webp" alt="預覽 · 用 Blender 製作耶路撒冷模擬航拍" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 來源指標快照 (2026-12-04) · 56 喜歡, 19,451 瀏覽次數
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-283"></a>
+### 案例 283: [用照片重建工作間並製作動畫](https://x.com/neka_nat/status/2096184394507866425) (作者 [@neka_nat](https://x.com/neka_nat))
+
+**Astra 在 Blender 中重建拍攝的室內場景並新增動畫。**
+
+參考建立構圖，作者分享動畫結果。
+
+<a href="https://x.com/neka_nat/status/2096184394507866425"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0038-1-fd53e87e3069cc36.webp" alt="預覽 · 用照片重建工作間並製作動畫" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 資產 · 圖片
+- 來源指標快照 (2026-12-04) · 22 喜歡, 2,735 瀏覽次數
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-284"></a>
+### 案例 284: [用 Blender 動畫解說 SyncueSong 音訊流程](https://x.com/patsupyon/status/2096534341568569779) (作者 [@patsupyon](https://x.com/patsupyon))
+
+**Blender 以動畫方式展示 SyncueSong 音訊處理工作流程圖。**
+
+建立者將圖表和動畫歸功於 Astra，並指出額外的視覺細節可能更難理解。
+
+<a href="https://x.com/patsupyon/status/2096534341568569779"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0096-1-5b96eed5069b36c9.webp" alt="預覽 · 用 Blender 動畫解說 SyncueSong 音訊流程" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 來源指標快照 (2026-12-04) · 16 喜歡, 902 瀏覽次數
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-285"></a>
+### 案例 285: [用 Astra 和 Blender 製作室內場景短片](https://x.com/ria_aicreator/status/2096205626477338792) (作者 [@ria_aicreator](https://x.com/ria_aicreator))
+
+**首次測試將 GPT-6 Astra 與 Blender 配對以建立室內動畫場景。**
+
+建立者釋出渲染結果作為試驗工作流程的示例。
+
+<a href="https://x.com/ria_aicreator/status/2096205626477338792"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0042-1-2b1b2e4981880cf3.webp" alt="預覽 · 用 Astra 和 Blender 製作室內場景短片" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 來源指標快照 (2026-12-04) · 14 喜歡, 2,229 瀏覽次數
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-286"></a>
+### 案例 286: [從照片到可編輯的教堂漫遊](https://x.com/noel_ai_lab/status/2096181084405047767) (作者 [@noel_ai_lab](https://x.com/noel_ai_lab))
+
+**Astra 根據照片重建教堂內部，並透過其柱子、彩色玻璃和傢俱為相機設定動畫。**
+
+作者分享了一段 23 秒的影片，並強調底層 3D 場景和相機仍然可編輯。
+
+<a href="https://x.com/noel_ai_lab/status/2096181084405047767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0037-1-b7c1aa3a9fffdc8f.webp" alt="預覽 · 從照片到可編輯的教堂漫遊" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 資產 · 圖片
+- 來源指標快照 (2026-12-04) · 13 喜歡, 1,244 瀏覽次數
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-287"></a>
+### 案例 287: [用 Blender 動畫展示太陽系與彗星](https://x.com/AltairLLC/status/2096508317241840022) (作者 [@AltairLLC](https://x.com/AltairLLC))
+
+**Blender 動畫太陽系以及斯威夫特-塔特爾彗星的路徑和粒子尾。**
+
+建立者將生成的模型歸功於 Astra，並分享了一張相機通行證。
+
+<a href="https://x.com/AltairLLC/status/2096508317241840022"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0092-1-6d3e5cc83e02d2fa.webp" alt="預覽 · 用 Blender 動畫展示太陽系與彗星" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 來源指標快照 (2026-12-04) · 11 喜歡, 599 瀏覽次數
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-288"></a>
+### 案例 288: [用 Blender MCP 製作羅馬鬥獸場短片](https://x.com/SPAC89/status/2096661221164351839) (作者 [@SPAC89](https://x.com/SPAC89))
+
+**Astra 使用 Blender MCP 在羅馬鬥獸場周圍拍攝一系列攝像機檢視。**
+
+建立者要求在 30 秒的簡短內容中提供 8 次觀看次數。原始帖子包含一個較短的剪輯。
+
+<a href="https://x.com/SPAC89/status/2096661221164351839"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0124-1-fd2fd0272a096080.webp" alt="預覽 · 用 Blender MCP 製作羅馬鬥獸場短片" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender MCP
+- 來源指標快照 (2026-12-04) · 103 喜歡, 12,126 瀏覽次數
+
+**提示詞:**
+
+```
+30 second video, 1440p, golden hour, 8 views: facade, side, entrance, gallery, arena, hypogeum, exit, and a full aerial view.
+```
+
+[提示詞](../../prompts/ctv-0124.md)
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-289"></a>
+### 案例 289: [用同一張平面圖對比兩版 Blender 漫遊](https://x.com/ctgptlb/status/2094925117344428232) (作者 [@ctgptlb](https://x.com/ctgptlb))
+
+**兩個模型使用相同的平面圖和提示來生成可編輯的場景、靜態影像和攝像機演練。**
+
+建立者將 GPT-5.6 Sol 與 Fable 5.1 進行比較，報告執行時間分別為 30 分鐘和 111 分鐘。
+
+<a href="https://x.com/ctgptlb/status/2094925117344428232"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0352-1-35b8d917e5cddcf7.webp" alt="預覽 · 用同一張平面圖對比兩版 Blender 漫遊" width="520"></a>
+
+- 報告型號 · GPT-5.6 Sol, Fable 5.1
+- 技術組合 · Blender
+- 資產 · 圖片
+- 來源指標快照 (2026-12-04) · 418 喜歡, 168,572 瀏覽次數
+
+Type: Evaluation | Date: 2026-09-01
+
+---
+
+<a id="case-296"></a>
+### 案例 296: [用 Blender 預覽城市街區漫遊](https://x.com/MiraMusic_AI/status/2096441679847006358) (作者 [@MiraMusic_AI](https://x.com/MiraMusic_AI))
+
+**Astra 在 Blender 中構建了一個城市街區，用於動畫相機通行證。**
+
+建立者分享了早期的工作流程測試，並報告製作該剪輯花費了大約 15 分鐘。
+
+<a href="https://x.com/MiraMusic_AI/status/2096441679847006358"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0085-1-306db44baf03d34b.webp" alt="預覽 · 用 Blender 預覽城市街區漫遊" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · Blender
+- 來源指標快照 (2026-12-04) · 731 喜歡, 43,004 瀏覽次數
+
+Type: Demo | Date: 2026-09-06
 
 ---

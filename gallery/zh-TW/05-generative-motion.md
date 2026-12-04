@@ -51,6 +51,10 @@
 | [從 ASCII 到 3D 的吉祥物](#case-248) | Demo |
 | [像素城市從黃昏到下雨](#case-252) | Demo |
 | [二十四節氣](#case-262) | Demo |
+| [用程式碼模擬細胞演化](#case-272) | Demo |
+| [給一組 SVG 圖示新增分層動效](#case-273) | Demo |
+| [用 JavaScript 製作氬元素動效](#case-274) | Demo |
+| [用程式碼製作畫面與聲音的小樣](#case-275) | Demo |
 
 <a id="case-18"></a>
 ### 案例 18: [點印風格水母、燈塔、戒指](https://x.com/kevin_t_ngo/status/2099477219877978289) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -746,5 +750,72 @@ MiniMax 描述了為 24 節氣生成 3D 景觀，並在渲染器中使用自訂�
 [製作資料](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-272"></a>
+### 案例 272: [用程式碼模擬細胞演化](https://x.com/Angaisb_/status/2096165078877835491) (作者 [@Angaisb_](https://x.com/Angaisb_))
+
+**基於規則的動畫顯示簡單細胞的移動、分裂和生長成更大的簇。**
+
+作者將模擬歸功於 Astra，為生成的生物命名並編輯了演示影片。該帖子標識了模擬和編輯後的演示。
+
+<a href="https://x.com/Angaisb_/status/2096165078877835491"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp" alt="預覽 · 用程式碼模擬細胞演化" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 來源指標快照 (2026-12-04) · 253 喜歡, 12,120 瀏覽次數
+
+Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-273"></a>
+### 案例 273: [給一組 SVG 圖示新增分層動效](https://x.com/ryoma_nakajima/status/2096429264241602999) (作者 [@ryoma_nakajima](https://x.com/ryoma_nakajima))
+
+**Astra 將獨立運動分配給 SVG 中繪製的圖示層。**
+
+所附影片顯示多個圖示在兩種佈局中移動到位。
+
+<a href="https://x.com/ryoma_nakajima/status/2096429264241602999"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp" alt="預覽 · 給一組 SVG 圖示新增分層動效" width="520"></a>
+
+- 報告型號 · GPT-6 Astra
+- 技術組合 · SVG
+- 來源指標快照 (2026-12-04) · 1,187 喜歡, 111,904 瀏覽次數
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-274"></a>
+### 案例 274: [用 JavaScript 製作氬元素動效](https://x.com/HarshithLucky3/status/2110042135127109754) (作者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**JavaScript 動畫稜鏡般的光和氬的化學符號。**
+
+建立者將此標記為搶先體驗的 Gemini 4 Argon JavaScript 實驗。
+
+<a href="https://x.com/HarshithLucky3/status/2110042135127109754"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp" alt="預覽 · 用 JavaScript 製作氬元素動效" width="520"></a>
+
+- 報告型號 · Gemini 4 Argon
+- 技術組合 · JavaScript
+- 來源指標快照 (2026-12-04) · 135 喜歡, 4,222 瀏覽次數
+
+Type: Demo | Date: 2026-10-13
+
+---
+
+<a id="case-275"></a>
+### 案例 275: [用程式碼製作畫面與聲音的小樣](https://x.com/pey_74/status/2110107977621418146) (作者 [@pey_74](https://x.com/pey_74))
+
+**將程式設計的視覺效果和音訊結合到 Gemini 4 Argon 的短動作測試中。**
+
+建立者描述了使用原始波斯語帖子中的程式碼進行測試，但沒有指定渲染器。
+
+<a href="https://x.com/pey_74/status/2110107977621418146"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp" alt="預覽 · 用程式碼製作畫面與聲音的小樣" width="520"></a>
+
+- 報告型號 · Gemini 4 Argon
+- 資產 · 音樂和聲音
+- 來源指標快照 (2026-12-04) · 55 喜歡, 6,485 瀏覽次數
+
+Type: Demo | Date: 2026-10-13
 
 ---

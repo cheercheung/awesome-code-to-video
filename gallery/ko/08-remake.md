@@ -18,6 +18,8 @@
 | [Three.js 단편으로 재구성된 애니메이션 레퍼런스](#case-180) | Demo |
 | [참조 애니메이션의 코드 재구성](#case-181) | Demo |
 | [3D 복셀의 만두 추격전](#case-235) | Demo |
+| [Seedance 버기샷을 Blender로 재구축](#case-299) | Demo |
+| [Blender에서 MiniMax H3 타이틀 애니메이션 재구성](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### 사례 33: [코드로 재구성된 인기 애니메이션](https://x.com/alexandr_wang/status/2109904717027627374) (작성자 [@alexandr_wang](https://x.com/alexandr_wang))
@@ -200,5 +202,41 @@ Type: Demo | Date: 2026-10-05
 - 소스 측정항목 스냅샷 (2026-12-04) · 36 가 좋아요, 1,836 조회수
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### 사례 299: [Seedance 버기샷을 Blender로 재구축](https://x.com/ish_creative/status/2096867076967407640) (작성자 [@ish_creative](https://x.com/ish_creative))
+
+**Astra는 Seedance 클립을 참조로 사용하여 Blender에서 듄 버기와 그 동작을 재구성합니다.**
+
+제작자는 숲과 바위에 Poly Haven CC0 자산을 사용하고 샷별로 카메라, 조명 및 피사계 심도를 조정합니다.
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="미리보기 · Seedance 버기샷을 Blender로 재구축" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 자산 · 비디오 촬영 (Seedance)
+- 소스 측정항목 스냅샷 (2026-12-04) · 62 가 좋아요, 6,169 조회수
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### 사례 300: [Blender에서 MiniMax H3 타이틀 애니메이션 재구성](https://x.com/ish_creative/status/2097317337049555311) (작성자 [@ish_creative](https://x.com/ish_creative))
+
+**Astra 지원 Blender 버전은 MiniMax H3 타이틀 클립의 타이밍과 움직임을 재현합니다.**
+
+원작과 재현본이 함께 등장합니다. 제작자는 재구성된 타이포그래피에 여전히 개선이 필요하다고 지적합니다.
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="미리보기 · Blender에서 MiniMax H3 타이틀 애니메이션 재구성" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender
+- 자산 · 비디오 촬영 (MiniMax H3)
+- 소스 측정항목 스냅샷 (2026-12-04) · 68 가 좋아요, 7,136 조회수
+
+Type: Demo | Date: 2026-09-08
 
 ---

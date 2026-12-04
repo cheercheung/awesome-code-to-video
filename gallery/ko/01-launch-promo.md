@@ -37,6 +37,9 @@
 | [24초 우주를 주제로 한 개봉 기념 단편영화](#case-70) | Demo |
 | [코드 렌더링된 인터페이스 스팟](#case-256) | Demo |
 | [MiniMax M4 브랜드 필름](#case-261) | Demo |
+| [HyperFrames를 갖춘 John Ternus 소개](#case-268) | Demo |
+| [Blender에 녹화된 건물광고](#case-269) | Demo |
+| [18초 워크숍 모집 영상](#case-270) | Demo |
 
 <a id="case-1"></a>
 ### 사례 1: [브랜드 Remotion 마케팅 영상](https://x.com/bridgemindai/status/2095963477542056143) (작성자 [@bridgemindai](https://x.com/bridgemindai))
@@ -511,5 +514,65 @@ MiniMax는 장면을 프레임별로 렌더링하고 사용자 정의 필름 그
 [제작 자료](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-268"></a>
+### 사례 268: [HyperFrames를 갖춘 John Ternus 소개](https://x.com/makwanatejas170/status/2096719338850165179) (작성자 [@makwanatejas170](https://x.com/makwanatejas170))
+
+**짧은 프로필에서는 텍스트와 모션 그래픽을 통해 John Ternus를 소개합니다.**
+
+저자는 완성된 소개에 대해 GPT-6 Astra 및 HyperFrames를 인정했습니다.
+
+<a href="https://x.com/makwanatejas170/status/2096719338850165179"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0130-1-3ccbd4564b77211d.webp" alt="미리보기 · HyperFrames를 갖춘 John Ternus 소개" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · HyperFrames
+- 소스 측정항목 스냅샷 (2026-12-04) · 142 가 좋아요, 18,580 조회수
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-269"></a>
+### 사례 269: [Blender에 녹화된 건물광고](https://x.com/chihaya_369/status/2097277631666573408) (작성자 [@chihaya_369](https://x.com/chihaya_369))
+
+**Astra는 광고를 녹화하기 전에 Blender MCP를 사용하여 건물과 인테리어를 모두 만듭니다.**
+
+작성자는 프로세스가 한 번에 실행되었으며 표시된 것과 다른 결과를 원했다고 보고합니다.
+
+<a href="https://x.com/chihaya_369/status/2097277631666573408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0200-1-d787e25abcaaa8f1.webp" alt="미리보기 · Blender에 녹화된 건물광고" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · Blender MCP
+- 소스 측정항목 스냅샷 (2026-12-04) · 73 가 좋아요, 22,844 조회수
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-270"></a>
+### 사례 270: [18초 워크숍 모집 영상](https://x.com/takamasa045/status/2096214997785616775) (작성자 [@takamasa045](https://x.com/takamasa045))
+
+**웹 코드는 12장 모집 비디오의 배치, 이동 및 컷 타이밍을 제어합니다.**
+
+제작자는 워크샵 사이트를 디자인 참조로 사용하고 Tsugite에서 반복하고 ElevenLabs의 음악과 음향 효과를 추가했습니다.
+
+<a href="https://x.com/takamasa045/status/2096214997785616775"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0045-1-1eb9f9710fe8fd79.webp" alt="미리보기 · 18초 워크숍 모집 영상" width="520"></a>
+
+- 보고된 모델 · GPT-6 Astra
+- 스택 · HyperFrames, Tsugite
+- 자산 · 음악과 소리 (ElevenLabs)
+- 소스 측정항목 스냅샷 (2026-12-04) · 12 가 좋아요, 953 조회수
+
+**프롬프트:**
+
+```
+このページのデザインを参考に、募集告知の動画を作って
+```
+
+[프롬프트](../../prompts/ctv-0045.md)
+
+Type: Demo | Date: 2026-09-05
 
 ---

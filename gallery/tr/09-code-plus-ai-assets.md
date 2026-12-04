@@ -47,6 +47,21 @@
 | [Alanı ve merceği önceden ayarlamak ve video oluşturmak için Blender'yi kullanın](#case-215) | Integration |
 | [Şeftali Bahçesi'ni modelledi ve 30 saniyelik kısa filmi kurgu sırasında tamamladı](#case-216) | Integration |
 | [, Blender video lensi hareket tasarımına yardımcı olmak için Astra'yı kullanıyor](#case-217) | Integration |
+| [Seedance için Zeus heykelinin yeniden inşası](#case-290) | Integration |
+| [Astra Viewport'ta planlanan bir sokak manzarası](#case-291) | Integration |
+| [İç mekanda kamera yollarını planlama](#case-292) | Integration |
+| [Mekansal düzeni kurguya taşımak](#case-293) | Integration |
+| [MiniMax H3 ile yeniden tasarlanmış bir Escher geçiş kapısı](#case-294) | Integration |
+| [Kapalı bir alanda kamera yolu](#case-295) | Integration |
+| [Yapı boyunca eğimli bir kamera hareketi](#case-297) | Integration |
+| [Çerçeveyi tanımlamak için oda düzenini kullanma](#case-298) | Integration |
+| [3D olarak planlanmış bir spiral kamera hareketi](#case-301) | Integration |
+| [Previs'ten render'a kadar aynı aşamayı koruma](#case-302) | Integration |
+| [3D sahne olarak planlanan karlı alan çekimi](#case-303) | Integration |
+| [Taşıma merkezinde uzun bir kamera hareketi](#case-304) | Integration |
+| [Bir pasajdaki kişiyi önceden görselleştirme](#case-305) | Integration |
+| [Uzay sahnesi için gri bir 3D ön görünüm](#case-306) | Integration |
+| [Sabit mekansal düzene sahip bir koridor yürüyüşü](#case-307) | Integration |
 
 <a id="case-38"></a>
 ### Örnek 38: [Uzun biçimli bir yapay zeka reklam videosu otomasyon süreci oluşturmak için GPT-6 Astra'yi kullanın](https://x.com/EXM7777/status/2097713112250253528) (yazan [@EXM7777](https://x.com/EXM7777))
@@ -741,5 +756,278 @@ Varlıklar Hedra'ya aktarıldı ve Seedance 2.5 kullanılarak oluşturuldu. Orta
 - Kaynak metriklerinin anlık görüntüsü (2026-09-10) · 13 beğeniler, 962 görüntülemeler
 
 Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-290"></a>
+### Örnek 290: [Seedance için Zeus heykelinin yeniden inşası](https://x.com/higgsfield_ai/status/2096112876360790493) (yazan [@higgsfield_ai](https://x.com/higgsfield_ai))
+
+**Astra, Seedance görüntüleri oluşturmadan önce Olympia'daki Zeus Heykeli için üç boyutlu geometri oluşturuyor.**
+
+Higgsfield, yeniden yapılanmayı hayatta kalan açıklamalara dayandırarak rapor ediyor ve ekinde üretim aşamalarını gösteriyor.
+
+<a href="https://x.com/higgsfield_ai/status/2096112876360790493"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0022-1-3db230750645a3a4.webp" alt="Önizleme · Seedance için Zeus heykelinin yeniden inşası" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Higgsfield 3D Jutsu
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 238 beğeniler, 25,616 görüntülemeler
+
+Type: Integration | Date: 2026-09-05
+
+---
+
+<a id="case-291"></a>
+### Örnek 291: [Astra Viewport'ta planlanan bir sokak manzarası](https://x.com/Alifkhanzxx/status/2097368016816333277) (yazan [@Alifkhanzxx](https://x.com/Alifkhanzxx))
+
+**Kamera ve karakter yolları, Seedance'de bir sokak sahnesi oluşturulmadan önce Astra Viewport'ta oluşturulur.**
+
+Klip, planlanan geometriyi ve işlenmiş çerçeveyi göstermektedir. Yazar, oluşturma ve düzenleme için sahneyi CapCut'a taşır.
+
+<a href="https://x.com/Alifkhanzxx/status/2097368016816333277"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0219-1-fc89e8f4b8c7e9ec.webp" alt="Önizleme · Astra Viewport&#x27;ta planlanan bir sokak manzarası" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 74 beğeniler, 89,181 görüntülemeler
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-292"></a>
+### Örnek 292: [İç mekanda kamera yollarını planlama](https://x.com/heysajib/status/2097385176603242935) (yazan [@heysajib](https://x.com/heysajib))
+
+**Astra Viewport, iç mekan çekimi için oda geometrisini ve kamera hareketini oluşturur.**
+
+Yaratıcı, ön gösterimi CapCut içindeki Seedance 2.5'e aktarır ve mekansal planı, oluşturulan iç mekanla karşılaştırır.
+
+<a href="https://x.com/heysajib/status/2097385176603242935"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0229-1-120c011906e30f06.webp" alt="Önizleme · İç mekanda kamera yollarını planlama" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 33 beğeniler, 41,075 görüntülemeler
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-293"></a>
+### Örnek 293: [Mekansal düzeni kurguya taşımak](https://x.com/qwh75/status/2097536271312707761) (yazan [@qwh75](https://x.com/qwh75))
+
+**Astra, kompozisyonun bir Seedance render'a taşınabilmesi için geometriyi bir çekime hazırlıyor.**
+
+Ek, kaynak düzenini sonuçla eşleştirir. Yaratıcı, bunun CapCut'ta Edit Pilot ile birleştirilmesini anlatıyor.
+
+<a href="https://x.com/qwh75/status/2097536271312707761"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0241-1-39a872a2a58e96df.webp" alt="Önizleme · Mekansal düzeni kurguya taşımak" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut, Edit Pilot
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 44 beğeniler, 69,352 görüntülemeler
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-294"></a>
+### Örnek 294: [MiniMax H3 ile yeniden tasarlanmış bir Escher geçiş kapısı](https://x.com/bennash/status/2096998733367886216) (yazan [@bennash](https://x.com/bennash))
+
+**Astra, Escher'den ilham alan bir sahneyi gri kil kamera geçişine dönüştürüyor ve MiniMax H3, görüntüyü yeniden şekillendiriyor.**
+
+Yaratıcı, ön görüntüyü oluşturmadan önce arka plan geometrisi ekler ve ardından MiniMax Design'da dokulu bir referans görüntüsü kullanır. Gönderi her iki videoyu da sağlıyor.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-1-9a5d707546c2341e.webp" alt="Önizleme · MiniMax H3 ile yeniden tasarlanmış bir Escher geçiş kapısı" width="520"></a></td>
+<td valign="top"><a href="https://x.com/bennash/status/2096998733367886216/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-2-1b89adc65e842659.webp" alt="Önizleme · MiniMax H3 ile yeniden tasarlanmış bir Escher geçiş kapısı" width="520"></a></td>
+</tr></table>
+
+- Bildirilen modeller · GPT-6 Astra, MiniMax H3
+- Araçlar · MiniMax Design
+- Varlıklar · Görseller, Video çekimleri (MiniMax H3)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 95 beğeniler, 58,568 görüntülemeler
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-295"></a>
+### Örnek 295: [Kapalı bir alanda kamera yolu](https://x.com/Handllex/status/2097285962816500012) (yazan [@Handllex](https://x.com/Handllex))
+
+**Astra, sahne Seedance'ye gitmeden önce kamera hareketini ve oyuncu konumlarını 3 boyutlu bir düzende tutar.**
+
+Oluşturucu, previs'in CapCut'a manuel olarak aktarıldığını bildiriyor. İki versiyon, geometrinin hareketli çerçeveyi nasıl bilgilendirdiğini gösterir.
+
+<a href="https://x.com/Handllex/status/2097285962816500012"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0202-1-14894ce0879e4547.webp" alt="Önizleme · Kapalı bir alanda kamera yolu" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 56 beğeniler, 46,105 görüntülemeler
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-297"></a>
+### Örnek 297: [Yapı boyunca eğimli bir kamera hareketi](https://x.com/heyalexmoore/status/2097377912949465143) (yazan [@heyalexmoore](https://x.com/heyalexmoore))
+
+**Astra geometrik yüzeyler ve eğimli bir kamera yolu ortaya koyuyor, ardından Seedance çekimi CapCut'ta oluşturuyor.**
+
+Kaynak video hem gri ön görüntüyü hem de bitmiş açıyı gösterir.
+
+<a href="https://x.com/heyalexmoore/status/2097377912949465143"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0224-1-14dc2060c092aea4.webp" alt="Önizleme · Yapı boyunca eğimli bir kamera hareketi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 11 beğeniler, 35,304 görüntülemeler
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-298"></a>
+### Örnek 298: [Çerçeveyi tanımlamak için oda düzenini kullanma](https://x.com/code_bykuti/status/2097378332648329238) (yazan [@code_bykuti](https://x.com/code_bykuti))
+
+**Astra Viewport'ta oluşturulan kat planı, oluşturulmadan önce iç çekimin yapısını tanımlar.**
+
+Yazar planlanan sahneyi CapCut'a aktarır ve son Seedance görüntüsüyle bir karşılaştırma yayınlar.
+
+<a href="https://x.com/code_bykuti/status/2097378332648329238"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0225-1-26802e0e4b483221.webp" alt="Önizleme · Çerçeveyi tanımlamak için oda düzenini kullanma" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 24 beğeniler, 34,540 görüntülemeler
+
+Type: Integration | Date: 2026-09-08
+
+---
+
+<a id="case-301"></a>
+### Örnek 301: [3D olarak planlanmış bir spiral kamera hareketi](https://x.com/manishkumar_dev/status/2096991859193364515) (yazan [@manishkumar_dev](https://x.com/manishkumar_dev))
+
+**Astra'daki gri ön görünüm, katmanlı dairesel şekiller arasında dönen bir yol oluşturur.**
+
+Yaratıcı, yapılandırılmış çekimi CapCut'a getiriyor ve planlanan hareketi oluşturmak için Seedance 2.5'i kullanıyor.
+
+<a href="https://x.com/manishkumar_dev/status/2096991859193364515"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0160-1-94d7c15940788658.webp" alt="Önizleme · 3D olarak planlanmış bir spiral kamera hareketi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 99 beğeniler, 42,357 görüntülemeler
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-302"></a>
+### Örnek 302: [Previs'ten render'a kadar aynı aşamayı koruma](https://x.com/supressedvoic/status/2096971236161024498) (yazan [@supressedvoic](https://x.com/supressedvoic))
+
+**Astra, Seedance son klibi oluşturmadan önce uzun bir mimari alanda bir kamera ve karakter planlıyor.**
+
+Eşleştirilmiş çekimler, sahne CapCut'ta oluşturulduktan sonra düzenin ve kamera yerleşiminin nasıl devam ettiğini gösteriyor.
+
+<a href="https://x.com/supressedvoic/status/2096971236161024498"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0156-1-b91d0ef9e7fbcb1a.webp" alt="Önizleme · Previs&#x27;ten render&#x27;a kadar aynı aşamayı koruma" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 84 beğeniler, 85,350 görüntülemeler
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-303"></a>
+### Örnek 303: [3D sahne olarak planlanan karlı alan çekimi](https://x.com/raj89694/status/2097540852981841996) (yazan [@raj89694](https://x.com/raj89694))
+
+**Astra, Seedance bitmiş çekimi oluşturmadan önce nesneyi ve kamerayı karlı bir alanda önceden konumlandırıyor.**
+
+İçerik oluşturucu, öncesi ve sonrası görünümlerini paylaşıyor ve bitirme işi için CapCut ve Edit Pilot'u kullanıyor.
+
+<a href="https://x.com/raj89694/status/2097540852981841996"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0242-1-882253d50a741727.webp" alt="Önizleme · 3D sahne olarak planlanan karlı alan çekimi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut, Edit Pilot
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 27 beğeniler, 6,661 görüntülemeler
+
+Type: Integration | Date: 2026-09-09
+
+---
+
+<a id="case-304"></a>
+### Örnek 304: [Taşıma merkezinde uzun bir kamera hareketi](https://x.com/Shohan_Tech_AI/status/2097013020593652162) (yazan [@Shohan_Tech_AI](https://x.com/Shohan_Tech_AI))
+
+**Astra, Seedance uzun hareketli bir çekim yapmadan önce sahnenin haritasını çıkarır ve hareketi planlar.**
+
+Bölünmüş görünüm, aktarım ayarını gri ön görünümüyle karşılaştırır. İçerik oluşturucu, oluşturma ve düzenlemeyi CapCut'ta gerçekleştirir.
+
+<a href="https://x.com/Shohan_Tech_AI/status/2097013020593652162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0190-1-dbb18c508c2be829.webp" alt="Önizleme · Taşıma merkezinde uzun bir kamera hareketi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 19 beğeniler, 11,739 görüntülemeler
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-305"></a>
+### Örnek 305: [Bir pasajdaki kişiyi önceden görselleştirme](https://x.com/SimslearnAi/status/2096996280325255315) (yazan [@SimslearnAi](https://x.com/SimslearnAi))
+
+**Astra Viewport, son görsel tedaviden önce kişiyi ve kamerayı dar bir geçide yerleştirir.**
+
+Yaratıcı, sahnelenen sahneyi Seedance 2.5 aracılığıyla gönderir ve kamera konumunu son çekimle karşılaştırır.
+
+<a href="https://x.com/SimslearnAi/status/2096996280325255315"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0161-1-e71e00d9aba24e81.webp" alt="Önizleme · Bir pasajdaki kişiyi önceden görselleştirme" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 22 beğeniler, 20,064 görüntülemeler
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-306"></a>
+### Örnek 306: [Uzay sahnesi için gri bir 3D ön görünüm](https://x.com/SphereSuc32514/status/2097032955600519542) (yazan [@SphereSuc32514](https://x.com/SphereSuc32514))
+
+**Astra, Seedance bitmiş görselleri işlemeden önce bir bilim kurgu çekimini ve onun hareketini 3 boyutlu olarak ortaya koyuyor.**
+
+Yayınlanan kombinasyon, düz geometriyi ve dokulu uzay sahnesini göstermektedir. Yazar montajın CapCut'ta tamamlandığını anlatıyor.
+
+<a href="https://x.com/SphereSuc32514/status/2097032955600519542"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0191-1-186b3a6daa8aa6a7.webp" alt="Önizleme · Uzay sahnesi için gri bir 3D ön görünüm" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 14 beğeniler, 6,984 görüntülemeler
+
+Type: Integration | Date: 2026-09-07
+
+---
+
+<a id="case-307"></a>
+### Örnek 307: [Sabit mekansal düzene sahip bir koridor yürüyüşü](https://x.com/details_with_ai/status/2097008542385623162) (yazan [@details_with_ai](https://x.com/details_with_ai))
+
+**Astra, karakterin nerede yürüdüğünü ve kameranın bir koridorda nasıl takip ettiğini belirler.**
+
+Gönderi, düzeni ve bitmiş çekimi karşılaştırıyor ve sahnenin CapCut'taki Seedance 2.5'ten geçişini anlatıyor.
+
+<a href="https://x.com/details_with_ai/status/2097008542385623162"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0167-1-eed3a1e1dfbaef56.webp" alt="Önizleme · Sabit mekansal düzene sahip bir koridor yürüyüşü" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra, Seedance 2.5
+- Araçlar · Astra Viewport, CapCut
+- Varlıklar · Video çekimleri (Seedance 2.5)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 17 beğeniler, 8,549 görüntülemeler
+
+Type: Integration | Date: 2026-09-07
 
 ---

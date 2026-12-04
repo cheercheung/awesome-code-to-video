@@ -37,6 +37,9 @@
 | [宇宙をテーマにした24秒のリリース記念ショートフィルム](#case-70) | Demo |
 | [コードでレンダリングされたインターフェイス スポット](#case-256) | Demo |
 | [MiniMax M4 ブランドフィルム](#case-261) | Demo |
+| [HyperFrames の John Ternus の紹介](#case-268) | Demo |
+| [Blenderに収録されている建物のコマーシャル](#case-269) | Demo |
+| [18 秒のワークショップ リクルート フィルム](#case-270) | Demo |
 
 <a id="case-1"></a>
 ### ケース 1: [ブランド Remotion マーケティング ビデオ](https://x.com/bridgemindai/status/2095963477542056143) (投稿者 [@bridgemindai](https://x.com/bridgemindai))
@@ -523,5 +526,65 @@ MiniMax では、シーンをフレームごとにレンダリングし、カス
 [制作資料](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-268"></a>
+### ケース 268: [HyperFrames の John Ternus の紹介](https://x.com/makwanatejas170/status/2096719338850165179) (投稿者 [@makwanatejas170](https://x.com/makwanatejas170))
+
+**短いプロフィールでは、テキストとモーション グラフィックを通じて John Ternus を紹介します。**
+
+著者は、完成した紹介文について GPT-6 Astra と HyperFrames の功績を認めています。
+
+<a href="https://x.com/makwanatejas170/status/2096719338850165179"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0130-1-3ccbd4564b77211d.webp" alt="プレビュー · HyperFrames の John Ternus の紹介" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · HyperFrames
+- ソースメトリクスのスナップショット (2026-12-04) · 142 の「いいね！」, 18,580 再生数
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-269"></a>
+### ケース 269: [Blenderに収録されている建物のコマーシャル](https://x.com/chihaya_369/status/2097277631666573408) (投稿者 [@chihaya_369](https://x.com/chihaya_369))
+
+**Astra は、コマーシャルを録画する前に、Blender MCP を使用して建物とそのインテリアの両方を作成します。**
+
+作成者は、プロセスが 1 パスで実行され、表示されているものとは異なる結果が必要だったと報告しました。
+
+<a href="https://x.com/chihaya_369/status/2097277631666573408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0200-1-d787e25abcaaa8f1.webp" alt="プレビュー · Blenderに収録されている建物のコマーシャル" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender MCP
+- ソースメトリクスのスナップショット (2026-12-04) · 73 の「いいね！」, 22,844 再生数
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-270"></a>
+### ケース 270: [18 秒のワークショップ リクルート フィルム](https://x.com/takamasa045/status/2096214997785616775) (投稿者 [@takamasa045](https://x.com/takamasa045))
+
+**Web コードは、12 ショットの採用ビデオの配置、動き、カットのタイミングを制御します。**
+
+作成者は、ワークショップのサイトをデザインの参照として使用し、Tsugite で反復し、Celebrities から音楽と効果音を追加しました。
+
+<a href="https://x.com/takamasa045/status/2096214997785616775"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0045-1-1eb9f9710fe8fd79.webp" alt="プレビュー · 18 秒のワークショップ リクルート フィルム" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · HyperFrames, Tsugite
+- アセット · 音楽とサウンド (ElevenLabs)
+- ソースメトリクスのスナップショット (2026-12-04) · 12 の「いいね！」, 953 再生数
+
+**プロンプト:**
+
+```
+このページのデザインを参考に、募集告知の動画を作って
+```
+
+[プロンプト](../../prompts/ctv-0045.md)
+
+Type: Demo | Date: 2026-09-05
 
 ---

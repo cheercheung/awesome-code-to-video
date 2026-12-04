@@ -14,6 +14,7 @@
 | [协奏曲乐谱动画灯笼](#case-74) | Demo |
 | [在 Direct3D 12 播放中使用 USD 厨房场景](#case-75) | Demo |
 | [互联网一秒钟](#case-259) | Demo |
+| [用 Blender 可视化分子转化](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### 案例 13: [LilyPond 记谱与奏鸣曲同步](https://x.com/imjustnewatai/status/2119919644836347926) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -152,5 +153,22 @@ Make a cinematic video showing everything that happens on the internet in one se
 [提示词](../../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### 案例 271: [用 Blender 可视化分子转化](https://x.com/EvgenyKirilin/status/2097758340105506917) (作者 [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra 有助于将两个分子之间的转换转变为 Blender 动画。**
+
+作者将 OpenBind 数据集确定为示例的来源，并报告制作动画大约需要 20 分钟。
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="预览 · 用 Blender 可视化分子转化" width="520"></a>
+
+- 报告型号 · GPT-6 Astra
+- 技术栈 · Blender
+- 源指标快照 (2026-12-04) · 147 喜欢, 11,802 浏览次数
+
+Type: Demo | Date: 2026-09-09
 
 ---

@@ -18,6 +18,8 @@
 | [Three.js 短編として再構築されたアニメのリファレンス](#case-180) | Demo |
 | [リファレンスアニメーションのコード再構築](#case-181) | Demo |
 | [3D ボクセルでの団子チェイス](#case-235) | Demo |
+| [Blender で再構築された Seedance バギーショット](#case-299) | Demo |
+| [Blender で MiniMax H3 タイトル アニメーションを再構築する](#case-300) | Demo |
 
 <a id="case-33"></a>
 ### ケース 33: [コードで再構築されたトレンドのアニメーション](https://x.com/alexandr_wang/status/2109904717027627374) (投稿者 [@alexandr_wang](https://x.com/alexandr_wang))
@@ -208,5 +210,41 @@ Type: Demo | Date: 2026-10-05
 - ソースメトリクスのスナップショット (2026-12-04) · 36 の「いいね！」, 1,836 再生数
 
 Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-299"></a>
+### ケース 299: [Blender で再構築された Seedance バギーショット](https://x.com/ish_creative/status/2096867076967407640) (投稿者 [@ish_creative](https://x.com/ish_creative))
+
+**Astra は、Seedance クリップをリファレンスとして使用して、砂丘バギーとそのモーションを Blender で再構築します。**
+
+作成者は森と岩に Poly Haven CC0 アセットを使用し、ショットごとにカメラ、照明、被写界深度を調整します。
+
+<a href="https://x.com/ish_creative/status/2096867076967407640"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp" alt="プレビュー · Blender で再構築された Seedance バギーショット" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (Seedance)
+- ソースメトリクスのスナップショット (2026-12-04) · 62 の「いいね！」, 6,169 再生数
+
+Type: Demo | Date: 2026-09-07
+
+---
+
+<a id="case-300"></a>
+### ケース 300: [Blender で MiniMax H3 タイトル アニメーションを再構築する](https://x.com/ish_creative/status/2097317337049555311) (投稿者 [@ish_creative](https://x.com/ish_creative))
+
+**Astra 支援の Blender バージョンは、MiniMax H3 タイトル クリップのタイミングと動きを再現します。**
+
+オリジナルと再現が一緒に表示されます。作者は、再構築されたタイポグラフィーにはまだ改良が必要であると述べています。
+
+<a href="https://x.com/ish_creative/status/2097317337049555311"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp" alt="プレビュー · Blender で MiniMax H3 タイトル アニメーションを再構築する" width="520"></a>
+
+- 報告されたモデル · GPT-6 Astra
+- スタック · Blender
+- アセット · ビデオショット (MiniMax H3)
+- ソースメトリクスのスナップショット (2026-12-04) · 68 の「いいね！」, 7,136 再生数
+
+Type: Demo | Date: 2026-09-08
 
 ---

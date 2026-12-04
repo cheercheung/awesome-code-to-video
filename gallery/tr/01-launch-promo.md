@@ -37,6 +37,9 @@
 | [24 saniyelik uzay temalı yayın kutlaması kısa filmi](#case-70) | Demo |
 | [Kodla oluşturulan bir arayüz noktası](#case-256) | Demo |
 | [MiniMax M4 marka filmi](#case-261) | Demo |
+| [John Ternus'u HyperFrames ile Tanıtıyoruz](#case-268) | Demo |
+| [Blender'de kaydedilen bir bina reklamı](#case-269) | Demo |
+| [18 saniyelik atölye işe alım filmi](#case-270) | Demo |
 
 <a id="case-1"></a>
 ### Örnek 1: [Marka Remotion Pazarlama Videosu](https://x.com/bridgemindai/status/2095963477542056143) (yazan [@bridgemindai](https://x.com/bridgemindai))
@@ -523,5 +526,65 @@ MiniMax, sahnelerin kare kare görüntülenmesini ve özel film greni, parlama v
 [Yapım kaynağı](https://www.minimax.io/blog/m4)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-268"></a>
+### Örnek 268: [John Ternus'u HyperFrames ile Tanıtıyoruz](https://x.com/makwanatejas170/status/2096719338850165179) (yazan [@makwanatejas170](https://x.com/makwanatejas170))
+
+**Kısa bir profil, metin ve hareketli grafikler aracılığıyla John Ternus'u tanıtıyor.**
+
+Yazar, tamamlanmış tanıtım için GPT-6 Astra ve HyperFrames'ye teşekkür eder.
+
+<a href="https://x.com/makwanatejas170/status/2096719338850165179"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0130-1-3ccbd4564b77211d.webp" alt="Önizleme · John Ternus&#x27;u HyperFrames ile Tanıtıyoruz" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · HyperFrames
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 142 beğeniler, 18,580 görüntülemeler
+
+Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-269"></a>
+### Örnek 269: [Blender'de kaydedilen bir bina reklamı](https://x.com/chihaya_369/status/2097277631666573408) (yazan [@chihaya_369](https://x.com/chihaya_369))
+
+**Astra, bir reklamı kaydetmeden önce hem binayı hem de iç mekanlarını oluşturmak için Blender MCP'yi kullanıyor.**
+
+Oluşturucu, sürecin tek geçişte çalıştığını ve gösterilenden farklı bir sonuç istediğini bildiriyor.
+
+<a href="https://x.com/chihaya_369/status/2097277631666573408"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0200-1-d787e25abcaaa8f1.webp" alt="Önizleme · Blender&#x27;de kaydedilen bir bina reklamı" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · Blender MCP
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 73 beğeniler, 22,844 görüntülemeler
+
+Type: Demo | Date: 2026-09-08
+
+---
+
+<a id="case-270"></a>
+### Örnek 270: [18 saniyelik atölye işe alım filmi](https://x.com/takamasa045/status/2096214997785616775) (yazan [@takamasa045](https://x.com/takamasa045))
+
+**Web kodu, on iki çekimlik bir toplama videosunun yerleşimini, hareketini ve kesme zamanlamasını kontrol eder.**
+
+Yaratıcı, atölyenin sitesini tasarım referansı olarak kullandı, Tsugite'de yineledi ve ElevenLabs'tan müzik ve ses efektleri ekledi.
+
+<a href="https://x.com/takamasa045/status/2096214997785616775"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0045-1-1eb9f9710fe8fd79.webp" alt="Önizleme · 18 saniyelik atölye işe alım filmi" width="520"></a>
+
+- Bildirilen modeller · GPT-6 Astra
+- Araçlar · HyperFrames, Tsugite
+- Varlıklar · Müzik ve ses (ElevenLabs)
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 12 beğeniler, 953 görüntülemeler
+
+**İstem:**
+
+```
+このページのデザインを参考に、募集告知の動画を作って
+```
+
+[İstem](../../prompts/ctv-0045.md)
+
+Type: Demo | Date: 2026-09-05
 
 ---

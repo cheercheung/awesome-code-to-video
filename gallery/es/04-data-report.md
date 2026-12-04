@@ -14,6 +14,7 @@
 | [Linternas animadas a partir de una partitura de concierto](#case-74) | Demo |
 | [Una escena de cocina USD en un render Direct3D 12](#case-75) | Demo |
 | [Internet en un segundo](#case-259) | Demo |
+| [Una transición molecular visualizada en Blender](#case-271) | Demo |
 
 <a id="case-13"></a>
 ### Caso 13: [LilyPond sincronizada con una sonata](https://x.com/imjustnewatai/status/2119919644836347926) (por [@imjustnewatai](https://x.com/imjustnewatai))
@@ -159,5 +160,23 @@ Make a cinematic video showing everything that happens on the internet in one se
 [Prompt](../../prompts/ctv-0713.md)
 
 Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-271"></a>
+### Caso 271: [Una transición molecular visualizada en Blender](https://x.com/EvgenyKirilin/status/2097758340105506917) (por [@EvgenyKirilin](https://x.com/EvgenyKirilin))
+
+**Astra ayuda a convertir una transformación entre dos moléculas en una animación Blender.**
+
+El autor identifica el conjunto de datos OpenBind como fuente del ejemplo e informa unos 20 minutos para realizar la animación.
+
+<a href="https://x.com/EvgenyKirilin/status/2097758340105506917"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp" alt="Vista previa · Una transición molecular visualizada en Blender" width="520"></a>
+
+- Modelos reportados · GPT-6 Astra
+- Herramientas · Blender
+- Instantánea de métricas de origen
+A (2026-12-04) · 147 le gusta, 11,802 vistas
+
+Type: Demo | Date: 2026-09-09
 
 ---

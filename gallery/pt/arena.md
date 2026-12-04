@@ -24,6 +24,12 @@
 | [Três modelos em um resumo de motion design](#case-246) | Evaluation |
 | [Um robô nas ruínas animado em código](#case-253) | Evaluation |
 | [Três globos de neve HTML de arquivo único](#case-254) | Evaluation |
+| [Desenho Hatsune Miku com SVG animado](#case-308) | Evaluation |
+| [Um arco-íris furtivo em uma escada rolante](#case-309) | Evaluation |
+| [Gráficos em movimento front-end de um briefing](#case-310) | Evaluation |
+| [Um lançamento do Roadster animado em Three.js](#case-311) | Evaluation |
+| [Duas garrafas de refrigerante animadas em código frontend](#case-312) | Evaluation |
+| [Um tubarão robótico se desmonta](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### Caso 43: [Um único arquivo Three.js teste em três modelos](https://x.com/AI_Screening/status/2113688082474221830) (por [@AI_Screening](https://x.com/AI_Screening))
@@ -317,5 +323,122 @@ O criador compara MiniMax M4, Opus 5.5 e Gemini 4 Neon e divulga acesso antecipa
 - Fonte Métrique snapshot (2026-12-04) · 47 Gosto de, 1,701 Visão
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### Caso 308: [Desenho Hatsune Miku com SVG animado](https://x.com/leo114119/status/2111508406217658697) (por [@leo114119](https://x.com/leo114119))
+
+**Dois modelos animam diferentes ordens de traços e estilos de desenho para o mesmo assunto SVG.**
+
+O criador publica os resultados de tela dividida do DeepSeek V4.1 Flash e Gemini 4 Argon.
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="Prévia · Desenho Hatsune Miku com SVG animado" width="520"></a>
+
+- Modelos relatados · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- Ferramentas · SVG
+- Fonte Métrique snapshot (2026-12-04) · 196 Gosto de, 21,182 Visão
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### Caso 309: [Um arco-íris furtivo em uma escada rolante](https://x.com/reddmachine/status/2096392638455026150) (por [@reddmachine](https://x.com/reddmachine))
+
+**Uma simulação Canvas de arquivo único testa uma mola que tomba repetidamente nas escadas móveis.**
+
+O autor dá ao Astra e ao Fable 5.1 o mesmo resumo e publica ambas as animações renderizadas pelo navegador junto com o prompt.
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="Prévia · Um arco-íris furtivo em uma escada rolante" width="520"></a>
+
+- Modelos relatados · GPT-6 Astra, Fable 5.1
+- Ferramentas · HTML, Canvas
+- Fonte Métrique snapshot (2026-12-04) · 321 Gosto de, 1,054,683 Visão
+
+**Prompt:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[Prompt](../../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### Caso 310: [Gráficos em movimento front-end de um briefing](https://x.com/NFT_Chen/status/2113740284077175009) (por [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kimi e DeepSeek usam código frontend para produzir gráficos em movimento a partir do mesmo prompt.**
+
+O criador compartilha dois resultados de vídeo e não identifica uma estrutura específica.
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="Prévia · Gráficos em movimento front-end de um briefing" width="520"></a>
+
+- Modelos relatados · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- Fonte Métrique snapshot (2026-12-04) · 79 Gosto de, 22,873 Visão
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### Caso 311: [Um lançamento do Roadster animado em Three.js](https://x.com/slash1sol/status/2114333062506930187) (por [@slash1sol](https://x.com/slash1sol))
+
+**Three.js constrói o Roadster e a plataforma de lançamento, enquanto GLSL e interpolações implementam o movimento e os efeitos.**
+
+O criador executa o mesmo resumo de seis etapas com Opus e Kimi e compartilha a renderização em tela dividida. Os custos e observações vêm dessa execução.
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="Prévia · Um lançamento do Roadster animado em Three.js" width="520"></a>
+
+- Modelos relatados · Opus 5.5, Kimi K3.1 Pro
+- Ferramentas · Three.js, GLSL
+- Fonte Métrique snapshot (2026-12-04) · 85 Gosto de, 2,280 Visão
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### Caso 312: [Duas garrafas de refrigerante animadas em código frontend](https://x.com/leo114119/status/2117198197160546435) (por [@leo114119](https://x.com/leo114119))
+
+**Fable e Gemini criam visuais de cola 3D renderizados no frontend com abordagens distintas para vidro, líquido e iluminação.**
+
+O autor destaca a condensação no resultado do Gemini e apresenta as duas animações juntas.
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="Prévia · Duas garrafas de refrigerante animadas em código frontend" width="520"></a>
+
+- Modelos relatados · Fable 5.5, Gemini 4 Carbon
+- Fonte Métrique snapshot (2026-12-04) · 38 Gosto de, 3,195 Visão
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### Caso 313: [Um tubarão robótico se desmonta](https://x.com/0xPorterio/status/2116548548334321967) (por [@0xPorterio](https://x.com/0xPorterio))
+
+**Duas construções HTML de arquivo único animam o mesmo resumo de desmontagem de tubarão lado a lado.**
+
+O criador descreve o uso de código para peças mecânicas, juntas, movimento e trilha sonora, com o mesmo posicionamento de câmera para ambas as renderizações.
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="Prévia · Um tubarão robótico se desmonta" width="520"></a>
+
+- Modelos relatados · Opus 5.5, Gemini 4 Carbon
+- Ferramentas · HTML, JavaScript
+- Ativos · Música e som
+- Fonte Métrique snapshot (2026-12-04) · 34 Gosto de, 16,895 Visão
+
+**Prompt:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[Prompt](../../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

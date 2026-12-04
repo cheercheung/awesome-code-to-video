@@ -24,6 +24,12 @@
 | [三個模型的動態圖像比較](#case-246) | Evaluation |
 | [用程式碼製作廢墟中的機器人動畫](#case-253) | Evaluation |
 | [三種單檔 HTML 雪景球](#case-254) | Evaluation |
+| [兩種模型的初音未來 SVG 繪圖動畫](#case-308) | Evaluation |
+| [彩虹彈簧在自動扶梯上翻滾](#case-309) | Evaluation |
+| [同一提示詞下的前端動效對比](#case-310) | Evaluation |
+| [用 Three.js 對比兩版 Roadster 發射動畫](#case-311) | Evaluation |
+| [純前端實現的兩版 3D 可樂動畫](#case-312) | Evaluation |
+| [用單檔案 HTML 對比機械鯊魚拆解](#case-313) | Evaluation |
 
 <a id="case-43"></a>
 ### 案例 43: [單個 Three.js 檔案在三個模型上測試](https://x.com/AI_Screening/status/2113688082474221830) (作者 [@AI_Screening](https://x.com/AI_Screening))
@@ -319,5 +325,122 @@ Type: Evaluation | Date: 2026-12-03
 - 來源指標快照 (2026-12-04) · 47 喜歡, 1,701 瀏覽次數
 
 Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-308"></a>
+### 案例 308: [兩種模型的初音未來 SVG 繪圖動畫](https://x.com/leo114119/status/2111508406217658697) (作者 [@leo114119](https://x.com/leo114119))
+
+**兩個模型為同一 SVG 主題製作不同筆畫順序和繪畫風格的動畫。**
+
+建立者釋出了 DeepSeek V4.1 Flash 和 Gemini 4 Argon 的分屏結果。
+
+<a href="https://x.com/leo114119/status/2111508406217658697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp" alt="預覽 · 兩種模型的初音未來 SVG 繪圖動畫" width="520"></a>
+
+- 報告型號 · DeepSeek V4.1 Flash 1017, Gemini 4 Argon
+- 技術組合 · SVG
+- 來源指標快照 (2026-12-04) · 196 喜歡, 21,182 瀏覽次數
+
+Type: Evaluation | Date: 2026-10-17
+
+---
+
+<a id="case-309"></a>
+### 案例 309: [彩虹彈簧在自動扶梯上翻滾](https://x.com/reddmachine/status/2096392638455026150) (作者 [@reddmachine](https://x.com/reddmachine))
+
+**單列 Canvas 模擬測試了在移動樓梯上反覆翻滾的彈簧。**
+
+作者為 Astra 和 Fable 5.1 提供了相同的簡介，並在提示旁邊釋出了兩個瀏覽器渲染的動畫。
+
+<a href="https://x.com/reddmachine/status/2096392638455026150"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp" alt="預覽 · 彩虹彈簧在自動扶梯上翻滾" width="520"></a>
+
+- 報告型號 · GPT-6 Astra, Fable 5.1
+- 技術組合 · HTML, Canvas
+- 來源指標快照 (2026-12-04) · 321 喜歡, 1,054,683 瀏覽次數
+
+**提示詞:**
+
+```
+Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.
+```
+
+[提示詞](../../prompts/ctv-0355.md)
+
+Type: Evaluation | Date: 2026-09-06
+
+---
+
+<a id="case-310"></a>
+### 案例 310: [同一提示詞下的前端動效對比](https://x.com/NFT_Chen/status/2113740284077175009) (作者 [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kimi 和 DeepSeek 使用前端程式碼根據同一提示生成運動圖形。**
+
+建立者分享了兩個影片結果，並且沒有標識特定的框架。
+
+<a href="https://x.com/NFT_Chen/status/2113740284077175009"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp" alt="預覽 · 同一提示詞下的前端動效對比" width="520"></a>
+
+- 報告型號 · Kimi K3.1 Pro, DeepSeek V4.1 Flash 1017
+- 來源指標快照 (2026-12-04) · 79 喜歡, 22,873 瀏覽次數
+
+Type: Evaluation | Date: 2026-10-23
+
+---
+
+<a id="case-311"></a>
+### 案例 311: [用 Three.js 對比兩版 Roadster 發射動畫](https://x.com/slash1sol/status/2114333062506930187) (作者 [@slash1sol](https://x.com/slash1sol))
+
+**Three.js 構建 Roadster 和發射平臺，而 GLSL 和補間則實現運動和效果。**
+
+建立者與 Opus 和 Kimi 執行相同的六步簡介，並共享分屏渲染。 The costs and observations come from that run.
+
+<a href="https://x.com/slash1sol/status/2114333062506930187"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp" alt="預覽 · 用 Three.js 對比兩版 Roadster 發射動畫" width="520"></a>
+
+- 報告型號 · Opus 5.5, Kimi K3.1 Pro
+- 技術組合 · Three.js, GLSL
+- 來源指標快照 (2026-12-04) · 85 喜歡, 2,280 瀏覽次數
+
+Type: Evaluation | Date: 2026-10-25
+
+---
+
+<a id="case-312"></a>
+### 案例 312: [純前端實現的兩版 3D 可樂動畫](https://x.com/leo114119/status/2117198197160546435) (作者 [@leo114119](https://x.com/leo114119))
+
+**Fable 和 Gemini 透過獨特的玻璃、液體和燈光方法建立了前端渲染的 3D 可樂視覺效果。**
+
+作者強調了 Gemini 結果中的凝結，並將兩個動畫放在一起呈現。
+
+<a href="https://x.com/leo114119/status/2117198197160546435"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp" alt="預覽 · 純前端實現的兩版 3D 可樂動畫" width="520"></a>
+
+- 報告型號 · Fable 5.5, Gemini 4 Carbon
+- 來源指標快照 (2026-12-04) · 38 喜歡, 3,195 瀏覽次數
+
+Type: Evaluation | Date: 2026-11-02
+
+---
+
+<a id="case-313"></a>
+### 案例 313: [用單檔案 HTML 對比機械鯊魚拆解](https://x.com/0xPorterio/status/2116548548334321967) (作者 [@0xPorterio](https://x.com/0xPorterio))
+
+**兩個單列 HTML 並排構建同一鯊魚拆卸簡報的動畫。**
+
+作者說明機械零件、關節、運動和配樂都用程式碼實現，兩版使用相同機位。
+
+<a href="https://x.com/0xPorterio/status/2116548548334321967"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp" alt="預覽 · 用單檔案 HTML 對比機械鯊魚拆解" width="520"></a>
+
+- 報告型號 · Opus 5.5, Gemini 4 Carbon
+- 技術組合 · HTML, JavaScript
+- 資產 · 音樂和聲音
+- 來源指標快照 (2026-12-04) · 34 喜歡, 16,895 瀏覽次數
+
+**提示詞:**
+
+```
+build a robotic great white I can take apart piece by piece.
+```
+
+[提示詞](../../prompts/ctv-0389.md)
+
+Type: Evaluation | Date: 2026-10-31
 
 ---

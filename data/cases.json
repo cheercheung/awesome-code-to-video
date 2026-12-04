@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "published_count": 267,
+  "published_count": 313,
   "featured_count": 46,
   "categories": {
-    "01-launch-promo": 31,
+    "01-launch-promo": 34,
     "02-dev-product": 3,
     "03-explainer": 12,
-    "04-data-report": 8,
-    "05-generative-motion": 45,
+    "04-data-report": 9,
+    "05-generative-motion": 49,
     "06-code-film": 34,
-    "07-3d-render": 63,
-    "08-remake": 12,
-    "09-code-plus-ai-assets": 41,
-    "10-model-arena": 18
+    "07-3d-render": 78,
+    "08-remake": 14,
+    "09-code-plus-ai-assets": 56,
+    "10-model-arena": 24
   },
   "items": [
     {
@@ -10416,6 +10416,1933 @@
         }
       ],
       "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0721-5d2e9e6716d89ad7.gif"
+    },
+    {
+      "id": "ctv-0130",
+      "category": "01-launch-promo",
+      "title": "Introducing John Ternus with HyperFrames",
+      "source_url": "https://x.com/makwanatejas170/status/2096719338850165179",
+      "author": "makwanatejas170",
+      "author_url": "https://x.com/makwanatejas170",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "HyperFrames"
+      ],
+      "number": 268,
+      "featured": false,
+      "takeaway": "A short profile introduces John Ternus through text and motion graphics.",
+      "body_notes": "The author credits GPT-6 Astra and HyperFrames for the finished introduction.",
+      "dedup_key": "x-status:2096719338850165179",
+      "source_post_id": "2096719338850165179",
+      "author_handle": "@makwanatejas170",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 142,
+        "views": 18580,
+        "metrics_as_of": "2026-12-04T13:06:38.410342+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0130-1-3ccbd4564b77211d.webp",
+          "play_at": "https://x.com/makwanatejas170/status/2096719338850165179"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0130-9065da6723632575.gif"
+    },
+    {
+      "id": "ctv-0200",
+      "category": "01-launch-promo",
+      "title": "A building commercial recorded in Blender",
+      "source_url": "https://x.com/chihaya_369/status/2097277631666573408",
+      "author": "chihaya_369",
+      "author_url": "https://x.com/chihaya_369",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender MCP"
+      ],
+      "number": 269,
+      "featured": false,
+      "takeaway": "Astra uses Blender MCP to create both the building and its interiors before recording a commercial.",
+      "body_notes": "The creator reports that the process ran in one pass and wanted a different result from the one shown.",
+      "dedup_key": "x-status:2097277631666573408",
+      "source_post_id": "2097277631666573408",
+      "author_handle": "@chihaya_369",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 73,
+        "views": 22844,
+        "metrics_as_of": "2026-12-04T13:06:38.364201+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0200-1-d787e25abcaaa8f1.webp",
+          "play_at": "https://x.com/chihaya_369/status/2097277631666573408"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0200-acfa4d00a6bd6d88.gif"
+    },
+    {
+      "id": "ctv-0045",
+      "category": "01-launch-promo",
+      "title": "An 18-second workshop recruitment film",
+      "source_url": "https://x.com/takamasa045/status/2096214997785616775",
+      "author": "takamasa045",
+      "author_url": "https://x.com/takamasa045",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "HyperFrames",
+        "Tsugite"
+      ],
+      "number": 270,
+      "featured": false,
+      "takeaway": "Web code controls the placement, movement and cut timing of a twelve-shot recruiting video.",
+      "body_notes": "The creator used the workshop's site as a design reference, iterated in Tsugite, and added music and sound effects from ElevenLabs.",
+      "dedup_key": "x-status:2096214997785616775",
+      "source_post_id": "2096214997785616775",
+      "author_handle": "@takamasa045",
+      "type": "Demo",
+      "assets": {
+        "music": [
+          "ElevenLabs"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 12,
+        "views": 953,
+        "metrics_as_of": "2026-12-04T13:06:38.364026+00:00"
+      },
+      "prompt_provenance": "https://x.com/takamasa045/status/2096214997785616775",
+      "prompt_path": "prompts/ctv-0045.md",
+      "prompt_text": "このページのデザインを参考に、募集告知の動画を作って",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0045-1-1eb9f9710fe8fd79.webp",
+          "play_at": "https://x.com/takamasa045/status/2096214997785616775"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0045-4f72a29e3d90500b.gif"
+    },
+    {
+      "id": "ctv-0258",
+      "category": "04-data-report",
+      "title": "A molecular transition visualized in Blender",
+      "source_url": "https://x.com/EvgenyKirilin/status/2097758340105506917",
+      "author": "EvgenyKirilin",
+      "author_url": "https://x.com/EvgenyKirilin",
+      "date": "2026-09-09",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 271,
+      "featured": false,
+      "takeaway": "Astra helps turn a transformation between two molecules into a Blender animation.",
+      "body_notes": "The author identifies the OpenBind dataset as the source of the example and reports about 20 minutes to make the animation.",
+      "dedup_key": "x-status:2097758340105506917",
+      "source_post_id": "2097758340105506917",
+      "author_handle": "@EvgenyKirilin",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 147,
+        "views": 11802,
+        "metrics_as_of": "2026-12-04T13:06:38.580297+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0258-1-fe639e3a75038348.webp",
+          "play_at": "https://x.com/EvgenyKirilin/status/2097758340105506917"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0258-ca363fdde7a8c6e5.gif"
+    },
+    {
+      "id": "ctv-0032",
+      "category": "05-generative-motion",
+      "title": "A code simulation of evolving cells",
+      "source_url": "https://x.com/Angaisb_/status/2096165078877835491",
+      "author": "Angaisb_",
+      "author_url": "https://x.com/Angaisb_",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [],
+      "number": 272,
+      "featured": false,
+      "takeaway": "A rule-based animation shows simple cells moving, dividing and growing into larger clusters.",
+      "body_notes": "The author credits Astra with the simulation, naming the resulting creatures and editing the demonstration video. The post identifies the simulation and the edited demonstration.",
+      "dedup_key": "x-status:2096165078877835491",
+      "source_post_id": "2096165078877835491",
+      "author_handle": "@Angaisb_",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 253,
+        "views": 12120,
+        "metrics_as_of": "2026-12-04T13:06:38.313600+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0032-1-46f1e4fd3aec132a.webp",
+          "play_at": "https://x.com/Angaisb_/status/2096165078877835491"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0032-fadb5e747eae6af1.gif"
+    },
+    {
+      "id": "ctv-0081",
+      "category": "05-generative-motion",
+      "title": "Layered motion in an SVG icon sheet",
+      "source_url": "https://x.com/ryoma_nakajima/status/2096429264241602999",
+      "author": "ryoma_nakajima",
+      "author_url": "https://x.com/ryoma_nakajima",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "SVG"
+      ],
+      "number": 273,
+      "featured": false,
+      "takeaway": "Astra assigns independent motion to drawn icon layers in an SVG.",
+      "body_notes": "The attached video shows multiple icons moving in place across two layouts.",
+      "dedup_key": "x-status:2096429264241602999",
+      "source_post_id": "2096429264241602999",
+      "author_handle": "@ryoma_nakajima",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 1187,
+        "views": 111904,
+        "metrics_as_of": "2026-12-04T13:06:38.313304+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0081-1-408ae27555cd66d2.webp",
+          "play_at": "https://x.com/ryoma_nakajima/status/2096429264241602999"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0081-7f83433581f2ad25.gif"
+    },
+    {
+      "id": "ctv-0277",
+      "category": "05-generative-motion",
+      "title": "An argon visual rendered in JavaScript",
+      "source_url": "https://x.com/HarshithLucky3/status/2110042135127109754",
+      "author": "HarshithLucky3",
+      "author_url": "https://x.com/HarshithLucky3",
+      "date": "2026-10-13",
+      "reported_models": [
+        "Gemini 4 Argon"
+      ],
+      "stack": [
+        "JavaScript"
+      ],
+      "number": 274,
+      "featured": false,
+      "takeaway": "JavaScript animates prism-like light and the chemical symbol for argon.",
+      "body_notes": "The creator labels this an early-access Gemini 4 Argon JavaScript experiment.",
+      "dedup_key": "x-status:2110042135127109754",
+      "source_post_id": "2110042135127109754",
+      "author_handle": "@HarshithLucky3",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 135,
+        "views": 4222,
+        "metrics_as_of": "2026-12-04T13:06:38.604846+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0277-1-ab5ba59d17580a49.webp",
+          "play_at": "https://x.com/HarshithLucky3/status/2110042135127109754"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0277-a91d3953f1879a26.gif"
+    },
+    {
+      "id": "ctv-0298",
+      "category": "05-generative-motion",
+      "title": "A coded motion and sound experiment",
+      "source_url": "https://x.com/pey_74/status/2110107977621418146",
+      "author": "pey_74",
+      "author_url": "https://x.com/pey_74",
+      "date": "2026-10-13",
+      "reported_models": [
+        "Gemini 4 Argon"
+      ],
+      "stack": [],
+      "number": 275,
+      "featured": false,
+      "takeaway": "Programmed visuals and audio are combined in a short motion test for Gemini 4 Argon.",
+      "body_notes": "The creator describes making the test with code in the original Persian post and does not specify a renderer.",
+      "dedup_key": "x-status:2110107977621418146",
+      "source_post_id": "2110107977621418146",
+      "author_handle": "@pey_74",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 55,
+        "views": 6485,
+        "metrics_as_of": "2026-12-04T13:06:39.146431+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0298-1-c07c9cd9aba4787e.webp",
+          "play_at": "https://x.com/pey_74/status/2110107977621418146"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0298-108bf85c4344df85.gif"
+    },
+    {
+      "id": "ctv-0114",
+      "category": "07-3d-render",
+      "title": "A GLB character rigged for motion",
+      "source_url": "https://x.com/Gorden_Sun/status/2096600967378813329",
+      "author": "Gorden_Sun",
+      "author_url": "https://x.com/Gorden_Sun",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender",
+        "GLB"
+      ],
+      "number": 276,
+      "featured": false,
+      "takeaway": "Astra separates a generated GLB mesh into parts in Blender and adds a skeleton for animation.",
+      "body_notes": "The author uses image-to-3D generation for the starting mesh and shares the rigged character in motion.",
+      "dedup_key": "x-status:2096600967378813329",
+      "source_post_id": "2096600967378813329",
+      "author_handle": "@Gorden_Sun",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 419,
+        "views": 52838,
+        "metrics_as_of": "2026-12-04T13:06:38.135499+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0114-1-d3fb3a6d3b7a4703.webp",
+          "play_at": "https://x.com/Gorden_Sun/status/2096600967378813329"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0114-7470dde3aee7ccd7.gif"
+    },
+    {
+      "id": "ctv-0125",
+      "category": "07-3d-render",
+      "title": "A horse rig animated from video reference",
+      "source_url": "https://x.com/kiyoshi_shin/status/2096663033452118366",
+      "author": "kiyoshi_shin",
+      "author_url": "https://x.com/kiyoshi_shin",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 277,
+      "featured": false,
+      "takeaway": "Astra adds bones to a Hi3D horse in Blender and uses a running reference to guide motion.",
+      "body_notes": "The author notes that the anatomical accuracy of the gait was not confirmed.",
+      "dedup_key": "x-status:2096663033452118366",
+      "source_post_id": "2096663033452118366",
+      "author_handle": "@kiyoshi_shin",
+      "type": "Demo",
+      "assets": {
+        "images": [
+          "Hi3D"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 257,
+        "views": 40742,
+        "metrics_as_of": "2026-12-04T13:06:38.316698+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0125-1-9739191985767e03.webp",
+          "play_at": "https://x.com/kiyoshi_shin/status/2096663033452118366"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0125-75936c06c0a9c88f.gif"
+    },
+    {
+      "id": "ctv-0021",
+      "category": "07-3d-render",
+      "title": "A parkour animatic built in Remotion",
+      "source_url": "https://x.com/Kashiko_AIart/status/2096096560690209130",
+      "author": "Kashiko_AIart",
+      "author_url": "https://x.com/Kashiko_AIart",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "TypeScript",
+        "Remotion",
+        "WebGL"
+      ],
+      "number": 278,
+      "featured": false,
+      "takeaway": "TypeScript, Remotion and WebGL lay out a fifteen-second obstacle course with timed camera moves.",
+      "body_notes": "The creator publishes the detailed animatic prompt. The preview places the code-rendered layout alongside the motion reference.",
+      "dedup_key": "x-status:2096096560690209130",
+      "source_post_id": "2096096560690209130",
+      "author_handle": "@Kashiko_AIart",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 250,
+        "views": 34158,
+        "metrics_as_of": "2026-12-04T13:06:37.425358+00:00"
+      },
+      "prompt_provenance": "https://x.com/Kashiko_AIart/status/2096096560690209130",
+      "prompt_path": "prompts/ctv-0021.md",
+      "prompt_text": "Remotionを使い、高低差と多彩なカメラワークを備えた、高速パルクールのモーションコンテを実装・レンダーしてください。計画や静止画だけで終わらず、実際に動くMP4を完成させてください。\n\n【制作条件】\n題材は「遊園地のアトラクションを渡り歩く高速パルクール」。題材の指定があれば、その舞台へ置き換えてください。\n尺・画面指定がなければ、15秒、横長、SD程度、30fps、無音を初期値とします。軽量で動きを確認しやすい解像度を選んでください。\n外部素材がなくても、単純な立体形状で制作を完結できる構成にしてください。\n\n【必須技術】\nTypeScriptとRemotionを使用し、useCurrentFrame()を時間の基準として、人物、背景、動く足場、カメラの状態を決定してください。\n背景と人物は共通の3D座標系に置き、WebGLで奥行きと遮蔽を描画します。RemotionでプレビューとMP4のレンダーを行ってください。\n\nコース形状、人物の移動経路、姿勢、動く足場、カメラ、描画処理を分離し、後から動作とカメラを編集できる構成にしてください。同じフレーム番号からは常に同じ状態が得られるようにします。\n\n【人物の形と動き】\n人物は1体。球形の頭と縦長のカプセル状の胴体からなる、単純な「i型」にしてください。頭と胴体は少し離し、背景から見分けやすい色にします。\n\n四肢や衣装を作り込まず、位置移動、前傾、左右の傾き、軽い上下動、踏み切り前の圧縮、着地時の沈み込みで動作を伝えてください。\n走行では短周期の接地感を入れ、加速、跳躍、着地、再加速をつなぎます。\n宙返りは身体の向きが空間内で実際に回転するようにし、移動軌道と回転を別々に制御してください。\n\n【コースとアクション】\n遊具を、実際に通過・接地できる一続きの立体コースとして配置してください。\n\n基本の流れ：\n・ジェットコースターの上りレールを高速で駆け上がる\n・曲線レールを急降下する\n・レール間の隙間を横宙返りで越える\n・ひねり跳躍で動く観覧車のゴンドラ屋根へ飛び移る\n・ゴンドラから外周の足場へ跳び、観覧車上部のアーチを走る\n・一段低いメリーゴーランドの屋根へ前宙で降りる\n・着地ロールから起き上がり、方向転換する\n・振り子アトラクションの動く平台へ飛び乗る\n・平台からさらに低い屋根へ後宙で降りる\n・障害物を跳び越え、曲がる水路沿いを走る\n・水路を宙返りで越え、そのまま出口へ疾走する\n\n尺に応じて動作を整理し、各動作の踏み切り、空中移動、接地が読み取れる時間を確保してください。\n\n移動する足場は独立して動かし、接地中の人物は足場の移動へ追従させます。離れた瞬間から人物自身の跳躍軌道へ移行してください。\n高さ、距離、足場の幅、回転速度は、接触が成立し、映像でも読める値を設計してください。\n\n背景には支柱、隣接する遊具、屋根、水路、地面などを配置し、人物の移動距離とカメラの視差が分かるようにします。形状は簡素でも、遊具の種類を識別できる輪郭を持たせてください。\n\n【カメラ演出】\n次の構図を、アクションの意味に合わせて組み合わせてください。\n\n・真後ろから、進行方向へ伸びるレール越しに追走\n・やや斜め後ろから、高低差と次の足場を見せる追走\n・横から並走し、跳躍距離や身体の回転を見せる構図\n・着地点側に先回りし、こちらへ飛び込んでくる人物を正面で迎える構図\n・高所で周囲の地形と落差を見せる広い構図\n・次の足場を見る意図を伝える、短い頭部のアップ\n・踏み切りや着地の接触を伝える、短い接地部のアップ\n\n正面の迎えでは、カメラを着地点側の一定位置に構える区間を設けてください。人物とカメラの距離が実際に縮まり、人物が画面内で大きくなるようにします。\n\n空中の回転や遊具間の移動では、全身と着地点が読める画角を確保してください。接地部のアップは接触成立後に入れ、次の移動へ素早くつなぎます。\n\nカメラ位置、注視点、画角は連続した軌道でつないでください。背後から正面へ移る際は、人物の周囲を弧を描いて回り込みます。人物を挟んだ2地点を単純に直線補間して、カメラが人物を突き抜けることのない設計にしてください。\n\n構図の名称だけを増やすのではなく、実際の進行方向に対するカメラ位置と、完成映像の見え方に変化を作ってください。\n\n【見た目と速度感】\n人物と遊具の形状が読みやすい、簡素な色と照明で仕上げてください。\n高速感は、大きな位置変化、短い踏み切り、着地直後の再加速、前景の通過、カメラへの接近で表現します。\n映像面は人物と環境で構成し、説明文や制作メモは別資料へまとめてください。\n\n【検証と提出】\nレンダー前に、以下を確認・修正してください。\n・着地点に支持面があり、接地中の人物が足場へ追従する\n・意図しない床抜け、支柱や遊具へのめり込みがない\n・人物とカメラの位置、姿勢、画角に不連続や非数値がない\n・広い構図では人物全体が画面内に収まる\n・頭部と接地部のアップが対象を正しく捉える\n・背後、斜め後方、側方、正面の構図が実際に成立する\n・正面の迎えで人物がカメラへ接近する\n\nMP4をレンダーした後、ffprobeで尺、解像度、fps、フレーム数、音声の有無を確認し、ffmpegで最後までデコードしてください。\n完成動画から各動作とカメラ移行の代表フレームを取り出して目視確認し、可能なら通常速度でも通し再生してください。数値検査と映像の見やすさは別々に検証します。\n\n提出物：\n1. 完成したモーションコンテMP4\n2. 編集可能なRemotion／TypeScriptソース\n3. 動作区間、開始・終了フレーム、カメラ、出力仕様を記載したJSON\n4. 再レンダー手順\n5. 実施した検証と未確認事項の短い記録\n\n最後に、完成MP4をすぐ開けるリンクを提示してください。",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0021-1-aba62762a26c00ae.webp",
+          "play_at": "https://x.com/Kashiko_AIart/status/2096096560690209130"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0021-c30aeca7828e73a2.gif"
+    },
+    {
+      "id": "ctv-0222",
+      "category": "07-3d-render",
+      "title": "A televised confrontation reenacted in 3D",
+      "source_url": "https://x.com/AlanDaitch/status/2097371721515114615",
+      "author": "AlanDaitch",
+      "author_url": "https://x.com/AlanDaitch",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [],
+      "number": 279,
+      "featured": false,
+      "takeaway": "Astra generates 3D figures and keyframed motion for a reconstruction of the Samid and Viale television confrontation.",
+      "body_notes": "The clip compares the recreation with the televised footage. The creator reports the project and animation keyframe counts.",
+      "dedup_key": "x-status:2097371721515114615",
+      "source_post_id": "2097371721515114615",
+      "author_handle": "@AlanDaitch",
+      "type": "Demo",
+      "assets": {
+        "shots": []
+      },
+      "metrics_snapshot": {
+        "likes": 164,
+        "views": 31374,
+        "metrics_as_of": "2026-12-04T13:06:39.147453+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0222-1-6611c8ed44603749.webp",
+          "play_at": "https://x.com/AlanDaitch/status/2097371721515114615"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0222-cb8b7d7f19385379.gif"
+    },
+    {
+      "id": "ctv-0039",
+      "category": "07-3d-render",
+      "title": "From a Tripo mesh to character animation",
+      "source_url": "https://x.com/mocchimocchi991/status/2096187582837293520",
+      "author": "mocchimocchi991",
+      "author_url": "https://x.com/mocchimocchi991",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender",
+        "Tripo"
+      ],
+      "number": 280,
+      "featured": false,
+      "takeaway": "A concept image becomes a Tripo mesh, then Astra refines and rigs it in Blender for animation.",
+      "body_notes": "The creator describes choosing and supervising the steps and publishes the resulting motion sample.",
+      "dedup_key": "x-status:2096187582837293520",
+      "source_post_id": "2096187582837293520",
+      "author_handle": "@mocchimocchi991",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 180,
+        "views": 34256,
+        "metrics_as_of": "2026-12-04T13:06:37.148583+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0039-1-c842efbd7193637e.webp",
+          "play_at": "https://x.com/mocchimocchi991/status/2096187582837293520"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0039-99ee82113e14d3bc.gif"
+    },
+    {
+      "id": "ctv-0340",
+      "category": "07-3d-render",
+      "title": "A reference image becomes a cat turntable",
+      "source_url": "https://x.com/npaka123/status/2110990860192219385",
+      "author": "npaka123",
+      "author_url": "https://x.com/npaka123",
+      "date": "2026-10-16",
+      "reported_models": [
+        "Gemini 4 Argon"
+      ],
+      "stack": [
+        "Antigravity",
+        "Blender"
+      ],
+      "number": 281,
+      "featured": false,
+      "takeaway": "Gemini 4 Argon uses Blender through Antigravity to build a reference-based cat model and make a short turntable.",
+      "body_notes": "The creator publishes the brief and presents the turntable with the reference image.",
+      "dedup_key": "x-status:2110990860192219385",
+      "source_post_id": "2110990860192219385",
+      "author_handle": "@npaka123",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 145,
+        "views": 16037,
+        "metrics_as_of": "2026-12-04T13:06:37.162650+00:00"
+      },
+      "prompt_provenance": "https://x.com/npaka123/status/2110990860192219385",
+      "prompt_path": "prompts/ctv-0340.md",
+      "prompt_text": "添付画像を参考にBlenderで3Dモデルを作成して\n完成したら3Dモデル良さを表現する動画を生成して",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0340-1-905a8b1b5cc22446.webp",
+          "play_at": "https://x.com/npaka123/status/2110990860192219385"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0340-8884bb3db8d8c28c.gif"
+    },
+    {
+      "id": "ctv-0177",
+      "category": "07-3d-render",
+      "title": "A virtual drone flight over Jerusalem",
+      "source_url": "https://x.com/danbodanbod/status/2097044880232993016",
+      "author": "danbodanbod",
+      "author_url": "https://x.com/danbodanbod",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 282,
+      "featured": false,
+      "takeaway": "Astra models Jerusalem in Blender and then flies a virtual camera over the city.",
+      "body_notes": "The creator shares the resulting aerial-style clip and describes it as an experiment with a simulated drone camera.",
+      "dedup_key": "x-status:2097044880232993016",
+      "source_post_id": "2097044880232993016",
+      "author_handle": "@danbodanbod",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 56,
+        "views": 19451,
+        "metrics_as_of": "2026-12-04T13:06:39.669117+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0177-1-3b9ae8786e635eaa.webp",
+          "play_at": "https://x.com/danbodanbod/status/2097044880232993016"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0177-88ac58f5510c4d7a.gif"
+    },
+    {
+      "id": "ctv-0038",
+      "category": "07-3d-render",
+      "title": "Animating a workshop from a photograph",
+      "source_url": "https://x.com/neka_nat/status/2096184394507866425",
+      "author": "neka_nat",
+      "author_url": "https://x.com/neka_nat",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 283,
+      "featured": false,
+      "takeaway": "Astra reconstructs a photographed indoor scene in Blender and adds animation.",
+      "body_notes": "The reference establishes the composition, and the author shares the animated result.",
+      "dedup_key": "x-status:2096184394507866425",
+      "source_post_id": "2096184394507866425",
+      "author_handle": "@neka_nat",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 22,
+        "views": 2735,
+        "metrics_as_of": "2026-12-04T13:06:39.678842+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0038-1-fd53e87e3069cc36.webp",
+          "play_at": "https://x.com/neka_nat/status/2096184394507866425"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0038-edc0f44a6e9b6b77.gif"
+    },
+    {
+      "id": "ctv-0096",
+      "category": "07-3d-render",
+      "title": "An animated diagram for SyncueSong",
+      "source_url": "https://x.com/patsupyon/status/2096534341568569779",
+      "author": "patsupyon",
+      "author_url": "https://x.com/patsupyon",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 284,
+      "featured": false,
+      "takeaway": "Blender animates a diagram of the SyncueSong audio-processing workflow.",
+      "body_notes": "The creator credits Astra with the diagram and animation and notes that the extra visual detail may be harder to follow.",
+      "dedup_key": "x-status:2096534341568569779",
+      "source_post_id": "2096534341568569779",
+      "author_handle": "@patsupyon",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 16,
+        "views": 902,
+        "metrics_as_of": "2026-12-04T13:06:39.509314+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0096-1-5b96eed5069b36c9.webp",
+          "play_at": "https://x.com/patsupyon/status/2096534341568569779"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0096-19b24371729535e1.gif"
+    },
+    {
+      "id": "ctv-0042",
+      "category": "07-3d-render",
+      "title": "A Blender scene rendered as a short test",
+      "source_url": "https://x.com/ria_aicreator/status/2096205626477338792",
+      "author": "ria_aicreator",
+      "author_url": "https://x.com/ria_aicreator",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 285,
+      "featured": false,
+      "takeaway": "A first-hand test pairs GPT-6 Astra with Blender to create an animated scene of an interior.",
+      "body_notes": "The creator posts the rendered result as an example of experimenting with the workflow.",
+      "dedup_key": "x-status:2096205626477338792",
+      "source_post_id": "2096205626477338792",
+      "author_handle": "@ria_aicreator",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 14,
+        "views": 2229,
+        "metrics_as_of": "2026-12-04T13:06:40.977241+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0042-1-2b1b2e4981880cf3.webp",
+          "play_at": "https://x.com/ria_aicreator/status/2096205626477338792"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0042-a48bf25c83592160.gif"
+    },
+    {
+      "id": "ctv-0037",
+      "category": "07-3d-render",
+      "title": "An editable church walkthrough",
+      "source_url": "https://x.com/noel_ai_lab/status/2096181084405047767",
+      "author": "noel_ai_lab",
+      "author_url": "https://x.com/noel_ai_lab",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 286,
+      "featured": false,
+      "takeaway": "Astra reconstructs a church interior from photos and animates a camera through its columns, stained glass and furnishings.",
+      "body_notes": "The author shares a 23-second video and highlights that the underlying 3D scene and camera remain editable.",
+      "dedup_key": "x-status:2096181084405047767",
+      "source_post_id": "2096181084405047767",
+      "author_handle": "@noel_ai_lab",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 13,
+        "views": 1244,
+        "metrics_as_of": "2026-12-04T13:06:40.982824+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0037-1-b7c1aa3a9fffdc8f.webp",
+          "play_at": "https://x.com/noel_ai_lab/status/2096181084405047767"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0037-c6c2b0ef07f6b14a.gif"
+    },
+    {
+      "id": "ctv-0092",
+      "category": "07-3d-render",
+      "title": "A comet and solar-system animation",
+      "source_url": "https://x.com/AltairLLC/status/2096508317241840022",
+      "author": "AltairLLC",
+      "author_url": "https://x.com/AltairLLC",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 287,
+      "featured": false,
+      "takeaway": "Blender animates the solar system and the path and particle tail of Comet Swift–Tuttle.",
+      "body_notes": "The creator credits Astra with the generated model and shares one of the camera passes.",
+      "dedup_key": "x-status:2096508317241840022",
+      "source_post_id": "2096508317241840022",
+      "author_handle": "@AltairLLC",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 11,
+        "views": 599,
+        "metrics_as_of": "2026-12-04T13:06:41.202236+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0092-1-6d3e5cc83e02d2fa.webp",
+          "play_at": "https://x.com/AltairLLC/status/2096508317241840022"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0092-1bba80430e5a85d1.gif"
+    },
+    {
+      "id": "ctv-0124",
+      "category": "07-3d-render",
+      "title": "A golden-hour film of the Colosseum",
+      "source_url": "https://x.com/SPAC89/status/2096661221164351839",
+      "author": "SPAC89",
+      "author_url": "https://x.com/SPAC89",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender MCP"
+      ],
+      "number": 288,
+      "featured": false,
+      "takeaway": "Astra uses Blender MCP to stage a sequence of camera views around the Colosseum.",
+      "body_notes": "The creator asked for eight views in a 30-second brief. The original post includes a shorter clip.",
+      "dedup_key": "x-status:2096661221164351839",
+      "source_post_id": "2096661221164351839",
+      "author_handle": "@SPAC89",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 103,
+        "views": 12126,
+        "metrics_as_of": "2026-12-04T13:06:41.201915+00:00"
+      },
+      "prompt_provenance": "https://x.com/SPAC89/status/2096661221164351839",
+      "prompt_path": "prompts/ctv-0124.md",
+      "prompt_text": "30 second video, 1440p, golden hour, 8 views: facade, side, entrance, gallery, arena, hypogeum, exit, and a full aerial view.",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0124-1-fd2fd0272a096080.webp",
+          "play_at": "https://x.com/SPAC89/status/2096661221164351839"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0124-3bc4643d32660fed.gif"
+    },
+    {
+      "id": "ctv-0352",
+      "category": "07-3d-render",
+      "title": "Two Blender walkthroughs from one floor plan",
+      "source_url": "https://x.com/ctgptlb/status/2094925117344428232",
+      "author": "ctgptlb",
+      "author_url": "https://x.com/ctgptlb",
+      "date": "2026-09-01",
+      "reported_models": [
+        "GPT-5.6 Sol",
+        "Fable 5.1"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 289,
+      "featured": false,
+      "takeaway": "Two models use the same floor plan and prompt to produce an editable scene, stills and a camera walkthrough.",
+      "body_notes": "The creator compares GPT-5.6 Sol with Fable 5.1 and reports run times of 30 and 111 minutes respectively.",
+      "dedup_key": "x-status:2094925117344428232",
+      "source_post_id": "2094925117344428232",
+      "author_handle": "@ctgptlb",
+      "type": "Evaluation",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 418,
+        "views": 168572,
+        "metrics_as_of": "2026-12-04T13:06:40.989745+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0352-1-35b8d917e5cddcf7.webp",
+          "play_at": "https://x.com/ctgptlb/status/2094925117344428232"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0352-a2c41d9277944219.gif"
+    },
+    {
+      "id": "ctv-0022",
+      "category": "09-code-plus-ai-assets",
+      "title": "Reconstructing the statue of Zeus for Seedance",
+      "source_url": "https://x.com/higgsfield_ai/status/2096112876360790493",
+      "author": "higgsfield_ai",
+      "author_url": "https://x.com/higgsfield_ai",
+      "date": "2026-09-05",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Higgsfield 3D Jutsu"
+      ],
+      "number": 290,
+      "featured": false,
+      "takeaway": "Astra builds three-dimensional geometry for the Statue of Zeus at Olympia before Seedance renders the shots.",
+      "body_notes": "Higgsfield reports basing the reconstruction on surviving descriptions and shows the production stages in its attachment.",
+      "dedup_key": "x-status:2096112876360790493",
+      "source_post_id": "2096112876360790493",
+      "author_handle": "@higgsfield_ai",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 238,
+        "views": 25616,
+        "metrics_as_of": "2026-12-04T13:06:41.505804+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0022-1-3db230750645a3a4.webp",
+          "play_at": "https://x.com/higgsfield_ai/status/2096112876360790493"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0022-4a20f007ea724feb.gif"
+    },
+    {
+      "id": "ctv-0219",
+      "category": "09-code-plus-ai-assets",
+      "title": "A street scene planned in Astra Viewport",
+      "source_url": "https://x.com/Alifkhanzxx/status/2097368016816333277",
+      "author": "Alifkhanzxx",
+      "author_url": "https://x.com/Alifkhanzxx",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 291,
+      "featured": false,
+      "takeaway": "Camera and character paths are established in Astra Viewport before a street scene is rendered in Seedance.",
+      "body_notes": "The clip shows the planned geometry and the rendered framing. The author moves the scene into CapCut for rendering and editing.",
+      "dedup_key": "x-status:2097368016816333277",
+      "source_post_id": "2097368016816333277",
+      "author_handle": "@Alifkhanzxx",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 74,
+        "views": 89181,
+        "metrics_as_of": "2026-12-04T13:06:43.172028+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0219-1-fc89e8f4b8c7e9ec.webp",
+          "play_at": "https://x.com/Alifkhanzxx/status/2097368016816333277"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0219-3f5856e0c4f7ff51.gif"
+    },
+    {
+      "id": "ctv-0229",
+      "category": "09-code-plus-ai-assets",
+      "title": "Planning camera paths through an interior",
+      "source_url": "https://x.com/heysajib/status/2097385176603242935",
+      "author": "heysajib",
+      "author_url": "https://x.com/heysajib",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 292,
+      "featured": false,
+      "takeaway": "Astra Viewport establishes the room geometry and camera move for an indoor shot.",
+      "body_notes": "The creator passes the previs to Seedance 2.5 inside CapCut and compares the spatial plan with the rendered interior.",
+      "dedup_key": "x-status:2097385176603242935",
+      "source_post_id": "2097385176603242935",
+      "author_handle": "@heysajib",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 33,
+        "views": 41075,
+        "metrics_as_of": "2026-12-04T13:06:43.504952+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0229-1-120c011906e30f06.webp",
+          "play_at": "https://x.com/heysajib/status/2097385176603242935"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0229-a793b429b2726f99.gif"
+    },
+    {
+      "id": "ctv-0241",
+      "category": "09-code-plus-ai-assets",
+      "title": "Carrying a spatial layout into the edit",
+      "source_url": "https://x.com/qwh75/status/2097536271312707761",
+      "author": "qwh75",
+      "author_url": "https://x.com/qwh75",
+      "date": "2026-09-09",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut",
+        "Edit Pilot"
+      ],
+      "number": 293,
+      "featured": false,
+      "takeaway": "Astra stages the geometry for a shot so the composition can be carried into a Seedance render.",
+      "body_notes": "The attachment pairs the source layout with the result. The creator describes assembling it in CapCut with Edit Pilot.",
+      "dedup_key": "x-status:2097536271312707761",
+      "source_post_id": "2097536271312707761",
+      "author_handle": "@qwh75",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 44,
+        "views": 69352,
+        "metrics_as_of": "2026-12-04T13:06:43.757820+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0241-1-39a872a2a58e96df.webp",
+          "play_at": "https://x.com/qwh75/status/2097536271312707761"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0241-21fcf5da5797a595.gif"
+    },
+    {
+      "id": "ctv-0162",
+      "category": "09-code-plus-ai-assets",
+      "title": "An Escher flythrough restyled with MiniMax H3",
+      "source_url": "https://x.com/bennash/status/2096998733367886216",
+      "author": "bennash",
+      "author_url": "https://x.com/bennash",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra",
+        "MiniMax H3"
+      ],
+      "stack": [
+        "MiniMax Design"
+      ],
+      "number": 294,
+      "featured": false,
+      "takeaway": "Astra turns an Escher-inspired scene into a gray-clay camera flythrough and MiniMax H3 restyles the render.",
+      "body_notes": "The creator adds background geometry before rendering the previs and then uses a textured reference image in MiniMax Design. The post supplies both videos.",
+      "dedup_key": "x-status:2096998733367886216",
+      "source_post_id": "2096998733367886216",
+      "author_handle": "@bennash",
+      "type": "Integration",
+      "assets": {
+        "images": [],
+        "shots": [
+          "MiniMax H3"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 95,
+        "views": 58568,
+        "metrics_as_of": "2026-12-04T13:06:45.170930+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-1-9a5d707546c2341e.webp",
+          "play_at": "https://x.com/bennash/status/2096998733367886216/video/1"
+        },
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0162-2-1b89adc65e842659.webp",
+          "play_at": "https://x.com/bennash/status/2096998733367886216/video/2"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0162-5902e0d25dd84e5f.gif"
+    },
+    {
+      "id": "ctv-0202",
+      "category": "09-code-plus-ai-assets",
+      "title": "A camera path through a covered space",
+      "source_url": "https://x.com/Handllex/status/2097285962816500012",
+      "author": "Handllex",
+      "author_url": "https://x.com/Handllex",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 295,
+      "featured": false,
+      "takeaway": "Astra keeps the camera move and actor positions in a 3D layout before the scene goes to Seedance.",
+      "body_notes": "The creator reports importing the previs into CapCut manually. The two versions show how the geometry informs the moving frame.",
+      "dedup_key": "x-status:2097285962816500012",
+      "source_post_id": "2097285962816500012",
+      "author_handle": "@Handllex",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 56,
+        "views": 46105,
+        "metrics_as_of": "2026-12-04T13:06:43.798622+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0202-1-14894ce0879e4547.webp",
+          "play_at": "https://x.com/Handllex/status/2097285962816500012"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0202-b0466c7d29c9cc7e.gif"
+    },
+    {
+      "id": "ctv-0085",
+      "category": "07-3d-render",
+      "title": "A Blender flythrough of a city block",
+      "source_url": "https://x.com/MiraMusic_AI/status/2096441679847006358",
+      "author": "MiraMusic_AI",
+      "author_url": "https://x.com/MiraMusic_AI",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 296,
+      "featured": false,
+      "takeaway": "Astra builds a city block in Blender for an animated camera pass.",
+      "body_notes": "The creator shares an early workflow test and reports spending about 15 minutes making the clip.",
+      "dedup_key": "x-status:2096441679847006358",
+      "source_post_id": "2096441679847006358",
+      "author_handle": "@MiraMusic_AI",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 731,
+        "views": 43004,
+        "metrics_as_of": "2026-12-04T13:06:43.757447+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0085-1-306db44baf03d34b.webp",
+          "play_at": "https://x.com/MiraMusic_AI/status/2096441679847006358"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0085-39a418bac5b94d48.gif"
+    },
+    {
+      "id": "ctv-0224",
+      "category": "09-code-plus-ai-assets",
+      "title": "A tilted camera move along a structure",
+      "source_url": "https://x.com/heyalexmoore/status/2097377912949465143",
+      "author": "heyalexmoore",
+      "author_url": "https://x.com/heyalexmoore",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 297,
+      "featured": false,
+      "takeaway": "Astra lays out geometric surfaces and a tilted camera path, then Seedance renders the shot in CapCut.",
+      "body_notes": "The source video shows both the gray previs and the finished angle.",
+      "dedup_key": "x-status:2097377912949465143",
+      "source_post_id": "2097377912949465143",
+      "author_handle": "@heyalexmoore",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 11,
+        "views": 35304,
+        "metrics_as_of": "2026-12-04T13:06:46.272966+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0224-1-14dc2060c092aea4.webp",
+          "play_at": "https://x.com/heyalexmoore/status/2097377912949465143"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0224-f694a6ddeacc964c.gif"
+    },
+    {
+      "id": "ctv-0225",
+      "category": "09-code-plus-ai-assets",
+      "title": "Using a room layout to define the frame",
+      "source_url": "https://x.com/code_bykuti/status/2097378332648329238",
+      "author": "code_bykuti",
+      "author_url": "https://x.com/code_bykuti",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 298,
+      "featured": false,
+      "takeaway": "A floor plan built in Astra Viewport defines the structure of an interior shot before generation.",
+      "body_notes": "The author imports the planned scene into CapCut and publishes a comparison with the final Seedance render.",
+      "dedup_key": "x-status:2097378332648329238",
+      "source_post_id": "2097378332648329238",
+      "author_handle": "@code_bykuti",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 24,
+        "views": 34540,
+        "metrics_as_of": "2026-12-04T13:06:44.141547+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0225-1-26802e0e4b483221.webp",
+          "play_at": "https://x.com/code_bykuti/status/2097378332648329238"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0225-c8cc8703c3f9acf1.gif"
+    },
+    {
+      "id": "ctv-0143",
+      "category": "08-remake",
+      "title": "A Seedance buggy shot rebuilt in Blender",
+      "source_url": "https://x.com/ish_creative/status/2096867076967407640",
+      "author": "ish_creative",
+      "author_url": "https://x.com/ish_creative",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 299,
+      "featured": false,
+      "takeaway": "Astra rebuilds a dune buggy and its motion in Blender using a Seedance clip as reference.",
+      "body_notes": "The creator uses Poly Haven CC0 assets for the forest and rocks and adjusts the camera, lighting and depth of field by shot.",
+      "dedup_key": "x-status:2096867076967407640",
+      "source_post_id": "2096867076967407640",
+      "author_handle": "@ish_creative",
+      "type": "Demo",
+      "assets": {
+        "shots": [
+          "Seedance"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 62,
+        "views": 6169,
+        "metrics_as_of": "2026-12-04T13:06:43.159909+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0143-1-49d82fe8cb956b73.webp",
+          "play_at": "https://x.com/ish_creative/status/2096867076967407640"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0143-c06d3d8e256e5b24.gif"
+    },
+    {
+      "id": "ctv-0206",
+      "category": "08-remake",
+      "title": "Rebuilding a MiniMax H3 title animation in Blender",
+      "source_url": "https://x.com/ish_creative/status/2097317337049555311",
+      "author": "ish_creative",
+      "author_url": "https://x.com/ish_creative",
+      "date": "2026-09-08",
+      "reported_models": [
+        "GPT-6 Astra"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 300,
+      "featured": false,
+      "takeaway": "An Astra-assisted Blender version recreates the timing and movement of a MiniMax H3 title clip.",
+      "body_notes": "The original and the recreation appear together. The creator notes that the rebuilt typography still needs refinement.",
+      "dedup_key": "x-status:2097317337049555311",
+      "source_post_id": "2097317337049555311",
+      "author_handle": "@ish_creative",
+      "type": "Demo",
+      "assets": {
+        "shots": [
+          "MiniMax H3"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 68,
+        "views": 7136,
+        "metrics_as_of": "2026-12-04T13:06:44.070891+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0206-1-0edaf9db0561a208.webp",
+          "play_at": "https://x.com/ish_creative/status/2097317337049555311"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0206-733b05e9e2214281.gif"
+    },
+    {
+      "id": "ctv-0160",
+      "category": "09-code-plus-ai-assets",
+      "title": "A spiral camera move planned in 3D",
+      "source_url": "https://x.com/manishkumar_dev/status/2096991859193364515",
+      "author": "manishkumar_dev",
+      "author_url": "https://x.com/manishkumar_dev",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 301,
+      "featured": false,
+      "takeaway": "A gray previs in Astra establishes a rotating path through layered circular shapes.",
+      "body_notes": "The creator brings the structured shot into CapCut and uses Seedance 2.5 to render over the planned motion.",
+      "dedup_key": "x-status:2096991859193364515",
+      "source_post_id": "2096991859193364515",
+      "author_handle": "@manishkumar_dev",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 99,
+        "views": 42357,
+        "metrics_as_of": "2026-12-04T13:06:45.675795+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0160-1-94d7c15940788658.webp",
+          "play_at": "https://x.com/manishkumar_dev/status/2096991859193364515"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0160-e50516678a0c459f.gif"
+    },
+    {
+      "id": "ctv-0156",
+      "category": "09-code-plus-ai-assets",
+      "title": "Keeping the same staging from previs to render",
+      "source_url": "https://x.com/supressedvoic/status/2096971236161024498",
+      "author": "supressedvoic",
+      "author_url": "https://x.com/supressedvoic",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 302,
+      "featured": false,
+      "takeaway": "Astra plans a camera and character within a long architectural space before Seedance generates the final clip.",
+      "body_notes": "The paired shots show how the layout and camera placement carry over after the scene is rendered in CapCut.",
+      "dedup_key": "x-status:2096971236161024498",
+      "source_post_id": "2096971236161024498",
+      "author_handle": "@supressedvoic",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 84,
+        "views": 85350,
+        "metrics_as_of": "2026-12-04T13:06:45.510309+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0156-1-b91d0ef9e7fbcb1a.webp",
+          "play_at": "https://x.com/supressedvoic/status/2096971236161024498"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0156-4932f7217730f2a2.gif"
+    },
+    {
+      "id": "ctv-0242",
+      "category": "09-code-plus-ai-assets",
+      "title": "A snowfield shot planned as a 3D scene",
+      "source_url": "https://x.com/raj89694/status/2097540852981841996",
+      "author": "raj89694",
+      "author_url": "https://x.com/raj89694",
+      "date": "2026-09-09",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut",
+        "Edit Pilot"
+      ],
+      "number": 303,
+      "featured": false,
+      "takeaway": "Astra positions the subject and camera in a snowfield previs before Seedance creates the finished shot.",
+      "body_notes": "The creator shares the before-and-after views and uses CapCut and Edit Pilot for the finishing work.",
+      "dedup_key": "x-status:2097540852981841996",
+      "source_post_id": "2097540852981841996",
+      "author_handle": "@raj89694",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 27,
+        "views": 6661,
+        "metrics_as_of": "2026-12-04T13:06:46.443421+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0242-1-882253d50a741727.webp",
+          "play_at": "https://x.com/raj89694/status/2097540852981841996"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0242-a154935a1f3b6339.gif"
+    },
+    {
+      "id": "ctv-0190",
+      "category": "09-code-plus-ai-assets",
+      "title": "A long camera move through a transport hub",
+      "source_url": "https://x.com/Shohan_Tech_AI/status/2097013020593652162",
+      "author": "Shohan_Tech_AI",
+      "author_url": "https://x.com/Shohan_Tech_AI",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 304,
+      "featured": false,
+      "takeaway": "Astra maps the scene and plans the movement before Seedance renders a long moving shot.",
+      "body_notes": "The split view compares the transport setting with its gray previs. The creator performs the render and edit in CapCut.",
+      "dedup_key": "x-status:2097013020593652162",
+      "source_post_id": "2097013020593652162",
+      "author_handle": "@Shohan_Tech_AI",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 19,
+        "views": 11739,
+        "metrics_as_of": "2026-12-04T13:06:45.509984+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0190-1-dbb18c508c2be829.webp",
+          "play_at": "https://x.com/Shohan_Tech_AI/status/2097013020593652162"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0190-c198a345f6455e31.gif"
+    },
+    {
+      "id": "ctv-0161",
+      "category": "09-code-plus-ai-assets",
+      "title": "Previsualizing a person in a passage",
+      "source_url": "https://x.com/SimslearnAi/status/2096996280325255315",
+      "author": "SimslearnAi",
+      "author_url": "https://x.com/SimslearnAi",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 305,
+      "featured": false,
+      "takeaway": "Astra Viewport lays out the person and camera in a narrow passage before the final visual treatment.",
+      "body_notes": "The creator sends the staged scene through Seedance 2.5 and compares the camera position against the final shot.",
+      "dedup_key": "x-status:2096996280325255315",
+      "source_post_id": "2096996280325255315",
+      "author_handle": "@SimslearnAi",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 22,
+        "views": 20064,
+        "metrics_as_of": "2026-12-04T13:06:46.682382+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0161-1-e71e00d9aba24e81.webp",
+          "play_at": "https://x.com/SimslearnAi/status/2096996280325255315"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0161-ca8f8e0c4c58c806.gif"
+    },
+    {
+      "id": "ctv-0191",
+      "category": "09-code-plus-ai-assets",
+      "title": "A gray 3D previs for a space scene",
+      "source_url": "https://x.com/SphereSuc32514/status/2097032955600519542",
+      "author": "SphereSuc32514",
+      "author_url": "https://x.com/SphereSuc32514",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 306,
+      "featured": false,
+      "takeaway": "Astra lays out a science-fiction shot and its movement in 3D before Seedance handles the finished visuals.",
+      "body_notes": "The published combination shows the plain geometry and the textured space scene. The author describes completing the assembly in CapCut.",
+      "dedup_key": "x-status:2097032955600519542",
+      "source_post_id": "2097032955600519542",
+      "author_handle": "@SphereSuc32514",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 14,
+        "views": 6984,
+        "metrics_as_of": "2026-12-04T13:06:48.259474+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0191-1-186b3a6daa8aa6a7.webp",
+          "play_at": "https://x.com/SphereSuc32514/status/2097032955600519542"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0191-d5cef3d91e23f2b9.gif"
+    },
+    {
+      "id": "ctv-0167",
+      "category": "09-code-plus-ai-assets",
+      "title": "A corridor walk with a fixed spatial layout",
+      "source_url": "https://x.com/details_with_ai/status/2097008542385623162",
+      "author": "details_with_ai",
+      "author_url": "https://x.com/details_with_ai",
+      "date": "2026-09-07",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Seedance 2.5"
+      ],
+      "stack": [
+        "Astra Viewport",
+        "CapCut"
+      ],
+      "number": 307,
+      "featured": false,
+      "takeaway": "Astra establishes where the character walks and how the camera follows within a corridor.",
+      "body_notes": "The post compares the layout and finished shot and describes passing the scene through Seedance 2.5 in CapCut.",
+      "dedup_key": "x-status:2097008542385623162",
+      "source_post_id": "2097008542385623162",
+      "author_handle": "@details_with_ai",
+      "type": "Integration",
+      "assets": {
+        "shots": [
+          "Seedance 2.5"
+        ]
+      },
+      "metrics_snapshot": {
+        "likes": 17,
+        "views": 8549,
+        "metrics_as_of": "2026-12-04T13:06:48.167215+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0167-1-eed3a1e1dfbaef56.webp",
+          "play_at": "https://x.com/details_with_ai/status/2097008542385623162"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0167-289af1b5881481b3.gif"
+    },
+    {
+      "id": "ctv-0348",
+      "category": "10-model-arena",
+      "title": "Drawing Hatsune Miku with animated SVG",
+      "source_url": "https://x.com/leo114119/status/2111508406217658697",
+      "author": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "date": "2026-10-17",
+      "reported_models": [
+        "DeepSeek V4.1 Flash 1017",
+        "Gemini 4 Argon"
+      ],
+      "stack": [
+        "SVG"
+      ],
+      "number": 308,
+      "featured": false,
+      "takeaway": "Two models animate different stroke orders and drawing styles for the same SVG subject.",
+      "body_notes": "The creator publishes the split-screen results from DeepSeek V4.1 Flash and Gemini 4 Argon.",
+      "dedup_key": "x-status:2111508406217658697",
+      "source_post_id": "2111508406217658697",
+      "author_handle": "@leo114119",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 196,
+        "views": 21182,
+        "metrics_as_of": "2026-12-04T13:06:46.261926+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0348-1-4a05f6d84c3f5bcd.webp",
+          "play_at": "https://x.com/leo114119/status/2111508406217658697"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0348-828c1e8b6699d828.gif"
+    },
+    {
+      "id": "ctv-0355",
+      "category": "10-model-arena",
+      "title": "A rainbow slinky on an escalator",
+      "source_url": "https://x.com/reddmachine/status/2096392638455026150",
+      "author": "reddmachine",
+      "author_url": "https://x.com/reddmachine",
+      "date": "2026-09-06",
+      "reported_models": [
+        "GPT-6 Astra",
+        "Fable 5.1"
+      ],
+      "stack": [
+        "HTML",
+        "Canvas"
+      ],
+      "number": 309,
+      "featured": false,
+      "takeaway": "A single-file Canvas simulation tests a spring that tumbles repeatedly on the moving stairs.",
+      "body_notes": "The author gives Astra and Fable 5.1 the same brief and publishes both browser-rendered animations alongside the prompt.",
+      "dedup_key": "x-status:2096392638455026150",
+      "source_post_id": "2096392638455026150",
+      "author_handle": "@reddmachine",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 321,
+        "views": 1054683,
+        "metrics_as_of": "2026-12-04T13:06:45.989007+00:00"
+      },
+      "prompt_provenance": "https://x.com/reddmachine/status/2096392638455026150",
+      "prompt_path": "prompts/ctv-0355.md",
+      "prompt_text": "Make me a single HTML file of a rainbow slinky going down an up-escalator forever. No libraries, just canvas and code. The slinky should be a chain of springs, each coil a different color of the rainbow. It starts folded in half like a horseshoe draped over a step. When dropped it flips end-over-end down the steps and because the escalator keeps moving up it tumbles in place and never reaches the bottom. Include a drop button and a reset button.",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0355-1-d2be01860a55482f.webp",
+          "play_at": "https://x.com/reddmachine/status/2096392638455026150"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0355-9eccfbe77cdf541b.gif"
+    },
+    {
+      "id": "ctv-0365",
+      "category": "10-model-arena",
+      "title": "Frontend motion graphics from one brief",
+      "source_url": "https://x.com/NFT_Chen/status/2113740284077175009",
+      "author": "NFT_Chen",
+      "author_url": "https://x.com/NFT_Chen",
+      "date": "2026-10-23",
+      "reported_models": [
+        "Kimi K3.1 Pro",
+        "DeepSeek V4.1 Flash 1017"
+      ],
+      "stack": [],
+      "number": 310,
+      "featured": false,
+      "takeaway": "Kimi and DeepSeek use frontend code to produce motion graphics from the same prompt.",
+      "body_notes": "The creator shares two video results and does not identify a particular framework.",
+      "dedup_key": "x-status:2113740284077175009",
+      "source_post_id": "2113740284077175009",
+      "author_handle": "@NFT_Chen",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 79,
+        "views": 22873,
+        "metrics_as_of": "2026-12-04T13:06:46.756716+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0365-1-f0298ec80a660eb7.webp",
+          "play_at": "https://x.com/NFT_Chen/status/2113740284077175009"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0365-8680c2e85efa02c7.gif"
+    },
+    {
+      "id": "ctv-0422",
+      "category": "10-model-arena",
+      "title": "A Roadster launch animated in Three.js",
+      "source_url": "https://x.com/slash1sol/status/2114333062506930187",
+      "author": "slash1sol",
+      "author_url": "https://x.com/slash1sol",
+      "date": "2026-10-25",
+      "reported_models": [
+        "Opus 5.5",
+        "Kimi K3.1 Pro"
+      ],
+      "stack": [
+        "Three.js",
+        "GLSL"
+      ],
+      "number": 311,
+      "featured": false,
+      "takeaway": "Three.js builds the Roadster and launch platform, while GLSL and tweens implement the motion and effects.",
+      "body_notes": "The creator runs the same six-step brief with Opus and Kimi and shares the split-screen render. The costs and observations come from that run.",
+      "dedup_key": "x-status:2114333062506930187",
+      "source_post_id": "2114333062506930187",
+      "author_handle": "@slash1sol",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 85,
+        "views": 2280,
+        "metrics_as_of": "2026-12-04T13:06:45.991694+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0422-1-f8d96a103df8e639.webp",
+          "play_at": "https://x.com/slash1sol/status/2114333062506930187"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0422-dfdf0c8f73490f8c.gif"
+    },
+    {
+      "id": "ctv-0380",
+      "category": "10-model-arena",
+      "title": "Two cola bottles animated in frontend code",
+      "source_url": "https://x.com/leo114119/status/2117198197160546435",
+      "author": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "date": "2026-11-02",
+      "reported_models": [
+        "Fable 5.5",
+        "Gemini 4 Carbon"
+      ],
+      "stack": [],
+      "number": 312,
+      "featured": false,
+      "takeaway": "Fable and Gemini create frontend-rendered 3D cola visuals with distinct approaches to glass, liquid and lighting.",
+      "body_notes": "The author highlights condensation in the Gemini result and presents the two animations together.",
+      "dedup_key": "x-status:2117198197160546435",
+      "source_post_id": "2117198197160546435",
+      "author_handle": "@leo114119",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 38,
+        "views": 3195,
+        "metrics_as_of": "2026-12-04T13:06:47.065135+00:00"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0380-1-49c17bf6c9e24af7.webp",
+          "play_at": "https://x.com/leo114119/status/2117198197160546435"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0380-0e79571d1b9e3fa0.gif"
+    },
+    {
+      "id": "ctv-0389",
+      "category": "10-model-arena",
+      "title": "A robotic shark takes itself apart",
+      "source_url": "https://x.com/0xPorterio/status/2116548548334321967",
+      "author": "0xPorterio",
+      "author_url": "https://x.com/0xPorterio",
+      "date": "2026-10-31",
+      "reported_models": [
+        "Opus 5.5",
+        "Gemini 4 Carbon"
+      ],
+      "stack": [
+        "HTML",
+        "JavaScript"
+      ],
+      "number": 313,
+      "featured": false,
+      "takeaway": "Two single-file HTML builds animate the same shark disassembly brief side by side.",
+      "body_notes": "The creator describes using code for the mechanical parts, joints, motion and soundtrack, with the same camera placement for both renders.",
+      "dedup_key": "x-status:2116548548334321967",
+      "source_post_id": "2116548548334321967",
+      "author_handle": "@0xPorterio",
+      "type": "Evaluation",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 34,
+        "views": 16895,
+        "metrics_as_of": "2026-12-04T13:06:48.671723+00:00"
+      },
+      "prompt_provenance": "https://x.com/0xPorterio/status/2116548548334321967",
+      "prompt_path": "prompts/ctv-0389.md",
+      "prompt_text": "build a robotic great white I can take apart piece by piece.",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0389-1-751a7ecf7e39be71.webp",
+          "play_at": "https://x.com/0xPorterio/status/2116548548334321967"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0389-ef1caa9a24ac3366.gif"
     }
   ]
 }
