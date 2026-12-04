@@ -14,6 +14,10 @@
 | [Cree un vídeo instructivo de soldadura en 3D con narración clonada](#case-71) | Tutorial |
 | [Vídeo explicativo tridimensional del entrenamiento de cinco fuerzas](#case-72) | Tutorial |
 | [Explicador Excalidraw con narración sintetizada](#case-73) | Tutorial |
+| [Una explicación sobre el motor radial en Three.js](#case-229) | Demo |
+| [Una historia visual de la luz.](#case-245) | Demo |
+| [Guía animada de siete herramientas Antigravity](#case-255) | Demo |
+| [Turing y la guerra de códigos](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### Caso 8: [Un artículo convertido en dos explicaciones animadas](https://x.com/koumei_ai5566/status/2108319598735130977) (por [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -146,5 +150,75 @@ Notación.
 A (2026-09-06) · 12 le gusta, 5,533 vistas
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### Caso 229: [Una explicación sobre el motor radial en Three.js](https://x.com/exploraX_/status/2128152511726891075) (por [@exploraX_](https://x.com/exploraX_))
+
+**Un explicativo en 3D pasa de la silueta de un avión a un corte animado de un motor.**
+
+El creador informa que la geometría y la animación se generaron con Three.js sin activos externos y atribuye la ejecución a una ruta Opus 5.6.
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="Vista previa · Una explicación sobre el motor radial en Three.js" width="520"></a>
+
+- Modelos reportados · Opus 5.6 as reported
+- Herramientas · Three.js
+- Instantánea de métricas de origen
+A (2026-12-04) · 61 le gusta, 3,506 vistas
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### Caso 245: [Una historia visual de la luz.](https://x.com/gippp69/status/2128486818169381361) (por [@gippp69](https://x.com/gippp69))
+
+**Un ensayo visual producido en código utiliza tipografía animada y transiciones para conectar escenas sobre la luz.**
+
+El creador describe cómo solicitarle a MiniMax M4 la película y destaca cómo el momento y el tipo respaldan la explicación.
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="Vista previa · Una historia visual de la luz." width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Instantánea de métricas de origen
+A (2026-12-04) · 64 le gusta, 2,092 vistas
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### Caso 255: [Guía animada de siete herramientas Antigravity](https://x.com/xueyu1125/status/2128436585158914531) (por [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4 crea una breve descripción general de gráficos en movimiento de siete herramientas para desarrolladores.**
+
+El creador atribuye explícitamente a M4 el código que genera los efectos y el vídeo. La obra de arte recorre breves tarjetas ilustradas para cada herramienta.
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="Vista previa · Guía animada de siete herramientas Antigravity" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Instantánea de métricas de origen
+A (2026-12-04) · 35 le gusta, 9,766 vistas
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### Caso 260: [Turing y la guerra de códigos](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (por [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Un retrato de partículas abre un breve documental de siete escenas sobre Alan Turing.**
+
+MiniMax dice que el documental de 64 segundos se creó en código, incluidas las imágenes, los efectos de cámara, la música y el diseño de sonido.
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="Vista previa · Turing y la guerra de códigos" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Activos · Música y sonido
+
+[Fuente de producción](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

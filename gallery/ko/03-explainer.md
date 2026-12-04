@@ -14,6 +14,10 @@
 | [클론 내레이션이 포함된 3D 용접 교육 비디오 만들기](#case-71) | Tutorial |
 | [5가지 근력운동 입체설명영상](#case-72) | Tutorial |
 | [Excalidraw 합성 내레이션 설명자](#case-73) | Tutorial |
+| [Three.js의 방사형 엔진 설명](#case-229) | Demo |
+| [빛의 시각적 역사](#case-245) | Demo |
+| [7가지 Antigravity 도구에 대한 애니메이션 가이드](#case-255) | Demo |
+| [튜링과 코드 전쟁](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### 사례 8: [하나의 기사가 두 개의 애니메이션 설명자로 바뀌었습니다.](https://x.com/koumei_ai5566/status/2108319598735130977) (작성자 [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -134,5 +138,72 @@ Type: Tutorial | Date: 2026-09-07
 - 소스 측정항목 스냅샷 (2026-09-06) · 12 가 좋아요, 5,533 조회수
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### 사례 229: [Three.js의 방사형 엔진 설명](https://x.com/exploraX_/status/2128152511726891075) (작성자 [@exploraX_](https://x.com/exploraX_))
+
+**3D 설명자가 항공기 실루엣에서 애니메이션 엔진 컷어웨이로 이동합니다.**
+
+작성자는 외부 자산 없이 Three.js를 사용하여 형상과 애니메이션이 생성되었다고 보고하고 실행을 Opus 5.6 경로에 귀속시킵니다.
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="미리보기 · Three.js의 방사형 엔진 설명" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 as reported
+- 스택 · Three.js
+- 소스 측정항목 스냅샷 (2026-12-04) · 61 가 좋아요, 3,506 조회수
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### 사례 245: [빛의 시각적 역사](https://x.com/gippp69/status/2128486818169381361) (작성자 [@gippp69](https://x.com/gippp69))
+
+**코드로 제작된 시각적 에세이는 애니메이션 타이포그래피와 전환을 사용하여 빛에 대한 장면을 연결합니다.**
+
+제작자는 MiniMax M4에게 영화를 요청한 이유를 설명하고 타이밍과 유형이 설명을 어떻게 뒷받침하는지 강조합니다.
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="미리보기 · 빛의 시각적 역사" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 소스 측정항목 스냅샷 (2026-12-04) · 64 가 좋아요, 2,092 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### 사례 255: [7가지 Antigravity 도구에 대한 애니메이션 가이드](https://x.com/xueyu1125/status/2128436585158914531) (작성자 [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4는 7가지 개발자 도구에 대한 짧은 모션 그래픽 개요를 만듭니다.**
+
+제작자는 효과와 비디오를 생성하는 코드로 M4를 명시적으로 인정합니다. 작품은 각 도구에 대한 짧은 그림 카드를 순환합니다.
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="미리보기 · 7가지 Antigravity 도구에 대한 애니메이션 가이드" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 소스 측정항목 스냅샷 (2026-12-04) · 35 가 좋아요, 9,766 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### 사례 260: [튜링과 코드 전쟁](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (작성자 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**입자 초상화는 앨런 튜링에 관한 7장짜리 단편 다큐멘터리를 시작합니다.**
+
+MiniMax는 64초짜리 다큐멘터리가 영상, 카메라 효과, 음악 및 사운드 디자인을 포함하여 코드로 구축되었다고 말합니다.
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="미리보기 · 튜링과 코드 전쟁" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 자산 · 음악과 소리
+
+[제작 자료](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

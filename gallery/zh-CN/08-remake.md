@@ -17,6 +17,7 @@
 | [逐个镜头重现 iPhone 17 Pro 广告并提供可编辑的时间线](#case-179) | Demo |
 | [动画参考重建为 Three.js 短片](#case-180) | Demo |
 | [参考动画的代码重构](#case-181) | Demo |
+| [用 3D 体素重做抢饺子片段](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### 案例 33: [用代码重建的流行动画](https://x.com/alexandr_wang/status/2109904717027627374) (作者 [@alexandr_wang](https://x.com/alexandr_wang))
@@ -191,5 +192,21 @@ Type: Demo | Date: 2026-11-07
 - 源指标快照 (2026-10-06) · 22 喜欢, 2,477 浏览次数
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### 案例 235: [用 3D 体素重做抢饺子片段](https://x.com/aimlapi/status/2128557948427198756) (作者 [@aimlapi](https://x.com/aimlapi))
+
+**该平台以 3D 体素重制饺子大战动画，并并排显示两个版本。**
+
+公开比较显示了不同的时间和角色动作。该平台报告本次运行的 M4 成本为 2.06 美元，Opus 5.5 成本为 12.81 美元。
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="预览 · 用 3D 体素重做抢饺子片段" width="520"></a>
+
+- 报告型号 · MiniMax M4, Opus 5.5
+- 源指标快照 (2026-12-04) · 36 喜欢, 1,836 浏览次数
+
+Type: Demo | Date: 2026-12-04
 
 ---

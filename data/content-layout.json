@@ -334,6 +334,28 @@
       "prompt_sha256": null
     },
     {
+      "number": 256,
+      "category": "launch-promo",
+      "slug": "ctv-0710",
+      "source": "https://x.com/cfenghub/status/2128414688421847412",
+      "author": "https://x.com/cfenghub",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0710-21d2cfa1e6d3b9ba.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp",
+      "video": "https://x.com/cfenghub/status/2128414688421847412",
+      "prompt_sha256": null
+    },
+    {
+      "number": 261,
+      "category": "launch-promo",
+      "slug": "ctv-0715",
+      "source": "https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4",
+      "author": "https://x.com/MiniMax_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0715-5542b448bb0a4870.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp",
+      "video": "https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4",
+      "prompt_sha256": null
+    },
+    {
       "number": 6,
       "category": "dev-product",
       "slug": "ctv-0618",
@@ -353,6 +375,17 @@
       "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0103-d20ab445a79b6ed4.gif",
       "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0103-1-frame-94d9d1fc875a4b9f.webp",
       "video": "https://x.com/makwanatejas170/status/2096555742597988400",
+      "prompt_sha256": null
+    },
+    {
+      "number": 249,
+      "category": "dev-product",
+      "slug": "ctv-0703",
+      "source": "https://x.com/liyue_ai/status/2128466836656459785",
+      "author": "https://x.com/liyue_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0703-546c08ad4c909d49.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp",
+      "video": "https://x.com/liyue_ai/status/2128466836656459785",
       "prompt_sha256": null
     },
     {
@@ -444,6 +477,50 @@
       "prompt_sha256": null
     },
     {
+      "number": 229,
+      "category": "explainer",
+      "slug": "ctv-0683",
+      "source": "https://x.com/exploraX_/status/2128152511726891075",
+      "author": "https://x.com/exploraX_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0683-134c42c899cb5f19.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp",
+      "video": "https://x.com/exploraX_/status/2128152511726891075",
+      "prompt_sha256": null
+    },
+    {
+      "number": 245,
+      "category": "explainer",
+      "slug": "ctv-0699",
+      "source": "https://x.com/gippp69/status/2128486818169381361",
+      "author": "https://x.com/gippp69",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0699-421a571a432cde93.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp",
+      "video": "https://x.com/gippp69/status/2128486818169381361",
+      "prompt_sha256": null
+    },
+    {
+      "number": 255,
+      "category": "explainer",
+      "slug": "ctv-0709",
+      "source": "https://x.com/xueyu1125/status/2128436585158914531",
+      "author": "https://x.com/xueyu1125",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0709-2a3dacff3448093c.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp",
+      "video": "https://x.com/xueyu1125/status/2128436585158914531",
+      "prompt_sha256": null
+    },
+    {
+      "number": 260,
+      "category": "explainer",
+      "slug": "ctv-0714",
+      "source": "https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4",
+      "author": "https://x.com/MiniMax_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0714-5cfb723281c59b1c.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp",
+      "video": "https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4",
+      "prompt_sha256": null
+    },
+    {
       "number": 13,
       "category": "data-report",
       "slug": "ctv-0583",
@@ -519,6 +596,17 @@
       "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0249-1-4fec33f2f16083a4.webp",
       "video": "https://x.com/masafumi/status/2097662568265555973",
       "prompt_sha256": null
+    },
+    {
+      "number": 259,
+      "category": "data-report",
+      "slug": "ctv-0713",
+      "source": "https://x.com/zeng_wt/status/2128336399099187504",
+      "author": "https://x.com/zeng_wt",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0713-edc65847052b6b8a.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp",
+      "video": "https://x.com/zeng_wt/status/2128336399099187504",
+      "prompt_sha256": "c79d2ca81ebf938d180f1bf8f03b0d62f96fa30c9ac68cec314516ba017052f8"
     },
     {
       "number": 18,
@@ -961,6 +1049,61 @@
       "prompt_sha256": null
     },
     {
+      "number": 240,
+      "category": "generative-motion",
+      "slug": "ctv-0694",
+      "source": "https://x.com/chetaslua/status/2128522897891414082",
+      "author": "https://x.com/chetaslua",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0694-fbe2e83c02deb206.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp",
+      "video": "https://x.com/chetaslua/status/2128522897891414082",
+      "prompt_sha256": null
+    },
+    {
+      "number": 247,
+      "category": "generative-motion",
+      "slug": "ctv-0701",
+      "source": "https://x.com/RebeccahAdson/status/2128476505743524154",
+      "author": "https://x.com/RebeccahAdson",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0701-f9f0b3392162cc7b.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp",
+      "video": "https://x.com/RebeccahAdson/status/2128476505743524154",
+      "prompt_sha256": null
+    },
+    {
+      "number": 248,
+      "category": "generative-motion",
+      "slug": "ctv-0702",
+      "source": "https://x.com/SaniAiTech/status/2128471303430832192",
+      "author": "https://x.com/SaniAiTech",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0702-e7668753705b2039.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp",
+      "video": "https://x.com/SaniAiTech/status/2128471303430832192",
+      "prompt_sha256": null
+    },
+    {
+      "number": 252,
+      "category": "generative-motion",
+      "slug": "ctv-0706",
+      "source": "https://x.com/KylieHopkinsX/status/2128455596253102454",
+      "author": "https://x.com/KylieHopkinsX",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0706-e4bf1b9ba1f6800b.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp",
+      "video": "https://x.com/KylieHopkinsX/status/2128455596253102454",
+      "prompt_sha256": null
+    },
+    {
+      "number": 262,
+      "category": "generative-motion",
+      "slug": "ctv-0716",
+      "source": "https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4",
+      "author": "https://x.com/MiniMax_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0716-ff5ba0e594776dd3.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp",
+      "video": "https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4",
+      "prompt_sha256": null
+    },
+    {
       "number": 23,
       "category": "code-film",
       "slug": "ctv-0661",
@@ -1266,6 +1409,72 @@
       "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0656-5f5ef72593c0a752.gif",
       "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0656-1-5991b2595d2a4c6a.webp",
       "video": "https://x.com/LeeLinAI123/status/2125362983278682164",
+      "prompt_sha256": null
+    },
+    {
+      "number": 227,
+      "category": "code-film",
+      "slug": "ctv-0681",
+      "source": "https://x.com/chetaslua/status/2127470136512954771",
+      "author": "https://x.com/chetaslua",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0681-fb6bc564517af73f.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp",
+      "video": "https://x.com/chetaslua/status/2127470136512954771",
+      "prompt_sha256": null
+    },
+    {
+      "number": 228,
+      "category": "code-film",
+      "slug": "ctv-0682",
+      "source": "https://x.com/RileyRalmuto/status/2127586819520999555",
+      "author": "https://x.com/RileyRalmuto",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0682-f35436d956feebe5.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp",
+      "video": "https://x.com/RileyRalmuto/status/2127586819520999555/video/1",
+      "prompt_sha256": null
+    },
+    {
+      "number": 236,
+      "category": "code-film",
+      "slug": "ctv-0690",
+      "source": "https://x.com/atomicagent_io/status/2128552379872334188",
+      "author": "https://x.com/atomicagent_io",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0690-cba050961db257fb.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp",
+      "video": "https://x.com/atomicagent_io/status/2128552379872334188",
+      "prompt_sha256": null
+    },
+    {
+      "number": 238,
+      "category": "code-film",
+      "slug": "ctv-0692",
+      "source": "https://x.com/abhinavflac/status/2128534505120272767",
+      "author": "https://x.com/abhinavflac",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0692-84a3b5077e68d775.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp",
+      "video": "https://x.com/abhinavflac/status/2128534505120272767",
+      "prompt_sha256": null
+    },
+    {
+      "number": 251,
+      "category": "code-film",
+      "slug": "ctv-0705",
+      "source": "https://x.com/aijoey/status/2128463470991425735",
+      "author": "https://x.com/aijoey",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0705-e4d0583138810ab2.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp",
+      "video": "https://x.com/aijoey/status/2128463470991425735",
+      "prompt_sha256": null
+    },
+    {
+      "number": 267,
+      "category": "code-film",
+      "slug": "ctv-0721",
+      "source": "https://x.com/chetaslua/status/2127406307703652481",
+      "author": "https://x.com/chetaslua",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0721-5d2e9e6716d89ad7.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp",
+      "video": "https://x.com/chetaslua/status/2127406307703652481",
       "prompt_sha256": null
     },
     {
@@ -1786,6 +1995,182 @@
       "prompt_sha256": null
     },
     {
+      "number": 230,
+      "category": "3d-render",
+      "slug": "ctv-0684",
+      "source": "https://x.com/shmopixbzn/status/2127899042420240466",
+      "author": "https://x.com/shmopixbzn",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0684-de5db2a9f3ef1e07.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0684-1-d44576925887635b.webp",
+      "video": "https://x.com/shmopixbzn/status/2127899042420240466",
+      "prompt_sha256": null
+    },
+    {
+      "number": 231,
+      "category": "3d-render",
+      "slug": "ctv-0685",
+      "source": "https://x.com/JamesMalsawm/status/2127591011463377100",
+      "author": "https://x.com/JamesMalsawm",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0685-fbe0ffed267a02ed.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0685-1-06150ff5c77b891c.webp",
+      "video": "https://x.com/JamesMalsawm/status/2127591011463377100",
+      "prompt_sha256": null
+    },
+    {
+      "number": 232,
+      "category": "3d-render",
+      "slug": "ctv-0686",
+      "source": "https://x.com/0xRhinoX/status/2127816264097636454",
+      "author": "https://x.com/0xRhinoX",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0686-5652dcaaad02fa0d.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0686-1-0e946776ea2a0469.webp",
+      "video": "https://x.com/0xRhinoX/status/2127816264097636454",
+      "prompt_sha256": null
+    },
+    {
+      "number": 237,
+      "category": "3d-render",
+      "slug": "ctv-0691",
+      "source": "https://x.com/Haleeeemahh/status/2128536188164190557",
+      "author": "https://x.com/Haleeeemahh",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0691-06982332c2172712.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0691-1-916b16c2f32b390f.webp",
+      "video": "https://x.com/Haleeeemahh/status/2128536188164190557",
+      "prompt_sha256": null
+    },
+    {
+      "number": 239,
+      "category": "3d-render",
+      "slug": "ctv-0693",
+      "source": "https://x.com/senn_official/status/2128530709530947930",
+      "author": "https://x.com/senn_official",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0693-15ce9590ed93d6e3.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0693-1-5e3a8a32668bf1aa.webp",
+      "video": "https://x.com/senn_official/status/2128530709530947930",
+      "prompt_sha256": null
+    },
+    {
+      "number": 241,
+      "category": "3d-render",
+      "slug": "ctv-0695",
+      "source": "https://x.com/karankendre/status/2128520153822626280",
+      "author": "https://x.com/karankendre",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0695-08fb5ea556e93ac6.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0695-1-43cfe4b2720f19f4.webp",
+      "video": "https://x.com/karankendre/status/2128520153822626280",
+      "prompt_sha256": null
+    },
+    {
+      "number": 242,
+      "category": "3d-render",
+      "slug": "ctv-0696",
+      "source": "https://x.com/HarshithLucky3/status/2128507673067061697",
+      "author": "https://x.com/HarshithLucky3",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0696-9cee9ffee631d8f2.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0696-1-7146f76b209a8d1d.webp",
+      "video": "https://x.com/HarshithLucky3/status/2128507673067061697",
+      "prompt_sha256": null
+    },
+    {
+      "number": 243,
+      "category": "3d-render",
+      "slug": "ctv-0697",
+      "source": "https://x.com/karankendre/status/2128505025920201005",
+      "author": "https://x.com/karankendre",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0697-bad0fe4f5c3fdbe8.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0697-1-2b24deb0cef66b91.webp",
+      "video": "https://x.com/karankendre/status/2128505025920201005",
+      "prompt_sha256": null
+    },
+    {
+      "number": 244,
+      "category": "3d-render",
+      "slug": "ctv-0698",
+      "source": "https://x.com/SPAC89/status/2128487573987168334",
+      "author": "https://x.com/SPAC89",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0698-eebc97822d78d97e.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0698-1-484fb4f176fe31f9.webp",
+      "video": "https://x.com/SPAC89/status/2128487573987168334",
+      "prompt_sha256": null
+    },
+    {
+      "number": 250,
+      "category": "3d-render",
+      "slug": "ctv-0704",
+      "source": "https://x.com/HarshithLucky3/status/2128466175260848288",
+      "author": "https://x.com/HarshithLucky3",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0704-75b1d5f2ad05c007.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0704-1-332c0a0eb71c48a0.webp",
+      "video": "https://x.com/HarshithLucky3/status/2128466175260848288/video/3",
+      "prompt_sha256": null
+    },
+    {
+      "number": 257,
+      "category": "3d-render",
+      "slug": "ctv-0711",
+      "source": "https://x.com/analogalok/status/2128403657976905948",
+      "author": "https://x.com/analogalok",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0711-fed23a08e3fee94d.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0711-1-95bee030d1f0dc46.webp",
+      "video": "https://x.com/analogalok/status/2128403657976905948",
+      "prompt_sha256": null
+    },
+    {
+      "number": 258,
+      "category": "3d-render",
+      "slug": "ctv-0712",
+      "source": "https://x.com/takamasa045/status/2128341357534351816",
+      "author": "https://x.com/takamasa045",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0712-57588041652d98e6.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0712-1-359e9e7993f5e2a8.webp",
+      "video": "https://x.com/takamasa045/status/2128341357534351816",
+      "prompt_sha256": null
+    },
+    {
+      "number": 263,
+      "category": "3d-render",
+      "slug": "ctv-0717",
+      "source": "https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4",
+      "author": "https://x.com/MiniMax_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0717-68253dfcfcc287c2.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0717-1-10249388a8aef3e1.webp",
+      "video": "https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4",
+      "prompt_sha256": null
+    },
+    {
+      "number": 264,
+      "category": "3d-render",
+      "slug": "ctv-0718",
+      "source": "https://x.com/0xRhinoX/status/2128185841763651863",
+      "author": "https://x.com/0xRhinoX",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0718-cd81016dd15a7c2f.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0718-1-4fdfa624ce480529.webp",
+      "video": "https://x.com/0xRhinoX/status/2128185841763651863",
+      "prompt_sha256": null
+    },
+    {
+      "number": 265,
+      "category": "3d-render",
+      "slug": "ctv-0719",
+      "source": "https://x.com/0xOrionVega/status/2127839045715923159",
+      "author": "https://x.com/0xOrionVega",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0719-a82c614c2eb8332a.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0719-1-81031253282bf17c.webp",
+      "video": "https://x.com/0xOrionVega/status/2127839045715923159",
+      "prompt_sha256": "7a02241b1685b78132a9f5a2440f8046a3a517bd5c56b4768955f4e878bae327"
+    },
+    {
+      "number": 266,
+      "category": "3d-render",
+      "slug": "ctv-0720",
+      "source": "https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4",
+      "author": "https://x.com/MiniMax_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0720-f313bf75d36ed223.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0720-1-ab9cc060a4e2bc7a.webp",
+      "video": "https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4",
+      "prompt_sha256": null
+    },
+    {
       "number": 33,
       "category": "remake",
       "slug": "ctv-0360",
@@ -1904,6 +2289,17 @@
       "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0267-3903837a2b4eff67.gif",
       "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0267-1-2949fc522b8cd3cb.webp",
       "video": "https://x.com/Inmerson/status/2107090731630244285",
+      "prompt_sha256": null
+    },
+    {
+      "number": 235,
+      "category": "remake",
+      "slug": "ctv-0689",
+      "source": "https://x.com/aimlapi/status/2128557948427198756",
+      "author": "https://x.com/aimlapi",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0689-9b99fe90ebbc81db.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp",
+      "video": "https://x.com/aimlapi/status/2128557948427198756",
       "prompt_sha256": null
     },
     {
@@ -2498,6 +2894,61 @@
       "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0644-c714185610b17a7e.gif",
       "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0644-1-6f16635e0490668c.webp",
       "video": "https://x.com/marcthecreatorr/status/2125254550416175477",
+      "prompt_sha256": null
+    },
+    {
+      "number": 233,
+      "category": "model-arena",
+      "slug": "ctv-0687",
+      "source": "https://x.com/NFT_Chen/status/2128608828610752568",
+      "author": "https://x.com/NFT_Chen",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0687-5cc39453f71683d7.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp",
+      "video": "https://x.com/NFT_Chen/status/2128608828610752568",
+      "prompt_sha256": null
+    },
+    {
+      "number": 234,
+      "category": "model-arena",
+      "slug": "ctv-0688",
+      "source": "https://x.com/atomic_chat_hq/status/2128560602037854438",
+      "author": "https://x.com/atomic_chat_hq",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0688-39f05e94ffc6f53d.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp",
+      "video": "https://x.com/atomic_chat_hq/status/2128560602037854438",
+      "prompt_sha256": null
+    },
+    {
+      "number": 246,
+      "category": "model-arena",
+      "slug": "ctv-0700",
+      "source": "https://x.com/SUOHA_AI/status/2128480680418144363",
+      "author": "https://x.com/SUOHA_AI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0700-b279ffa94def8cd1.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp",
+      "video": "https://x.com/SUOHA_AI/status/2128480680418144363",
+      "prompt_sha256": null
+    },
+    {
+      "number": 253,
+      "category": "model-arena",
+      "slug": "ctv-0707",
+      "source": "https://x.com/leo114119/status/2128446068585382286",
+      "author": "https://x.com/leo114119",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0707-63f5eb8ac3f00f53.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp",
+      "video": "https://x.com/leo114119/status/2128446068585382286",
+      "prompt_sha256": null
+    },
+    {
+      "number": 254,
+      "category": "model-arena",
+      "slug": "ctv-0708",
+      "source": "https://x.com/Kashiko_AIart/status/2128444263742742633",
+      "author": "https://x.com/Kashiko_AIart",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0708-8e31b5a369194c18.gif",
+      "poster": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp",
+      "video": "https://x.com/Kashiko_AIart/status/2128444263742742633",
       "prompt_sha256": null
     }
   ]

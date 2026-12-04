@@ -46,6 +46,11 @@
 | [A calligraphy machine in motion](#case-108) | Demo |
 | [Single-file music animation](#case-109) | Demo |
 | [A running cow animation test](#case-110) | Demo |
+| [Goku drawn with typography](#case-240) | Demo |
+| [A thrift-store music video in code](#case-247) | Demo |
+| [One mascot across ASCII and 3D](#case-248) | Demo |
+| [A pixel city from dusk to rain](#case-252) | Demo |
+| [The 24 Solar Terms](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### Case 18: [dot printing style jellyfish, lighthouse, ring](https://x.com/kevin_t_ngo/status/2099477219877978289) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -656,5 +661,88 @@ Type: Demo | Date: 2026-11-25
 - Reported models · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### Case 240: [Goku drawn with typography](https://x.com/chetaslua/status/2128522897891414082) (by [@chetaslua](https://x.com/chetaslua))
+
+**Animated text forms the character, mountains, moon and energy beam in a single typographic short.**
+
+The creator says the character names and story-arc titles double as drawing elements, and attributes both the graphics and sound to code.
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="Preview · Goku drawn with typography" width="520"></a>
+
+- Reported models · MiniMax M4
+- Assets · Music and sound
+- Source metrics snapshot (2026-12-04) · 213 likes, 11,589 views
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### Case 247: [A thrift-store music video in code](https://x.com/RebeccahAdson/status/2128476505743524154) (by [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**Clothing illustrations, labels and prices become animated typography in a thrift-store music video.**
+
+The creator identifies this as a MiniMax M4 code-to-video test and points to consistent colors and lettering across the scenes. The music production method was not given.
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="Preview · A thrift-store music video in code" width="520"></a>
+
+- Reported models · MiniMax M4
+- Assets · Music and sound
+- Source metrics snapshot (2026-12-04) · 48 likes, 45,100 views
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### Case 248: [One mascot across ASCII and 3D](https://x.com/SaniAiTech/status/2128471303430832192) (by [@SaniAiTech](https://x.com/SaniAiTech))
+
+**A short showcase switches between text-based, drawn and three-dimensional versions of a mascot.**
+
+The creator credits M4 with the code-driven motion design and uses the clip to compare facial expressions and movement across styles.
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="Preview · One mascot across ASCII and 3D" width="520"></a>
+
+- Reported models · MiniMax M4
+- Source metrics snapshot (2026-12-04) · 101 likes, 10,926 views
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### Case 252: [A pixel city from dusk to rain](https://x.com/KylieHopkinsX/status/2128455596253102454) (by [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**A fixed pixel-art city view moves through sunset, night traffic and a rainstorm.**
+
+The creator describes it as a code-to-video test of early-access MiniMax M4, with the cars, street lights and weather changing on screen.
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="Preview · A pixel city from dusk to rain" width="520"></a>
+
+- Reported models · MiniMax M4
+- Source metrics snapshot (2026-12-04) · 56 likes, 50,179 views
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### Case 262: [The 24 Solar Terms](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (by [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**A custom renderer turns procedural landscapes into ink-wash scenes and ends on a particle title.**
+
+MiniMax describes generating 3D landscapes for the 24 solar terms and using custom outlines, ink bleed and paper texture in the renderer.
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="Preview · The 24 Solar Terms" width="520"></a>
+
+- Reported models · MiniMax M4
+
+[Production source](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

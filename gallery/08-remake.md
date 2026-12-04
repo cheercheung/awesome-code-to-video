@@ -19,6 +19,7 @@ Workflow: [rebuild a reference shot in pure code and present it side by side](..
 | [Reproduce iPhone 17 Pro ad shot by shot and deliver editable timeline](#case-179) | Demo |
 | [An anime reference rebuilt as a Three.js short](#case-180) | Demo |
 | [Code reconstruction of reference animation](#case-181) | Demo |
+| [A dumpling chase in 3D voxels](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### Case 33: [A trending animation rebuilt with code](https://x.com/alexandr_wang/status/2109904717027627374) (by [@alexandr_wang](https://x.com/alexandr_wang))
@@ -193,5 +194,21 @@ The second paragraph is the original reference animation.
 - Source metrics snapshot (2026-10-06) · 22 likes, 2,477 views
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### Case 235: [A dumpling chase in 3D voxels](https://x.com/aimlapi/status/2128557948427198756) (by [@aimlapi](https://x.com/aimlapi))
+
+**The platform animates a dumpling-fight remake in 3D voxels and shows two versions side by side.**
+
+The public comparison displays different timing and character movement. The platform reports a cost of $2.06 for M4 and $12.81 for Opus 5.5 for this run.
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="Preview · A dumpling chase in 3D voxels" width="520"></a>
+
+- Reported models · MiniMax M4, Opus 5.5
+- Source metrics snapshot (2026-12-04) · 36 likes, 1,836 views
+
+Type: Demo | Date: 2026-12-04
 
 ---

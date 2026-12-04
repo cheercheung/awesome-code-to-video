@@ -17,6 +17,7 @@
 | [iPhone 17 Pro 광고를 장면별로 재현하고 편집 가능한 타임라인 제공](#case-179) | Demo |
 | [Three.js 단편으로 재구성된 애니메이션 레퍼런스](#case-180) | Demo |
 | [참조 애니메이션의 코드 재구성](#case-181) | Demo |
+| [3D 복셀의 만두 추격전](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### 사례 33: [코드로 재구성된 인기 애니메이션](https://x.com/alexandr_wang/status/2109904717027627374) (작성자 [@alexandr_wang](https://x.com/alexandr_wang))
@@ -183,5 +184,21 @@ Type: Demo | Date: 2026-11-07
 - 소스 측정항목 스냅샷 (2026-10-06) · 22 가 좋아요, 2,477 조회수
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### 사례 235: [3D 복셀의 만두 추격전](https://x.com/aimlapi/status/2128557948427198756) (작성자 [@aimlapi](https://x.com/aimlapi))
+
+**이 플랫폼은 3D 복셀에서 만두 싸움 리메이크에 애니메이션을 적용하고 두 가지 버전을 나란히 표시합니다.**
+
+공개 비교에는 다양한 타이밍과 캐릭터 움직임이 표시됩니다. 플랫폼은 이 실행에 대해 M4의 경우 $2.06, Opus 5.5의 경우 $12.81의 비용을 보고합니다.
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="미리보기 · 3D 복셀의 만두 추격전" width="520"></a>
+
+- 보고된 모델 · MiniMax M4, Opus 5.5
+- 소스 측정항목 스냅샷 (2026-12-04) · 36 가 좋아요, 1,836 조회수
+
+Type: Demo | Date: 2026-12-04
 
 ---

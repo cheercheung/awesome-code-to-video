@@ -19,6 +19,11 @@
 | [Dual-Modell-Animationstest von vier Codebildern](#case-224) | Evaluation |
 | [Ein Produkt-Film Brief zweimal in Remotion renderiert](#case-225) | Evaluation |
 | [Fox SVG Schleifenvergleich](#case-226) | Evaluation |
+| [Wie ein B300-Chip hergestellt wird](#case-233) | Evaluation |
+| [Leuchtturminsel bei Sonnenuntergang](#case-234) | Evaluation |
+| [Drei Modelle auf einem Motion-Design-Brief](#case-246) | Evaluation |
+| [Ein im Code animierter Roboter in den Ruinen](#case-253) | Evaluation |
+| [Drei einzelne HTML-Schneekugeln](#case-254) | Evaluation |
 
 <a id="case-43"></a>
 ### Fall 43: [Eine Single-Datei Three.js testet auf drei Modellen](https://x.com/AI_Screening/status/2113688082474221830) (von [@AI_Screening](https://x.com/AI_Screening))
@@ -238,5 +243,87 @@ Opus 5.5 animierter SVG Kurzfilm. Beide Modelle haben genau die gleiche Eingabea
 - Werkzeuge · SVG
 
 Type: Evaluation | Date: 2026-11-24
+
+---
+
+<a id="case-233"></a>
+### Fall 233: [Wie ein B300-Chip hergestellt wird](https://x.com/NFT_Chen/status/2128608828610752568) (von [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Zwei durch Code generierte Erklärer visualisieren dasselbe Thema der Chipherstellung mit unterschiedlichem Tempo und unterschiedlichem Schwerpunkt.**
+
+Der Ersteller beschreibt beide Videos als durch Code erstellt und verwendet die Parallelbearbeitung, um zu vergleichen, wie die beiden Modelle den Prozess erklären.
+
+<a href="https://x.com/NFT_Chen/status/2128608828610752568"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp" alt="Vorschau · Wie ein B300-Chip hergestellt wird" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4, Fable 5.2
+- Quellmetrik-Snapshot (2026-12-04) · 50 gefällt, 4,662 -Ansichten
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-234"></a>
+### Fall 234: [Leuchtturminsel bei Sonnenuntergang](https://x.com/atomic_chat_hq/status/2128560602037854438) (von [@atomic_chat_hq](https://x.com/atomic_chat_hq))
+
+**Zwei Blender-Versionen einer Leuchtturminsel zeigen während eines Kameradurchgangs unterschiedliche Licht-, Wasser- und Küstenlinienbehandlungen.**
+
+Die Plattform meldet für diesen speziellen Test Kosten von 10,79 $ für MiniMax M4 und 14,84 $ für Amazon Ergo.
+
+<a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp" alt="Vorschau · Leuchtturminsel bei Sonnenuntergang" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4, Amazon Ergo
+- Werkzeuge · Blender
+- Quellmetrik-Snapshot (2026-12-04) · 224 gefällt, 11,284 -Ansichten
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-246"></a>
+### Fall 246: [Drei Modelle auf einem Motion-Design-Brief](https://x.com/SUOHA_AI/status/2128480680418144363) (von [@SUOHA_AI](https://x.com/SUOHA_AI))
+
+**Eine Seite-an-Seite-Reel vergleicht das durch Code generierte Timing, den Typ und die visuelle Zusammensetzung von drei Modellen.**
+
+Der Ersteller präsentiert MiniMax M4, Gemini 4 und Opus 5.5 als die Modelle im Experiment und beschreibt, dass das Filmmaterial vollständig im Code produziert wurde.
+
+<a href="https://x.com/SUOHA_AI/status/2128480680418144363"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp" alt="Vorschau · Drei Modelle auf einem Motion-Design-Brief" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4, Gemini 4, Opus 5.5
+- Quellmetrik-Snapshot (2026-12-04) · 152 gefällt, 29,347 -Ansichten
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-253"></a>
+### Fall 253: [Ein im Code animierter Roboter in den Ruinen](https://x.com/leo114119/status/2128446068585382286) (von [@leo114119](https://x.com/leo114119))
+
+**Zwei codierte Animationssequenzen verwenden unterschiedliche Kamerabewegungen und Übergänge für einen Roboter in überwucherten Ruinen.**
+
+Der Ersteller vergleicht MiniMax M4 mit einer gemeldeten Fable 5.5-Vorschau und stellt einen Beschriftungsfehler im angehängten Filmmaterial fest.
+
+<a href="https://x.com/leo114119/status/2128446068585382286"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp" alt="Vorschau · Ein im Code animierter Roboter in den Ruinen" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4, Fable 5.5 as reported
+- Quellmetrik-Snapshot (2026-12-04) · 42 gefällt, 11,845 -Ansichten
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-254"></a>
+### Fall 254: [Drei einzelne HTML-Schneekugeln](https://x.com/Kashiko_AIart/status/2128444263742742633) (von [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**Aus demselben Auftrag werden drei animierte Schneekugeln, die jeweils in einer einzigen HTML-Datei implementiert sind.**
+
+Der Ersteller vergleicht MiniMax M4, Opus 5.5 und Gemini 4 Neon und gibt den frühen Zugriff über das Entwickler-Partnerprogramm von MiniMax bekannt.
+
+<a href="https://x.com/Kashiko_AIart/status/2128444263742742633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp" alt="Vorschau · Drei einzelne HTML-Schneekugeln" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4, Opus 5.5, Gemini 4 Neon
+- Werkzeuge · HTML
+- Quellmetrik-Snapshot (2026-12-04) · 47 gefällt, 1,701 -Ansichten
+
+Type: Evaluation | Date: 2026-12-03
 
 ---

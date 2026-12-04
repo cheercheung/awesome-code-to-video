@@ -8,6 +8,7 @@
 | --- | --- |
 | [Visuelles Änderungsprotokoll für drei Repository-Funktionen](#case-6) | Demo |
 | [Nutzen Sie die Fähigkeit zur Bewegungsgestaltung, um ein Atomik Growth-Release-Video zu erstellen](#case-7) | Demo |
+| [Ein 38-Sekunden-Film für ein Open-Source-Porträt-Tool](#case-249) | Demo |
 
 <a id="case-6"></a>
 ### Fall 6: [Visuelles Änderungsprotokoll für drei Repository-Funktionen](https://x.com/nateparrott/status/2108331084660592900) (von [@nateparrott](https://x.com/nateparrott))
@@ -45,5 +46,22 @@ Astra wurde mit der Motion-Flavor-Fähigkeit des Autors im HyperFrames- und Remo
 - Quellmetrik-Snapshot (2026-09-08) · 59 gefällt, 4,566 -Ansichten
 
 Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-249"></a>
+### Fall 249: [Ein 38-Sekunden-Film für ein Open-Source-Porträt-Tool](https://x.com/liyue_ai/status/2128466836656459785) (von [@liyue_ai](https://x.com/liyue_ai))
+
+**Ein codierter Startfilm verwendet Schwärzung, kinetischen Text, Repository-Bilder und einen typisierten Installationsbefehl.**
+
+Der Autor sagt, M4 habe den Typ und die Übergänge animiert, sich auf sechs Beispielbilder aus dem Repository gestützt und könne nach Kopierbearbeitungen erneut gerendert werden.
+
+<a href="https://x.com/liyue_ai/status/2128466836656459785"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp" alt="Vorschau · Ein 38-Sekunden-Film für ein Open-Source-Porträt-Tool" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Vermögenswerte · Bilder, Musik und Ton
+- Quellmetrik-Snapshot (2026-12-04) · 53 gefällt, 15,658 -Ansichten
+
+Type: Demo | Date: 2026-12-03
 
 ---

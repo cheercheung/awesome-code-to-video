@@ -14,6 +14,10 @@
 | [Create a 3D welding instructional video with clone narration](#case-71) | Tutorial |
 | [Five strength training three-dimensional explanation video](#case-72) | Tutorial |
 | [Excalidraw explainer with synthesized narration](#case-73) | Tutorial |
+| [A radial-engine explainer in Three.js](#case-229) | Demo |
+| [A visual history of light](#case-245) | Demo |
+| [Animated guide to seven Antigravity tools](#case-255) | Demo |
+| [Turing and the Code War](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### Case 8: [One article turned into two animated explainers](https://x.com/koumei_ai5566/status/2108319598735130977) (by [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -138,5 +142,72 @@ Type: Tutorial | Date: 2026-09-07
 - Source metrics snapshot (2026-09-06) · 12 likes, 5,533 views
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### Case 229: [A radial-engine explainer in Three.js](https://x.com/exploraX_/status/2128152511726891075) (by [@exploraX_](https://x.com/exploraX_))
+
+**A 3D explainer moves from an aircraft silhouette to an animated engine cutaway.**
+
+The creator reports that the geometry and animation were generated with Three.js without external assets, and attributes the run to an Opus 5.6 route.
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="Preview · A radial-engine explainer in Three.js" width="520"></a>
+
+- Reported models · Opus 5.6 as reported
+- Stack · Three.js
+- Source metrics snapshot (2026-12-04) · 61 likes, 3,506 views
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### Case 245: [A visual history of light](https://x.com/gippp69/status/2128486818169381361) (by [@gippp69](https://x.com/gippp69))
+
+**A code-produced visual essay uses animated typography and transitions to connect scenes about light.**
+
+The creator describes prompting MiniMax M4 for the film and highlights how the timing and type support the explanation.
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="Preview · A visual history of light" width="520"></a>
+
+- Reported models · MiniMax M4
+- Source metrics snapshot (2026-12-04) · 64 likes, 2,092 views
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### Case 255: [Animated guide to seven Antigravity tools](https://x.com/xueyu1125/status/2128436585158914531) (by [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4 creates a short motion-graphics overview of seven developer tools.**
+
+The creator explicitly credits M4 with code that generates the effects and the video. The artwork cycles through short illustrated cards for each tool.
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="Preview · Animated guide to seven Antigravity tools" width="520"></a>
+
+- Reported models · MiniMax M4
+- Source metrics snapshot (2026-12-04) · 35 likes, 9,766 views
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### Case 260: [Turing and the Code War](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (by [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**A particle portrait opens a seven-scene short documentary about Alan Turing.**
+
+MiniMax says the 64-second documentary was built in code, including the visuals, camera effects, music and sound design.
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="Preview · Turing and the Code War" width="520"></a>
+
+- Reported models · MiniMax M4
+- Assets · Music and sound
+
+[Production source](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

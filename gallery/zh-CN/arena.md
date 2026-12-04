@@ -19,6 +19,11 @@
 | [四码画双模型动画测试](#case-224) | Evaluation |
 | [产品电影简介在Remotion中拍摄两次](#case-225) | Evaluation |
 | [福克斯 SVG 循环比较](#case-226) | Evaluation |
+| [一颗 B300 芯片是怎么做出来的](#case-233) | Evaluation |
+| [日落时的灯塔岛](#case-234) | Evaluation |
+| [三个模型做动态图形对比](#case-246) | Evaluation |
+| [用代码制作废墟中的机器人动画](#case-253) | Evaluation |
+| [三种单文件 HTML 雪景球](#case-254) | Evaluation |
 
 <a id="case-43"></a>
 ### 案例 43: [单个 Three.js 文件在三个模型上测试](https://x.com/AI_Screening/status/2113688082474221830) (作者 [@AI_Screening](https://x.com/AI_Screening))
@@ -232,5 +237,87 @@ Type: Evaluation | Date: 2026-10-16
 - 技术栈 · SVG
 
 Type: Evaluation | Date: 2026-11-24
+
+---
+
+<a id="case-233"></a>
+### 案例 233: [一颗 B300 芯片是怎么做出来的](https://x.com/NFT_Chen/status/2128608828610752568) (作者 [@NFT_Chen](https://x.com/NFT_Chen))
+
+**两个代码生成的解释器以不同的节奏和重点可视化相同的芯片制造主题。**
+
+创建者将两个视频描述为代码生成的，并使用并排编辑来比较两个模型如何解释该过程。
+
+<a href="https://x.com/NFT_Chen/status/2128608828610752568"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp" alt="预览 · 一颗 B300 芯片是怎么做出来的" width="520"></a>
+
+- 报告型号 · MiniMax M4, Fable 5.2
+- 源指标快照 (2026-12-04) · 50 喜欢, 4,662 浏览次数
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-234"></a>
+### 案例 234: [日落时的灯塔岛](https://x.com/atomic_chat_hq/status/2128560602037854438) (作者 [@atomic_chat_hq](https://x.com/atomic_chat_hq))
+
+**两个 Blender 版本的灯塔岛在拍照过程中展示了不同的灯光、水和海岸线处理。**
+
+该平台报告，针对此特定测试，MiniMax M4 的成本为 10.79 美元，Amazon Ergo 的成本为 14.84 美元。
+
+<a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp" alt="预览 · 日落时的灯塔岛" width="520"></a>
+
+- 报告型号 · MiniMax M4, Amazon Ergo
+- 技术栈 · Blender
+- 源指标快照 (2026-12-04) · 224 喜欢, 11,284 浏览次数
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-246"></a>
+### 案例 246: [三个模型做动态图形对比](https://x.com/SUOHA_AI/status/2128480680418144363) (作者 [@SUOHA_AI](https://x.com/SUOHA_AI))
+
+**并排卷轴比较了三个模型的代码生成时间、类型和视觉构成。**
+
+创作者将 MiniMax M4 、 Gemini 4 和 Opus 5.5 作为实验中的模型，并将镜头描述为完全由代码生成。
+
+<a href="https://x.com/SUOHA_AI/status/2128480680418144363"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp" alt="预览 · 三个模型做动态图形对比" width="520"></a>
+
+- 报告型号 · MiniMax M4, Gemini 4, Opus 5.5
+- 源指标快照 (2026-12-04) · 152 喜欢, 29,347 浏览次数
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-253"></a>
+### 案例 253: [用代码制作废墟中的机器人动画](https://x.com/leo114119/status/2128446068585382286) (作者 [@leo114119](https://x.com/leo114119))
+
+**两个编码的动画序列对杂草丛生的废墟中的机器人使用不同的摄像机移动和过渡。**
+
+创建者将 MiniMax M4 与报告的 Fable 5.5 预览进行比较，并注意到所附镜头中的标签错误。
+
+<a href="https://x.com/leo114119/status/2128446068585382286"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp" alt="预览 · 用代码制作废墟中的机器人动画" width="520"></a>
+
+- 报告型号 · MiniMax M4, Fable 5.5 as reported
+- 源指标快照 (2026-12-04) · 42 喜欢, 11,845 浏览次数
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-254"></a>
+### 案例 254: [三种单文件 HTML 雪景球](https://x.com/Kashiko_AIart/status/2128444263742742633) (作者 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**相同的简介变成了三个动画雪球，每个都在单个 HTML 文件中实现。**
+
+创建者对 MiniMax M4 、 Opus 5.5 和 Gemini 4 Neon 进行了比较，并公开了通过 MiniMax 的开发者合作伙伴计划提前访问的信息。
+
+<a href="https://x.com/Kashiko_AIart/status/2128444263742742633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp" alt="预览 · 三种单文件 HTML 雪景球" width="520"></a>
+
+- 报告型号 · MiniMax M4, Opus 5.5, Gemini 4 Neon
+- 技术栈 · HTML
+- 源指标快照 (2026-12-04) · 47 喜欢, 1,701 浏览次数
+
+Type: Evaluation | Date: 2026-12-03
 
 ---

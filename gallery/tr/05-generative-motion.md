@@ -46,6 +46,11 @@
 | [Hareket halindeki bir kaligrafi makinesi](#case-108) | Demo |
 | [Tek dosyalı müzik animasyonu](#case-109) | Demo |
 | [Koşan bir inek animasyon testi](#case-110) | Demo |
+| [Goku tipografiyle çizilmiş](#case-240) | Demo |
+| [İkinci el mağazanın kodlu müzik videosu](#case-247) | Demo |
+| [ASCII ve 3D'de tek maskot](#case-248) | Demo |
+| [Gün batımından yağmura kadar piksel bir şehir](#case-252) | Demo |
+| [24 Güneş Terimi](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### Örnek 18: [nokta baskı tarzı denizanası, deniz feneri, yüzük](https://x.com/kevin_t_ngo/status/2099477219877978289) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -656,5 +661,88 @@ Type: Demo | Date: 2026-11-25
 - Bildirilen modeller · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### Örnek 240: [Goku tipografiyle çizilmiş](https://x.com/chetaslua/status/2128522897891414082) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**Animasyonlu metin, tek bir tipografik kısa metinde karakteri, dağları, ayı ve enerji ışınını oluşturur.**
+
+Yaratıcı, karakter adlarının ve hikaye akışı başlıklarının çizim öğeleri olarak ikiye katlandığını söylüyor ve hem grafikleri hem de sesi koda atfediyor.
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="Önizleme · Goku tipografiyle çizilmiş" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Varlıklar · Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 213 beğeniler, 11,589 görüntülemeler
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### Örnek 247: [İkinci el mağazanın kodlu müzik videosu](https://x.com/RebeccahAdson/status/2128476505743524154) (yazan [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**Giyim illüstrasyonları, etiketleri ve fiyatları, ikinci el bir mağazanın müzik videosunda animasyonlu tipografiye dönüşüyor.**
+
+Yaratıcı bunu bir MiniMax M4 kod-video testi olarak tanımlıyor ve sahneler boyunca tutarlı renk ve harflere işaret ediyor. Müzik üretim yöntemi verilmedi.
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="Önizleme · İkinci el mağazanın kodlu müzik videosu" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Varlıklar · Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 48 beğeniler, 45,100 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### Örnek 248: [ASCII ve 3D'de tek maskot](https://x.com/SaniAiTech/status/2128471303430832192) (yazan [@SaniAiTech](https://x.com/SaniAiTech))
+
+**Kısa bir vitrin, bir maskotun metin tabanlı, çizilmiş ve üç boyutlu versiyonları arasında geçiş yapar.**
+
+İçerik oluşturucu, M4'ün kod odaklı hareket tasarımına sahip olduğunu belirtiyor ve klibi, yüz ifadelerini ve hareketleri stiller arasında karşılaştırmak için kullanıyor.
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="Önizleme · ASCII ve 3D&#x27;de tek maskot" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 101 beğeniler, 10,926 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### Örnek 252: [Gün batımından yağmura kadar piksel bir şehir](https://x.com/KylieHopkinsX/status/2128455596253102454) (yazan [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**Gün batımı, gece trafiği ve yağmur fırtınası boyunca hareket eden sabit piksel sanatlı şehir görünümü.**
+
+Yaratıcı bunu, ekranda arabaların, sokak ışıklarının ve hava durumunun değiştiği, erken erişim MiniMax M4'nin koddan videoya testi olarak tanımlıyor.
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="Önizleme · Gün batımından yağmura kadar piksel bir şehir" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 56 beğeniler, 50,179 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### Örnek 262: [24 Güneş Terimi](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (yazan [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Özel bir oluşturucu, prosedürel manzaraları mürekkep yıkama sahnelerine dönüştürür ve bir parçacık başlığında biter.**
+
+MiniMax, 24 güneş terimi için 3 boyutlu manzaralar oluşturmayı ve oluşturucuda özel ana hatlar, mürekkep sızıntısı ve kağıt dokusu kullanmayı anlatıyor.
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="Önizleme · 24 Güneş Terimi" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+
+[Yapım kaynağı](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

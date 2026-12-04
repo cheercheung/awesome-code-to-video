@@ -35,6 +35,8 @@
 | [Crie um vídeo introdutório de 30 a 60 segundos para AdCar TV](#case-68) | Demo |
 | [Crie anúncios de e-books 3D para livros J-POP 3.0](#case-69) | Demo |
 | [Curta-metragem de celebração de lançamento com tema espacial de 24 segundos](#case-70) | Demo |
+| [Um ponto de interface renderizado por código](#case-256) | Demo |
+| [Filme da marca MiniMax M4](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### Caso 1: [Remotion Vídeo de marketing da marca](https://x.com/bridgemindai/status/2095963477542056143) (por [@bridgemindai](https://x.com/bridgemindai))
@@ -487,5 +489,39 @@ O autor criou um vídeo de celebração do universo de 24 segundos em torno do l
 - Fonte Métrique snapshot (2026-09-06) · 11 Gosto de, 1,055 Visão
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### Caso 256: [Um ponto de interface renderizado por código](https://x.com/cfenghub/status/2128414688421847412) (por [@cfenghub](https://x.com/cfenghub))
+
+**Um pequeno rolo promocional usa componentes animados e movimento de câmera para apresentar uma interface azul.**
+
+O autor credita a MiniMax M4 a escrita do código e a organização dos cortes e do movimento da câmera.
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="Prévia · Um ponto de interface renderizado por código" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Fonte Métrique snapshot (2026-12-04) · 113 Gosto de, 16,572 Visão
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### Caso 261: [Filme da marca MiniMax M4](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (por [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Oito cenas codificadas cortadas para a trilha sonora do filme oficial de trinta segundos da marca.**
+
+MiniMax descreve a renderização das cenas quadro a quadro e a aplicação de efeitos personalizados de granulação de filme, brilho e vazamento de luz.
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="Prévia · Filme da marca MiniMax M4" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Ativos · Música e som
+
+[Fonte de produção](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

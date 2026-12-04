@@ -8,6 +8,7 @@
 | --- | --- |
 | [세 가지 저장소 기능에 대한 시각적 변경 로그](#case-6) | Demo |
 | [모션 플레이버 스킬을 사용하여 Atomik Growth 출시 영상 제작](#case-7) | Demo |
+| [오픈 소스 인물 사진 도구를 위한 38초 필름](#case-249) | Demo |
 
 <a id="case-6"></a>
 ### 사례 6: [세 가지 저장소 기능에 대한 시각적 변경 로그](https://x.com/nateparrott/status/2108331084660592900) (작성자 [@nateparrott](https://x.com/nateparrott))
@@ -45,5 +46,22 @@ Astra는 HyperFrames 및 Remotion 워크플로에서 작성자의 모션 플레�
 - 소스 측정항목 스냅샷 (2026-09-08) · 59 가 좋아요, 4,566 조회수
 
 Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-249"></a>
+### 사례 249: [오픈 소스 인물 사진 도구를 위한 38초 필름](https://x.com/liyue_ai/status/2128466836656459785) (작성자 [@liyue_ai](https://x.com/liyue_ai))
+
+**코딩된 출시 영화는 편집, 키네틱 텍스트, 저장소 이미지 및 입력된 설치 명령을 사용합니다.**
+
+저자는 M4가 유형과 전환에 애니메이션을 적용하고 저장소에서 6개의 예제 이미지를 그렸으며 복사 편집 후 다시 렌더링할 수 있었다고 말합니다.
+
+<a href="https://x.com/liyue_ai/status/2128466836656459785"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp" alt="미리보기 · 오픈 소스 인물 사진 도구를 위한 38초 필름" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 자산 · 이미지, 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 53 가 좋아요, 15,658 조회수
+
+Type: Demo | Date: 2026-12-03
 
 ---

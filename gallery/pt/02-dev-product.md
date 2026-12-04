@@ -8,6 +8,7 @@
 | --- | --- |
 | [Changelog visual para três recursos de repositório](#case-6) | Demo |
 | [Use a habilidade de sabor de movimento para criar o vídeo de lançamento do Atomik Growth](#case-7) | Demo |
+| [Um filme de 38 segundos para uma ferramenta de retrato de código aberto](#case-249) | Demo |
 
 <a id="case-6"></a>
 ### Caso 6: [Changelog visual para três recursos de repositório](https://x.com/nateparrott/status/2108331084660592900) (por [@nateparrott](https://x.com/nateparrott))
@@ -45,5 +46,22 @@ O Astra foi gerado com a habilidade de sabor de movimento do autor nos fluxos de
 - Fonte Métrique snapshot (2026-09-08) · 59 Gosto de, 4,566 Visão
 
 Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-249"></a>
+### Caso 249: [Um filme de 38 segundos para uma ferramenta de retrato de código aberto](https://x.com/liyue_ai/status/2128466836656459785) (por [@liyue_ai](https://x.com/liyue_ai))
+
+**Um filme de lançamento codificado usa redação, texto cinético, imagens de repositório e um comando de instalação digitado.**
+
+O autor diz que M4 animou o tipo e as transições, baseou-se em seis imagens de exemplo do repositório e pode renderizar novamente após edições de cópia.
+
+<a href="https://x.com/liyue_ai/status/2128466836656459785"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp" alt="Prévia · Um filme de 38 segundos para uma ferramenta de retrato de código aberto" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Ativos · Imagens, Música e som
+- Fonte Métrique snapshot (2026-12-04) · 53 Gosto de, 15,658 Visão
+
+Type: Demo | Date: 2026-12-03
 
 ---

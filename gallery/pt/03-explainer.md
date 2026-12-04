@@ -14,6 +14,10 @@
 | [Crie um vídeo instrutivo de soldagem 3D com narração clonada](#case-71) | Tutorial |
 | [Vídeo explicativo tridimensional de cinco treinamentos de força](#case-72) | Tutorial |
 | [Excalidraw com narração sintetizada](#case-73) | Tutorial |
+| [Um explicador de motor radial em Three.js](#case-229) | Demo |
+| [Uma história visual da luz](#case-245) | Demo |
+| [Guia animado para sete ferramentas Antigravity](#case-255) | Demo |
+| [Turing e a Guerra dos Códigos](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### Caso 8: [Um artigo se transformou em dois explicadores animados](https://x.com/koumei_ai5566/status/2108319598735130977) (por [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -138,5 +142,72 @@ Type: Tutorial | Date: 2026-09-07
 - Fonte Métrique snapshot (2026-09-06) · 12 Gosto de, 5,533 Visão
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### Caso 229: [Um explicador de motor radial em Three.js](https://x.com/exploraX_/status/2128152511726891075) (por [@exploraX_](https://x.com/exploraX_))
+
+**Um explicador 3D passa da silhueta de uma aeronave para um corte animado do motor.**
+
+O criador relata que a geometria e a animação foram geradas com Three.js sem recursos externos e atribui a execução a uma rota Opus 5.6.
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="Prévia · Um explicador de motor radial em Three.js" width="520"></a>
+
+- Modelos relatados · Opus 5.6 as reported
+- Ferramentas · Three.js
+- Fonte Métrique snapshot (2026-12-04) · 61 Gosto de, 3,506 Visão
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### Caso 245: [Uma história visual da luz](https://x.com/gippp69/status/2128486818169381361) (por [@gippp69](https://x.com/gippp69))
+
+**Um ensaio visual produzido em código usa tipografia animada e transições para conectar cenas sobre luz.**
+
+O criador descreve a solicitação de MiniMax M4 para o filme e destaca como o tempo e o tipo apoiam a explicação.
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="Prévia · Uma história visual da luz" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Fonte Métrique snapshot (2026-12-04) · 64 Gosto de, 2,092 Visão
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### Caso 255: [Guia animado para sete ferramentas Antigravity](https://x.com/xueyu1125/status/2128436585158914531) (por [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4 cria uma breve visão geral de gráficos em movimento de sete ferramentas de desenvolvedor.**
+
+O criador credita explicitamente a M4 o código que gera os efeitos e o vídeo. A arte percorre pequenos cartões ilustrados para cada ferramenta.
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="Prévia · Guia animado para sete ferramentas Antigravity" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Fonte Métrique snapshot (2026-12-04) · 35 Gosto de, 9,766 Visão
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### Caso 260: [Turing e a Guerra dos Códigos](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (por [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Um retrato de partículas abre um pequeno documentário de sete cenas sobre Alan Turing.**
+
+MiniMax diz que o documentário de 64 segundos foi construído em código, incluindo recursos visuais, efeitos de câmera, música e design de som.
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="Prévia · Turing e a Guerra dos Códigos" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Ativos · Música e som
+
+[Fonte de produção](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

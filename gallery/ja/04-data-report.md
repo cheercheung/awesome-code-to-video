@@ -13,6 +13,7 @@
 | [映画ジャンルの動きの世紀](#case-17) | Demo |
 | [協奏曲のスコアからアニメーション化されたランタン](#case-74) | Demo |
 | [ディレクト3D12のキッチンシーン](#case-75) | Demo |
+| [1秒でわかるインターネット](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### ケース 13: [LilyPond ソナタに同期した記譜法](https://x.com/imjustnewatai/status/2119919644836347926) (投稿者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - ソースメトリクスのスナップショット (2026-09-10) · 17 の「いいね！」, 924 再生数
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### ケース 259: [1秒でわかるインターネット](https://x.com/zeng_wt/status/2128336399099187504) (投稿者 [@zeng_wt](https://x.com/zeng_wt))
+
+**長いデータ フィルムでは、コード化されたビジュアルを使用して、1 秒間に収まるオンライン アクティビティの量を示しています。**
+
+制作者は、M4 が 2 分 22 秒の映画をコーディング、レンダリング、スコア付けしたと述べています。データの主張は公開された例に属します。
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="プレビュー · 1秒でわかるインターネット" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- アセット · 音楽とサウンド
+- ソースメトリクスのスナップショット (2026-12-04) · 48 の「いいね！」, 4,003 再生数
+
+**プロンプト:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[プロンプト](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

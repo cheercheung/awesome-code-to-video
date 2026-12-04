@@ -53,6 +53,22 @@
 | [Patlatılmış mekanik saat animasyonu](#case-173) | Demo |
 | [Buzlu dağ manzarası](#case-174) | Demo |
 | [Saatin içindeki minyatür dünya](#case-175) | Demo |
+| [Bir Cybertruck çekimi iki şekilde görüntülendi](#case-230) | Demo |
+| [Antik Roma kodlanarak yeniden inşa edildi](#case-231) | Evaluation |
+| [Koşan bir Noel Baba'nın Blender'de animasyonu](#case-232) | Demo |
+| [Three.js'de güneşli bir minyatür köy](#case-237) | Demo |
+| [Tac Mahal'de sekiz ışık değişikliği](#case-239) | Demo |
+| [Bir HTML dosyasında canlandırılan bir kış parkı](#case-241) | Demo |
+| [Three.js'de kollu espresso makinesi](#case-242) | Demo |
+| [Minyatür bir Paris'te bir gün](#case-243) | Demo |
+| [Bir kalenin Blender izlenecek yolu](#case-244) | Demo |
+| [Döngülü pirinç mermer makinesi](#case-250) | Demo |
+| [Dünya'dan Özgürlük Anıtı'na Yakınlaştırma](#case-257) | Demo |
+| [Azuchi Kalesi'ne hareketli bir ziyaret](#case-258) | Demo |
+| [Blender'de parçalara ayrılmış bir robot köpek](#case-263) | Demo |
+| [Blender'de hareket eden bir Grinch modeli](#case-264) | Demo |
+| [Döngüsel bir Blender kılıç pozu](#case-265) | Demo |
+| [St Paul Katedrali'nin İçinde](#case-266) | Demo |
 
 <a id="case-28"></a>
 ### Örnek 28: [Pixel CAD, patlamış bir film haline geldi](https://x.com/sundarpichai/status/2110059840957768027) (yazan [@sundarpichai](https://x.com/sundarpichai))
@@ -810,5 +826,301 @@ Type: Demo | Date: 2026-11-24
 - Bildirilen modeller · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-230"></a>
+### Örnek 230: [Bir Cybertruck çekimi iki şekilde görüntülendi](https://x.com/shmopixbzn/status/2127899042420240466) (yazan [@shmopixbzn](https://x.com/shmopixbzn))
+
+**Tek bir referans fotoğraf, Three.js ve Blender'deki otomotiv sekanslarıyla eşleşen sürücüleri çalıştırır.**
+
+Yaratıcı, gövde panellerinden tekerleklere ve görsel görünüme kadar her iki versiyonun da kodla yazıldığını söylüyor. Referans fotoğrafa dönülerek karşılaştırma sonlandırılır.
+
+<a href="https://x.com/shmopixbzn/status/2127899042420240466"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0684-1-d44576925887635b.webp" alt="Önizleme · Bir Cybertruck çekimi iki şekilde görüntülendi" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 as reported
+- Araçlar · Three.js, Blender
+- Varlıklar · Görseller
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 54 beğeniler, 5,255 görüntülemeler
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-231"></a>
+### Örnek 231: [Antik Roma kodlanarak yeniden inşa edildi](https://x.com/JamesMalsawm/status/2127591011463377100) (yazan [@JamesMalsawm](https://x.com/JamesMalsawm))
+
+**Düzenlenmiş bir karşılaştırma, antik Roma'nın sokakları ve Kolezyum'undaki iki sanal kamerayı izliyor.**
+
+Yaratıcı, mevcut bir tarihi 3 boyutlu rekonstrüksiyonu referans olarak tanımlıyor ve kodlanmış sahnenin Claude'a ait olduğunu belirtiyor. Gönderi, karşılaştırılan sistemleri Opus 5.6 rotası ve Gemini 4 Neon olarak tanımlıyor.
+
+<a href="https://x.com/JamesMalsawm/status/2127591011463377100"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0685-1-06150ff5c77b891c.webp" alt="Önizleme · Antik Roma kodlanarak yeniden inşa edildi" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 as reported, Gemini 4 Neon
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 38 beğeniler, 2,891 görüntülemeler
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-232"></a>
+### Örnek 232: [Koşan bir Noel Baba'nın Blender'de animasyonu](https://x.com/0xRhinoX/status/2127816264097636454) (yazan [@0xRhinoX](https://x.com/0xRhinoX))
+
+**Blender karşılaştırması, istemde yapılan değişikliklerin Noel Baba modelini ve çalışan animasyonunu nasıl etkilediğini gösterir.**
+
+Yaratıcı, yinelemelerde aynı modelin, referans görselin ve Blender kurulumunun kullanıldığını söylüyor. Video, erken ve geliştirilmiş sonuçları karşılaştırıyor.
+
+<a href="https://x.com/0xRhinoX/status/2127816264097636454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0686-1-0e946776ea2a0469.webp" alt="Önizleme · Koşan bir Noel Baba&#x27;nın Blender&#x27;de animasyonu" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 as reported
+- Araçlar · Blender
+- Varlıklar · Görseller
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 2,456 beğeniler, 435,479 görüntülemeler
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-237"></a>
+### Örnek 237: [Three.js'de güneşli bir minyatür köy](https://x.com/Haleeeemahh/status/2128536188164190557) (yazan [@Haleeeemahh](https://x.com/Haleeeemahh))
+
+**Sürekli bir kamera geçişi izleyicileri kanalları, köprüleri ve avluları olan minyatür bir köye götürüyor.**
+
+Yaratıcı, erken erişim MiniMax M4 çalışmasının becerilere sahip olduğunu ve Three.js'nin sahneyi ve raporları tek bir komut kullanarak oluşturduğunu belirtir.
+
+<a href="https://x.com/Haleeeemahh/status/2128536188164190557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0691-1-916b16c2f32b390f.webp" alt="Önizleme · Three.js&#x27;de güneşli bir minyatür köy" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 90 beğeniler, 6,282 görüntülemeler
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-239"></a>
+### Örnek 239: [Tac Mahal'de sekiz ışık değişikliği](https://x.com/senn_official/status/2128530709530947930) (yazan [@senn_official](https://x.com/senn_official))
+
+**Tarayıcı tarafından oluşturulan bir sekans, aynı sahneyi alacakaranlıkta, akşam karanlığında, şafakta ve muson sırasında gösteriyor.**
+
+Yaratıcı sahneyi MiniMax M4 ile oluşturdu ve sekiz aydınlatma durumunu oynatabilen bir animasyon yayınladı.
+
+<a href="https://x.com/senn_official/status/2128530709530947930"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0693-1-5e3a8a32668bf1aa.webp" alt="Önizleme · Tac Mahal&#x27;de sekiz ışık değişikliği" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 32 beğeniler, 3,895 görüntülemeler
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-241"></a>
+### Örnek 241: [Bir HTML dosyasında canlandırılan bir kış parkı](https://x.com/karankendre/status/2128520153822626280) (yazan [@karankendre](https://x.com/karankendre))
+
+**Kodu, animasyonlu patenciler, dumanı tüten bacalar ve kar yağışıyla minyatür bir kış köyü yaratır.**
+
+Yaratıcı, M4'ün sahneyi içe aktarılan 3D modeller olmadan tek bir HTML dosyasında oluşturduğunu bildiriyor. Yaratıcı, dekorasyonlar ekledi ve kamera yolunu yazdı.
+
+<a href="https://x.com/karankendre/status/2128520153822626280"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0695-1-43cfe4b2720f19f4.webp" alt="Önizleme · Bir HTML dosyasında canlandırılan bir kış parkı" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · HTML
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 199 beğeniler, 9,641 görüntülemeler
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-242"></a>
+### Örnek 242: [Three.js'de kollu espresso makinesi](https://x.com/HarshithLucky3/status/2128507673067061697) (yazan [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Espresso makinesi, kolları ve demleme alanı arasında hareket eden kısa bir animasyonlu sunum.**
+
+Yazar, açık çerçeveli makineyi Three.js'de MiniMax M4 Yüksek ile ve harici varlık olmadan oluşturduğunu bildiriyor.
+
+<a href="https://x.com/HarshithLucky3/status/2128507673067061697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0696-1-7146f76b209a8d1d.webp" alt="Önizleme · Three.js&#x27;de kollu espresso makinesi" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 31 beğeniler, 1,223 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-243"></a>
+### Örnek 243: [Minyatür bir Paris'te bir gün](https://x.com/karankendre/status/2128505025920201005) (yazan [@karankendre](https://x.com/karankendre))
+
+**Güneş ışığı, trafik ve bina ışıklarındaki yazılı değişiklikler şehri tüm gün boyunca taşıyor.**
+
+Yazar, binaların ve köprülerin, içe aktarılan varlıklar ve krediler olmadan, kameranın kendi çalışmalarına aktarılmadan kodla oluşturulduğunu söylüyor.
+
+<a href="https://x.com/karankendre/status/2128505025920201005"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0697-1-2b24deb0cef66b91.webp" alt="Önizleme · Minyatür bir Paris&#x27;te bir gün" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 193 beğeniler, 11,922 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-244"></a>
+### Örnek 244: [Bir kalenin Blender izlenecek yolu](https://x.com/SPAC89/status/2128487573987168334) (yazan [@SPAC89](https://x.com/SPAC89))
+
+**Kamera kalenin avlusunda ve iç kısmında dolaşıyor.**
+
+Yazar, Blender'yi sahne oluşturma ortamı ve MiniMax M4'yi model olarak tanımlar. Ek, sahneyi birden fazla hareketli görünümde gösterir.
+
+<a href="https://x.com/SPAC89/status/2128487573987168334"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0698-1-484fb4f176fe31f9.webp" alt="Önizleme · Bir kalenin Blender izlenecek yolu" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · Blender
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 63 beğeniler, 4,931 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-250"></a>
+### Örnek 250: [Döngülü pirinç mermer makinesi](https://x.com/HarshithLucky3/status/2128466175260848288) (yazan [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Three.js, kinetik pirinç makinesini ve mermerlerini sürekli bir döngüde hareket ettirir.**
+
+Yazar, Three.js'yi tanımlıyor ve makinenin harici varlıklar olmadan üretildiğini söylüyor. Gönderideki diğer iki eklentide bir helikopter ve bir araba sergileniyor.
+
+<a href="https://x.com/HarshithLucky3/status/2128466175260848288/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0704-1-332c0a0eb71c48a0.webp" alt="Önizleme · Döngülü pirinç mermer makinesi" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 73 beğeniler, 5,132 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-257"></a>
+### Örnek 257: [Dünya'dan Özgürlük Anıtı'na Yakınlaştırma](https://x.com/analogalok/status/2128403657976905948) (yazan [@analogalok](https://x.com/analogalok))
+
+**Bir HTML dosyası, yörünge ölçeğinden Özgürlük Heykeli'ne kadar uzun bir kamera hareketini sahneliyor.**
+
+Yaratıcı, M4'ün görünümü genel coğrafi verilerle ve basitleştirilmiş bir harici heykel taramasıyla oluşturduğunu söylüyor. Gönderi, sahne montajını ve işlenmiş kamera iş akışını M4'e atfediyor.
+
+<a href="https://x.com/analogalok/status/2128403657976905948"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0711-1-95bee030d1f0dc46.webp" alt="Önizleme · Dünya&#x27;dan Özgürlük Anıtı&#x27;na Yakınlaştırma" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · HTML
+- Varlıklar · Görseller
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 52 beğeniler, 13,650 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-258"></a>
+### Örnek 258: [Azuchi Kalesi'ne hareketli bir ziyaret](https://x.com/takamasa045/status/2128341357534351816) (yazan [@takamasa045](https://x.com/takamasa045))
+
+**Bir Three.js sekansı, çatının kalkmasıyla kale kasabasından iç mekan görünümüne doğru ilerliyor.**
+
+Yaratıcı, sahneyi erken erişim MiniMax M4 ile HTML ve Three.js'de oluşturdu ve bir miktar görüntü oluşturma titremesi bildirdi.
+
+<a href="https://x.com/takamasa045/status/2128341357534351816"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0712-1-359e9e7993f5e2a8.webp" alt="Önizleme · Azuchi Kalesi&#x27;ne hareketli bir ziyaret" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · HTML, Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 59 beğeniler, 6,485 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-263"></a>
+### Örnek 263: [Blender'de parçalara ayrılmış bir robot köpek](https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4) (yazan [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Kodlanmış bir CAD montajı, Blender'de bir sökme ve takma animasyonuna dönüşür.**
+
+MiniMax, parçaları programlı olarak oluşturduğunu, montajı Blender'ye aktardığını ve sekans boyunca parçalara animasyon uyguladığını söylüyor.
+
+<a href="https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0717-1-10249388a8aef3e1.webp" alt="Önizleme · Blender&#x27;de parçalara ayrılmış bir robot köpek" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · CAD, Blender
+
+[Yapım kaynağı](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-264"></a>
+### Örnek 264: [Blender'de hareket eden bir Grinch modeli](https://x.com/0xRhinoX/status/2128185841763651863) (yazan [@0xRhinoX](https://x.com/0xRhinoX))
+
+**İki hızlı yineleme Grinch'in siluetini, yüz ayrıntılarını ve hareketini değiştirir.**
+
+Yaratıcı, referans ve Blender kurulumunun çalıştırmalar boyunca sabit kaldığını söylüyor. Karşılaştırma, daha sonraki animasyonlu karakterin yanındaki ilk geçişi gösterir.
+
+<a href="https://x.com/0xRhinoX/status/2128185841763651863"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0718-1-4fdfa624ce480529.webp" alt="Önizleme · Blender&#x27;de hareket eden bir Grinch modeli" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 as reported
+- Araçlar · Blender
+- Varlıklar · Görseller
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 55 beğeniler, 11,422 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-265"></a>
+### Örnek 265: [Döngüsel bir Blender kılıç pozu](https://x.com/0xOrionVega/status/2127839045715923159) (yazan [@0xOrionVega](https://x.com/0xOrionVega))
+
+**İki istemli karşılaştırma, kısa bir karakter animasyonuyla sona erer ve bu animasyon, referans pozundan çıkıp tekrar ona döner.**
+
+Yaratıcı, son Blender istemini bir yanıtta yayınladı. Aşamalı modellemeyi belirtir ve işlenmiş bir döngü ister. Model ilişkilendirmesi gönderiden gelir.
+
+<a href="https://x.com/0xOrionVega/status/2127839045715923159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0719-1-81031253282bf17c.webp" alt="Önizleme · Döngüsel bir Blender kılıç pozu" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 as reported
+- Araçlar · Blender
+- Varlıklar · Görseller
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 119 beğeniler, 42,095 görüntülemeler
+
+**İstem:**
+
+```
+在 Blender 里根据参考图制作这个动漫女剑士，尽量和参考图一致。
+
+比例：动漫风格，纤细，大约 7 头身，腿长。
+脸：柔和的动漫脸，大眼睛，虹膜有层次和高光，小鼻子，淡淡的腮红。不要娃娃脸，保留参考图里的表情。
+头发：橙色长发到腰，一侧编辫子，刘海盖住额头，用一缕一缕分开的发束做，方便动起来。
+服装：白红配色的骑士制服，黑色镶边，短百褶裙，红色腰带，白手套，红色过膝长靴，带白色和黑色护甲片。
+剑：细长的银色细剑，护手简单。
+姿势：正在挥剑，重心在一条腿上，另一条腿抬膝，剑横在身前，头发向后飞。
+
+分阶段做：先粗模，再填充，再细节（脸、发束、衣服褶皱），最后用柔和的卡通着色上色。每个阶段结束后和参考图对比，不一样的地方就改。棚拍灯光，深灰背景，地面上有柔和的影子。然后做她离开这个姿势再回到这个姿势的动画，渲染成循环。
+```
+
+[İstem](../../prompts/ctv-0719.md)
+
+[Yapım kaynağı](https://x.com/0xOrionVega/status/2127839050681766055)
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-266"></a>
+### Örnek 266: [St Paul Katedrali'nin İçinde](https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4) (yazan [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Blender senaryoları, katedrali çizimlerden yeniden inşa ediyor ve hareketli bir iç mekan görünümü yaratıyor.**
+
+MiniMax, prosedürel kemerleri ve bağlantı parçalarını gerçek 3D taramalarla birleştirmeyi açıklar. Resmi klip, modelleme aşamasını ve ardından işlenmiş iç mekanı gösteriyor.
+
+<a href="https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0720-1-ab9cc060a4e2bc7a.webp" alt="Önizleme · St Paul Katedrali&#x27;nin İçinde" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · Blender
+- Varlıklar · Görseller
+
+[Yapım kaynağı](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

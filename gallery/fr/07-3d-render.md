@@ -53,6 +53,22 @@
 | [Animation éclatée d'une montre mécanique](#case-173) | Demo |
 | [Scène de montagne glacée](#case-174) | Demo |
 | [Un monde miniature dans une montre](#case-175) | Demo |
+| [Une photo du Cybertruck rendue de deux manières](#case-230) | Demo |
+| [Rome antique reconstruite en code](#case-231) | Evaluation |
+| [Un Père Noël courant animé dans Blender](#case-232) | Demo |
+| [Un village miniature ensoleillé dans Three.js](#case-237) | Demo |
+| [Huit changements de lumière au Taj Mahal](#case-239) | Demo |
+| [Un parc hivernal animé dans un fichier HTML](#case-241) | Demo |
+| [Une machine à expresso à levier en Three.js](#case-242) | Demo |
+| [Une journée au dessus d'un Paris miniature](#case-243) | Demo |
+| [Une solution Blender d'un château](#case-244) | Demo |
+| [Une machine à marbre en laiton en boucle](#case-250) | Demo |
+| [Zoom de la Terre à la Statue de la Liberté](#case-257) | Demo |
+| [Une visite animée du château d'Azuchi](#case-258) | Demo |
+| [Un chien robot démonté dans Blender](#case-263) | Demo |
+| [Un modèle Grinch qui se déplace en Blender](#case-264) | Demo |
+| [Une pose d'épée en boucle Blender](#case-265) | Demo |
+| [À l'intérieur de la cathédrale Saint-Paul](#case-266) | Demo |
 
 <a id="case-28"></a>
 ### Cas 28: [Le Pixel CAD est devenu un film explosif](https://x.com/sundarpichai/status/2110059840957768027) (par [@sundarpichai](https://x.com/sundarpichai))
@@ -814,5 +830,301 @@ Type: Demo | Date: 2026-11-24
 - Modèles signalés · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-230"></a>
+### Cas 230: [Une photo du Cybertruck rendue de deux manières](https://x.com/shmopixbzn/status/2127899042420240466) (par [@shmopixbzn](https://x.com/shmopixbzn))
+
+**Une seule photographie de référence pilote les séquences automobiles correspondantes dans Three.js et Blender.**
+
+Le créateur affirme que les deux versions ont été écrites en code, depuis les panneaux de carrosserie et les roues jusqu'à la révélation visuelle. La comparaison se termine en revenant à la photographie de référence.
+
+<a href="https://x.com/shmopixbzn/status/2127899042420240466"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0684-1-d44576925887635b.webp" alt="Aperçu · Une photo du Cybertruck rendue de deux manières" width="520"></a>
+
+- Modèles signalés · Opus 5.6 as reported
+- Outils · Three.js, Blender
+- Actifs · Images
+- Instantané des métriques sources (2026-12-04) · 54 aime, 5,255 vues
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-231"></a>
+### Cas 231: [Rome antique reconstruite en code](https://x.com/JamesMalsawm/status/2127591011463377100) (par [@JamesMalsawm](https://x.com/JamesMalsawm))
+
+**Une comparaison éditée suit deux caméras virtuelles dans les rues et le Colisée de la Rome antique.**
+
+Le créateur décrit une reconstruction historique 3D existante comme référence et attribue à Claude la scène codée. Le message identifie les systèmes comparés comme étant un itinéraire Opus 5.6 et un Gemini 4 Neon.
+
+<a href="https://x.com/JamesMalsawm/status/2127591011463377100"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0685-1-06150ff5c77b891c.webp" alt="Aperçu · Rome antique reconstruite en code" width="520"></a>
+
+- Modèles signalés · Opus 5.6 as reported, Gemini 4 Neon
+- Instantané des métriques sources (2026-12-04) · 38 aime, 2,891 vues
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-232"></a>
+### Cas 232: [Un Père Noël courant animé dans Blender](https://x.com/0xRhinoX/status/2127816264097636454) (par [@0xRhinoX](https://x.com/0xRhinoX))
+
+**La comparaison Blender montre comment les modifications apportées à l'invite affectent un modèle du Père Noël et son animation en cours d'exécution.**
+
+Le créateur affirme que le même modèle, l'image de référence et la configuration Blender ont été utilisés à travers les itérations. La vidéo met en contraste les résultats précoces et raffinés.
+
+<a href="https://x.com/0xRhinoX/status/2127816264097636454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0686-1-0e946776ea2a0469.webp" alt="Aperçu · Un Père Noël courant animé dans Blender" width="520"></a>
+
+- Modèles signalés · Opus 5.6 as reported
+- Outils · Blender
+- Actifs · Images
+- Instantané des métriques sources (2026-12-04) · 2,456 aime, 435,479 vues
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-237"></a>
+### Cas 237: [Un village miniature ensoleillé dans Three.js](https://x.com/Haleeeemahh/status/2128536188164190557) (par [@Haleeeemahh](https://x.com/Haleeeemahh))
+
+**Un passage de caméra continu emmène les spectateurs à travers un village miniature avec des canaux, des ponts et des cours.**
+
+Le créateur attribue une exécution MiniMax M4 à accès anticipé avec des compétences et Three.js pour la construction de la scène et des rapports à l'aide d'une seule invite.
+
+<a href="https://x.com/Haleeeemahh/status/2128536188164190557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0691-1-916b16c2f32b390f.webp" alt="Aperçu · Un village miniature ensoleillé dans Three.js" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · Three.js
+- Instantané des métriques sources (2026-12-04) · 90 aime, 6,282 vues
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-239"></a>
+### Cas 239: [Huit changements de lumière au Taj Mahal](https://x.com/senn_official/status/2128530709530947930) (par [@senn_official](https://x.com/senn_official))
+
+**Une séquence rendue par navigateur montre la même scène au crépuscule, à la tombée de la nuit, à l'aube et pendant une mousson.**
+
+Le créateur a construit la scène avec MiniMax M4 et a publié une animation pouvant jouer dans les huit états d'éclairage.
+
+<a href="https://x.com/senn_official/status/2128530709530947930"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0693-1-5e3a8a32668bf1aa.webp" alt="Aperçu · Huit changements de lumière au Taj Mahal" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Instantané des métriques sources (2026-12-04) · 32 aime, 3,895 vues
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-241"></a>
+### Cas 241: [Un parc hivernal animé dans un fichier HTML](https://x.com/karankendre/status/2128520153822626280) (par [@karankendre](https://x.com/karankendre))
+
+**Code crée un village d'hiver miniature avec des patineurs animés, des cheminées fumantes et des chutes de neige.**
+
+Le créateur rapporte que M4 a construit la scène dans un seul fichier HTML sans modèles 3D importés. Le créateur a ajouté des décorations et écrit le chemin de la caméra.
+
+<a href="https://x.com/karankendre/status/2128520153822626280"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0695-1-43cfe4b2720f19f4.webp" alt="Aperçu · Un parc hivernal animé dans un fichier HTML" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · HTML
+- Instantané des métriques sources (2026-12-04) · 199 aime, 9,641 vues
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-242"></a>
+### Cas 242: [Une machine à expresso à levier en Three.js](https://x.com/HarshithLucky3/status/2128507673067061697) (par [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Une courte présentation animée se déroule entre la machine à expresso, ses leviers et la zone d'infusion.**
+
+L'auteur rapporte avoir construit la machine à cadre ouvert dans Three.js avec MiniMax M4 High et sans ressources externes.
+
+<a href="https://x.com/HarshithLucky3/status/2128507673067061697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0696-1-7146f76b209a8d1d.webp" alt="Aperçu · Une machine à expresso à levier en Three.js" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · Three.js
+- Instantané des métriques sources (2026-12-04) · 31 aime, 1,223 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-243"></a>
+### Cas 243: [Une journée au dessus d'un Paris miniature](https://x.com/karankendre/status/2128505025920201005) (par [@karankendre](https://x.com/karankendre))
+
+**Les changements scénarisés de la lumière du soleil, des feux de circulation et des bâtiments guident la ville tout au long d'une journée entière.**
+
+L'auteur affirme que les bâtiments et les ponts ont été générés dans le code sans ressources importées et attribue les mouvements de la caméra à leur propre travail.
+
+<a href="https://x.com/karankendre/status/2128505025920201005"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0697-1-2b24deb0cef66b91.webp" alt="Aperçu · Une journée au dessus d&#x27;un Paris miniature" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Instantané des métriques sources (2026-12-04) · 193 aime, 11,922 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-244"></a>
+### Cas 244: [Une solution Blender d'un château](https://x.com/SPAC89/status/2128487573987168334) (par [@SPAC89](https://x.com/SPAC89))
+
+**La caméra traverse la cour et l'intérieur d'un château.**
+
+L'auteur identifie Blender comme environnement de création de scène et MiniMax M4 comme modèle. La pièce jointe montre la scène sur plusieurs vues animées.
+
+<a href="https://x.com/SPAC89/status/2128487573987168334"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0698-1-484fb4f176fe31f9.webp" alt="Aperçu · Une solution Blender d&#x27;un château" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · Blender
+- Instantané des métriques sources (2026-12-04) · 63 aime, 4,931 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-250"></a>
+### Cas 250: [Une machine à marbre en laiton en boucle](https://x.com/HarshithLucky3/status/2128466175260848288) (par [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Three.js maintient une machine cinétique en laiton et ses billes en mouvement dans une boucle continue.**
+
+L'auteur identifie Three.js et affirme que la machine a été construite sans ressources externes. Les deux autres pièces jointes du message présentent un hélicoptère et une voiture.
+
+<a href="https://x.com/HarshithLucky3/status/2128466175260848288/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0704-1-332c0a0eb71c48a0.webp" alt="Aperçu · Une machine à marbre en laiton en boucle" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · Three.js
+- Instantané des métriques sources (2026-12-04) · 73 aime, 5,132 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-257"></a>
+### Cas 257: [Zoom de la Terre à la Statue de la Liberté](https://x.com/analogalok/status/2128403657976905948) (par [@analogalok](https://x.com/analogalok))
+
+**Un fichier HTML met en scène un long mouvement de caméra depuis l'échelle orbitale jusqu'à la Statue de la Liberté.**
+
+Le créateur dit que M4 a construit la vue avec des données géospatiales publiques et un scan externe simplifié de la statue. L'article attribue l'assemblage de la scène et le flux de travail de la caméra rendue à M4.
+
+<a href="https://x.com/analogalok/status/2128403657976905948"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0711-1-95bee030d1f0dc46.webp" alt="Aperçu · Zoom de la Terre à la Statue de la Liberté" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · HTML
+- Actifs · Images
+- Instantané des métriques sources (2026-12-04) · 52 aime, 13,650 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-258"></a>
+### Cas 258: [Une visite animée du château d'Azuchi](https://x.com/takamasa045/status/2128341357534351816) (par [@takamasa045](https://x.com/takamasa045))
+
+**Une séquence Three.js passe d'une ville-château à une révélation intérieure alors que le toit se soulève.**
+
+Le créateur a construit la scène dans HTML et Three.js avec MiniMax M4 à accès anticipé et signale un scintillement du rendu.
+
+<a href="https://x.com/takamasa045/status/2128341357534351816"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0712-1-359e9e7993f5e2a8.webp" alt="Aperçu · Une visite animée du château d&#x27;Azuchi" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · HTML, Three.js
+- Instantané des métriques sources (2026-12-04) · 59 aime, 6,485 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-263"></a>
+### Cas 263: [Un chien robot démonté dans Blender](https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4) (par [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Un assemblage CAO codé devient une animation de démontage et de remontage dans Blender .**
+
+MiniMax indique avoir généré les pièces par programme, importé l'assemblage dans Blender et animé les pièces tout au long de la séquence.
+
+<a href="https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0717-1-10249388a8aef3e1.webp" alt="Aperçu · Un chien robot démonté dans Blender" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · CAD, Blender
+
+[Source sur la production](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-264"></a>
+### Cas 264: [Un modèle Grinch qui se déplace en Blender](https://x.com/0xRhinoX/status/2128185841763651863) (par [@0xRhinoX](https://x.com/0xRhinoX))
+
+**Deux itérations rapides modifient la silhouette, les détails du visage et les mouvements du Grinch.**
+
+Le créateur affirme que la référence et la configuration de Blender sont restées fixes d'une exécution à l'autre. La comparaison montre le premier passage à côté du personnage animé ultérieur.
+
+<a href="https://x.com/0xRhinoX/status/2128185841763651863"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0718-1-4fdfa624ce480529.webp" alt="Aperçu · Un modèle Grinch qui se déplace en Blender" width="520"></a>
+
+- Modèles signalés · Opus 5.6 as reported
+- Outils · Blender
+- Actifs · Images
+- Instantané des métriques sources (2026-12-04) · 55 aime, 11,422 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-265"></a>
+### Cas 265: [Une pose d'épée en boucle Blender](https://x.com/0xOrionVega/status/2127839045715923159) (par [@0xOrionVega](https://x.com/0xOrionVega))
+
+**Une comparaison à deux invites se termine par une courte animation de personnage qui quitte et revient à une pose de référence.**
+
+Le créateur a publié l'invite finale Blender dans une réponse. Il spécifie une modélisation par étapes et demande une boucle de rendu. L'attribution du modèle provient de la publication.
+
+<a href="https://x.com/0xOrionVega/status/2127839045715923159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0719-1-81031253282bf17c.webp" alt="Aperçu · Une pose d&#x27;épée en boucle Blender" width="520"></a>
+
+- Modèles signalés · Opus 5.6 as reported
+- Outils · Blender
+- Actifs · Images
+- Instantané des métriques sources (2026-12-04) · 119 aime, 42,095 vues
+
+**Prompt:**
+
+```
+在 Blender 里根据参考图制作这个动漫女剑士，尽量和参考图一致。
+
+比例：动漫风格，纤细，大约 7 头身，腿长。
+脸：柔和的动漫脸，大眼睛，虹膜有层次和高光，小鼻子，淡淡的腮红。不要娃娃脸，保留参考图里的表情。
+头发：橙色长发到腰，一侧编辫子，刘海盖住额头，用一缕一缕分开的发束做，方便动起来。
+服装：白红配色的骑士制服，黑色镶边，短百褶裙，红色腰带，白手套，红色过膝长靴，带白色和黑色护甲片。
+剑：细长的银色细剑，护手简单。
+姿势：正在挥剑，重心在一条腿上，另一条腿抬膝，剑横在身前，头发向后飞。
+
+分阶段做：先粗模，再填充，再细节（脸、发束、衣服褶皱），最后用柔和的卡通着色上色。每个阶段结束后和参考图对比，不一样的地方就改。棚拍灯光，深灰背景，地面上有柔和的影子。然后做她离开这个姿势再回到这个姿势的动画，渲染成循环。
+```
+
+[Prompt](../../prompts/ctv-0719.md)
+
+[Source sur la production](https://x.com/0xOrionVega/status/2127839050681766055)
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-266"></a>
+### Cas 266: [À l'intérieur de la cathédrale Saint-Paul](https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4) (par [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Les scripts de Blender reconstituent la cathédrale à partir de dessins et produisent une vue intérieure émouvante.**
+
+MiniMax décrit la combinaison d'arcades et d'accessoires procéduraux avec de véritables scans 3D. Le clip officiel montre l'étape de modélisation suivie du rendu intérieur.
+
+<a href="https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0720-1-ab9cc060a4e2bc7a.webp" alt="Aperçu · À l&#x27;intérieur de la cathédrale Saint-Paul" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · Blender
+- Actifs · Images
+
+[Source sur la production](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

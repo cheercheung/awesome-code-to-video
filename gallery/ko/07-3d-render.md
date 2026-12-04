@@ -53,6 +53,22 @@
 | [폭발된 기계식 시계 애니메이션](#case-173) | Demo |
 | [얼음 산 현장](#case-174) | Demo |
 | [시계 속 미니어처 세계](#case-175) | Demo |
+| [두 가지 방식으로 렌더링된 사이버트럭 샷 1개](#case-230) | Demo |
+| [코드로 재구성된 고대 로마](#case-231) | Evaluation |
+| [Blender에서 달리는 산타 애니메이션](#case-232) | Demo |
+| [Three.js의 햇살 가득한 미니어처 마을](#case-237) | Demo |
+| [타지마할의 8가지 조명 변화](#case-239) | Demo |
+| [하나의 HTML 파일로 애니메이션된 겨울 공원](#case-241) | Demo |
+| [Three.js의 레버 에스프레소 머신](#case-242) | Demo |
+| [미니어처 파리 위의 어느 날](#case-243) | Demo |
+| [성의 Blender 연습](#case-244) | Demo |
+| [반복되는 황동 대리석 기계](#case-250) | Demo |
+| [지구에서 자유의 여신상까지 줌](#case-257) | Demo |
+| [아즈치성 애니메이션 방문](#case-258) | Demo |
+| [Blender에서 분해된 로봇견](#case-263) | Demo |
+| [Blender에서 움직이는 그린치 모델](#case-264) | Demo |
+| [반복되는 Blender 검 포즈](#case-265) | Demo |
+| [세인트 폴 대성당 내부](#case-266) | Demo |
 
 <a id="case-28"></a>
 ### 사례 28: [Pixel CAD가 폭발한 비디오 영화로 변했습니다.](https://x.com/sundarpichai/status/2110059840957768027) (작성자 [@sundarpichai](https://x.com/sundarpichai))
@@ -784,5 +800,301 @@ Type: Demo | Date: 2026-11-24
 - 보고된 모델 · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-230"></a>
+### 사례 230: [두 가지 방식으로 렌더링된 사이버트럭 샷 1개](https://x.com/shmopixbzn/status/2127899042420240466) (작성자 [@shmopixbzn](https://x.com/shmopixbzn))
+
+**단일 참조 사진은 Three.js 및 Blender에서 일치하는 자동차 시퀀스를 구동합니다.**
+
+제작자는 두 버전 모두 차체 패널과 휠부터 시각적 표시까지 코드로 작성되었다고 말합니다. 비교는 참조 사진으로 돌아가서 종료됩니다.
+
+<a href="https://x.com/shmopixbzn/status/2127899042420240466"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0684-1-d44576925887635b.webp" alt="미리보기 · 두 가지 방식으로 렌더링된 사이버트럭 샷 1개" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 as reported
+- 스택 · Three.js, Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 54 가 좋아요, 5,255 조회수
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-231"></a>
+### 사례 231: [코드로 재구성된 고대 로마](https://x.com/JamesMalsawm/status/2127591011463377100) (작성자 [@JamesMalsawm](https://x.com/JamesMalsawm))
+
+**편집된 비교는 고대 로마의 거리와 콜로세움을 통해 두 개의 가상 카메라를 따릅니다.**
+
+제작자는 기존의 역사적 3D 재구성을 참조로 설명하고 코딩된 장면을 Claude에게 제공합니다. 게시물에서는 비교된 시스템을 Opus 5.6 경로와 Gemini 4 Neon으로 식별합니다.
+
+<a href="https://x.com/JamesMalsawm/status/2127591011463377100"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0685-1-06150ff5c77b891c.webp" alt="미리보기 · 코드로 재구성된 고대 로마" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 as reported, Gemini 4 Neon
+- 소스 측정항목 스냅샷 (2026-12-04) · 38 가 좋아요, 2,891 조회수
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-232"></a>
+### 사례 232: [Blender에서 달리는 산타 애니메이션](https://x.com/0xRhinoX/status/2127816264097636454) (작성자 [@0xRhinoX](https://x.com/0xRhinoX))
+
+**Blender 비교는 프롬프트 변경이 산타 모델과 실행 중인 애니메이션에 어떤 영향을 미치는지 보여줍니다.**
+
+제작자는 동일한 모델, 참조 이미지 및 Blender 설정이 반복 전반에 걸쳐 사용되었다고 말합니다. 비디오는 초기 결과와 세련된 결과를 대조합니다.
+
+<a href="https://x.com/0xRhinoX/status/2127816264097636454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0686-1-0e946776ea2a0469.webp" alt="미리보기 · Blender에서 달리는 산타 애니메이션" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 as reported
+- 스택 · Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 2,456 가 좋아요, 435,479 조회수
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-237"></a>
+### 사례 237: [Three.js의 햇살 가득한 미니어처 마을](https://x.com/Haleeeemahh/status/2128536188164190557) (작성자 [@Haleeeemahh](https://x.com/Haleeeemahh))
+
+**연속 카메라 패스를 통해 시청자는 운하, 다리 및 안뜰이 있는 미니어처 마을을 가로질러 이동합니다.**
+
+제작자는 기술을 갖춘 초기 액세스 MiniMax M4 실행과 단일 프롬프트를 사용하여 장면 및 보고서를 구축하는 Three.js를 인정합니다.
+
+<a href="https://x.com/Haleeeemahh/status/2128536188164190557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0691-1-916b16c2f32b390f.webp" alt="미리보기 · Three.js의 햇살 가득한 미니어처 마을" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · Three.js
+- 소스 측정항목 스냅샷 (2026-12-04) · 90 가 좋아요, 6,282 조회수
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-239"></a>
+### 사례 239: [타지마할의 8가지 조명 변화](https://x.com/senn_official/status/2128530709530947930) (작성자 [@senn_official](https://x.com/senn_official))
+
+**브라우저에서 렌더링한 시퀀스는 황혼, 황혼, 새벽 및 장마철 동안 동일한 장면을 보여줍니다.**
+
+제작자는 MiniMax M4로 장면을 구축하고 8가지 조명 상태를 통해 재생할 수 있는 애니메이션을 게시했습니다.
+
+<a href="https://x.com/senn_official/status/2128530709530947930"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0693-1-5e3a8a32668bf1aa.webp" alt="미리보기 · 타지마할의 8가지 조명 변화" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 소스 측정항목 스냅샷 (2026-12-04) · 32 가 좋아요, 3,895 조회수
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-241"></a>
+### 사례 241: [하나의 HTML 파일로 애니메이션된 겨울 공원](https://x.com/karankendre/status/2128520153822626280) (작성자 [@karankendre](https://x.com/karankendre))
+
+**Code는 애니메이션 스케이터, 연기가 나는 굴뚝, 눈이 내리는 미니어처 겨울 마을을 만듭니다.**
+
+제작자는 M4가 가져온 3D 모델 없이 하나의 HTML 파일로 장면을 구축했다고 보고합니다. 제작자는 장식을 추가하고 카메라 경로를 작성했습니다.
+
+<a href="https://x.com/karankendre/status/2128520153822626280"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0695-1-43cfe4b2720f19f4.webp" alt="미리보기 · 하나의 HTML 파일로 애니메이션된 겨울 공원" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · HTML
+- 소스 측정항목 스냅샷 (2026-12-04) · 199 가 좋아요, 9,641 조회수
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-242"></a>
+### 사례 242: [Three.js의 레버 에스프레소 머신](https://x.com/HarshithLucky3/status/2128507673067061697) (작성자 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**에스프레소 머신, 레버, 추출 영역 사이를 이동하는 짧은 애니메이션 프레젠테이션입니다.**
+
+저자는 외부 자산 없이 MiniMax M4 High를 사용하여 Three.js에 오픈 프레임 머신을 구축했다고 보고합니다.
+
+<a href="https://x.com/HarshithLucky3/status/2128507673067061697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0696-1-7146f76b209a8d1d.webp" alt="미리보기 · Three.js의 레버 에스프레소 머신" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · Three.js
+- 소스 측정항목 스냅샷 (2026-12-04) · 31 가 좋아요, 1,223 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-243"></a>
+### 사례 243: [미니어처 파리 위의 어느 날](https://x.com/karankendre/status/2128505025920201005) (작성자 [@karankendre](https://x.com/karankendre))
+
+**햇빛, 교통 및 건물 조명의 스크립트 변경으로 하루 종일 도시가 움직입니다.**
+
+저자는 건물과 다리가 가져온 자산 없이 코드로 생성되었으며 카메라가 자체 작업으로 이동했다고 말합니다.
+
+<a href="https://x.com/karankendre/status/2128505025920201005"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0697-1-2b24deb0cef66b91.webp" alt="미리보기 · 미니어처 파리 위의 어느 날" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 소스 측정항목 스냅샷 (2026-12-04) · 193 가 좋아요, 11,922 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-244"></a>
+### 사례 244: [성의 Blender 연습](https://x.com/SPAC89/status/2128487573987168334) (작성자 [@SPAC89](https://x.com/SPAC89))
+
+**카메라는 성 안뜰과 내부를 통과합니다.**
+
+저자는 Blender를 장면 구축 환경으로, MiniMax M4를 모델로 식별합니다. 첨부 파일은 여러 개의 움직이는 뷰에 걸쳐 장면을 보여줍니다.
+
+<a href="https://x.com/SPAC89/status/2128487573987168334"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0698-1-484fb4f176fe31f9.webp" alt="미리보기 · 성의 Blender 연습" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 63 가 좋아요, 4,931 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-250"></a>
+### 사례 250: [반복되는 황동 대리석 기계](https://x.com/HarshithLucky3/status/2128466175260848288) (작성자 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Three.js는 운동 황동 기계와 그 구슬이 연속 루프로 움직이는 상태를 유지합니다.**
+
+저자는 Three.js를 식별하고 이 기계는 외부 자산 없이 제작되었다고 말합니다. 포스트의 다른 두 개의 부착물에는 헬리콥터와 자동차가 전시되어 있습니다.
+
+<a href="https://x.com/HarshithLucky3/status/2128466175260848288/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0704-1-332c0a0eb71c48a0.webp" alt="미리보기 · 반복되는 황동 대리석 기계" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · Three.js
+- 소스 측정항목 스냅샷 (2026-12-04) · 73 가 좋아요, 5,132 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-257"></a>
+### 사례 257: [지구에서 자유의 여신상까지 줌](https://x.com/analogalok/status/2128403657976905948) (작성자 [@analogalok](https://x.com/analogalok))
+
+**하나의 HTML 파일은 궤도 규모에서 자유의 여신상까지 긴 카메라 이동을 준비합니다.**
+
+제작자는 M4가 공개 지리공간 데이터와 단순화된 외부 동상 스캔을 사용하여 뷰를 구축했다고 말합니다. 게시물에서는 장면 조립 및 렌더링된 카메라 작업 흐름을 M4에 귀속시킵니다.
+
+<a href="https://x.com/analogalok/status/2128403657976905948"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0711-1-95bee030d1f0dc46.webp" alt="미리보기 · 지구에서 자유의 여신상까지 줌" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · HTML
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 52 가 좋아요, 13,650 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-258"></a>
+### 사례 258: [아즈치성 애니메이션 방문](https://x.com/takamasa045/status/2128341357534351816) (작성자 [@takamasa045](https://x.com/takamasa045))
+
+**Three.js 시퀀스는 지붕이 올라가면서 성 마을에서 내부 노출로 이동합니다.**
+
+제작자는 초기 액세스 MiniMax M4를 사용하여 HTML 및 Three.js에서 장면을 구축했으며 일부 렌더링 깜박임을 보고했습니다.
+
+<a href="https://x.com/takamasa045/status/2128341357534351816"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0712-1-359e9e7993f5e2a8.webp" alt="미리보기 · 아즈치성 애니메이션 방문" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · HTML, Three.js
+- 소스 측정항목 스냅샷 (2026-12-04) · 59 가 좋아요, 6,485 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-263"></a>
+### 사례 263: [Blender에서 분해된 로봇견](https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4) (작성자 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**코딩된 CAD 어셈블리는 Blender에서 분해 및 재조립 애니메이션이 됩니다.**
+
+MiniMax는 프로그래밍 방식으로 부품을 생성하고 어셈블리를 Blender로 가져온 다음 시퀀스를 통해 부품에 애니메이션을 적용했다고 말합니다.
+
+<a href="https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0717-1-10249388a8aef3e1.webp" alt="미리보기 · Blender에서 분해된 로봇견" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · CAD, Blender
+
+[제작 자료](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-264"></a>
+### 사례 264: [Blender에서 움직이는 그린치 모델](https://x.com/0xRhinoX/status/2128185841763651863) (작성자 [@0xRhinoX](https://x.com/0xRhinoX))
+
+**두 번의 즉각적인 반복으로 Grinch의 실루엣, 얼굴 세부 사항 및 움직임이 변경됩니다.**
+
+작성자는 참조 및 Blender 설정이 실행 전반에 걸쳐 고정된 상태로 유지되었다고 말합니다. 비교에서는 이후 애니메이션 캐릭터 옆에 첫 번째 패스가 표시됩니다.
+
+<a href="https://x.com/0xRhinoX/status/2128185841763651863"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0718-1-4fdfa624ce480529.webp" alt="미리보기 · Blender에서 움직이는 그린치 모델" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 as reported
+- 스택 · Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 55 가 좋아요, 11,422 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-265"></a>
+### 사례 265: [반복되는 Blender 검 포즈](https://x.com/0xOrionVega/status/2127839045715923159) (작성자 [@0xOrionVega](https://x.com/0xOrionVega))
+
+**두 프롬프트 비교는 참조 포즈를 떠났다가 돌아오는 짧은 캐릭터 애니메이션으로 끝납니다.**
+
+작성자는 답변으로 최종 Blender 프롬프트를 게시했습니다. 단계적 모델링을 지정하고 렌더링된 루프를 요청합니다. 모델 기여는 게시물에서 나옵니다.
+
+<a href="https://x.com/0xOrionVega/status/2127839045715923159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0719-1-81031253282bf17c.webp" alt="미리보기 · 반복되는 Blender 검 포즈" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 as reported
+- 스택 · Blender
+- 자산 · 이미지
+- 소스 측정항목 스냅샷 (2026-12-04) · 119 가 좋아요, 42,095 조회수
+
+**프롬프트:**
+
+```
+在 Blender 里根据参考图制作这个动漫女剑士，尽量和参考图一致。
+
+比例：动漫风格，纤细，大约 7 头身，腿长。
+脸：柔和的动漫脸，大眼睛，虹膜有层次和高光，小鼻子，淡淡的腮红。不要娃娃脸，保留参考图里的表情。
+头发：橙色长发到腰，一侧编辫子，刘海盖住额头，用一缕一缕分开的发束做，方便动起来。
+服装：白红配色的骑士制服，黑色镶边，短百褶裙，红色腰带，白手套，红色过膝长靴，带白色和黑色护甲片。
+剑：细长的银色细剑，护手简单。
+姿势：正在挥剑，重心在一条腿上，另一条腿抬膝，剑横在身前，头发向后飞。
+
+分阶段做：先粗模，再填充，再细节（脸、发束、衣服褶皱），最后用柔和的卡通着色上色。每个阶段结束后和参考图对比，不一样的地方就改。棚拍灯光，深灰背景，地面上有柔和的影子。然后做她离开这个姿势再回到这个姿势的动画，渲染成循环。
+```
+
+[프롬프트](../../prompts/ctv-0719.md)
+
+[제작 자료](https://x.com/0xOrionVega/status/2127839050681766055)
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-266"></a>
+### 사례 266: [세인트 폴 대성당 내부](https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4) (작성자 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Blender 스크립트는 도면에서 대성당을 재구성하고 움직이는 내부 뷰를 생성합니다.**
+
+MiniMax는 절차적 아치 및 피팅을 실제 3D 스캔과 결합하는 방법을 설명합니다. 공식 영상은 모델링 단계와 렌더링된 인테리어를 보여줍니다.
+
+<a href="https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0720-1-ab9cc060a4e2bc7a.webp" alt="미리보기 · 세인트 폴 대성당 내부" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · Blender
+- 자산 · 이미지
+
+[제작 자료](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

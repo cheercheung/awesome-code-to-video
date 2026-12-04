@@ -17,6 +17,7 @@
 | [iPhone 17 Pro reklamını kare kare yeniden üretin ve düzenlenebilir zaman çizelgesi sunun](#case-179) | Demo |
 | [Three.js kısa filmi olarak yeniden oluşturulmuş bir anime referansı](#case-180) | Demo |
 | [Referans animasyonunun kod yeniden yapılandırması](#case-181) | Demo |
+| [3D voksellerde hamur tatlısı takibi](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### Örnek 33: [Kodla yeniden oluşturulmuş, trend olan bir animasyon](https://x.com/alexandr_wang/status/2109904717027627374) (yazan [@alexandr_wang](https://x.com/alexandr_wang))
@@ -189,5 +190,21 @@ Type: Demo | Date: 2026-11-07
 - Kaynak metriklerinin anlık görüntüsü (2026-10-06) · 22 beğeniler, 2,477 görüntülemeler
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### Örnek 235: [3D voksellerde hamur tatlısı takibi](https://x.com/aimlapi/status/2128557948427198756) (yazan [@aimlapi](https://x.com/aimlapi))
+
+**Platform, hamur tatlısı dövüşünün yeniden yapımını 3D voksellerde canlandırıyor ve iki versiyonu yan yana gösteriyor.**
+
+Genel karşılaştırma farklı zamanlama ve karakter hareketlerini gösteriyor. Platform, bu çalıştırma için M4 için 2,06 ABD doları ve Opus 5.5 için 12,81 ABD doları maliyet bildirdi.
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="Önizleme · 3D voksellerde hamur tatlısı takibi" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4, Opus 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 36 beğeniler, 1,836 görüntülemeler
+
+Type: Demo | Date: 2026-12-04
 
 ---

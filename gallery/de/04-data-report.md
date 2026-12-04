@@ -13,6 +13,7 @@
 | [Ein Jahrhundert Filmgenres in Bewegung](#case-17) | Demo |
 | [Laternen animiert aus einer Konzertpartitur](#case-74) | Demo |
 | [Eine US-Dollar-Küchengeschichte in einem Direct3D 12-Render](#case-75) | Demo |
+| [Das Internet in einer Sekunde](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### Fall 13: [LilyPond Notation synchronisiert zu einer Sonate](https://x.com/imjustnewatai/status/2119919644836347926) (von [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - Quellmetrik-Snapshot (2026-09-10) · 17 gefällt, 924 -Ansichten
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### Fall 259: [Das Internet in einer Sekunde](https://x.com/zeng_wt/status/2128336399099187504) (von [@zeng_wt](https://x.com/zeng_wt))
+
+**Ein langer Datenfilm verwendet codierte Bilder, um die Menge an Online-Aktivitäten zu veranschaulichen, die in eine Sekunde passt.**
+
+Der Schöpfer sagt, M4 habe den zweiminütigen und 22 Sekunden langen Film codiert, gerendert und vertont. Die Datenansprüche gehören zum veröffentlichten Beispiel.
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="Vorschau · Das Internet in einer Sekunde" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Vermögenswerte · Musik und Ton
+- Quellmetrik-Snapshot (2026-12-04) · 48 gefällt, 4,003 -Ansichten
+
+**Prompt:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[Prompt](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

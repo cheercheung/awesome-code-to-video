@@ -34,6 +34,12 @@
 | [O passeio do chá em Three.js](#case-131) | Demo |
 | [Curta de anime renderizado em código](#case-132) | Demo |
 | [Quatro séculos de Nova York em voxels](#case-133) | Demo |
+| [Mantenha-se aquecido](#case-227) | Demo |
+| [Prévias do farol The Loom](#case-228) | Demo |
+| [Uma perseguição de banana construída por vários agentes](#case-236) | Demo |
+| [Onde o oceano se lembra](#case-238) | Demo |
+| [Um sistema solar mecânico entra em colapso](#case-251) | Demo |
+| [GO, uma animação de fã de Dragon Ball](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### Caso 23: [A vida de uma mosca da fruta em JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (por [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - Modelos relatados · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### Caso 227: [Mantenha-se aquecido](https://x.com/chetaslua/status/2127470136512954771) (por [@chetaslua](https://x.com/chetaslua))
+
+**Os scripts do Blender transformam uma estrela caída e um filhote de pinguim em um curta animado de 21 segundos.**
+
+O projeto público contém o código dos modelos, peles, equipamento, iluminação, animação, efeitos sonoros e partitura. O criador descreve a rota do modelo como Opus 5.6 ou Next.
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="Prévia · Mantenha-se aquecido" width="520"></a>
+
+- Modelos relatados · Opus 5.6 or Next
+- Ferramentas · Blender, Python
+- Ativos · Música e som
+- Fonte Métrique snapshot (2026-12-04) · 5,312 Gosto de, 688,538 Visão
+
+[Fonte de produção](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### Caso 228: [Prévias do farol The Loom](https://x.com/RileyRalmuto/status/2127586819520999555) (por [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**Três prévias usam um feixe de farol recorrente para contar uma história sobre uma luz desconhecida no mar.**
+
+O cineasta afirma que as tomadas são feitas em código, incluindo o close-up da lente do farol. Esses clipes mostram um trabalho em andamento e o criador rotula o modelo Opus 5.6 com um ponto de interrogação.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="Prévia · Prévias do farol The Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="Prévia · Prévias do farol The Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="Prévia · Prévias do farol The Loom" width="520"></a></td>
+</tr></table>
+
+- Modelos relatados · Opus 5.6 as reported
+- Fonte Métrique snapshot (2026-12-04) · 35 Gosto de, 1,388 Visão
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### Caso 236: [Uma perseguição de banana construída por vários agentes](https://x.com/atomicagent_io/status/2128552379872334188) (por [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4 planeja uma perseguição animada enquanto trabalhadores locais da Qwen constroem suas cenas.**
+
+A plataforma compara a versão colaborativa com uma versão somente MiniMax no mesmo clipe. Ele relata custos de operação de US$ 1,39 e US$ 6,24, respectivamente.
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="Prévia · Uma perseguição de banana construída por vários agentes" width="520"></a>
+
+- Modelos relatados · MiniMax M4, Qwen 3.8 27B
+- Fonte Métrique snapshot (2026-12-04) · 61 Gosto de, 4,828 Visão
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### Caso 238: [Onde o oceano se lembra](https://x.com/abhinavflac/status/2128534505120272767) (por [@abhinavflac](https://x.com/abhinavflac))
+
+**Uma história de lontra marinha de 67 segundos usa personagens codificados, máquinas animadas e uma partitura de piano sintetizada.**
+
+O autor relata que a animação, os fundos pictóricos e o som são reunidos em um arquivo HTML a 1080p e 24 fps.
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="Prévia · Onde o oceano se lembra" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Ferramentas · HTML
+- Ativos · Música e som
+- Fonte Métrique snapshot (2026-12-04) · 114 Gosto de, 3,667 Visão
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### Caso 251: [Um sistema solar mecânico entra em colapso](https://x.com/aijoey/status/2128463470991425735) (por [@aijoey](https://x.com/aijoey))
+
+**Uma animação WebGPU muda de engrenagens de latão entrelaçadas para um buraco negro que dobra a sala ao seu redor.**
+
+O criador descreve a codificação das relações de engrenagem planetária, os materiais e um shader para o colapso. A sequência é renderizada em tempo real.
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="Prévia · Um sistema solar mecânico entra em colapso" width="520"></a>
+
+- Modelos relatados · MiniMax M4
+- Ferramentas · WebGPU
+- Fonte Métrique snapshot (2026-12-04) · 34 Gosto de, 4,549 Visão
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### Caso 267: [GO, uma animação de fã de Dragon Ball](https://x.com/chetaslua/status/2127406307703652481) (por [@chetaslua](https://x.com/chetaslua))
+
+**Um fan film animado usa Python para seus desenhos e JavaScript para sua trilha sonora e vocais sintetizados.**
+
+O criador publicou o código de produção e atribui a execução a uma rota Opus 5.6 ou Next. O projeto público descreve um corte de 118 segundos.
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="Prévia · GO, uma animação de fã de Dragon Ball" width="520"></a>
+
+- Modelos relatados · Opus 5.6 or Next
+- Ferramentas · Python, JavaScript
+- Ativos · Música e som, voz
+- Fonte Métrique snapshot (2026-12-04) · 297 Gosto de, 21,710 Visão
+
+[Fonte de produção](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

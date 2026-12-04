@@ -13,6 +13,7 @@
 | [Un siglo de géneros cinematográficos en movimiento](#case-17) | Demo |
 | [Linternas animadas a partir de una partitura de concierto](#case-74) | Demo |
 | [Una escena de cocina USD en un render Direct3D 12](#case-75) | Demo |
+| [Internet en un segundo](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### Caso 13: [LilyPond sincronizada con una sonata](https://x.com/imjustnewatai/status/2119919644836347926) (por [@imjustnewatai](https://x.com/imjustnewatai))
@@ -132,5 +133,31 @@ Type: Demo | Date: 2026-09-06
 A (2026-09-10) · 17 le gusta, 924 vistas
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### Caso 259: [Internet en un segundo](https://x.com/zeng_wt/status/2128336399099187504) (por [@zeng_wt](https://x.com/zeng_wt))
+
+**Una larga película de datos utiliza imágenes codificadas para ilustrar la cantidad de actividad en línea que cabe en un segundo.**
+
+El creador dice que M4 codificó, renderizó y musicalizó la película de dos minutos y 22 segundos. Las afirmaciones de datos pertenecen al ejemplo publicado.
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="Vista previa · Internet en un segundo" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Activos · Música y sonido
+- Instantánea de métricas de origen
+A (2026-12-04) · 48 le gusta, 4,003 vistas
+
+**Prompt:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[Prompt](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

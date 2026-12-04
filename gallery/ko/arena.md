@@ -19,6 +19,11 @@
 | [4개 코드 페인팅의 듀얼 모델 애니메이션 테스트](#case-224) | Evaluation |
 | [제품-영화 짧은 Rendered 두 번 Remotion에서](#case-225) | Evaluation |
 | [Fox SVG 루프 비교](#case-226) | Evaluation |
+| [B300 칩 제작 방법](#case-233) | Evaluation |
+| [일몰의 등대 섬](#case-234) | Evaluation |
+| [모션 디자인 개요에 관한 세 가지 모델](#case-246) | Evaluation |
+| [코드로 애니메이션된 폐허 속의 로봇](#case-253) | Evaluation |
+| [단일 파일 HTML 스노우 글로브 3개](#case-254) | Evaluation |
 
 <a id="case-43"></a>
 ### 사례 43: [단일 파일 Three.js 테스트 세 가지 모델](https://x.com/AI_Screening/status/2113688082474221830) (작성자 [@AI_Screening](https://x.com/AI_Screening))
@@ -222,5 +227,87 @@ Type: Evaluation | Date: 2026-10-16
 - 스택 · SVG
 
 Type: Evaluation | Date: 2026-11-24
+
+---
+
+<a id="case-233"></a>
+### 사례 233: [B300 칩 제작 방법](https://x.com/NFT_Chen/status/2128608828610752568) (작성자 [@NFT_Chen](https://x.com/NFT_Chen))
+
+**두 개의 코드 생성 설명자는 서로 다른 속도와 강조점을 사용하여 동일한 칩 제조 주제를 시각화합니다.**
+
+제작자는 두 비디오를 모두 코드 생성으로 설명하고 병렬 편집을 사용하여 두 모델이 프로세스를 설명하는 방법을 비교합니다.
+
+<a href="https://x.com/NFT_Chen/status/2128608828610752568"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp" alt="미리보기 · B300 칩 제작 방법" width="520"></a>
+
+- 보고된 모델 · MiniMax M4, Fable 5.2
+- 소스 측정항목 스냅샷 (2026-12-04) · 50 가 좋아요, 4,662 조회수
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-234"></a>
+### 사례 234: [일몰의 등대 섬](https://x.com/atomic_chat_hq/status/2128560602037854438) (작성자 [@atomic_chat_hq](https://x.com/atomic_chat_hq))
+
+**등대 섬의 두 Blender 버전은 카메라 통과 중에 서로 다른 조명, 물 및 해안선 처리를 보여줍니다.**
+
+플랫폼은 이 특정 테스트에 대해 MiniMax M4의 경우 $10.79, Amazon Ergo의 경우 $14.84의 비용을 보고합니다.
+
+<a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp" alt="미리보기 · 일몰의 등대 섬" width="520"></a>
+
+- 보고된 모델 · MiniMax M4, Amazon Ergo
+- 스택 · Blender
+- 소스 측정항목 스냅샷 (2026-12-04) · 224 가 좋아요, 11,284 조회수
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-246"></a>
+### 사례 246: [모션 디자인 개요에 관한 세 가지 모델](https://x.com/SUOHA_AI/status/2128480680418144363) (작성자 [@SUOHA_AI](https://x.com/SUOHA_AI))
+
+**병렬 릴은 세 가지 모델의 코드 생성 타이밍, 유형 및 시각적 구성을 비교합니다.**
+
+제작자는 실험의 모델로 MiniMax M4, Gemini 4, Opus 5.5를 제시하고 영상이 완전히 코드로 제작된다고 설명합니다.
+
+<a href="https://x.com/SUOHA_AI/status/2128480680418144363"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp" alt="미리보기 · 모션 디자인 개요에 관한 세 가지 모델" width="520"></a>
+
+- 보고된 모델 · MiniMax M4, Gemini 4, Opus 5.5
+- 소스 측정항목 스냅샷 (2026-12-04) · 152 가 좋아요, 29,347 조회수
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-253"></a>
+### 사례 253: [코드로 애니메이션된 폐허 속의 로봇](https://x.com/leo114119/status/2128446068585382286) (작성자 [@leo114119](https://x.com/leo114119))
+
+**두 개의 코딩된 애니메이션 시퀀스는 무성한 폐허 속의 로봇에 대해 서로 다른 카메라 움직임과 전환을 사용합니다.**
+
+제작자는 MiniMax M4를 보고된 Fable 5.5 미리보기와 비교하고 첨부된 영상에 라벨링 오류가 있음을 지적합니다.
+
+<a href="https://x.com/leo114119/status/2128446068585382286"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp" alt="미리보기 · 코드로 애니메이션된 폐허 속의 로봇" width="520"></a>
+
+- 보고된 모델 · MiniMax M4, Fable 5.5 as reported
+- 소스 측정항목 스냅샷 (2026-12-04) · 42 가 좋아요, 11,845 조회수
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-254"></a>
+### 사례 254: [단일 파일 HTML 스노우 글로브 3개](https://x.com/Kashiko_AIart/status/2128444263742742633) (작성자 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**동일한 브리핑이 세 개의 애니메이션 스노우 글로브가 되며 각각 하나의 HTML 파일로 구현됩니다.**
+
+제작자는 MiniMax M4, Opus 5.5, Gemini 4 Neon을 비교하고, MiniMax의 개발자-파트너 프로그램을 통해 얼리 액세스를 공개합니다.
+
+<a href="https://x.com/Kashiko_AIart/status/2128444263742742633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp" alt="미리보기 · 단일 파일 HTML 스노우 글로브 3개" width="520"></a>
+
+- 보고된 모델 · MiniMax M4, Opus 5.5, Gemini 4 Neon
+- 스택 · HTML
+- 소스 측정항목 스냅샷 (2026-12-04) · 47 가 좋아요, 1,701 조회수
+
+Type: Evaluation | Date: 2026-12-03
 
 ---

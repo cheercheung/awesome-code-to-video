@@ -35,6 +35,8 @@
 | [AdCar TV için 30 ila 60 saniyelik bir tanıtım videosu oluşturun](#case-68) | Demo |
 | [J-POP 3.0 kitapları için 3D e-kitap reklamları oluşturun](#case-69) | Demo |
 | [24 saniyelik uzay temalı yayın kutlaması kısa filmi](#case-70) | Demo |
+| [Kodla oluşturulan bir arayüz noktası](#case-256) | Demo |
+| [MiniMax M4 marka filmi](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### Örnek 1: [Marka Remotion Pazarlama Videosu](https://x.com/bridgemindai/status/2095963477542056143) (yazan [@bridgemindai](https://x.com/bridgemindai))
@@ -487,5 +489,39 @@ Yazar, Astra, HyperFrames ve ElevenLabs'ı kullanarak Astra'nın lansmanı ve ko
 - Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 11 beğeniler, 1,055 görüntülemeler
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### Örnek 256: [Kodla oluşturulan bir arayüz noktası](https://x.com/cfenghub/status/2128414688421847412) (yazan [@cfenghub](https://x.com/cfenghub))
+
+**Kısa bir tanıtım makarası, mavi bir arayüz sunmak için animasyonlu bileşenler ve kamera hareketi kullanır.**
+
+Yazar, kodu yazma ve kesmeleri ve kamera hareketlerini düzenleme konusunda MiniMax M4'ye teşekkür ediyor.
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="Önizleme · Kodla oluşturulan bir arayüz noktası" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 113 beğeniler, 16,572 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### Örnek 261: [MiniMax M4 marka filmi](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (yazan [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Resmi otuz saniyelik marka filminin müziğine eklenmiş sekiz kodlu sahne.**
+
+MiniMax, sahnelerin kare kare görüntülenmesini ve özel film greni, parlama ve ışık sızıntısı efektlerinin uygulanmasını anlatır.
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="Önizleme · MiniMax M4 marka filmi" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Varlıklar · Müzik ve ses
+
+[Yapım kaynağı](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

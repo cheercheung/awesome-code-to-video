@@ -13,6 +13,7 @@
 | [Век киножанров в движении](#case-17) | Demo |
 | [Фонарики, анимированные по партитуре концерта](#case-74) | Demo |
 | [Кухонная сцена USD в Direct3D 12 рендере](#case-75) | Demo |
+| [Интернет за одну секунду](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### Пример 13: [LilyPond синхронизирована с сонатой](https://x.com/imjustnewatai/status/2119919644836347926) (автор [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - Источник метрики snapshot (2026-09-10) · 17 Любим, 924 взгляды
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### Пример 259: [Интернет за одну секунду](https://x.com/zeng_wt/status/2128336399099187504) (автор [@zeng_wt](https://x.com/zeng_wt))
+
+**В длинном информационном фильме используются закодированные визуальные эффекты, чтобы проиллюстрировать объем онлайн-активности, умещающийся в одну секунду.**
+
+По словам создателя, M4 закодировал, отрендерил и озвучил двухминутный 22-секундный фильм. Заявления о данных относятся к опубликованному примеру.
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="Кадр из видео · Интернет за одну секунду" width="520"></a>
+
+- Опубликованные модели · MiniMax M4
+- активы · Музыка и звук
+- Источник метрики snapshot (2026-12-04) · 48 Любим, 4,003 взгляды
+
+**Промпт:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[Промпт](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

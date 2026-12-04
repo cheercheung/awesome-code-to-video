@@ -8,6 +8,7 @@
 | --- | --- |
 | [Visual changelog for three repository features](#case-6) | Demo |
 | [Use motion-flavor skill to create Atomik Growth release video](#case-7) | Demo |
+| [A 38-second film for an open-source portrait tool](#case-249) | Demo |
 
 <a id="case-6"></a>
 ### Case 6: [Visual changelog for three repository features](https://x.com/nateparrott/status/2108331084660592900) (by [@nateparrott](https://x.com/nateparrott))
@@ -45,5 +46,22 @@ Astra was generated with the author's motion-flavor skill in the HyperFrames and
 - Source metrics snapshot (2026-09-08) · 59 likes, 4,566 views
 
 Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-249"></a>
+### Case 249: [A 38-second film for an open-source portrait tool](https://x.com/liyue_ai/status/2128466836656459785) (by [@liyue_ai](https://x.com/liyue_ai))
+
+**A coded launch film uses redaction, kinetic text, repository images and a typed install command.**
+
+The author says M4 animated the type and transitions, drew on six example images from the repository, and could rerender after copy edits.
+
+<a href="https://x.com/liyue_ai/status/2128466836656459785"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp" alt="Preview · A 38-second film for an open-source portrait tool" width="520"></a>
+
+- Reported models · MiniMax M4
+- Assets · Images, Music and sound
+- Source metrics snapshot (2026-12-04) · 53 likes, 15,658 views
+
+Type: Demo | Date: 2026-12-03
 
 ---

@@ -34,6 +34,12 @@
 | [La balade du thé dans Three.js](#case-131) | Demo |
 | [Court métrage d'animation rendu par code](#case-132) | Demo |
 | [Quatre siècles de New York en voxels](#case-133) | Demo |
+| [Garder au chaud](#case-227) | Demo |
+| [Aperçu du phare Loom](#case-228) | Demo |
+| [Une course-poursuite en banane construite par plusieurs agents](#case-236) | Demo |
+| [Là où l'océan se souvient](#case-238) | Demo |
+| [Un système solaire mécanique s'effondre](#case-251) | Demo |
+| [GO, une animation de fan de Dragon Ball](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### Cas 23: [La vie d'une mouche des fruits dans JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (par [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - Modèles signalés · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### Cas 227: [Garder au chaud](https://x.com/chetaslua/status/2127470136512954771) (par [@chetaslua](https://x.com/chetaslua))
+
+**Les scripts de Blender transforment une étoile déchue et un poussin pingouin en un court métrage d'animation de 21 secondes.**
+
+Le projet public contient le code des modèles, de la fourrure, du rig, de l'éclairage, de l'animation, des effets sonores et de la partition. Le créateur décrit l'itinéraire modèle comme Opus 5.6 ou Next.
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="Aperçu · Garder au chaud" width="520"></a>
+
+- Modèles signalés · Opus 5.6 or Next
+- Outils · Blender, Python
+- Actifs · Musique et son
+- Instantané des métriques sources (2026-12-04) · 5,312 aime, 688,538 vues
+
+[Source sur la production](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### Cas 228: [Aperçu du phare Loom](https://x.com/RileyRalmuto/status/2127586819520999555) (par [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**Trois avant-premières utilisent le faisceau récurrent d'un phare pour raconter l'histoire d'une lumière inconnue en mer.**
+
+Le cinéaste affirme que les plans sont réalisés en code, y compris le gros plan de l'objectif du phare. Ces clips présentent un aperçu d'un travail en cours et le créateur étiquette le modèle Opus 5.6 avec un point d'interrogation.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="Aperçu · Aperçu du phare Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="Aperçu · Aperçu du phare Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="Aperçu · Aperçu du phare Loom" width="520"></a></td>
+</tr></table>
+
+- Modèles signalés · Opus 5.6 as reported
+- Instantané des métriques sources (2026-12-04) · 35 aime, 1,388 vues
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### Cas 236: [Une course-poursuite en banane construite par plusieurs agents](https://x.com/atomicagent_io/status/2128552379872334188) (par [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4 planifie une poursuite animée pendant que les ouvriers locaux de Qwen construisent ses scènes.**
+
+La plateforme compare la version collaborative à une version MiniMax uniquement dans le même clip. Il rapporte des coûts d'exploitation de 1,39 $ et 6,24 $ respectivement.
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="Aperçu · Une course-poursuite en banane construite par plusieurs agents" width="520"></a>
+
+- Modèles signalés · MiniMax M4, Qwen 3.8 27B
+- Instantané des métriques sources (2026-12-04) · 61 aime, 4,828 vues
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### Cas 238: [Là où l'océan se souvient](https://x.com/abhinavflac/status/2128534505120272767) (par [@abhinavflac](https://x.com/abhinavflac))
+
+**Une histoire de loutre de mer de 67 secondes utilise des personnages codés, des machines animées et une partition de piano synthétisée.**
+
+L'auteur rapporte que l'animation, les arrière-plans picturaux et le son sont assemblés dans un seul fichier HTML à 1080p et 24 ips.
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="Aperçu · Là où l&#x27;océan se souvient" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · HTML
+- Actifs · Musique et son
+- Instantané des métriques sources (2026-12-04) · 114 aime, 3,667 vues
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### Cas 251: [Un système solaire mécanique s'effondre](https://x.com/aijoey/status/2128463470991425735) (par [@aijoey](https://x.com/aijoey))
+
+**Une animation WebGPU passe d'un engrenage en laiton à un trou noir qui courbe la pièce autour de lui.**
+
+Le créateur décrit le codage des rapports d'engrenage planétaire, les matériaux et un shader pour l'effondrement. La séquence est restituée en temps réel.
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="Aperçu · Un système solaire mécanique s&#x27;effondre" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Outils · WebGPU
+- Instantané des métriques sources (2026-12-04) · 34 aime, 4,549 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### Cas 267: [GO, une animation de fan de Dragon Ball](https://x.com/chetaslua/status/2127406307703652481) (par [@chetaslua](https://x.com/chetaslua))
+
+**Un fan film d'animation utilise Python pour ses dessins et JavaScript pour sa partition et sa voix synthétisée.**
+
+Le créateur a publié le code de production et attribue le parcours à un itinéraire Opus 5.6 ou Next. Le projet public décrit un montage de 118 secondes.
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="Aperçu · GO, une animation de fan de Dragon Ball" width="520"></a>
+
+- Modèles signalés · Opus 5.6 or Next
+- Outils · Python, JavaScript
+- Actifs · Musique et son, Voix
+- Instantané des métriques sources (2026-12-04) · 297 aime, 21,710 vues
+
+[Source sur la production](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

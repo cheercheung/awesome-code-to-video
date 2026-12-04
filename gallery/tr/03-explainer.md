@@ -14,6 +14,10 @@
 | [Klon anlatımlı bir 3D kaynak eğitim videosu oluşturun](#case-71) | Tutorial |
 | [Beş kuvvet antrenmanı üç boyutlu açıklama videosu](#case-72) | Tutorial |
 | [Sentezlenmiş anlatımla Excalidraw açıklayıcı](#case-73) | Tutorial |
+| [Three.js'de radyal motor açıklayıcısı](#case-229) | Demo |
+| [Işığın görsel tarihi](#case-245) | Demo |
+| [Yedi Antigravity aracına yönelik animasyonlu kılavuz](#case-255) | Demo |
+| [Turing ve Kod Savaşı](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### Örnek 8: [Bir makale iki animasyonlu açıklayıcıya dönüştü](https://x.com/koumei_ai5566/status/2108319598735130977) (yazan [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -138,5 +142,72 @@ Type: Tutorial | Date: 2026-09-07
 - Kaynak metriklerinin anlık görüntüsü (2026-09-06) · 12 beğeniler, 5,533 görüntülemeler
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### Örnek 229: [Three.js'de radyal motor açıklayıcısı](https://x.com/exploraX_/status/2128152511726891075) (yazan [@exploraX_](https://x.com/exploraX_))
+
+**3 boyutlu açıklayıcı, bir uçak siluetinden animasyonlu bir motor kesitine geçiş yapıyor.**
+
+Oluşturucu, geometrinin ve animasyonun harici varlıklar olmadan Three.js ile oluşturulduğunu bildirir ve çalıştırmayı bir Opus 5.6 rotasına bağlar.
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="Önizleme · Three.js&#x27;de radyal motor açıklayıcısı" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 as reported
+- Araçlar · Three.js
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 61 beğeniler, 3,506 görüntülemeler
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### Örnek 245: [Işığın görsel tarihi](https://x.com/gippp69/status/2128486818169381361) (yazan [@gippp69](https://x.com/gippp69))
+
+**Kodla üretilmiş bir görsel makale, ışıkla ilgili sahneleri birbirine bağlamak için animasyonlu tipografi ve geçişler kullanır.**
+
+Yaratıcı, MiniMax M4'nin film için nasıl yönlendirildiğini anlatıyor ve zamanlamanın ve türün açıklamayı nasıl desteklediğini vurguluyor.
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="Önizleme · Işığın görsel tarihi" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 64 beğeniler, 2,092 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### Örnek 255: [Yedi Antigravity aracına yönelik animasyonlu kılavuz](https://x.com/xueyu1125/status/2128436585158914531) (yazan [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4, yedi geliştirici aracına kısa bir hareketli grafik genel bakışı oluşturur.**
+
+İçerik oluşturucu, efektleri ve videoyu oluşturan kodu M4'e açıkça atfeder. Sanat eseri, her araç için kısa resimli kartlar arasında geçiş yapar.
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="Önizleme · Yedi Antigravity aracına yönelik animasyonlu kılavuz" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 35 beğeniler, 9,766 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### Örnek 260: [Turing ve Kod Savaşı](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (yazan [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Bir parçacık portresi, Alan Turing hakkında yedi sahnelik kısa bir belgeselin açılışını yapıyor.**
+
+MiniMax, 64 saniyelik belgeselin görseller, kamera efektleri, müzik ve ses tasarımı da dahil olmak üzere kodla oluşturulduğunu söylüyor.
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="Önizleme · Turing ve Kod Savaşı" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Varlıklar · Müzik ve ses
+
+[Yapım kaynağı](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

@@ -13,6 +13,7 @@
 | [A century of film genres in motion](#case-17) | Demo |
 | [Lanterns animated from a concerto score](#case-74) | Demo |
 | [A USD kitchen scene in a Direct3D 12 render](#case-75) | Demo |
+| [The internet in one second](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### Case 13: [LilyPond notation synchronized to a sonata](https://x.com/imjustnewatai/status/2119919644836347926) (by [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - Source metrics snapshot (2026-09-10) · 17 likes, 924 views
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### Case 259: [The internet in one second](https://x.com/zeng_wt/status/2128336399099187504) (by [@zeng_wt](https://x.com/zeng_wt))
+
+**A long data film uses coded visuals to illustrate the amount of online activity that fits into one second.**
+
+The creator says M4 coded, rendered and scored the two-minute and 22-second film. The data claims belong to the published example.
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="Preview · The internet in one second" width="520"></a>
+
+- Reported models · MiniMax M4
+- Assets · Music and sound
+- Source metrics snapshot (2026-12-04) · 48 likes, 4,003 views
+
+**Prompt:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[Prompt](../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

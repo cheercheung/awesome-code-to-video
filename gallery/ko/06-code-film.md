@@ -34,6 +34,12 @@
 | [Three.js의 티 라이드](#case-131) | Demo |
 | [코드 렌더링 애니메이션 단편](#case-132) | Demo |
 | [복셀로 본 뉴욕의 4세기](#case-133) | Demo |
+| [따뜻하게 유지](#case-227) | Demo |
+| [Loom 등대 미리보기](#case-228) | Demo |
+| [여러 에이전트가 구축한 바나나 추격전](#case-236) | Demo |
+| [바다가 기억하는 곳](#case-238) | Demo |
+| [시계 태엽 태양계 붕괴](#case-251) | Demo |
+| [GO, 드래곤볼 팬 애니메이션](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### 사례 23: [JavaScript에 담긴 초파리의 삶](https://x.com/kevin_t_ngo/status/2099858454043349342) (작성자 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -462,5 +468,116 @@ Type: Demo | Date: 2026-11-24
 - 보고된 모델 · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### 사례 227: [따뜻하게 유지](https://x.com/chetaslua/status/2127470136512954771) (작성자 [@chetaslua](https://x.com/chetaslua))
+
+**Blender 스크립트는 떨어진 별과 펭귄 병아리를 21초짜리 단편 애니메이션으로 만들어줍니다.**
+
+공개 프로젝트에는 모델, 모피, 장비, 조명, 애니메이션, 음향 효과 및 점수에 대한 코드가 포함되어 있습니다. 작성자는 모델 경로를 Opus 5.6 또는 Next로 설명합니다.
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="미리보기 · 따뜻하게 유지" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 or Next
+- 스택 · Blender, Python
+- 자산 · 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 5,312 가 좋아요, 688,538 조회수
+
+[제작 자료](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### 사례 228: [Loom 등대 미리보기](https://x.com/RileyRalmuto/status/2127586819520999555) (작성자 [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**세 개의 미리보기는 반복되는 등대 빔을 사용하여 바다의 낯선 빛에 대한 이야기를 설정합니다.**
+
+영화제작자는 등대 렌즈의 클로즈업을 포함하여 장면이 코드로 만들어졌다고 말합니다. 이 클립에서는 진행 중인 작업을 미리 볼 수 있으며 제작자는 모델 Opus 5.6에 물음표를 표시합니다.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="미리보기 · Loom 등대 미리보기" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="미리보기 · Loom 등대 미리보기" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="미리보기 · Loom 등대 미리보기" width="520"></a></td>
+</tr></table>
+
+- 보고된 모델 · Opus 5.6 as reported
+- 소스 측정항목 스냅샷 (2026-12-04) · 35 가 좋아요, 1,388 조회수
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### 사례 236: [여러 에이전트가 구축한 바나나 추격전](https://x.com/atomicagent_io/status/2128552379872334188) (작성자 [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4는 현지 Qwen 작업자가 장면을 구축하는 동안 애니메이션 추격전을 계획합니다.**
+
+플랫폼은 동일한 클립의 MiniMax 전용 버전과 협업 버전을 비교합니다. 실행 비용은 각각 1.39달러와 6.24달러로 보고됩니다.
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="미리보기 · 여러 에이전트가 구축한 바나나 추격전" width="520"></a>
+
+- 보고된 모델 · MiniMax M4, Qwen 3.8 27B
+- 소스 측정항목 스냅샷 (2026-12-04) · 61 가 좋아요, 4,828 조회수
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### 사례 238: [바다가 기억하는 곳](https://x.com/abhinavflac/status/2128534505120272767) (작성자 [@abhinavflac](https://x.com/abhinavflac))
+
+**67초 분량의 해달 이야기는 코딩된 캐릭터, 애니메이션 기계 및 합성된 피아노 악보를 사용합니다.**
+
+저자는 애니메이션, 회화적인 배경 및 사운드가 1080p 및 24fps의 하나의 HTML 파일에 결합되어 있다고 보고합니다.
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="미리보기 · 바다가 기억하는 곳" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · HTML
+- 자산 · 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 114 가 좋아요, 3,667 조회수
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### 사례 251: [시계 태엽 태양계 붕괴](https://x.com/aijoey/status/2128463470991425735) (작성자 [@aijoey](https://x.com/aijoey))
+
+**WebGPU 애니메이션은 맞물리는 황동 기어에서 주변 공간을 구부리는 블랙홀로 전환됩니다.**
+
+작성자는 붕괴를 위한 유성 기어비, 재료 및 쉐이더 코딩에 대해 설명합니다. 시퀀스는 실시간으로 렌더링됩니다.
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="미리보기 · 시계 태엽 태양계 붕괴" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 스택 · WebGPU
+- 소스 측정항목 스냅샷 (2026-12-04) · 34 가 좋아요, 4,549 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### 사례 267: [GO, 드래곤볼 팬 애니메이션](https://x.com/chetaslua/status/2127406307703652481) (작성자 [@chetaslua](https://x.com/chetaslua))
+
+**애니메이션 팬 영화는 그림에 Python를 사용하고 악보와 합성 보컬에 JavaScript를 사용합니다.**
+
+작성자는 프로덕션 코드를 게시하고 해당 실행을 Opus 5.6 또는 Next 경로에 귀속시켰습니다. 공개 프로젝트에서는 118초 컷을 설명합니다.
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="미리보기 · GO, 드래곤볼 팬 애니메이션" width="520"></a>
+
+- 보고된 모델 · Opus 5.6 or Next
+- 스택 · Python, JavaScript
+- 자산 · 음악과 소리, 음성
+- 소스 측정항목 스냅샷 (2026-12-04) · 297 가 좋아요, 21,710 조회수
+
+[제작 자료](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

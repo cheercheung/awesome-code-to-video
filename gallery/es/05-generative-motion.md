@@ -46,6 +46,11 @@
 | [Una máquina de caligrafía en movimiento](#case-108) | Demo |
 | [Animación musical de un solo archivo Animación musical](#case-109) | Demo |
 | [Una prueba de animación de una vaca corriendo](#case-110) | Demo |
+| [Goku dibujado con tipografía](#case-240) | Demo |
+| [Un vídeo musical de una tienda de segunda mano en código](#case-247) | Demo |
+| [Una mascota en ASCII y 3D](#case-248) | Demo |
+| [Una ciudad de píxeles desde el anochecer hasta la lluvia](#case-252) | Demo |
+| [Los 24 Términos Solares](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### Caso 18: [medusa, faro y anillo con estampado de puntos](https://x.com/kevin_t_ngo/status/2099477219877978289) (por [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -686,5 +691,92 @@ Type: Demo | Date: 2026-11-25
 - Modelos reportados · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### Caso 240: [Goku dibujado con tipografía](https://x.com/chetaslua/status/2128522897891414082) (por [@chetaslua](https://x.com/chetaslua))
+
+**El texto animado forma el personaje, las montañas, la luna y el rayo de energía en un único corto tipográfico.**
+
+El creador dice que los nombres de los personajes y los títulos de la historia funcionan como elementos de dibujo y atribuye tanto los gráficos como el sonido al código.
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="Vista previa · Goku dibujado con tipografía" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Activos · Música y sonido
+- Instantánea de métricas de origen
+A (2026-12-04) · 213 le gusta, 11,589 vistas
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### Caso 247: [Un vídeo musical de una tienda de segunda mano en código](https://x.com/RebeccahAdson/status/2128476505743524154) (por [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**Las ilustraciones, las etiquetas y los precios de la ropa se convierten en tipografía animada en un vídeo musical de una tienda de segunda mano.**
+
+El creador identifica esto como una prueba de código a video MiniMax M4 y señala colores y letras consistentes en todas las escenas. No se proporcionó el método de producción musical.
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="Vista previa · Un vídeo musical de una tienda de segunda mano en código" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Activos · Música y sonido
+- Instantánea de métricas de origen
+A (2026-12-04) · 48 le gusta, 45,100 vistas
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### Caso 248: [Una mascota en ASCII y 3D](https://x.com/SaniAiTech/status/2128471303430832192) (por [@SaniAiTech](https://x.com/SaniAiTech))
+
+**Un breve escaparate que alterna entre versiones basadas en texto, dibujadas y tridimensionales de una mascota.**
+
+El creador le da crédito a M4 por el diseño de movimiento basado en código y usa el clip para comparar expresiones faciales y movimientos entre estilos.
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="Vista previa · Una mascota en ASCII y 3D" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Instantánea de métricas de origen
+A (2026-12-04) · 101 le gusta, 10,926 vistas
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### Caso 252: [Una ciudad de píxeles desde el anochecer hasta la lluvia](https://x.com/KylieHopkinsX/status/2128455596253102454) (por [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**Una vista fija de la ciudad en formato pixel art se mueve a través del atardecer, el tráfico nocturno y una tormenta.**
+
+El creador lo describe como una prueba de código a video de acceso temprano MiniMax M4, con los autos, las luces de la calle y el clima cambiando en la pantalla.
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="Vista previa · Una ciudad de píxeles desde el anochecer hasta la lluvia" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Instantánea de métricas de origen
+A (2026-12-04) · 56 le gusta, 50,179 vistas
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### Caso 262: [Los 24 Términos Solares](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (por [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Un renderizador personalizado convierte paisajes procedimentales en escenas de lavado de tinta y termina con un título de partículas.**
+
+MiniMax describe la generación de paisajes 3D para los 24 términos solares y el uso de contornos personalizados, sangrado de tinta y textura de papel en el renderizador.
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="Vista previa · Los 24 Términos Solares" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+
+[Fuente de producción](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

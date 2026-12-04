@@ -34,6 +34,12 @@
 | [Die Teefahrt in Three.js](#case-131) | Demo |
 | [Code-gerenderter Anime-Kurzfilm](#case-132) | Demo |
 | [Vier Jahrhunderte New York in Voxeln](#case-133) | Demo |
+| [Warm halten](#case-227) | Demo |
+| [Vorschau auf den Leuchtturm von Loom](#case-228) | Demo |
+| [Eine von mehreren Agenten aufgebaute Bananenjagd](#case-236) | Demo |
+| [Wo der Ozean sich erinnert](#case-238) | Demo |
+| [Ein Uhrwerk-Sonnensystem kollabiert](#case-251) | Demo |
+| [GO, eine Dragon Ball-Fananimation](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### Fall 23: [Das Leben einer Fruchtfliege in JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (von [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - Gemeldete Modelle · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### Fall 227: [Warm halten](https://x.com/chetaslua/status/2127470136512954771) (von [@chetaslua](https://x.com/chetaslua))
+
+**Blender-Skripte verwandeln einen gefallenen Stern und ein Pinguinküken in einen 21-sekündigen animierten Kurzfilm.**
+
+Das öffentliche Projekt enthält den Code für die Modelle, Fell, Rig, Beleuchtung, Animation, Soundeffekte und Partitur. Der Ersteller beschreibt die Modellroute als Opus 5.6 oder Next.
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="Vorschau · Warm halten" width="520"></a>
+
+- Gemeldete Modelle · Opus 5.6 or Next
+- Werkzeuge · Blender, Python
+- Vermögenswerte · Musik und Ton
+- Quellmetrik-Snapshot (2026-12-04) · 5,312 gefällt, 688,538 -Ansichten
+
+[Quelle zur Produktion](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### Fall 228: [Vorschau auf den Leuchtturm von Loom](https://x.com/RileyRalmuto/status/2127586819520999555) (von [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**Drei Vorschauen verwenden einen wiederkehrenden Leuchtturmstrahl, um eine Geschichte über ein unbekanntes Licht auf See zu erzählen.**
+
+Der Filmemacher sagt, dass die Aufnahmen im Code gemacht wurden, einschließlich der Nahaufnahme der Leuchtturmlinse. Diese Clips zeigen eine Vorschau einer laufenden Arbeit und der Ersteller markiert das Modell Opus 5.6 mit einem Fragezeichen.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="Vorschau · Vorschau auf den Leuchtturm von Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="Vorschau · Vorschau auf den Leuchtturm von Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="Vorschau · Vorschau auf den Leuchtturm von Loom" width="520"></a></td>
+</tr></table>
+
+- Gemeldete Modelle · Opus 5.6 as reported
+- Quellmetrik-Snapshot (2026-12-04) · 35 gefällt, 1,388 -Ansichten
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### Fall 236: [Eine von mehreren Agenten aufgebaute Bananenjagd](https://x.com/atomicagent_io/status/2128552379872334188) (von [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4 plant eine animierte Verfolgungsjagd, während örtliche Qwen-Mitarbeiter die Szenen aufbauen.**
+
+Die Plattform vergleicht die Gemeinschaftsversion mit einer Nur-MiniMax-Version im selben Clip. Es werden Betriebskosten von 1,39 US-Dollar bzw. 6,24 US-Dollar angegeben.
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="Vorschau · Eine von mehreren Agenten aufgebaute Bananenjagd" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4, Qwen 3.8 27B
+- Quellmetrik-Snapshot (2026-12-04) · 61 gefällt, 4,828 -Ansichten
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### Fall 238: [Wo der Ozean sich erinnert](https://x.com/abhinavflac/status/2128534505120272767) (von [@abhinavflac](https://x.com/abhinavflac))
+
+**Eine 67-sekündige Seeottergeschichte mit codierten Charakteren, animierten Maschinen und einer synthetisierten Klavierpartitur.**
+
+Der Autor berichtet, dass die Animation, die malerischen Hintergründe und der Ton in einer HTML-Datei mit 1080p und 24 fps zusammengefasst sind.
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="Vorschau · Wo der Ozean sich erinnert" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Werkzeuge · HTML
+- Vermögenswerte · Musik und Ton
+- Quellmetrik-Snapshot (2026-12-04) · 114 gefällt, 3,667 -Ansichten
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### Fall 251: [Ein Uhrwerk-Sonnensystem kollabiert](https://x.com/aijoey/status/2128463470991425735) (von [@aijoey](https://x.com/aijoey))
+
+**Eine WebGPU-Animation wechselt von ineinandergreifenden Messingzahnrädern zu einem Schwarzen Loch, das den Raum um sich herum krümmt.**
+
+Der Ersteller beschreibt die Codierung der Planetenübersetzungsverhältnisse, der Materialien und eines Shaders für den Zusammenbruch. Die Sequenz wird in Echtzeit gerendert.
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="Vorschau · Ein Uhrwerk-Sonnensystem kollabiert" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Werkzeuge · WebGPU
+- Quellmetrik-Snapshot (2026-12-04) · 34 gefällt, 4,549 -Ansichten
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### Fall 267: [GO, eine Dragon Ball-Fananimation](https://x.com/chetaslua/status/2127406307703652481) (von [@chetaslua](https://x.com/chetaslua))
+
+**Ein animierter Fanfilm verwendet Python für seine Zeichnungen und JavaScript für seine Partitur und den synthetisierten Gesang.**
+
+Der Ersteller hat den Produktionscode veröffentlicht und ordnet den Lauf einer Opus 5.6- oder Next-Route zu. Das öffentliche Projekt beschreibt einen 118-Sekunden-Schnitt.
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="Vorschau · GO, eine Dragon Ball-Fananimation" width="520"></a>
+
+- Gemeldete Modelle · Opus 5.6 or Next
+- Werkzeuge · Python, JavaScript
+- Vermögenswerte · Musik und Ton, Stimme
+- Quellmetrik-Snapshot (2026-12-04) · 297 gefällt, 21,710 -Ansichten
+
+[Quelle zur Produktion](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

@@ -35,6 +35,8 @@
 | [AdCar TV の 30 ～ 60 秒の紹介ビデオを作成します](#case-68) | Demo |
 | [J-POP 3.0 書籍の 3D 電子書籍広告を作成する](#case-69) | Demo |
 | [宇宙をテーマにした24秒のリリース記念ショートフィルム](#case-70) | Demo |
+| [コードでレンダリングされたインターフェイス スポット](#case-256) | Demo |
+| [MiniMax M4 ブランドフィルム](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### ケース 1: [ブランド Remotion マーケティング ビデオ](https://x.com/bridgemindai/status/2095963477542056143) (投稿者 [@bridgemindai](https://x.com/bridgemindai))
@@ -487,5 +489,39 @@ Type: Demo | Date: 2026-09-06
 - ソースメトリクスのスナップショット (2026-09-06) · 11 の「いいね！」, 1,055 再生数
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### ケース 256: [コードでレンダリングされたインターフェイス スポット](https://x.com/cfenghub/status/2128414688421847412) (投稿者 [@cfenghub](https://x.com/cfenghub))
+
+**短いプロモーション リールでは、アニメーション コンポーネントとカメラ モーションを使用して青いインターフェイスを表示します。**
+
+著者は、コードの作成とカットとカメラの動きの調整を行ったのは MiniMax M4 であるとしています。
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="プレビュー · コードでレンダリングされたインターフェイス スポット" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- ソースメトリクスのスナップショット (2026-12-04) · 113 の「いいね！」, 16,572 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### ケース 261: [MiniMax M4 ブランドフィルム](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (投稿者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**公式 32 番目のブランド フィルムのサウンドトラックにカットされた 8 つのコード化されたシーン。**
+
+MiniMax では、シーンをフレームごとにレンダリングし、カスタムのフィルム グレイン、グロー、光漏れ効果を適用する方法について説明します。
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="プレビュー · MiniMax M4 ブランドフィルム" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- アセット · 音楽とサウンド
+
+[制作資料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

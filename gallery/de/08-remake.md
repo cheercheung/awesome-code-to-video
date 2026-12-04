@@ -17,6 +17,7 @@
 | [Reproduzieren Sie die Anzeige für das iPhone 17 Pro Aufnahme für Aufnahme und liefern Sie eine bearbeitbare Zeitleiste](#case-179) | Demo |
 | [Eine Anime-Referenz, die als Three.js-Kurzfilm umgebaut wurde](#case-180) | Demo |
 | [Code-Rekonstruktion der Referenzanimation](#case-181) | Demo |
+| [Eine Knödeljagd in 3D-Voxeln](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### Fall 33: [Eine mit Code neu erstellte Trendanimation](https://x.com/alexandr_wang/status/2109904717027627374) (von [@alexandr_wang](https://x.com/alexandr_wang))
@@ -191,5 +192,21 @@ Der zweite Absatz ist die ursprüngliche Referenzanimation.
 - Quellmetrik-Snapshot (2026-10-06) · 22 gefällt, 2,477 -Ansichten
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### Fall 235: [Eine Knödeljagd in 3D-Voxeln](https://x.com/aimlapi/status/2128557948427198756) (von [@aimlapi](https://x.com/aimlapi))
+
+**Die Plattform animiert ein Knödelkampf-Remake in 3D-Voxeln und zeigt zwei Versionen nebeneinander.**
+
+Der öffentliche Vergleich zeigt unterschiedliche Zeitabläufe und Zeichenbewegungen. Die Plattform meldet für diesen Lauf Kosten von 2,06 US-Dollar für M4 und 12,81 US-Dollar für Opus 5.5.
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="Vorschau · Eine Knödeljagd in 3D-Voxeln" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4, Opus 5.5
+- Quellmetrik-Snapshot (2026-12-04) · 36 gefällt, 1,836 -Ansichten
+
+Type: Demo | Date: 2026-12-04
 
 ---

@@ -35,6 +35,8 @@
 | [为 AdCar TV 创建 30 到 60 秒的介绍视频](#case-68) | Demo |
 | [为 J-POP 3.0 书籍制作 3D 电子书广告](#case-69) | Demo |
 | [24秒太空主题发布庆祝短片](#case-70) | Demo |
+| [用代码制作的界面宣传片](#case-256) | Demo |
+| [MiniMax M4 品牌短片](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### 案例 1: [品牌 Remotion 营销视频](https://x.com/bridgemindai/status/2095963477542056143) (作者 [@bridgemindai](https://x.com/bridgemindai))
@@ -487,5 +489,39 @@ Type: Demo | Date: 2026-09-06
 - 源指标快照 (2026-09-06) · 11 喜欢, 1,055 浏览次数
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### 案例 256: [用代码制作的界面宣传片](https://x.com/cfenghub/status/2128414688421847412) (作者 [@cfenghub](https://x.com/cfenghub))
+
+**一个简短的宣传卷轴使用动画组件和相机运动来呈现蓝色界面。**
+
+作者将编写代码、安排剪辑和摄像机移动的工作归功于 MiniMax M4。
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="预览 · 用代码制作的界面宣传片" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 源指标快照 (2026-12-04) · 113 喜欢, 16,572 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### 案例 261: [MiniMax M4 品牌短片](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (作者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**八个编码场景切入官方三十秒品牌短片中的配乐。**
+
+MiniMax 描述了逐帧渲染场景并应用自定义胶片颗粒、发光和漏光效果。
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="预览 · MiniMax M4 品牌短片" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 资产 · 音乐和声音
+
+[制作资料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

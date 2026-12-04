@@ -14,6 +14,10 @@
 | [Erstellen Sie ein 3D-Schweißanleitungsvideo mit geklontem Kommentar](#case-71) | Tutorial |
 | [Fünf dreidimensionales Erklärungsvideo zum Krafttraining](#case-72) | Tutorial |
 | [Excalidraw-Erklärer mit synthetisierter Erzählung](#case-73) | Tutorial |
+| [Eine Sternmotor-Erklärung in Three.js](#case-229) | Demo |
+| [Eine visuelle Geschichte des Lichts](#case-245) | Demo |
+| [Animierte Anleitung zu sieben Antigravity-Werkzeugen](#case-255) | Demo |
+| [Turing und der Code War](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### Fall 8: [Aus einem Artikel wurden zwei animierte Erklärer](https://x.com/koumei_ai5566/status/2108319598735130977) (von [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -138,5 +142,72 @@ Type: Tutorial | Date: 2026-09-07
 - Quellmetrik-Snapshot (2026-09-06) · 12 gefällt, 5,533 -Ansichten
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### Fall 229: [Eine Sternmotor-Erklärung in Three.js](https://x.com/exploraX_/status/2128152511726891075) (von [@exploraX_](https://x.com/exploraX_))
+
+**Ein 3D-Erklärer wechselt von einer Flugzeugsilhouette zu einem animierten Triebwerksausschnitt.**
+
+Der Ersteller meldet, dass die Geometrie und Animation mit Three.js ohne externe Assets generiert wurden, und ordnet den Lauf einer Opus 5.6-Route zu.
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="Vorschau · Eine Sternmotor-Erklärung in Three.js" width="520"></a>
+
+- Gemeldete Modelle · Opus 5.6 as reported
+- Werkzeuge · Three.js
+- Quellmetrik-Snapshot (2026-12-04) · 61 gefällt, 3,506 -Ansichten
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### Fall 245: [Eine visuelle Geschichte des Lichts](https://x.com/gippp69/status/2128486818169381361) (von [@gippp69](https://x.com/gippp69))
+
+**Ein durch Code erstellter visueller Essay nutzt animierte Typografie und Übergänge, um Szenen über Licht zu verbinden.**
+
+Der Autor beschreibt die Aufforderung an MiniMax M4 für den Film und hebt hervor, wie Timing und Art die Erklärung unterstützen.
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="Vorschau · Eine visuelle Geschichte des Lichts" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Quellmetrik-Snapshot (2026-12-04) · 64 gefällt, 2,092 -Ansichten
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### Fall 255: [Animierte Anleitung zu sieben Antigravity-Werkzeugen](https://x.com/xueyu1125/status/2128436585158914531) (von [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4 erstellt einen kurzen Motion-Graphics-Überblick über sieben Entwicklertools.**
+
+Der Ersteller schreibt M4 ausdrücklich den Code zu, der die Effekte und das Video generiert. Das Kunstwerk umfasst kurze illustrierte Karten für jedes Werkzeug.
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="Vorschau · Animierte Anleitung zu sieben Antigravity-Werkzeugen" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Quellmetrik-Snapshot (2026-12-04) · 35 gefällt, 9,766 -Ansichten
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### Fall 260: [Turing und der Code War](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (von [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Ein Teilchenporträt eröffnet eine sieben Szenen umfassende Kurzdokumentation über Alan Turing.**
+
+Laut MiniMax wurde der 64-Sekunden-Dokumentarfilm im Code erstellt, einschließlich der visuellen Elemente, der Kameraeffekte, der Musik und des Sounddesigns.
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="Vorschau · Turing und der Code War" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Vermögenswerte · Musik und Ton
+
+[Quelle zur Produktion](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

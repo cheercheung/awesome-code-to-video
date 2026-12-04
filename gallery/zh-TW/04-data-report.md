@@ -13,6 +13,7 @@
 | [一個世紀的動態電影類型](#case-17) | Demo |
 | [協奏曲樂譜動畫燈籠](#case-74) | Demo |
 | [在 Direct3D 12 播放中使用 USD 廚房場景](#case-75) | Demo |
+| [網際網路的一秒鐘](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### 案例 13: [LilyPond 記譜與奏鳴曲同步](https://x.com/imjustnewatai/status/2119919644836347926) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - 來源指標快照 (2026-09-10) · 17 喜歡, 924 瀏覽次數
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### 案例 259: [網際網路的一秒鐘](https://x.com/zeng_wt/status/2128336399099187504) (作者 [@zeng_wt](https://x.com/zeng_wt))
+
+**一部長資料影片使用編碼視覺效果來說明一秒鐘內的線上活動量。**
+
+創作者表示，M4 對這部 2 分 22 秒的電影進行了編碼、渲染和配樂。數據聲明屬於已發布的範例。
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="預覽 · 網際網路的一秒鐘" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 資產 · 音樂和聲音
+- 來源指標快照 (2026-12-04) · 48 喜歡, 4,003 瀏覽次數
+
+**提示詞:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[提示詞](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

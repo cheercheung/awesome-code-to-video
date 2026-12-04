@@ -35,6 +35,8 @@
 | [Erstellen Sie ein 30 bis 60 Sekunden langes Einführungsvideo für AdCar TV](#case-68) | Demo |
 | [Erstellen Sie 3D-E-Book-Anzeigen für J-POP 3.0-Bücher](#case-69) | Demo |
 | [24-sekündiger Kurzfilm zur Veröffentlichungsfeier zum Thema Weltraum](#case-70) | Demo |
+| [Ein durch Code gerenderter Schnittstellenspot](#case-256) | Demo |
+| [MiniMax M4 Markenfolie](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### Fall 1: [Marke Remotion Marketingvideo](https://x.com/bridgemindai/status/2095963477542056143) (von [@bridgemindai](https://x.com/bridgemindai))
@@ -487,5 +489,39 @@ Der Autor hat mit Astra, HyperFrames und ElevenLabs ein 24-sekündiges Universe-
 - Quellmetrik-Snapshot (2026-09-06) · 11 gefällt, 1,055 -Ansichten
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### Fall 256: [Ein durch Code gerenderter Schnittstellenspot](https://x.com/cfenghub/status/2128414688421847412) (von [@cfenghub](https://x.com/cfenghub))
+
+**Eine kurze Werberolle nutzt animierte Komponenten und Kamerabewegungen, um eine blaue Benutzeroberfläche zu präsentieren.**
+
+Der Autor schreibt MiniMax M4 das Schreiben des Codes und das Anordnen der Schnitte und Kamerabewegungen zu.
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="Vorschau · Ein durch Code gerenderter Schnittstellenspot" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Quellmetrik-Snapshot (2026-12-04) · 113 gefällt, 16,572 -Ansichten
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### Fall 261: [MiniMax M4 Markenfolie](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (von [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Acht codierte Szenen, geschnitten zum Soundtrack im offiziellen 32. Markenfilm.**
+
+MiniMax beschreibt das Rendern der Szenen Bild für Bild und das Anwenden benutzerdefinierter Filmkörnung, Glühen und Lichtleckeffekte.
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="Vorschau · MiniMax M4 Markenfolie" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Vermögenswerte · Musik und Ton
+
+[Quelle zur Produktion](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

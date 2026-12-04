@@ -13,3 +13,5 @@ The prompts below are reproduced verbatim from the linked originals. Some workfl
 - [Impact frames in a stick-figure short](../prompts/ctv-0492.md)
 - [Two explainer tools on one World War II brief](../prompts/ctv-0602.md)
 - [A shared prompt about prompts](../prompts/ctv-0596.md)
+- [The internet in one second](../prompts/ctv-0713.md)
+- [A looping Blender sword pose](../prompts/ctv-0719.md)

@@ -19,6 +19,11 @@
 | [Dual model animation test of four code paintings](#case-224) | Evaluation |
 | [A product-film brief rendered twice in Remotion](#case-225) | Evaluation |
 | [Fox SVG loop comparison](#case-226) | Evaluation |
+| [How a B300 chip is made](#case-233) | Evaluation |
+| [Lighthouse island at sunset](#case-234) | Evaluation |
+| [Three models on a motion-design brief](#case-246) | Evaluation |
+| [A robot in the ruins animated in code](#case-253) | Evaluation |
+| [Three single-file HTML snow globes](#case-254) | Evaluation |
 
 <a id="case-43"></a>
 ### Case 43: [A single-file Three.js test across three models](https://x.com/AI_Screening/status/2113688082474221830) (by [@AI_Screening](https://x.com/AI_Screening))
@@ -234,5 +239,87 @@ Type: Evaluation | Date: 2026-10-16
 - Stack · SVG
 
 Type: Evaluation | Date: 2026-11-24
+
+---
+
+<a id="case-233"></a>
+### Case 233: [How a B300 chip is made](https://x.com/NFT_Chen/status/2128608828610752568) (by [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Two code-generated explainers visualize the same chip-manufacturing topic with different pacing and emphasis.**
+
+The creator describes both videos as code-produced and uses the side-by-side edit to compare how the two models explain the process.
+
+<a href="https://x.com/NFT_Chen/status/2128608828610752568"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp" alt="Preview · How a B300 chip is made" width="520"></a>
+
+- Reported models · MiniMax M4, Fable 5.2
+- Source metrics snapshot (2026-12-04) · 50 likes, 4,662 views
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-234"></a>
+### Case 234: [Lighthouse island at sunset](https://x.com/atomic_chat_hq/status/2128560602037854438) (by [@atomic_chat_hq](https://x.com/atomic_chat_hq))
+
+**Two Blender versions of a lighthouse island show different lighting, water and coastline treatments during a camera pass.**
+
+The platform reports costs of $10.79 for MiniMax M4 and $14.84 for Amazon Ergo for this particular test.
+
+<a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp" alt="Preview · Lighthouse island at sunset" width="520"></a>
+
+- Reported models · MiniMax M4, Amazon Ergo
+- Stack · Blender
+- Source metrics snapshot (2026-12-04) · 224 likes, 11,284 views
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-246"></a>
+### Case 246: [Three models on a motion-design brief](https://x.com/SUOHA_AI/status/2128480680418144363) (by [@SUOHA_AI](https://x.com/SUOHA_AI))
+
+**A side-by-side reel compares code-generated timing, type and visual composition across three models.**
+
+The creator presents MiniMax M4, Gemini 4 and Opus 5.5 as the models in the experiment and describes the footage as being produced entirely in code.
+
+<a href="https://x.com/SUOHA_AI/status/2128480680418144363"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp" alt="Preview · Three models on a motion-design brief" width="520"></a>
+
+- Reported models · MiniMax M4, Gemini 4, Opus 5.5
+- Source metrics snapshot (2026-12-04) · 152 likes, 29,347 views
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-253"></a>
+### Case 253: [A robot in the ruins animated in code](https://x.com/leo114119/status/2128446068585382286) (by [@leo114119](https://x.com/leo114119))
+
+**Two coded animated sequences use different camera movement and transitions for a robot in overgrown ruins.**
+
+The creator compares MiniMax M4 with a reported Fable 5.5 preview and notes a labeling error in the attached footage.
+
+<a href="https://x.com/leo114119/status/2128446068585382286"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp" alt="Preview · A robot in the ruins animated in code" width="520"></a>
+
+- Reported models · MiniMax M4, Fable 5.5 as reported
+- Source metrics snapshot (2026-12-04) · 42 likes, 11,845 views
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-254"></a>
+### Case 254: [Three single-file HTML snow globes](https://x.com/Kashiko_AIart/status/2128444263742742633) (by [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**The same brief becomes three animated snow globes, each implemented in a single HTML file.**
+
+The creator compares MiniMax M4, Opus 5.5 and Gemini 4 Neon, and discloses early access through MiniMax's developer-partner program.
+
+<a href="https://x.com/Kashiko_AIart/status/2128444263742742633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp" alt="Preview · Three single-file HTML snow globes" width="520"></a>
+
+- Reported models · MiniMax M4, Opus 5.5, Gemini 4 Neon
+- Stack · HTML
+- Source metrics snapshot (2026-12-04) · 47 likes, 1,701 views
+
+Type: Evaluation | Date: 2026-12-03
 
 ---

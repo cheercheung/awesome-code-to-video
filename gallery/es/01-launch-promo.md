@@ -35,6 +35,8 @@
 | [Cree un vídeo introductorio de 30 a 60 segundos para AdCar TV](#case-68) | Demo |
 | [Cree anuncios de libros electrónicos en 3D para libros J-POP 3.0](#case-69) | Demo |
 | [Cortometraje de celebración del lanzamiento con temática espacial de 24 segundos](#case-70) | Demo |
+| [Un punto de interfaz renderizado con código](#case-256) | Demo |
+| [Película de marca MiniMax M4](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### Caso 1: [Remotion Vídeo de marketing de la marca](https://x.com/bridgemindai/status/2095963477542056143) (por [@bridgemindai](https://x.com/bridgemindai))
@@ -508,5 +510,40 @@ El autor creó un vídeo de celebración del universo de 24 segundos sobre el la
 A (2026-09-06) · 11 le gusta, 1,055 vistas
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### Caso 256: [Un punto de interfaz renderizado con código](https://x.com/cfenghub/status/2128414688421847412) (por [@cfenghub](https://x.com/cfenghub))
+
+**Un breve carrete promocional utiliza componentes animados y movimiento de cámara para presentar una interfaz azul.**
+
+El autor le da crédito a MiniMax M4 por escribir el código y organizar los cortes y el movimiento de la cámara.
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="Vista previa · Un punto de interfaz renderizado con código" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Instantánea de métricas de origen
+A (2026-12-04) · 113 le gusta, 16,572 vistas
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### Caso 261: [Película de marca MiniMax M4](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (por [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Ocho escenas codificadas cortadas con la banda sonora de la película oficial de treinta segundos de la marca.**
+
+MiniMax describe la representación de las escenas cuadro por cuadro y la aplicación de efectos personalizados de grano de película, brillo y fuga de luz.
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="Vista previa · Película de marca MiniMax M4" width="520"></a>
+
+- Modelos reportados · MiniMax M4
+- Activos · Música y sonido
+
+[Fuente de producción](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

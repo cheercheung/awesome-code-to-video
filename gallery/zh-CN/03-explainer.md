@@ -14,6 +14,10 @@
 | [创建带有克隆旁白的 3D 焊接教学视频](#case-71) | Tutorial |
 | [五种力量训练三维讲解视频](#case-72) | Tutorial |
 | [Excalidraw 解释器与合成旁白](#case-73) | Tutorial |
+| [用 Three.js 讲解星形发动机](#case-229) | Demo |
+| [用代码讲述光的历史](#case-245) | Demo |
+| [七个 Antigravity 工具的动画介绍](#case-255) | Demo |
+| [图灵与密码战争](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### 案例 8: [一篇文章变成两篇动画解说](https://x.com/koumei_ai5566/status/2108319598735130977) (作者 [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -138,5 +142,72 @@ Type: Tutorial | Date: 2026-09-07
 - 源指标快照 (2026-09-06) · 12 喜欢, 5,533 浏览次数
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### 案例 229: [用 Three.js 讲解星形发动机](https://x.com/exploraX_/status/2128152511726891075) (作者 [@exploraX_](https://x.com/exploraX_))
+
+**3D 解释器从飞机轮廓转向动画发动机剖面图。**
+
+创建者报告几何图形和动画是使用 Three.js 生成的，无需外部资源，并将运行归因于 Opus 5.6 路线。
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="预览 · 用 Three.js 讲解星形发动机" width="520"></a>
+
+- 报告型号 · Opus 5.6 as reported
+- 技术栈 · Three.js
+- 源指标快照 (2026-12-04) · 61 喜欢, 3,506 浏览次数
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### 案例 245: [用代码讲述光的历史](https://x.com/gippp69/status/2128486818169381361) (作者 [@gippp69](https://x.com/gippp69))
+
+**一篇代码制作的视觉文章使用动画排版和过渡来连接有关光的场景。**
+
+创作者描述了为影片提示 MiniMax M4 的情况，并强调了时间和类型如何支持解释。
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="预览 · 用代码讲述光的历史" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 源指标快照 (2026-12-04) · 64 喜欢, 2,092 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### 案例 255: [七个 Antigravity 工具的动画介绍](https://x.com/xueyu1125/status/2128436585158914531) (作者 [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4 创建了七种开发工具的简短动态图形概述。**
+
+创建者明确将生成效果和视频的代码归功于 M4。艺术作品循环显示每种工具的简短插图卡片。
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="预览 · 七个 Antigravity 工具的动画介绍" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 源指标快照 (2026-12-04) · 35 喜欢, 9,766 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### 案例 260: [图灵与密码战争](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (作者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**一幅关于艾伦·图灵的粒子肖像开启了一部七场景短片纪录片。**
+
+MiniMax 表示，这部 64 秒的纪录片是用代码构建的，包括视觉效果、摄像机效果、音乐和声音设计。
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="预览 · 图灵与密码战争" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 资产 · 音乐和声音
+
+[制作资料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

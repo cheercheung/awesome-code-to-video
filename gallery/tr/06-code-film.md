@@ -34,6 +34,12 @@
 | [Three.js'de Çay Gezisi](#case-131) | Demo |
 | [Kodla oluşturulmuş kısa anime](#case-132) | Demo |
 | [Voksellerle New York'un dört yüzyılı](#case-133) | Demo |
+| [Sıcak Tutun](#case-227) | Demo |
+| [The Loom deniz feneri önizlemeleri](#case-228) | Demo |
+| [Birden fazla temsilci tarafından oluşturulan bir muz kovalamacası](#case-236) | Demo |
+| [Okyanusun Hatırladığı Yer](#case-238) | Demo |
+| [Otomatik güneş sistemi çöküyor](#case-251) | Demo |
+| [GO, Dragon Ball hayran animasyonu](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### Örnek 23: [JavaScript'de bir meyve sineğinin hayatı](https://x.com/kevin_t_ngo/status/2099858454043349342) (yazan [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - Bildirilen modeller · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### Örnek 227: [Sıcak Tutun](https://x.com/chetaslua/status/2127470136512954771) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**Blender senaryoları, düşmüş bir yıldızı ve bir penguen piliçini 21 saniyelik kısa animasyona dönüştürüyor.**
+
+Kamuya açık proje; modellerin, kürkün, teçhizatın, aydınlatmanın, animasyonun, ses efektlerinin ve müziklerin kodunu içerir. Yaratıcı, model rotasını Opus 5.6 veya Next olarak tanımlıyor.
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="Önizleme · Sıcak Tutun" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 or Next
+- Araçlar · Blender, Python
+- Varlıklar · Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 5,312 beğeniler, 688,538 görüntülemeler
+
+[Yapım kaynağı](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### Örnek 228: [The Loom deniz feneri önizlemeleri](https://x.com/RileyRalmuto/status/2127586819520999555) (yazan [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**Üç ön izleme, denizdeki tanıdık olmayan bir ışık hakkında bir hikaye oluşturmak için yinelenen bir deniz feneri ışınını kullanıyor.**
+
+Film yapımcısı, deniz feneri merceğinin yakın çekimi de dahil olmak üzere çekimlerin kodlu yapıldığını söylüyor. Bu klipler devam eden bir çalışmanın ön izlemesini yapıyor ve yaratıcı, Opus 5.6 modelini bir soru işaretiyle etiketliyor.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="Önizleme · The Loom deniz feneri önizlemeleri" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="Önizleme · The Loom deniz feneri önizlemeleri" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="Önizleme · The Loom deniz feneri önizlemeleri" width="520"></a></td>
+</tr></table>
+
+- Bildirilen modeller · Opus 5.6 as reported
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 35 beğeniler, 1,388 görüntülemeler
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### Örnek 236: [Birden fazla temsilci tarafından oluşturulan bir muz kovalamacası](https://x.com/atomicagent_io/status/2128552379872334188) (yazan [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4, yerel Qwen çalışanları sahneleri oluştururken animasyonlu bir kovalamaca planlıyor.**
+
+Platform, aynı klipte işbirlikçi sürümü yalnızca MiniMax sürümüyle karşılaştırıyor. İşletme maliyetlerinin sırasıyla 1,39 dolar ve 6,24 dolar olduğunu bildiriyor.
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="Önizleme · Birden fazla temsilci tarafından oluşturulan bir muz kovalamacası" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4, Qwen 3.8 27B
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 61 beğeniler, 4,828 görüntülemeler
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### Örnek 238: [Okyanusun Hatırladığı Yer](https://x.com/abhinavflac/status/2128534505120272767) (yazan [@abhinavflac](https://x.com/abhinavflac))
+
+**67 saniyelik bir deniz samuru hikayesinde kodlanmış karakterler, animasyonlu makineler ve sentezlenmiş bir piyano notası kullanılıyor.**
+
+Yazar, animasyonun, resimsel arka planların ve sesin 1080p ve 24 fps'de tek bir HTML dosyasında birleştirildiğini bildiriyor.
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="Önizleme · Okyanusun Hatırladığı Yer" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · HTML
+- Varlıklar · Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 114 beğeniler, 3,667 görüntülemeler
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### Örnek 251: [Otomatik güneş sistemi çöküyor](https://x.com/aijoey/status/2128463470991425735) (yazan [@aijoey](https://x.com/aijoey))
+
+**Bir WebGPU animasyonu, birbirine geçen pirinç dişlilerden, etrafındaki odayı büken bir kara deliğe geçiş yapıyor.**
+
+Yaratıcı, planet dişli oranlarının, malzemelerin ve çökme için gölgelendiricinin kodlanmasını anlatıyor. Sıra gerçek zamanlı olarak oluşturulur.
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="Önizleme · Otomatik güneş sistemi çöküyor" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Araçlar · WebGPU
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 34 beğeniler, 4,549 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### Örnek 267: [GO, Dragon Ball hayran animasyonu](https://x.com/chetaslua/status/2127406307703652481) (yazan [@chetaslua](https://x.com/chetaslua))
+
+**Animasyonlu bir hayran filmi, çizimleri için Python'yi ve müzikleri ve sentezlenmiş vokalleri için JavaScript'yi kullanıyor.**
+
+Oluşturucu, üretim kodunu yayınladı ve çalıştırmayı bir Opus 5.6 veya Sonraki rotaya bağladı. Kamuya açık projede 118 saniyelik bir kesinti anlatılıyor.
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="Önizleme · GO, Dragon Ball hayran animasyonu" width="520"></a>
+
+- Bildirilen modeller · Opus 5.6 or Next
+- Araçlar · Python, JavaScript
+- Varlıklar · Müzik ve ses, Ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 297 beğeniler, 21,710 görüntülemeler
+
+[Yapım kaynağı](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

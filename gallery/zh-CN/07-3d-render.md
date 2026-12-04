@@ -53,6 +53,22 @@
 | [爆炸机械手表动画](#case-173) | Demo |
 | [冰冷的山景](#case-174) | Demo |
 | [手表内的微型世界](#case-175) | Demo |
+| [Cybertruck 镜头的两种代码实现](#case-230) | Demo |
+| [用代码重建古罗马](#case-231) | Evaluation |
+| [在 Blender 里让圣诞老人跑起来](#case-232) | Demo |
+| [用 Three.js 搭出微缩村庄](#case-237) | Demo |
+| [泰姬陵的八种光影](#case-239) | Demo |
+| [用一个 HTML 文件制作冬日公园动画](#case-241) | Demo |
+| [用 Three.js 制作拉杆式咖啡机](#case-242) | Demo |
+| [微缩巴黎的一天](#case-243) | Demo |
+| [用 Blender 制作城堡漫游](#case-244) | Demo |
+| [循环运转的黄铜滚珠机](#case-250) | Demo |
+| [从太空推近到自由女神像](#case-257) | Demo |
+| [安土城的动画巡游](#case-258) | Demo |
+| [机器狗的 Blender 拆解动画](#case-263) | Demo |
+| [在 Blender 里让格林奇动起来](#case-264) | Demo |
+| [用 Blender 制作循环挥剑动画](#case-265) | Demo |
+| [圣保罗大教堂室内漫游](#case-266) | Demo |
 
 <a id="case-28"></a>
 ### 案例 28: [Pixel CAD 變成一部爆炸視頻電影](https://x.com/sundarpichai/status/2110059840957768027) (作者 [@sundarpichai](https://x.com/sundarpichai))
@@ -814,5 +830,301 @@ Type: Demo | Date: 2026-11-24
 - 报告型号 · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-230"></a>
+### 案例 230: [Cybertruck 镜头的两种代码实现](https://x.com/shmopixbzn/status/2127899042420240466) (作者 [@shmopixbzn](https://x.com/shmopixbzn))
+
+**一张参考照片驱动 Three.js 和 Blender 中匹配的汽车序列。**
+
+创建者表示，这两个版本都是用代码编写的，从车身面板和车轮到视觉展示。通过返回参考照片来结束比较。
+
+<a href="https://x.com/shmopixbzn/status/2127899042420240466"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0684-1-d44576925887635b.webp" alt="预览 · Cybertruck 镜头的两种代码实现" width="520"></a>
+
+- 报告型号 · Opus 5.6 as reported
+- 技术栈 · Three.js, Blender
+- 资产 · 图片
+- 源指标快照 (2026-12-04) · 54 喜欢, 5,255 浏览次数
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-231"></a>
+### 案例 231: [用代码重建古罗马](https://x.com/JamesMalsawm/status/2127591011463377100) (作者 [@JamesMalsawm](https://x.com/JamesMalsawm))
+
+**经过编辑的比较是通过两个虚拟摄像机穿过古罗马的街道和斗兽场。**
+
+创建者描述了现有的历史 3D 重建作为参考，并将编码场景归功于 Claude。该帖子将比较的系统确定为 Opus 5.6 路线和 Gemini 4 Neon。
+
+<a href="https://x.com/JamesMalsawm/status/2127591011463377100"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0685-1-06150ff5c77b891c.webp" alt="预览 · 用代码重建古罗马" width="520"></a>
+
+- 报告型号 · Opus 5.6 as reported, Gemini 4 Neon
+- 源指标快照 (2026-12-04) · 38 喜欢, 2,891 浏览次数
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-232"></a>
+### 案例 232: [在 Blender 里让圣诞老人跑起来](https://x.com/0xRhinoX/status/2127816264097636454) (作者 [@0xRhinoX](https://x.com/0xRhinoX))
+
+**Blender 比较显示了提示的更改如何影响圣诞老人模型及其运行动画。**
+
+创建者表示，在各个迭代中使用了相同的模型、参考图像和 Blender 设置。该视频对比了早期和完善的结果。
+
+<a href="https://x.com/0xRhinoX/status/2127816264097636454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0686-1-0e946776ea2a0469.webp" alt="预览 · 在 Blender 里让圣诞老人跑起来" width="520"></a>
+
+- 报告型号 · Opus 5.6 as reported
+- 技术栈 · Blender
+- 资产 · 图片
+- 源指标快照 (2026-12-04) · 2,456 喜欢, 435,479 浏览次数
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-237"></a>
+### 案例 237: [用 Three.js 搭出微缩村庄](https://x.com/Haleeeemahh/status/2128536188164190557) (作者 [@Haleeeemahh](https://x.com/Haleeeemahh))
+
+**连续镜头带领观众穿过一个拥有运河、桥梁和庭院的微型村庄。**
+
+创建者将早期访问的 MiniMax M4 归功于技能运行，以及 Three.js 使用单个提示构建场景和报告。
+
+<a href="https://x.com/Haleeeemahh/status/2128536188164190557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0691-1-916b16c2f32b390f.webp" alt="预览 · 用 Three.js 搭出微缩村庄" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · Three.js
+- 源指标快照 (2026-12-04) · 90 喜欢, 6,282 浏览次数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-239"></a>
+### 案例 239: [泰姬陵的八种光影](https://x.com/senn_official/status/2128530709530947930) (作者 [@senn_official](https://x.com/senn_official))
+
+**浏览器渲染的序列显示了黄昏、夜幕降临、黎明和季风期间的同一场景。**
+
+创建者使用 MiniMax M4 构建了场景，并发布了可以播放八种照明状态的动画。
+
+<a href="https://x.com/senn_official/status/2128530709530947930"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0693-1-5e3a8a32668bf1aa.webp" alt="预览 · 泰姬陵的八种光影" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 源指标快照 (2026-12-04) · 32 喜欢, 3,895 浏览次数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-241"></a>
+### 案例 241: [用一个 HTML 文件制作冬日公园动画](https://x.com/karankendre/status/2128520153822626280) (作者 [@karankendre](https://x.com/karankendre))
+
+**Code 创建了一个微型冬季村庄，里面有动画溜冰者、冒烟的烟囱和降雪。**
+
+创建者报告称，M4 在一个 HTML 文件中构建了场景，而没有导入 3D 模型。创建者添加了装饰并编写了相机路径。
+
+<a href="https://x.com/karankendre/status/2128520153822626280"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0695-1-43cfe4b2720f19f4.webp" alt="预览 · 用一个 HTML 文件制作冬日公园动画" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · HTML
+- 源指标快照 (2026-12-04) · 199 喜欢, 9,641 浏览次数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-242"></a>
+### 案例 242: [用 Three.js 制作拉杆式咖啡机](https://x.com/HarshithLucky3/status/2128507673067061697) (作者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**一段简短的动画演示在浓缩咖啡机、其控制杆和冲泡区域之间移动。**
+
+作者报告了在 Three.js 中使用 MiniMax M4 High 构建开放式机器，并且没有外部资产。
+
+<a href="https://x.com/HarshithLucky3/status/2128507673067061697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0696-1-7146f76b209a8d1d.webp" alt="预览 · 用 Three.js 制作拉杆式咖啡机" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · Three.js
+- 源指标快照 (2026-12-04) · 31 喜欢, 1,223 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-243"></a>
+### 案例 243: [微缩巴黎的一天](https://x.com/karankendre/status/2128505025920201005) (作者 [@karankendre](https://x.com/karankendre))
+
+**阳光、交通和建筑灯光的脚本化变化带领城市度过一整天。**
+
+作者表示，建筑物和桥梁是在代码中生成的，没有导入资产，并将相机移动归功于他们自己的工作。
+
+<a href="https://x.com/karankendre/status/2128505025920201005"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0697-1-2b24deb0cef66b91.webp" alt="预览 · 微缩巴黎的一天" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 源指标快照 (2026-12-04) · 193 喜欢, 11,922 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-244"></a>
+### 案例 244: [用 Blender 制作城堡漫游](https://x.com/SPAC89/status/2128487573987168334) (作者 [@SPAC89](https://x.com/SPAC89))
+
+**摄像机穿过城堡庭院和内部。**
+
+作者将Blender识别为场景构建环境，将MiniMax M4识别为模型。附件显示了多个移动视图的场景。
+
+<a href="https://x.com/SPAC89/status/2128487573987168334"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0698-1-484fb4f176fe31f9.webp" alt="预览 · 用 Blender 制作城堡漫游" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · Blender
+- 源指标快照 (2026-12-04) · 63 喜欢, 4,931 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-250"></a>
+### 案例 250: [循环运转的黄铜滚珠机](https://x.com/HarshithLucky3/status/2128466175260848288) (作者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Three.js 保持动态黄铜机器及其弹珠连续循环移动。**
+
+作者识别了 Three.js 并表示该机器是在没有外部资产的情况下构建的。帖子中的另外两个附件展示了一架直升机和一辆汽车。
+
+<a href="https://x.com/HarshithLucky3/status/2128466175260848288/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0704-1-332c0a0eb71c48a0.webp" alt="预览 · 循环运转的黄铜滚珠机" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · Three.js
+- 源指标快照 (2026-12-04) · 73 喜欢, 5,132 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-257"></a>
+### 案例 257: [从太空推近到自由女神像](https://x.com/analogalok/status/2128403657976905948) (作者 [@analogalok](https://x.com/analogalok))
+
+**一个 HTML 文件展示了一台长摄像机从轨道尺度向下移动到自由女神像。**
+
+创建者表示，M4 使用公共地理空间数据和简化的外部雕像扫描构建了视图。该帖子将场景组装和渲染相机工作流程归功于 M4。
+
+<a href="https://x.com/analogalok/status/2128403657976905948"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0711-1-95bee030d1f0dc46.webp" alt="预览 · 从太空推近到自由女神像" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · HTML
+- 资产 · 图片
+- 源指标快照 (2026-12-04) · 52 喜欢, 13,650 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-258"></a>
+### 案例 258: [安土城的动画巡游](https://x.com/takamasa045/status/2128341357534351816) (作者 [@takamasa045](https://x.com/takamasa045))
+
+**Three.js 序列从城堡城镇移动到屋顶升起时的内部展示。**
+
+创建者使用早期访问版 MiniMax M4 在 HTML 和 Three.js 中构建了场景，并报告了一些渲染闪烁。
+
+<a href="https://x.com/takamasa045/status/2128341357534351816"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0712-1-359e9e7993f5e2a8.webp" alt="预览 · 安土城的动画巡游" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · HTML, Three.js
+- 源指标快照 (2026-12-04) · 59 喜欢, 6,485 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-263"></a>
+### 案例 263: [机器狗的 Blender 拆解动画](https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4) (作者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**编码的 CAD 装配在 Blender 中变成拆卸和重新装配动画。**
+
+MiniMax 表示，它以编程方式生成零件，将装配体导入到 Blender 中，并通过序列对零件进行动画处理。
+
+<a href="https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0717-1-10249388a8aef3e1.webp" alt="预览 · 机器狗的 Blender 拆解动画" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · CAD, Blender
+
+[制作资料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-264"></a>
+### 案例 264: [在 Blender 里让格林奇动起来](https://x.com/0xRhinoX/status/2128185841763651863) (作者 [@0xRhinoX](https://x.com/0xRhinoX))
+
+**两次快速迭代改变了格林奇的轮廓、面部细节和动作。**
+
+创建者表示，参考和 Blender 设置在运行过程中保持固定。比较显示了第一遍和后来的动画角色。
+
+<a href="https://x.com/0xRhinoX/status/2128185841763651863"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0718-1-4fdfa624ce480529.webp" alt="预览 · 在 Blender 里让格林奇动起来" width="520"></a>
+
+- 报告型号 · Opus 5.6 as reported
+- 技术栈 · Blender
+- 资产 · 图片
+- 源指标快照 (2026-12-04) · 55 喜欢, 11,422 浏览次数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-265"></a>
+### 案例 265: [用 Blender 制作循环挥剑动画](https://x.com/0xOrionVega/status/2127839045715923159) (作者 [@0xOrionVega](https://x.com/0xOrionVega))
+
+**两个提示的比较以一段简短的角色动画结束，该动画离开并返回参考姿势。**
+
+创建者在回复中发布了最终的 Blender 提示。它指定分阶段建模并要求渲染循环。模型归属来自帖子。
+
+<a href="https://x.com/0xOrionVega/status/2127839045715923159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0719-1-81031253282bf17c.webp" alt="预览 · 用 Blender 制作循环挥剑动画" width="520"></a>
+
+- 报告型号 · Opus 5.6 as reported
+- 技术栈 · Blender
+- 资产 · 图片
+- 源指标快照 (2026-12-04) · 119 喜欢, 42,095 浏览次数
+
+**提示词:**
+
+```
+在 Blender 里根据参考图制作这个动漫女剑士，尽量和参考图一致。
+
+比例：动漫风格，纤细，大约 7 头身，腿长。
+脸：柔和的动漫脸，大眼睛，虹膜有层次和高光，小鼻子，淡淡的腮红。不要娃娃脸，保留参考图里的表情。
+头发：橙色长发到腰，一侧编辫子，刘海盖住额头，用一缕一缕分开的发束做，方便动起来。
+服装：白红配色的骑士制服，黑色镶边，短百褶裙，红色腰带，白手套，红色过膝长靴，带白色和黑色护甲片。
+剑：细长的银色细剑，护手简单。
+姿势：正在挥剑，重心在一条腿上，另一条腿抬膝，剑横在身前，头发向后飞。
+
+分阶段做：先粗模，再填充，再细节（脸、发束、衣服褶皱），最后用柔和的卡通着色上色。每个阶段结束后和参考图对比，不一样的地方就改。棚拍灯光，深灰背景，地面上有柔和的影子。然后做她离开这个姿势再回到这个姿势的动画，渲染成循环。
+```
+
+[提示词](../../prompts/ctv-0719.md)
+
+[制作资料](https://x.com/0xOrionVega/status/2127839050681766055)
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-266"></a>
+### 案例 266: [圣保罗大教堂室内漫游](https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4) (作者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Blender 脚本根据图纸重建大教堂并生成移动的内部视图。**
+
+MiniMax 描述了将程序拱门和配件与真实 3D 扫描相结合。官方剪辑展示了建模阶段以及渲染后的内饰。
+
+<a href="https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0720-1-ab9cc060a4e2bc7a.webp" alt="预览 · 圣保罗大教堂室内漫游" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 技术栈 · Blender
+- 资产 · 图片
+
+[制作资料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

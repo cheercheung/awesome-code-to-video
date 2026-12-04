@@ -35,6 +35,8 @@
 | [AdCar TV용 30~60초 소개 비디오 만들기](#case-68) | Demo |
 | [J-POP 3.0 도서용 3D 전자책 광고 제작](#case-69) | Demo |
 | [24초 우주를 주제로 한 개봉 기념 단편영화](#case-70) | Demo |
+| [코드 렌더링된 인터페이스 스팟](#case-256) | Demo |
+| [MiniMax M4 브랜드 필름](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### 사례 1: [브랜드 Remotion 마케팅 영상](https://x.com/bridgemindai/status/2095963477542056143) (작성자 [@bridgemindai](https://x.com/bridgemindai))
@@ -475,5 +477,39 @@ Type: Demo | Date: 2026-09-06
 - 소스 측정항목 스냅샷 (2026-09-06) · 11 가 좋아요, 1,055 조회수
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### 사례 256: [코드 렌더링된 인터페이스 스팟](https://x.com/cfenghub/status/2128414688421847412) (작성자 [@cfenghub](https://x.com/cfenghub))
+
+**짧은 홍보용 릴은 애니메이션 구성 요소와 카메라 모션을 사용하여 파란색 인터페이스를 제공합니다.**
+
+저자는 MiniMax M4가 코드를 작성하고 컷과 카메라 움직임을 조정한 공로를 인정합니다.
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="미리보기 · 코드 렌더링된 인터페이스 스팟" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 소스 측정항목 스냅샷 (2026-12-04) · 113 가 좋아요, 16,572 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### 사례 261: [MiniMax M4 브랜드 필름](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (작성자 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**공식 32번째 브랜드 영화의 사운드트랙에 포함된 8개의 코딩된 장면.**
+
+MiniMax는 장면을 프레임별로 렌더링하고 사용자 정의 필름 그레인, 광선 및 빛샘 효과를 적용하는 방법을 설명합니다.
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="미리보기 · MiniMax M4 브랜드 필름" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 자산 · 음악과 소리
+
+[제작 자료](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

@@ -53,6 +53,22 @@
 | [機械式時計の分解アニメーション](#case-173) | Demo |
 | [氷山のシーン](#case-174) | Demo |
 | [時計の中の小さな世界](#case-175) | Demo |
+| [サイバートラックの 1 つのショットが 2 方向でレンダリングされました](#case-230) | Demo |
+| [コードで再構築された古代ローマ](#case-231) | Evaluation |
+| [Blender でアニメーション化された走るサンタ](#case-232) | Demo |
+| [Three.js の太陽に照らされたミニチュアの村](#case-237) | Demo |
+| [タージ・マハルの 8 つの光の変化](#case-239) | Demo |
+| [1 つの HTML ファイルでアニメーション化されたウィンター パーク](#case-241) | Demo |
+| [Three.js のレバーエスプレッソマシン](#case-242) | Demo |
+| [ミニチュアパリの一日](#case-243) | Demo |
+| [Blender の城のウォークスルー](#case-244) | Demo |
+| [ループ真鍮マーブルマシン](#case-250) | Demo |
+| [地球から自由の女神へのズーム](#case-257) | Demo |
+| [安土城へのアニメーション訪問](#case-258) | Demo |
+| [Blender で分解された犬型ロボット](#case-263) | Demo |
+| [Blenderで動くグリンチモデル](#case-264) | Demo |
+| [ループするBlender 剣のポーズ](#case-265) | Demo |
+| [セントポール大聖堂の内部](#case-266) | Demo |
 
 <a id="case-28"></a>
 ### ケース 28: [ピクセルCADが爆発したビデオ映画に変身](https://x.com/sundarpichai/status/2110059840957768027) (投稿者 [@sundarpichai](https://x.com/sundarpichai))
@@ -814,5 +830,301 @@ Type: Demo | Date: 2026-11-24
 - 報告されたモデル · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-230"></a>
+### ケース 230: [サイバートラックの 1 つのショットが 2 方向でレンダリングされました](https://x.com/shmopixbzn/status/2127899042420240466) (投稿者 [@shmopixbzn](https://x.com/shmopixbzn))
+
+**1 つの参照写真で、Three.js および Blender の一致する車載シーケンスを駆動します。**
+
+作成者は、両方のバージョンが、ボディパネルやホイールからビジュアルの公開に至るまでコードで書かれていると述べています。比較は参考写真に戻って終了します。
+
+<a href="https://x.com/shmopixbzn/status/2127899042420240466"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0684-1-d44576925887635b.webp" alt="プレビュー · サイバートラックの 1 つのショットが 2 方向でレンダリングされました" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 as reported
+- スタック · Three.js, Blender
+- アセット · 画像
+- ソースメトリクスのスナップショット (2026-12-04) · 54 の「いいね！」, 5,255 再生数
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-231"></a>
+### ケース 231: [コードで再構築された古代ローマ](https://x.com/JamesMalsawm/status/2127591011463377100) (投稿者 [@JamesMalsawm](https://x.com/JamesMalsawm))
+
+**編集された比較では、古代ローマの街路とコロッセオを通る 2 台の仮想カメラを追っています。**
+
+作成者は、既存の歴史的な 3D 再構成を参照として説明し、コード化されたシーンの提供者としてクロードをクレジットしました。この投稿では、比較対象のシステムが Opus 5.6 ルートおよび Gemini 4 Neon であると特定されています。
+
+<a href="https://x.com/JamesMalsawm/status/2127591011463377100"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0685-1-06150ff5c77b891c.webp" alt="プレビュー · コードで再構築された古代ローマ" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 as reported, Gemini 4 Neon
+- ソースメトリクスのスナップショット (2026-12-04) · 38 の「いいね！」, 2,891 再生数
+
+Type: Evaluation | Date: 2026-12-01
+
+---
+
+<a id="case-232"></a>
+### ケース 232: [Blender でアニメーション化された走るサンタ](https://x.com/0xRhinoX/status/2127816264097636454) (投稿者 [@0xRhinoX](https://x.com/0xRhinoX))
+
+**Blender の比較は、プロンプトへの変更がサンタ モデルとその実行中のアニメーションにどのような影響を与えるかを示しています。**
+
+作成者は、同じモデル、参照画像、および Blender セットアップが反復にわたって使用されたと述べています。ビデオでは、初期の結果と洗練された結果を対比しています。
+
+<a href="https://x.com/0xRhinoX/status/2127816264097636454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0686-1-0e946776ea2a0469.webp" alt="プレビュー · Blender でアニメーション化された走るサンタ" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 as reported
+- スタック · Blender
+- アセット · 画像
+- ソースメトリクスのスナップショット (2026-12-04) · 2,456 の「いいね！」, 435,479 再生数
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-237"></a>
+### ケース 237: [Three.js の太陽に照らされたミニチュアの村](https://x.com/Haleeeemahh/status/2128536188164190557) (投稿者 [@Haleeeemahh](https://x.com/Haleeeemahh))
+
+**連続したカメラ パスが、視聴者を運河、橋、中庭のあるミニチュアの村へと連れて行きます。**
+
+作成者は、スキルを備えた早期アクセスの MiniMax M4 の実行と、単一のプロンプトを使用してシーンとレポートを構築した Three.js を評価しました。
+
+<a href="https://x.com/Haleeeemahh/status/2128536188164190557"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0691-1-916b16c2f32b390f.webp" alt="プレビュー · Three.js の太陽に照らされたミニチュアの村" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-12-04) · 90 の「いいね！」, 6,282 再生数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-239"></a>
+### ケース 239: [タージ・マハルの 8 つの光の変化](https://x.com/senn_official/status/2128530709530947930) (投稿者 [@senn_official](https://x.com/senn_official))
+
+**ブラウザーでレンダリングされたシーケンスには、夕暮れ、夜明け、夜明け、モンスーン時の同じシーンが表示されます。**
+
+作成者は MiniMax M4 でシーンを構築し、8 つの照明状態で再生できるアニメーションを公開しました。
+
+<a href="https://x.com/senn_official/status/2128530709530947930"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0693-1-5e3a8a32668bf1aa.webp" alt="プレビュー · タージ・マハルの 8 つの光の変化" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- ソースメトリクスのスナップショット (2026-12-04) · 32 の「いいね！」, 3,895 再生数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-241"></a>
+### ケース 241: [1 つの HTML ファイルでアニメーション化されたウィンター パーク](https://x.com/karankendre/status/2128520153822626280) (投稿者 [@karankendre](https://x.com/karankendre))
+
+**コードは、アニメーションのスケーター、煙突、雪が降るミニチュアの冬の村を作成します。**
+
+作成者は、M4 が 3D モデルをインポートせずに 1 つの HTML ファイルでシーンを構築したと報告しています。作者が装飾を追加したり、カメラパスを書いたりしました。
+
+<a href="https://x.com/karankendre/status/2128520153822626280"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0695-1-43cfe4b2720f19f4.webp" alt="プレビュー · 1 つの HTML ファイルでアニメーション化されたウィンター パーク" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · HTML
+- ソースメトリクスのスナップショット (2026-12-04) · 199 の「いいね！」, 9,641 再生数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-242"></a>
+### ケース 242: [Three.js のレバーエスプレッソマシン](https://x.com/HarshithLucky3/status/2128507673067061697) (投稿者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**エスプレッソ マシン、レバー、抽出エリアの間を短いアニメーション プレゼンテーションが移動します。**
+
+著者は、MiniMax M4 High を使用し、外部アセットを使用せずに、Three.js でオープン フレーム マシンを構築したと報告しています。
+
+<a href="https://x.com/HarshithLucky3/status/2128507673067061697"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0696-1-7146f76b209a8d1d.webp" alt="プレビュー · Three.js のレバーエスプレッソマシン" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-12-04) · 31 の「いいね！」, 1,223 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-243"></a>
+### ケース 243: [ミニチュアパリの一日](https://x.com/karankendre/status/2128505025920201005) (投稿者 [@karankendre](https://x.com/karankendre))
+
+**太陽光、交通、建物の照明のスクリプト化された変化が、一日を通じて都市を動かします。**
+
+著者は、建物や橋はインポートされたアセットやカメラが独自の作品に移動するクレジットを使用せずにコードで生成されたと述べています。
+
+<a href="https://x.com/karankendre/status/2128505025920201005"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0697-1-2b24deb0cef66b91.webp" alt="プレビュー · ミニチュアパリの一日" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- ソースメトリクスのスナップショット (2026-12-04) · 193 の「いいね！」, 11,922 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-244"></a>
+### ケース 244: [Blender の城のウォークスルー](https://x.com/SPAC89/status/2128487573987168334) (投稿者 [@SPAC89](https://x.com/SPAC89))
+
+**カメラは城の中庭と内部を移動します。**
+
+作成者は、Blender をシーン構築環境として、MiniMax M4 をモデルとして識別します。添付ファイルには、複数の移動ビューにわたるシーンが表示されます。
+
+<a href="https://x.com/SPAC89/status/2128487573987168334"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0698-1-484fb4f176fe31f9.webp" alt="プレビュー · Blender の城のウォークスルー" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-12-04) · 63 の「いいね！」, 4,931 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-250"></a>
+### ケース 250: [ループ真鍮マーブルマシン](https://x.com/HarshithLucky3/status/2128466175260848288) (投稿者 [@HarshithLucky3](https://x.com/HarshithLucky3))
+
+**Three.js は、キネティック真鍮マシンとそのビー玉を連続ループで動かし続けます。**
+
+作成者は Three.js を特定し、このマシンは外部資産なしで構築されたと述べています。投稿内の他の 2 つの添付ファイルでは、ヘリコプターと車が紹介されています。
+
+<a href="https://x.com/HarshithLucky3/status/2128466175260848288/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0704-1-332c0a0eb71c48a0.webp" alt="プレビュー · ループ真鍮マーブルマシン" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-12-04) · 73 の「いいね！」, 5,132 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-257"></a>
+### ケース 257: [地球から自由の女神へのズーム](https://x.com/analogalok/status/2128403657976905948) (投稿者 [@analogalok](https://x.com/analogalok))
+
+**1 つの HTML ファイルは、軌道スケールから自由の女神までの長いカメラの移動をステージングします。**
+
+作成者は、M4 が公開地理空間データと簡略化された外部像スキャンを使用してビューを構築したと述べています。この投稿では、シーン アセンブリとレンダリングされたカメラのワークフローは M4 によるものだとしています。
+
+<a href="https://x.com/analogalok/status/2128403657976905948"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0711-1-95bee030d1f0dc46.webp" alt="プレビュー · 地球から自由の女神へのズーム" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · HTML
+- アセット · 画像
+- ソースメトリクスのスナップショット (2026-12-04) · 52 の「いいね！」, 13,650 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-258"></a>
+### ケース 258: [安土城へのアニメーション訪問](https://x.com/takamasa045/status/2128341357534351816) (投稿者 [@takamasa045](https://x.com/takamasa045))
+
+**Three.js シーケンスは、屋根が持ち上がるにつれて城下町から内部の露出へと移動します。**
+
+作成者は早期アクセス MiniMax M4 を使用して HTML および Three.js でシーンを構築しましたが、レンダリングのちらつきが報告されています。
+
+<a href="https://x.com/takamasa045/status/2128341357534351816"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0712-1-359e9e7993f5e2a8.webp" alt="プレビュー · 安土城へのアニメーション訪問" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · HTML, Three.js
+- ソースメトリクスのスナップショット (2026-12-04) · 59 の「いいね！」, 6,485 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-263"></a>
+### ケース 263: [Blender で分解された犬型ロボット](https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4) (投稿者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**コード化された CAD アセンブリは、Blender では分解および再組み立てのアニメーションになります。**
+
+MiniMax は、パーツをプログラムで生成し、アセンブリを Blender にインポートし、シーケンスを通じてパーツをアニメーション化したと述べています。
+
+<a href="https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0717-1-10249388a8aef3e1.webp" alt="プレビュー · Blender で分解された犬型ロボット" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · CAD, Blender
+
+[制作資料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-264"></a>
+### ケース 264: [Blenderで動くグリンチモデル](https://x.com/0xRhinoX/status/2128185841763651863) (投稿者 [@0xRhinoX](https://x.com/0xRhinoX))
+
+**2 つのプロンプトの反復により、グリンチのシルエット、顔の詳細、動きが変更されます。**
+
+作成者は、リファレンスと Blender のセットアップは実行後も固定されたままであると述べています。この比較では、後のアニメーション化されたキャラクターの横に最初のパスが表示されます。
+
+<a href="https://x.com/0xRhinoX/status/2128185841763651863"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0718-1-4fdfa624ce480529.webp" alt="プレビュー · Blenderで動くグリンチモデル" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 as reported
+- スタック · Blender
+- アセット · 画像
+- ソースメトリクスのスナップショット (2026-12-04) · 55 の「いいね！」, 11,422 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-265"></a>
+### ケース 265: [ループするBlender 剣のポーズ](https://x.com/0xOrionVega/status/2127839045715923159) (投稿者 [@0xOrionVega](https://x.com/0xOrionVega))
+
+**2 つのプロンプトの比較は、基準ポーズを離れて戻る短いキャラクター アニメーションで終了します。**
+
+作成者は、最終的な Blender プロンプトを返信で公開しました。段階的なモデリングを指定し、レンダリングされたループを要求します。モデルの帰属は投稿から取得されます。
+
+<a href="https://x.com/0xOrionVega/status/2127839045715923159"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0719-1-81031253282bf17c.webp" alt="プレビュー · ループするBlender 剣のポーズ" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 as reported
+- スタック · Blender
+- アセット · 画像
+- ソースメトリクスのスナップショット (2026-12-04) · 119 の「いいね！」, 42,095 再生数
+
+**プロンプト:**
+
+```
+在 Blender 里根据参考图制作这个动漫女剑士，尽量和参考图一致。
+
+比例：动漫风格，纤细，大约 7 头身，腿长。
+脸：柔和的动漫脸，大眼睛，虹膜有层次和高光，小鼻子，淡淡的腮红。不要娃娃脸，保留参考图里的表情。
+头发：橙色长发到腰，一侧编辫子，刘海盖住额头，用一缕一缕分开的发束做，方便动起来。
+服装：白红配色的骑士制服，黑色镶边，短百褶裙，红色腰带，白手套，红色过膝长靴，带白色和黑色护甲片。
+剑：细长的银色细剑，护手简单。
+姿势：正在挥剑，重心在一条腿上，另一条腿抬膝，剑横在身前，头发向后飞。
+
+分阶段做：先粗模，再填充，再细节（脸、发束、衣服褶皱），最后用柔和的卡通着色上色。每个阶段结束后和参考图对比，不一样的地方就改。棚拍灯光，深灰背景，地面上有柔和的影子。然后做她离开这个姿势再回到这个姿势的动画，渲染成循环。
+```
+
+[プロンプト](../../prompts/ctv-0719.md)
+
+[制作資料](https://x.com/0xOrionVega/status/2127839050681766055)
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-266"></a>
+### ケース 266: [セントポール大聖堂の内部](https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4) (投稿者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Blender スクリプトは、図面から大聖堂を再構築し、動きのある内部ビューを生成します。**
+
+MiniMax では、プロシージャル アーチとフィッティングを実際の 3D スキャンと組み合わせる方法について説明します。公式クリップでは、モデリング段階とそれに続くレンダリングされたインテリアが示されています。
+
+<a href="https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0720-1-ab9cc060a4e2bc7a.webp" alt="プレビュー · セントポール大聖堂の内部" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · Blender
+- アセット · 画像
+
+[制作資料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

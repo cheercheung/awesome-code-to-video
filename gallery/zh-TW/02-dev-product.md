@@ -8,6 +8,7 @@
 | --- | --- |
 | [三個儲存庫功能的視覺化變更日誌](#case-6) | Demo |
 | [使用動態技巧製作 Atomik Growth 發布視頻](#case-7) | Demo |
+| [開源人像工具的 38 秒宣傳片](#case-249) | Demo |
 
 <a id="case-6"></a>
 ### 案例 6: [三個儲存庫功能的視覺化變更日誌](https://x.com/nateparrott/status/2108331084660592900) (作者 [@nateparrott](https://x.com/nateparrott))
@@ -45,5 +46,22 @@ Type: Demo | Date: 2026-10-08
 - 來源指標快照 (2026-09-08) · 59 喜歡, 4,566 瀏覽次數
 
 Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-249"></a>
+### 案例 249: [開源人像工具的 38 秒宣傳片](https://x.com/liyue_ai/status/2128466836656459785) (作者 [@liyue_ai](https://x.com/liyue_ai))
+
+**编码启动影片使用修订、动态文本、存储库图像和键入的安装命令。**
+
+作者表示，M4 對類型和過渡進行了動畫處理，利用了儲存庫中的六個範例影像，並且可以在複製編輯後重新渲染。
+
+<a href="https://x.com/liyue_ai/status/2128466836656459785"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp" alt="預覽 · 開源人像工具的 38 秒宣傳片" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 資產 · 圖片, 音樂和聲音
+- 來源指標快照 (2026-12-04) · 53 喜歡, 15,658 瀏覽次數
+
+Type: Demo | Date: 2026-12-03
 
 ---

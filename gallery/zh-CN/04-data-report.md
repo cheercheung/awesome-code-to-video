@@ -13,6 +13,7 @@
 | [一个世纪的动态电影类型](#case-17) | Demo |
 | [协奏曲乐谱动画灯笼](#case-74) | Demo |
 | [在 Direct3D 12 播放中使用 USD 厨房场景](#case-75) | Demo |
+| [互联网一秒钟](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### 案例 13: [LilyPond 记谱与奏鸣曲同步](https://x.com/imjustnewatai/status/2119919644836347926) (作者 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - 源指标快照 (2026-09-10) · 17 喜欢, 924 浏览次数
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### 案例 259: [互联网一秒钟](https://x.com/zeng_wt/status/2128336399099187504) (作者 [@zeng_wt](https://x.com/zeng_wt))
+
+**一部长数据影片使用编码视觉效果来说明一秒钟内的在线活动量。**
+
+创作者表示，M4 对这部 2 分 22 秒的电影进行了编码、渲染和配乐。数据声明属于已发布的示例。
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="预览 · 互联网一秒钟" width="520"></a>
+
+- 报告型号 · MiniMax M4
+- 资产 · 音乐和声音
+- 源指标快照 (2026-12-04) · 48 喜欢, 4,003 浏览次数
+
+**提示词:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[提示词](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

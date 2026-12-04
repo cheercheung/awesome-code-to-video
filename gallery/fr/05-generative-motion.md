@@ -46,6 +46,11 @@
 | [Une machine à calligraphie en mouvement](#case-108) | Demo |
 | [Animation musicale en fichier unique Animation musicale](#case-109) | Demo |
 | [Un test d'animation de vache en marche](#case-110) | Demo |
+| [Goku dessiné avec typographie](#case-240) | Demo |
+| [Un clip de friperie en code](#case-247) | Demo |
+| [Une mascotte en ASCII et 3D](#case-248) | Demo |
+| [Une ville pixelisée du crépuscule à la pluie](#case-252) | Demo |
+| [Les 24 termes solaires](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### Cas 18: [méduse de style impression par points, phare, anneau](https://x.com/kevin_t_ngo/status/2099477219877978289) (par [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -656,5 +661,88 @@ Type: Demo | Date: 2026-11-25
 - Modèles signalés · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### Cas 240: [Goku dessiné avec typographie](https://x.com/chetaslua/status/2128522897891414082) (par [@chetaslua](https://x.com/chetaslua))
+
+**Le texte animé forme le personnage, les montagnes, la lune et le faisceau d'énergie dans un seul court typographique.**
+
+Le créateur affirme que les noms des personnages et les titres de l'arc narratif servent également d'éléments de dessin et attribue les graphiques et le son au code.
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="Aperçu · Goku dessiné avec typographie" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Actifs · Musique et son
+- Instantané des métriques sources (2026-12-04) · 213 aime, 11,589 vues
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### Cas 247: [Un clip de friperie en code](https://x.com/RebeccahAdson/status/2128476505743524154) (par [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**Les illustrations, les étiquettes et les prix des vêtements deviennent une typographie animée dans un clip vidéo de friperie.**
+
+Le créateur identifie cela comme un test de code vers vidéo MiniMax M4 et souligne des couleurs et des lettres cohérentes à travers les scènes. La méthode de production musicale n’a pas été précisée.
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="Aperçu · Un clip de friperie en code" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Actifs · Musique et son
+- Instantané des métriques sources (2026-12-04) · 48 aime, 45,100 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### Cas 248: [Une mascotte en ASCII et 3D](https://x.com/SaniAiTech/status/2128471303430832192) (par [@SaniAiTech](https://x.com/SaniAiTech))
+
+**Une courte présentation alterne entre les versions textuelles, dessinées et tridimensionnelles d'une mascotte.**
+
+Le créateur attribue à M4 la conception animée basée sur le code et utilise le clip pour comparer les expressions faciales et les mouvements selon les styles.
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="Aperçu · Une mascotte en ASCII et 3D" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Instantané des métriques sources (2026-12-04) · 101 aime, 10,926 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### Cas 252: [Une ville pixelisée du crépuscule à la pluie](https://x.com/KylieHopkinsX/status/2128455596253102454) (par [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**Une vue fixe de la ville en pixel art se déplace à travers le coucher du soleil, la circulation nocturne et une tempête de pluie.**
+
+Le créateur le décrit comme un test code-vidéo de MiniMax M4 à accès anticipé, avec les voitures, les lampadaires et la météo changeant à l'écran.
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="Aperçu · Une ville pixelisée du crépuscule à la pluie" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Instantané des métriques sources (2026-12-04) · 56 aime, 50,179 vues
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### Cas 262: [Les 24 termes solaires](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (par [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Un moteur de rendu personnalisé transforme les paysages procéduraux en scènes de lavage d'encre et se termine sur un titre de particules.**
+
+MiniMax décrit la génération de paysages 3D pour les 24 termes solaires et l'utilisation de contours personnalisés, de saignements d'encre et de texture de papier dans le moteur de rendu.
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="Aperçu · Les 24 termes solaires" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+
+[Source sur la production](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

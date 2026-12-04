@@ -46,6 +46,11 @@
 | [움직이는 캘리그래피 기계](#case-108) | Demo |
 | [단일 파일 음악 애니메이션](#case-109) | Demo |
 | [달리는 소 애니메이션 테스트](#case-110) | Demo |
+| [타이포그래피로 그린 손오공](#case-240) | Demo |
+| [코드로 된 중고품 매장 뮤직 비디오](#case-247) | Demo |
+| [ASCII와 3D를 아우르는 하나의 마스코트](#case-248) | Demo |
+| [황혼에서 비까지 픽셀 도시](#case-252) | Demo |
+| [24절기](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### 사례 18: [도트 프린팅 스타일 해파리, 등대, 반지](https://x.com/kevin_t_ngo/status/2099477219877978289) (작성자 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -642,5 +647,88 @@ Type: Demo | Date: 2026-11-25
 - 보고된 모델 · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### 사례 240: [타이포그래피로 그린 손오공](https://x.com/chetaslua/status/2128522897891414082) (작성자 [@chetaslua](https://x.com/chetaslua))
+
+**애니메이션 텍스트는 단일 인쇄상의 단편으로 문자, 산, 달 및 에너지 광선을 형성합니다.**
+
+제작자는 캐릭터 이름과 스토리 아크 제목을 드로잉 요소로 사용하고 그래픽과 사운드를 모두 코드에 귀속시킨다고 말합니다.
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="미리보기 · 타이포그래피로 그린 손오공" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 자산 · 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 213 가 좋아요, 11,589 조회수
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### 사례 247: [코드로 된 중고품 매장 뮤직 비디오](https://x.com/RebeccahAdson/status/2128476505743524154) (작성자 [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**의류 일러스트레이션, 라벨 및 가격은 중고품 매장 뮤직 비디오에서 애니메이션 타이포그래피로 표현됩니다.**
+
+제작자는 이것을 MiniMax M4 코드-비디오 테스트로 식별하고 장면 전반에 걸쳐 일관된 색상과 글자를 지적합니다. 음악 제작 방법은 주어지지 않았습니다.
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="미리보기 · 코드로 된 중고품 매장 뮤직 비디오" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 자산 · 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 48 가 좋아요, 45,100 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### 사례 248: [ASCII와 3D를 아우르는 하나의 마스코트](https://x.com/SaniAiTech/status/2128471303430832192) (작성자 [@SaniAiTech](https://x.com/SaniAiTech))
+
+**짧은 쇼케이스는 마스코트의 텍스트 기반, 그림 및 3차원 버전 간을 전환합니다.**
+
+제작자는 M4의 코드 기반 모션 디자인을 인정하고 클립을 사용하여 스타일 전반에 걸쳐 얼굴 표정과 움직임을 비교합니다.
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="미리보기 · ASCII와 3D를 아우르는 하나의 마스코트" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 소스 측정항목 스냅샷 (2026-12-04) · 101 가 좋아요, 10,926 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### 사례 252: [황혼에서 비까지 픽셀 도시](https://x.com/KylieHopkinsX/status/2128455596253102454) (작성자 [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**고정된 픽셀 아트 도시 전망이 일몰, 야간 교통, 폭풍우 속에서 이동합니다.**
+
+제작자는 자동차, 가로등, 날씨가 화면에 변화하는 초기 액세스 MiniMax M4의 코드-비디오 테스트라고 설명합니다.
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="미리보기 · 황혼에서 비까지 픽셀 도시" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 소스 측정항목 스냅샷 (2026-12-04) · 56 가 좋아요, 50,179 조회수
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### 사례 262: [24절기](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (작성자 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**사용자 정의 렌더러는 절차적 풍경을 잉크 워시 장면으로 바꾸고 입자 제목으로 끝납니다.**
+
+MiniMax에서는 24절기에 대한 3D 풍경을 생성하고 렌더러에서 사용자 정의 윤곽선, 잉크 번짐 및 종이 질감을 사용하는 방법을 설명합니다.
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="미리보기 · 24절기" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+
+[제작 자료](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

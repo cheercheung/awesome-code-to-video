@@ -8,6 +8,7 @@
 | --- | --- |
 | [Üç depo özelliği için görsel değişiklik günlüğü](#case-6) | Demo |
 | [Atomik Growth yayın videosunu oluşturmak için hareket-tadını kullanma becerisini kullanın](#case-7) | Demo |
+| [Açık kaynaklı bir portre aracı için 38 saniyelik bir film](#case-249) | Demo |
 
 <a id="case-6"></a>
 ### Örnek 6: [Üç depo özelliği için görsel değişiklik günlüğü](https://x.com/nateparrott/status/2108331084660592900) (yazan [@nateparrott](https://x.com/nateparrott))
@@ -45,5 +46,22 @@ Astra, yazarın HyperFrames ve Remotion iş akışındaki hareket-tat becerisiyl
 - Kaynak metriklerinin anlık görüntüsü (2026-09-08) · 59 beğeniler, 4,566 görüntülemeler
 
 Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-249"></a>
+### Örnek 249: [Açık kaynaklı bir portre aracı için 38 saniyelik bir film](https://x.com/liyue_ai/status/2128466836656459785) (yazan [@liyue_ai](https://x.com/liyue_ai))
+
+**Kodlu bir lansman filminde redaksiyon, kinetik metin, veri havuzu görüntüleri ve yazılı bir yükleme komutu kullanılır.**
+
+Yazar, M4'ün türü ve geçişleri canlandırdığını, depodaki altı örnek görüntüyü çizdiğini ve kopya düzenlemelerinden sonra yeniden oluşturulabileceğini söylüyor.
+
+<a href="https://x.com/liyue_ai/status/2128466836656459785"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp" alt="Önizleme · Açık kaynaklı bir portre aracı için 38 saniyelik bir film" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Varlıklar · Görseller, Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 53 beğeniler, 15,658 görüntülemeler
+
+Type: Demo | Date: 2026-12-03
 
 ---

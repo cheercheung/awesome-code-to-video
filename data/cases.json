@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "published_count": 226,
+  "published_count": 267,
   "featured_count": 46,
   "categories": {
-    "01-launch-promo": 29,
-    "02-dev-product": 2,
-    "03-explainer": 8,
-    "04-data-report": 7,
-    "05-generative-motion": 40,
-    "06-code-film": 28,
-    "07-3d-render": 47,
-    "08-remake": 11,
+    "01-launch-promo": 31,
+    "02-dev-product": 3,
+    "03-explainer": 12,
+    "04-data-report": 8,
+    "05-generative-motion": 45,
+    "06-code-film": 34,
+    "07-3d-render": 63,
+    "08-remake": 12,
     "09-code-plus-ai-assets": 41,
-    "10-model-arena": 13
+    "10-model-arena": 18
   },
   "items": [
     {
@@ -8816,6 +8816,1606 @@
         }
       ],
       "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0644-c714185610b17a7e.gif"
+    },
+    {
+      "id": "ctv-0681",
+      "category": "06-code-film",
+      "title": "Keep Warm",
+      "source_url": "https://x.com/chetaslua/status/2127470136512954771",
+      "author": "chetaslua",
+      "author_url": "https://x.com/chetaslua",
+      "date": "2026-12-01",
+      "reported_models": [
+        "Opus 5.6 or Next"
+      ],
+      "stack": [
+        "Blender",
+        "Python"
+      ],
+      "number": 227,
+      "featured": false,
+      "takeaway": "Blender scripts turn a fallen star and a penguin chick into a 21-second animated short.",
+      "body_notes": "The public project contains the code for the models, fur, rig, lighting, animation, sound effects and score. The creator describes the model route as Opus 5.6 or Next.",
+      "dedup_key": "x-status:2127470136512954771",
+      "source_post_id": "2127470136512954771",
+      "author_handle": "@chetaslua",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 5312,
+        "views": 688538,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "evidence_url": "https://github.com/awesomeguy2323/keep-warm",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp",
+          "play_at": "https://x.com/chetaslua/status/2127470136512954771"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0681-fb6bc564517af73f.gif"
+    },
+    {
+      "id": "ctv-0682",
+      "category": "06-code-film",
+      "title": "The Loom lighthouse previews",
+      "source_url": "https://x.com/RileyRalmuto/status/2127586819520999555",
+      "author": "RileyRalmuto",
+      "author_url": "https://x.com/RileyRalmuto",
+      "date": "2026-12-01",
+      "reported_models": [
+        "Opus 5.6 as reported"
+      ],
+      "stack": [],
+      "number": 228,
+      "featured": false,
+      "takeaway": "Three previews use a recurring lighthouse beam to set up a story about an unfamiliar light at sea.",
+      "body_notes": "The filmmaker says the shots are made in code, including the close-up of the lighthouse lens. These clips preview a work in progress, and the creator labels the model Opus 5.6 with a question mark.",
+      "dedup_key": "x-status:2127586819520999555",
+      "source_post_id": "2127586819520999555",
+      "author_handle": "@RileyRalmuto",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 35,
+        "views": 1388,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp",
+          "play_at": "https://x.com/RileyRalmuto/status/2127586819520999555/video/1"
+        },
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp",
+          "play_at": "https://x.com/RileyRalmuto/status/2127586819520999555/video/2"
+        },
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp",
+          "play_at": "https://x.com/RileyRalmuto/status/2127586819520999555/video/3"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0682-f35436d956feebe5.gif"
+    },
+    {
+      "id": "ctv-0683",
+      "category": "03-explainer",
+      "title": "A radial-engine explainer in Three.js",
+      "source_url": "https://x.com/exploraX_/status/2128152511726891075",
+      "author": "exploraX_",
+      "author_url": "https://x.com/exploraX_",
+      "date": "2026-12-02",
+      "reported_models": [
+        "Opus 5.6 as reported"
+      ],
+      "stack": [
+        "Three.js"
+      ],
+      "number": 229,
+      "featured": false,
+      "takeaway": "A 3D explainer moves from an aircraft silhouette to an animated engine cutaway.",
+      "body_notes": "The creator reports that the geometry and animation were generated with Three.js without external assets, and attributes the run to an Opus 5.6 route.",
+      "dedup_key": "x-status:2128152511726891075",
+      "source_post_id": "2128152511726891075",
+      "author_handle": "@exploraX_",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 61,
+        "views": 3506,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp",
+          "play_at": "https://x.com/exploraX_/status/2128152511726891075"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0683-134c42c899cb5f19.gif"
+    },
+    {
+      "id": "ctv-0684",
+      "category": "07-3d-render",
+      "title": "One Cybertruck shot rendered two ways",
+      "source_url": "https://x.com/shmopixbzn/status/2127899042420240466",
+      "author": "shmopixbzn",
+      "author_url": "https://x.com/shmopixbzn",
+      "date": "2026-12-02",
+      "reported_models": [
+        "Opus 5.6 as reported"
+      ],
+      "stack": [
+        "Three.js",
+        "Blender"
+      ],
+      "number": 230,
+      "featured": false,
+      "takeaway": "A single reference photograph drives matching automotive sequences in Three.js and Blender.",
+      "body_notes": "The creator says both versions were written in code, from the body panels and wheels to the visual reveal. The comparison closes by returning to the reference photograph.",
+      "dedup_key": "x-status:2127899042420240466",
+      "source_post_id": "2127899042420240466",
+      "author_handle": "@shmopixbzn",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 54,
+        "views": 5255,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0684-1-d44576925887635b.webp",
+          "play_at": "https://x.com/shmopixbzn/status/2127899042420240466"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0684-de5db2a9f3ef1e07.gif"
+    },
+    {
+      "id": "ctv-0685",
+      "category": "07-3d-render",
+      "title": "Ancient Rome reconstructed in code",
+      "source_url": "https://x.com/JamesMalsawm/status/2127591011463377100",
+      "author": "JamesMalsawm",
+      "author_url": "https://x.com/JamesMalsawm",
+      "date": "2026-12-01",
+      "reported_models": [
+        "Opus 5.6 as reported",
+        "Gemini 4 Neon"
+      ],
+      "stack": [],
+      "number": 231,
+      "featured": false,
+      "takeaway": "An edited comparison follows two virtual cameras through the streets and Colosseum of ancient Rome.",
+      "body_notes": "The creator describes an existing historical 3D reconstruction as the reference and credits Claude with the coded scene. The post identifies the compared systems as an Opus 5.6 route and Gemini 4 Neon.",
+      "dedup_key": "x-status:2127591011463377100",
+      "source_post_id": "2127591011463377100",
+      "author_handle": "@JamesMalsawm",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 38,
+        "views": 2891,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0685-1-06150ff5c77b891c.webp",
+          "play_at": "https://x.com/JamesMalsawm/status/2127591011463377100"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0685-fbe0ffed267a02ed.gif"
+    },
+    {
+      "id": "ctv-0686",
+      "category": "07-3d-render",
+      "title": "A running Santa animated in Blender",
+      "source_url": "https://x.com/0xRhinoX/status/2127816264097636454",
+      "author": "0xRhinoX",
+      "author_url": "https://x.com/0xRhinoX",
+      "date": "2026-12-02",
+      "reported_models": [
+        "Opus 5.6 as reported"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 232,
+      "featured": false,
+      "takeaway": "The Blender comparison shows how changes to the prompt affect a Santa model and its running animation.",
+      "body_notes": "The creator says the same model, reference image and Blender setup were used across iterations. The video contrasts the early and refined results.",
+      "dedup_key": "x-status:2127816264097636454",
+      "source_post_id": "2127816264097636454",
+      "author_handle": "@0xRhinoX",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 2456,
+        "views": 435479,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0686-1-0e946776ea2a0469.webp",
+          "play_at": "https://x.com/0xRhinoX/status/2127816264097636454"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0686-5652dcaaad02fa0d.gif"
+    },
+    {
+      "id": "ctv-0687",
+      "category": "10-model-arena",
+      "title": "How a B300 chip is made",
+      "source_url": "https://x.com/NFT_Chen/status/2128608828610752568",
+      "author": "NFT_Chen",
+      "author_url": "https://x.com/NFT_Chen",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4",
+        "Fable 5.2"
+      ],
+      "stack": [],
+      "number": 233,
+      "featured": false,
+      "takeaway": "Two code-generated explainers visualize the same chip-manufacturing topic with different pacing and emphasis.",
+      "body_notes": "The creator describes both videos as code-produced and uses the side-by-side edit to compare how the two models explain the process.",
+      "dedup_key": "x-status:2128608828610752568",
+      "source_post_id": "2128608828610752568",
+      "author_handle": "@NFT_Chen",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 50,
+        "views": 4662,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp",
+          "play_at": "https://x.com/NFT_Chen/status/2128608828610752568"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0687-5cc39453f71683d7.gif"
+    },
+    {
+      "id": "ctv-0688",
+      "category": "10-model-arena",
+      "title": "Lighthouse island at sunset",
+      "source_url": "https://x.com/atomic_chat_hq/status/2128560602037854438",
+      "author": "atomic_chat_hq",
+      "author_url": "https://x.com/atomic_chat_hq",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4",
+        "Amazon Ergo"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 234,
+      "featured": false,
+      "takeaway": "Two Blender versions of a lighthouse island show different lighting, water and coastline treatments during a camera pass.",
+      "body_notes": "The platform reports costs of $10.79 for MiniMax M4 and $14.84 for Amazon Ergo for this particular test.",
+      "dedup_key": "x-status:2128560602037854438",
+      "source_post_id": "2128560602037854438",
+      "author_handle": "@atomic_chat_hq",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 224,
+        "views": 11284,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp",
+          "play_at": "https://x.com/atomic_chat_hq/status/2128560602037854438"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0688-39f05e94ffc6f53d.gif"
+    },
+    {
+      "id": "ctv-0689",
+      "category": "08-remake",
+      "title": "A dumpling chase in 3D voxels",
+      "source_url": "https://x.com/aimlapi/status/2128557948427198756",
+      "author": "aimlapi",
+      "author_url": "https://x.com/aimlapi",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4",
+        "Opus 5.5"
+      ],
+      "stack": [],
+      "number": 235,
+      "featured": false,
+      "takeaway": "The platform animates a dumpling-fight remake in 3D voxels and shows two versions side by side.",
+      "body_notes": "The public comparison displays different timing and character movement. The platform reports a cost of $2.06 for M4 and $12.81 for Opus 5.5 for this run.",
+      "dedup_key": "x-status:2128557948427198756",
+      "source_post_id": "2128557948427198756",
+      "author_handle": "@aimlapi",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 36,
+        "views": 1836,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp",
+          "play_at": "https://x.com/aimlapi/status/2128557948427198756"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0689-9b99fe90ebbc81db.gif"
+    },
+    {
+      "id": "ctv-0690",
+      "category": "06-code-film",
+      "title": "A banana chase built by multiple agents",
+      "source_url": "https://x.com/atomicagent_io/status/2128552379872334188",
+      "author": "atomicagent_io",
+      "author_url": "https://x.com/atomicagent_io",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4",
+        "Qwen 3.8 27B"
+      ],
+      "stack": [],
+      "number": 236,
+      "featured": false,
+      "takeaway": "MiniMax M4 plans an animated chase while local Qwen workers build its scenes.",
+      "body_notes": "The platform compares the collaborative version against a MiniMax-only version in the same clip. It reports run costs of $1.39 and $6.24 respectively.",
+      "dedup_key": "x-status:2128552379872334188",
+      "source_post_id": "2128552379872334188",
+      "author_handle": "@atomicagent_io",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 61,
+        "views": 4828,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp",
+          "play_at": "https://x.com/atomicagent_io/status/2128552379872334188"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0690-cba050961db257fb.gif"
+    },
+    {
+      "id": "ctv-0691",
+      "category": "07-3d-render",
+      "title": "A sunlit miniature village in Three.js",
+      "source_url": "https://x.com/Haleeeemahh/status/2128536188164190557",
+      "author": "Haleeeemahh",
+      "author_url": "https://x.com/Haleeeemahh",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "Three.js"
+      ],
+      "number": 237,
+      "featured": false,
+      "takeaway": "A continuous camera pass takes viewers across a miniature village with canals, bridges and courtyards.",
+      "body_notes": "The creator credits an early-access MiniMax M4 run with skills and Three.js for building the scene and reports using a single prompt.",
+      "dedup_key": "x-status:2128536188164190557",
+      "source_post_id": "2128536188164190557",
+      "author_handle": "@Haleeeemahh",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 90,
+        "views": 6282,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0691-1-916b16c2f32b390f.webp",
+          "play_at": "https://x.com/Haleeeemahh/status/2128536188164190557"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0691-06982332c2172712.gif"
+    },
+    {
+      "id": "ctv-0692",
+      "category": "06-code-film",
+      "title": "Where the Ocean Remembers",
+      "source_url": "https://x.com/abhinavflac/status/2128534505120272767",
+      "author": "abhinavflac",
+      "author_url": "https://x.com/abhinavflac",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "number": 238,
+      "featured": false,
+      "takeaway": "A 67-second sea-otter story uses coded characters, animated machinery and a synthesized piano score.",
+      "body_notes": "The author reports that the animation, painterly backgrounds and sound are assembled in one HTML file at 1080p and 24 fps.",
+      "dedup_key": "x-status:2128534505120272767",
+      "source_post_id": "2128534505120272767",
+      "author_handle": "@abhinavflac",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 114,
+        "views": 3667,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp",
+          "play_at": "https://x.com/abhinavflac/status/2128534505120272767"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0692-84a3b5077e68d775.gif"
+    },
+    {
+      "id": "ctv-0693",
+      "category": "07-3d-render",
+      "title": "Eight light changes at the Taj Mahal",
+      "source_url": "https://x.com/senn_official/status/2128530709530947930",
+      "author": "senn_official",
+      "author_url": "https://x.com/senn_official",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 239,
+      "featured": false,
+      "takeaway": "A browser-rendered sequence shows the same scene at dusk, nightfall, dawn and during a monsoon.",
+      "body_notes": "The creator built the scene with MiniMax M4 and published an animation that can play through the eight lighting states.",
+      "dedup_key": "x-status:2128530709530947930",
+      "source_post_id": "2128530709530947930",
+      "author_handle": "@senn_official",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 32,
+        "views": 3895,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0693-1-5e3a8a32668bf1aa.webp",
+          "play_at": "https://x.com/senn_official/status/2128530709530947930"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0693-15ce9590ed93d6e3.gif"
+    },
+    {
+      "id": "ctv-0694",
+      "category": "05-generative-motion",
+      "title": "Goku drawn with typography",
+      "source_url": "https://x.com/chetaslua/status/2128522897891414082",
+      "author": "chetaslua",
+      "author_url": "https://x.com/chetaslua",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 240,
+      "featured": false,
+      "takeaway": "Animated text forms the character, mountains, moon and energy beam in a single typographic short.",
+      "body_notes": "The creator says the character names and story-arc titles double as drawing elements, and attributes both the graphics and sound to code.",
+      "dedup_key": "x-status:2128522897891414082",
+      "source_post_id": "2128522897891414082",
+      "author_handle": "@chetaslua",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 213,
+        "views": 11589,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp",
+          "play_at": "https://x.com/chetaslua/status/2128522897891414082"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0694-fbe2e83c02deb206.gif"
+    },
+    {
+      "id": "ctv-0695",
+      "category": "07-3d-render",
+      "title": "A winter park animated in one HTML file",
+      "source_url": "https://x.com/karankendre/status/2128520153822626280",
+      "author": "karankendre",
+      "author_url": "https://x.com/karankendre",
+      "date": "2026-12-04",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "number": 241,
+      "featured": false,
+      "takeaway": "Code creates a miniature winter village with animated skaters, smoking chimneys and snowfall.",
+      "body_notes": "The creator reports that M4 built the scene in one HTML file without imported 3D models. The creator added decorations and wrote the camera path.",
+      "dedup_key": "x-status:2128520153822626280",
+      "source_post_id": "2128520153822626280",
+      "author_handle": "@karankendre",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 199,
+        "views": 9641,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0695-1-43cfe4b2720f19f4.webp",
+          "play_at": "https://x.com/karankendre/status/2128520153822626280"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0695-08fb5ea556e93ac6.gif"
+    },
+    {
+      "id": "ctv-0696",
+      "category": "07-3d-render",
+      "title": "A lever espresso machine in Three.js",
+      "source_url": "https://x.com/HarshithLucky3/status/2128507673067061697",
+      "author": "HarshithLucky3",
+      "author_url": "https://x.com/HarshithLucky3",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "Three.js"
+      ],
+      "number": 242,
+      "featured": false,
+      "takeaway": "A short animated presentation moves between the espresso machine, its levers and the brewing area.",
+      "body_notes": "The author reports building the open-frame machine in Three.js with MiniMax M4 High and no external assets.",
+      "dedup_key": "x-status:2128507673067061697",
+      "source_post_id": "2128507673067061697",
+      "author_handle": "@HarshithLucky3",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 31,
+        "views": 1223,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0696-1-7146f76b209a8d1d.webp",
+          "play_at": "https://x.com/HarshithLucky3/status/2128507673067061697"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0696-9cee9ffee631d8f2.gif"
+    },
+    {
+      "id": "ctv-0697",
+      "category": "07-3d-render",
+      "title": "One day over a miniature Paris",
+      "source_url": "https://x.com/karankendre/status/2128505025920201005",
+      "author": "karankendre",
+      "author_url": "https://x.com/karankendre",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 243,
+      "featured": false,
+      "takeaway": "Scripted changes in sunlight, traffic and building lights carry the city through a full day.",
+      "body_notes": "The author says the buildings and bridges were generated in code without imported assets and credits the camera moves to their own work.",
+      "dedup_key": "x-status:2128505025920201005",
+      "source_post_id": "2128505025920201005",
+      "author_handle": "@karankendre",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 193,
+        "views": 11922,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0697-1-2b24deb0cef66b91.webp",
+          "play_at": "https://x.com/karankendre/status/2128505025920201005"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0697-bad0fe4f5c3fdbe8.gif"
+    },
+    {
+      "id": "ctv-0698",
+      "category": "07-3d-render",
+      "title": "A Blender walkthrough of a castle",
+      "source_url": "https://x.com/SPAC89/status/2128487573987168334",
+      "author": "SPAC89",
+      "author_url": "https://x.com/SPAC89",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 244,
+      "featured": false,
+      "takeaway": "The camera travels through a castle courtyard and interior.",
+      "body_notes": "The author identifies Blender as the scene-building environment and MiniMax M4 as the model. The attachment shows the scene across multiple moving views.",
+      "dedup_key": "x-status:2128487573987168334",
+      "source_post_id": "2128487573987168334",
+      "author_handle": "@SPAC89",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 63,
+        "views": 4931,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0698-1-484fb4f176fe31f9.webp",
+          "play_at": "https://x.com/SPAC89/status/2128487573987168334"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0698-eebc97822d78d97e.gif"
+    },
+    {
+      "id": "ctv-0699",
+      "category": "03-explainer",
+      "title": "A visual history of light",
+      "source_url": "https://x.com/gippp69/status/2128486818169381361",
+      "author": "gippp69",
+      "author_url": "https://x.com/gippp69",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 245,
+      "featured": false,
+      "takeaway": "A code-produced visual essay uses animated typography and transitions to connect scenes about light.",
+      "body_notes": "The creator describes prompting MiniMax M4 for the film and highlights how the timing and type support the explanation.",
+      "dedup_key": "x-status:2128486818169381361",
+      "source_post_id": "2128486818169381361",
+      "author_handle": "@gippp69",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 64,
+        "views": 2092,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp",
+          "play_at": "https://x.com/gippp69/status/2128486818169381361"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0699-421a571a432cde93.gif"
+    },
+    {
+      "id": "ctv-0700",
+      "category": "10-model-arena",
+      "title": "Three models on a motion-design brief",
+      "source_url": "https://x.com/SUOHA_AI/status/2128480680418144363",
+      "author": "SUOHA_AI",
+      "author_url": "https://x.com/SUOHA_AI",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4",
+        "Gemini 4",
+        "Opus 5.5"
+      ],
+      "stack": [],
+      "number": 246,
+      "featured": false,
+      "takeaway": "A side-by-side reel compares code-generated timing, type and visual composition across three models.",
+      "body_notes": "The creator presents MiniMax M4, Gemini 4 and Opus 5.5 as the models in the experiment and describes the footage as being produced entirely in code.",
+      "dedup_key": "x-status:2128480680418144363",
+      "source_post_id": "2128480680418144363",
+      "author_handle": "@SUOHA_AI",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 152,
+        "views": 29347,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp",
+          "play_at": "https://x.com/SUOHA_AI/status/2128480680418144363"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0700-b279ffa94def8cd1.gif"
+    },
+    {
+      "id": "ctv-0701",
+      "category": "05-generative-motion",
+      "title": "A thrift-store music video in code",
+      "source_url": "https://x.com/RebeccahAdson/status/2128476505743524154",
+      "author": "RebeccahAdson",
+      "author_url": "https://x.com/RebeccahAdson",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 247,
+      "featured": false,
+      "takeaway": "Clothing illustrations, labels and prices become animated typography in a thrift-store music video.",
+      "body_notes": "The creator identifies this as a MiniMax M4 code-to-video test and points to consistent colors and lettering across the scenes. The music production method was not given.",
+      "dedup_key": "x-status:2128476505743524154",
+      "source_post_id": "2128476505743524154",
+      "author_handle": "@RebeccahAdson",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 48,
+        "views": 45100,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp",
+          "play_at": "https://x.com/RebeccahAdson/status/2128476505743524154"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0701-f9f0b3392162cc7b.gif"
+    },
+    {
+      "id": "ctv-0702",
+      "category": "05-generative-motion",
+      "title": "One mascot across ASCII and 3D",
+      "source_url": "https://x.com/SaniAiTech/status/2128471303430832192",
+      "author": "SaniAiTech",
+      "author_url": "https://x.com/SaniAiTech",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 248,
+      "featured": false,
+      "takeaway": "A short showcase switches between text-based, drawn and three-dimensional versions of a mascot.",
+      "body_notes": "The creator credits M4 with the code-driven motion design and uses the clip to compare facial expressions and movement across styles.",
+      "dedup_key": "x-status:2128471303430832192",
+      "source_post_id": "2128471303430832192",
+      "author_handle": "@SaniAiTech",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 101,
+        "views": 10926,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp",
+          "play_at": "https://x.com/SaniAiTech/status/2128471303430832192"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0702-e7668753705b2039.gif"
+    },
+    {
+      "id": "ctv-0703",
+      "category": "02-dev-product",
+      "title": "A 38-second film for an open-source portrait tool",
+      "source_url": "https://x.com/liyue_ai/status/2128466836656459785",
+      "author": "liyue_ai",
+      "author_url": "https://x.com/liyue_ai",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 249,
+      "featured": false,
+      "takeaway": "A coded launch film uses redaction, kinetic text, repository images and a typed install command.",
+      "body_notes": "The author says M4 animated the type and transitions, drew on six example images from the repository, and could rerender after copy edits.",
+      "dedup_key": "x-status:2128466836656459785",
+      "source_post_id": "2128466836656459785",
+      "author_handle": "@liyue_ai",
+      "type": "Demo",
+      "assets": {
+        "images": [],
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 53,
+        "views": 15658,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp",
+          "play_at": "https://x.com/liyue_ai/status/2128466836656459785"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0703-546c08ad4c909d49.gif"
+    },
+    {
+      "id": "ctv-0704",
+      "category": "07-3d-render",
+      "title": "A looping brass marble machine",
+      "source_url": "https://x.com/HarshithLucky3/status/2128466175260848288",
+      "author": "HarshithLucky3",
+      "author_url": "https://x.com/HarshithLucky3",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "Three.js"
+      ],
+      "number": 250,
+      "featured": false,
+      "takeaway": "Three.js keeps a kinetic brass machine and its marbles moving in a continuous loop.",
+      "body_notes": "The author identifies Three.js and says the machine was built without external assets. The other two attachments in the post showcase a helicopter and a car.",
+      "dedup_key": "x-status:2128466175260848288",
+      "source_post_id": "2128466175260848288",
+      "author_handle": "@HarshithLucky3",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 73,
+        "views": 5132,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0704-1-332c0a0eb71c48a0.webp",
+          "play_at": "https://x.com/HarshithLucky3/status/2128466175260848288/video/3"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0704-75b1d5f2ad05c007.gif"
+    },
+    {
+      "id": "ctv-0705",
+      "category": "06-code-film",
+      "title": "A clockwork solar system collapses",
+      "source_url": "https://x.com/aijoey/status/2128463470991425735",
+      "author": "aijoey",
+      "author_url": "https://x.com/aijoey",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "WebGPU"
+      ],
+      "number": 251,
+      "featured": false,
+      "takeaway": "A WebGPU animation shifts from meshing brass gears to a black hole that bends the room around it.",
+      "body_notes": "The creator describes coding the planetary gear ratios, the materials and a shader for the collapse. The sequence is rendered in real time.",
+      "dedup_key": "x-status:2128463470991425735",
+      "source_post_id": "2128463470991425735",
+      "author_handle": "@aijoey",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 34,
+        "views": 4549,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp",
+          "play_at": "https://x.com/aijoey/status/2128463470991425735"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0705-e4d0583138810ab2.gif"
+    },
+    {
+      "id": "ctv-0706",
+      "category": "05-generative-motion",
+      "title": "A pixel city from dusk to rain",
+      "source_url": "https://x.com/KylieHopkinsX/status/2128455596253102454",
+      "author": "KylieHopkinsX",
+      "author_url": "https://x.com/KylieHopkinsX",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 252,
+      "featured": false,
+      "takeaway": "A fixed pixel-art city view moves through sunset, night traffic and a rainstorm.",
+      "body_notes": "The creator describes it as a code-to-video test of early-access MiniMax M4, with the cars, street lights and weather changing on screen.",
+      "dedup_key": "x-status:2128455596253102454",
+      "source_post_id": "2128455596253102454",
+      "author_handle": "@KylieHopkinsX",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 56,
+        "views": 50179,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp",
+          "play_at": "https://x.com/KylieHopkinsX/status/2128455596253102454"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0706-e4bf1b9ba1f6800b.gif"
+    },
+    {
+      "id": "ctv-0707",
+      "category": "10-model-arena",
+      "title": "A robot in the ruins animated in code",
+      "source_url": "https://x.com/leo114119/status/2128446068585382286",
+      "author": "leo114119",
+      "author_url": "https://x.com/leo114119",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4",
+        "Fable 5.5 as reported"
+      ],
+      "stack": [],
+      "number": 253,
+      "featured": false,
+      "takeaway": "Two coded animated sequences use different camera movement and transitions for a robot in overgrown ruins.",
+      "body_notes": "The creator compares MiniMax M4 with a reported Fable 5.5 preview and notes a labeling error in the attached footage.",
+      "dedup_key": "x-status:2128446068585382286",
+      "source_post_id": "2128446068585382286",
+      "author_handle": "@leo114119",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 42,
+        "views": 11845,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp",
+          "play_at": "https://x.com/leo114119/status/2128446068585382286"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0707-63f5eb8ac3f00f53.gif"
+    },
+    {
+      "id": "ctv-0708",
+      "category": "10-model-arena",
+      "title": "Three single-file HTML snow globes",
+      "source_url": "https://x.com/Kashiko_AIart/status/2128444263742742633",
+      "author": "Kashiko_AIart",
+      "author_url": "https://x.com/Kashiko_AIart",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4",
+        "Opus 5.5",
+        "Gemini 4 Neon"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "number": 254,
+      "featured": false,
+      "takeaway": "The same brief becomes three animated snow globes, each implemented in a single HTML file.",
+      "body_notes": "The creator compares MiniMax M4, Opus 5.5 and Gemini 4 Neon, and discloses early access through MiniMax's developer-partner program.",
+      "dedup_key": "x-status:2128444263742742633",
+      "source_post_id": "2128444263742742633",
+      "author_handle": "@Kashiko_AIart",
+      "type": "Evaluation",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 47,
+        "views": 1701,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp",
+          "play_at": "https://x.com/Kashiko_AIart/status/2128444263742742633"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0708-8e31b5a369194c18.gif"
+    },
+    {
+      "id": "ctv-0709",
+      "category": "03-explainer",
+      "title": "Animated guide to seven Antigravity tools",
+      "source_url": "https://x.com/xueyu1125/status/2128436585158914531",
+      "author": "xueyu1125",
+      "author_url": "https://x.com/xueyu1125",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 255,
+      "featured": false,
+      "takeaway": "MiniMax M4 creates a short motion-graphics overview of seven developer tools.",
+      "body_notes": "The creator explicitly credits M4 with code that generates the effects and the video. The artwork cycles through short illustrated cards for each tool.",
+      "dedup_key": "x-status:2128436585158914531",
+      "source_post_id": "2128436585158914531",
+      "author_handle": "@xueyu1125",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 35,
+        "views": 9766,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp",
+          "play_at": "https://x.com/xueyu1125/status/2128436585158914531"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0709-2a3dacff3448093c.gif"
+    },
+    {
+      "id": "ctv-0710",
+      "category": "01-launch-promo",
+      "title": "A code-rendered interface spot",
+      "source_url": "https://x.com/cfenghub/status/2128414688421847412",
+      "author": "cfenghub",
+      "author_url": "https://x.com/cfenghub",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 256,
+      "featured": false,
+      "takeaway": "A short promotional reel uses animated components and camera motion to present a blue interface.",
+      "body_notes": "The author credits MiniMax M4 with writing the code and arranging the cuts and camera movement.",
+      "dedup_key": "x-status:2128414688421847412",
+      "source_post_id": "2128414688421847412",
+      "author_handle": "@cfenghub",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 113,
+        "views": 16572,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp",
+          "play_at": "https://x.com/cfenghub/status/2128414688421847412"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0710-21d2cfa1e6d3b9ba.gif"
+    },
+    {
+      "id": "ctv-0711",
+      "category": "07-3d-render",
+      "title": "Zoom from Earth to the Statue of Liberty",
+      "source_url": "https://x.com/analogalok/status/2128403657976905948",
+      "author": "analogalok",
+      "author_url": "https://x.com/analogalok",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "HTML"
+      ],
+      "number": 257,
+      "featured": false,
+      "takeaway": "One HTML file stages a long camera move from orbital scale down to the Statue of Liberty.",
+      "body_notes": "The creator says M4 built the view with public geospatial data and a simplified external statue scan. The post attributes the scene assembly and rendered-camera workflow to M4.",
+      "dedup_key": "x-status:2128403657976905948",
+      "source_post_id": "2128403657976905948",
+      "author_handle": "@analogalok",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 52,
+        "views": 13650,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0711-1-95bee030d1f0dc46.webp",
+          "play_at": "https://x.com/analogalok/status/2128403657976905948"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0711-fed23a08e3fee94d.gif"
+    },
+    {
+      "id": "ctv-0712",
+      "category": "07-3d-render",
+      "title": "An animated visit to Azuchi Castle",
+      "source_url": "https://x.com/takamasa045/status/2128341357534351816",
+      "author": "takamasa045",
+      "author_url": "https://x.com/takamasa045",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "HTML",
+        "Three.js"
+      ],
+      "number": 258,
+      "featured": false,
+      "takeaway": "A Three.js sequence moves from a castle town to an interior reveal as the roof lifts away.",
+      "body_notes": "The creator built the scene in HTML and Three.js with early-access MiniMax M4 and reports some rendering flicker.",
+      "dedup_key": "x-status:2128341357534351816",
+      "source_post_id": "2128341357534351816",
+      "author_handle": "@takamasa045",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {
+        "likes": 59,
+        "views": 6485,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0712-1-359e9e7993f5e2a8.webp",
+          "play_at": "https://x.com/takamasa045/status/2128341357534351816"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0712-57588041652d98e6.gif"
+    },
+    {
+      "id": "ctv-0713",
+      "category": "04-data-report",
+      "title": "The internet in one second",
+      "source_url": "https://x.com/zeng_wt/status/2128336399099187504",
+      "author": "zeng_wt",
+      "author_url": "https://x.com/zeng_wt",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 259,
+      "featured": false,
+      "takeaway": "A long data film uses coded visuals to illustrate the amount of online activity that fits into one second.",
+      "body_notes": "The creator says M4 coded, rendered and scored the two-minute and 22-second film. The data claims belong to the published example.",
+      "dedup_key": "x-status:2128336399099187504",
+      "source_post_id": "2128336399099187504",
+      "author_handle": "@zeng_wt",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {
+        "likes": 48,
+        "views": 4003,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": "https://x.com/zeng_wt/status/2128336399099187504",
+      "prompt_path": "prompts/ctv-0713.md",
+      "prompt_text": "Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp",
+          "play_at": "https://x.com/zeng_wt/status/2128336399099187504"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0713-edc65847052b6b8a.gif"
+    },
+    {
+      "id": "ctv-0714",
+      "category": "03-explainer",
+      "title": "Turing and the Code War",
+      "source_url": "https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4",
+      "author": "MiniMax_AI",
+      "author_url": "https://x.com/MiniMax_AI",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 260,
+      "featured": false,
+      "takeaway": "A particle portrait opens a seven-scene short documentary about Alan Turing.",
+      "body_notes": "MiniMax says the 64-second documentary was built in code, including the visuals, camera effects, music and sound design.",
+      "dedup_key": "official-video:m4-alan-turing",
+      "source_post_id": null,
+      "author_handle": "@MiniMax_AI",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {},
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "evidence_url": "https://www.minimax.io/blog/m4",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp",
+          "play_at": "https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0714-5cfb723281c59b1c.gif"
+    },
+    {
+      "id": "ctv-0715",
+      "category": "01-launch-promo",
+      "title": "MiniMax M4 brand film",
+      "source_url": "https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4",
+      "author": "MiniMax_AI",
+      "author_url": "https://x.com/MiniMax_AI",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 261,
+      "featured": false,
+      "takeaway": "Eight coded scenes cut to the soundtrack in the official thirty-second brand film.",
+      "body_notes": "MiniMax describes rendering the scenes frame by frame and applying custom film grain, glow and light-leak effects.",
+      "dedup_key": "official-video:m4-brand-film",
+      "source_post_id": null,
+      "author_handle": "@MiniMax_AI",
+      "type": "Demo",
+      "assets": {
+        "music": []
+      },
+      "metrics_snapshot": {},
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "evidence_url": "https://www.minimax.io/blog/m4",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp",
+          "play_at": "https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0715-5542b448bb0a4870.gif"
+    },
+    {
+      "id": "ctv-0716",
+      "category": "05-generative-motion",
+      "title": "The 24 Solar Terms",
+      "source_url": "https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4",
+      "author": "MiniMax_AI",
+      "author_url": "https://x.com/MiniMax_AI",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [],
+      "number": 262,
+      "featured": false,
+      "takeaway": "A custom renderer turns procedural landscapes into ink-wash scenes and ends on a particle title.",
+      "body_notes": "MiniMax describes generating 3D landscapes for the 24 solar terms and using custom outlines, ink bleed and paper texture in the renderer.",
+      "dedup_key": "official-video:m4-twenty-four-seasons",
+      "source_post_id": null,
+      "author_handle": "@MiniMax_AI",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {},
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "evidence_url": "https://www.minimax.io/blog/m4",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp",
+          "play_at": "https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0716-ff5ba0e594776dd3.gif"
+    },
+    {
+      "id": "ctv-0717",
+      "category": "07-3d-render",
+      "title": "A robot dog taken apart in Blender",
+      "source_url": "https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4",
+      "author": "MiniMax_AI",
+      "author_url": "https://x.com/MiniMax_AI",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "CAD",
+        "Blender"
+      ],
+      "number": 263,
+      "featured": false,
+      "takeaway": "A coded CAD assembly becomes a disassembly and reassembly animation in Blender.",
+      "body_notes": "MiniMax says it generated the parts programmatically, imported the assembly into Blender and animated the parts through the sequence.",
+      "dedup_key": "official-video:m4-robot-dog",
+      "source_post_id": null,
+      "author_handle": "@MiniMax_AI",
+      "type": "Demo",
+      "assets": {},
+      "metrics_snapshot": {},
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "evidence_url": "https://www.minimax.io/blog/m4",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0717-1-10249388a8aef3e1.webp",
+          "play_at": "https://file.cdn.minimax.io/public/m4-robot-dog-1796305772349.mp4"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0717-68253dfcfcc287c2.gif"
+    },
+    {
+      "id": "ctv-0718",
+      "category": "07-3d-render",
+      "title": "A Grinch model that moves in Blender",
+      "source_url": "https://x.com/0xRhinoX/status/2128185841763651863",
+      "author": "0xRhinoX",
+      "author_url": "https://x.com/0xRhinoX",
+      "date": "2026-12-03",
+      "reported_models": [
+        "Opus 5.6 as reported"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 264,
+      "featured": false,
+      "takeaway": "Two prompt iterations change the Grinch's silhouette, facial details and movement.",
+      "body_notes": "The creator says the reference and Blender setup stayed fixed across runs. The comparison shows the first pass beside the later animated character.",
+      "dedup_key": "x-status:2128185841763651863",
+      "source_post_id": "2128185841763651863",
+      "author_handle": "@0xRhinoX",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 55,
+        "views": 11422,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0718-1-4fdfa624ce480529.webp",
+          "play_at": "https://x.com/0xRhinoX/status/2128185841763651863"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0718-cd81016dd15a7c2f.gif"
+    },
+    {
+      "id": "ctv-0719",
+      "category": "07-3d-render",
+      "title": "A looping Blender sword pose",
+      "source_url": "https://x.com/0xOrionVega/status/2127839045715923159",
+      "author": "0xOrionVega",
+      "author_url": "https://x.com/0xOrionVega",
+      "date": "2026-12-02",
+      "reported_models": [
+        "Opus 5.6 as reported"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 265,
+      "featured": false,
+      "takeaway": "A two-prompt comparison ends with a short character animation that leaves and returns to a reference pose.",
+      "body_notes": "The creator published the final Blender prompt in a reply. It specifies staged modeling and asks for a rendered loop. Model attribution comes from the post.",
+      "dedup_key": "x-status:2127839045715923159",
+      "source_post_id": "2127839045715923159",
+      "author_handle": "@0xOrionVega",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {
+        "likes": 119,
+        "views": 42095,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": "https://x.com/0xOrionVega/status/2127839050681766055",
+      "prompt_path": "prompts/ctv-0719.md",
+      "prompt_text": "在 Blender 里根据参考图制作这个动漫女剑士，尽量和参考图一致。\n\n比例：动漫风格，纤细，大约 7 头身，腿长。\n脸：柔和的动漫脸，大眼睛，虹膜有层次和高光，小鼻子，淡淡的腮红。不要娃娃脸，保留参考图里的表情。\n头发：橙色长发到腰，一侧编辫子，刘海盖住额头，用一缕一缕分开的发束做，方便动起来。\n服装：白红配色的骑士制服，黑色镶边，短百褶裙，红色腰带，白手套，红色过膝长靴，带白色和黑色护甲片。\n剑：细长的银色细剑，护手简单。\n姿势：正在挥剑，重心在一条腿上，另一条腿抬膝，剑横在身前，头发向后飞。\n\n分阶段做：先粗模，再填充，再细节（脸、发束、衣服褶皱），最后用柔和的卡通着色上色。每个阶段结束后和参考图对比，不一样的地方就改。棚拍灯光，深灰背景，地面上有柔和的影子。然后做她离开这个姿势再回到这个姿势的动画，渲染成循环。",
+      "evidence_url": "https://x.com/0xOrionVega/status/2127839050681766055",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0719-1-81031253282bf17c.webp",
+          "play_at": "https://x.com/0xOrionVega/status/2127839045715923159"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0719-a82c614c2eb8332a.gif"
+    },
+    {
+      "id": "ctv-0720",
+      "category": "07-3d-render",
+      "title": "Inside St Paul's Cathedral",
+      "source_url": "https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4",
+      "author": "MiniMax_AI",
+      "author_url": "https://x.com/MiniMax_AI",
+      "date": "2026-12-03",
+      "reported_models": [
+        "MiniMax M4"
+      ],
+      "stack": [
+        "Blender"
+      ],
+      "number": 266,
+      "featured": false,
+      "takeaway": "Blender scripts reconstruct the cathedral from drawings and produce a moving interior view.",
+      "body_notes": "MiniMax describes combining procedural arches and fittings with real 3D scans. The official clip shows the modeling stage followed by the rendered interior.",
+      "dedup_key": "official-video:m4-st-pauls",
+      "source_post_id": null,
+      "author_handle": "@MiniMax_AI",
+      "type": "Demo",
+      "assets": {
+        "images": []
+      },
+      "metrics_snapshot": {},
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "evidence_url": "https://www.minimax.io/blog/m4",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0720-1-ab9cc060a4e2bc7a.webp",
+          "play_at": "https://file.cdn.minimax.io/public/m4-st-pauls-1796305772349.mp4"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0720-f313bf75d36ed223.gif"
+    },
+    {
+      "id": "ctv-0721",
+      "category": "06-code-film",
+      "title": "GO, a Dragon Ball fan animation",
+      "source_url": "https://x.com/chetaslua/status/2127406307703652481",
+      "author": "chetaslua",
+      "author_url": "https://x.com/chetaslua",
+      "date": "2026-11-30",
+      "reported_models": [
+        "Opus 5.6 or Next"
+      ],
+      "stack": [
+        "Python",
+        "JavaScript"
+      ],
+      "number": 267,
+      "featured": false,
+      "takeaway": "An animated fan film uses Python for its drawings and JavaScript for its score and synthesized vocals.",
+      "body_notes": "The creator published the production code and attributes the run to an Opus 5.6 or Next route. The public project describes a 118-second cut.",
+      "dedup_key": "x-status:2127406307703652481",
+      "source_post_id": "2127406307703652481",
+      "author_handle": "@chetaslua",
+      "type": "Demo",
+      "assets": {
+        "music": [],
+        "voice": []
+      },
+      "metrics_snapshot": {
+        "likes": 297,
+        "views": 21710,
+        "metrics_as_of": "2026-12-04"
+      },
+      "prompt_provenance": null,
+      "prompt_path": null,
+      "prompt_text": null,
+      "evidence_url": "https://github.com/ChetasLua/go-satori",
+      "media": [
+        {
+          "preview_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp",
+          "play_at": "https://x.com/chetaslua/status/2127406307703652481"
+        }
+      ],
+      "preview_gif": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/gif/ctv-0721-5d2e9e6716d89ad7.gif"
     }
   ]
 }

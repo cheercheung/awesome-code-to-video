@@ -19,6 +19,11 @@
 | [Dört kod resminin ikili model animasyon testi](#case-224) | Evaluation |
 | [Remotion'da iki kez gösterilen bir ürün-film kısa](#case-225) | Evaluation |
 | [Fox SVG döngü karşılaştırması](#case-226) | Evaluation |
+| [B300 çipi nasıl yapılır?](#case-233) | Evaluation |
+| [Gün batımında deniz feneri adası](#case-234) | Evaluation |
+| [Hareket tasarımı özetinde üç model](#case-246) | Evaluation |
+| [Harabelerdeki kodla canlandırılan bir robot](#case-253) | Evaluation |
+| [Üç adet tek dosyalı HTML kar küresi](#case-254) | Evaluation |
 
 <a id="case-43"></a>
 ### Örnek 43: [Üç model üzerinde tek dosya Three.js test](https://x.com/AI_Screening/status/2113688082474221830) (yazan [@AI_Screening](https://x.com/AI_Screening))
@@ -230,5 +235,87 @@ Type: Evaluation | Date: 2026-10-16
 - Araçlar · SVG
 
 Type: Evaluation | Date: 2026-11-24
+
+---
+
+<a id="case-233"></a>
+### Örnek 233: [B300 çipi nasıl yapılır?](https://x.com/NFT_Chen/status/2128608828610752568) (yazan [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Kodla oluşturulan iki açıklayıcı, aynı çip üretimi konusunu farklı ilerleme hızı ve vurguyla görselleştiriyor.**
+
+Yaratıcı, her iki videoyu da kod üretimi olarak tanımlıyor ve iki modelin süreci nasıl açıkladığını karşılaştırmak için yan yana düzenlemeyi kullanıyor.
+
+<a href="https://x.com/NFT_Chen/status/2128608828610752568"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp" alt="Önizleme · B300 çipi nasıl yapılır?" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4, Fable 5.2
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 50 beğeniler, 4,662 görüntülemeler
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-234"></a>
+### Örnek 234: [Gün batımında deniz feneri adası](https://x.com/atomic_chat_hq/status/2128560602037854438) (yazan [@atomic_chat_hq](https://x.com/atomic_chat_hq))
+
+**Bir deniz feneri adasının iki Blender versiyonu, kamera geçişi sırasında farklı aydınlatma, su ve kıyı şeridi uygulamalarını gösteriyor.**
+
+Platform, bu özel test için MiniMax M4 için 10,79 ABD doları ve Amazon Ergo için 14,84 ABD doları maliyet bildirdi.
+
+<a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp" alt="Önizleme · Gün batımında deniz feneri adası" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4, Amazon Ergo
+- Araçlar · Blender
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 224 beğeniler, 11,284 görüntülemeler
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-246"></a>
+### Örnek 246: [Hareket tasarımı özetinde üç model](https://x.com/SUOHA_AI/status/2128480680418144363) (yazan [@SUOHA_AI](https://x.com/SUOHA_AI))
+
+**Yan yana makara, üç modelde kodla oluşturulan zamanlamayı, türü ve görsel kompozisyonu karşılaştırır.**
+
+Yaratıcı, deneydeki modeller olarak MiniMax M4, Gemini 4 ve Opus 5.5'yi sunuyor ve görüntülerin tamamen kodla üretildiğini açıklıyor.
+
+<a href="https://x.com/SUOHA_AI/status/2128480680418144363"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp" alt="Önizleme · Hareket tasarımı özetinde üç model" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4, Gemini 4, Opus 5.5
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 152 beğeniler, 29,347 görüntülemeler
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-253"></a>
+### Örnek 253: [Harabelerdeki kodla canlandırılan bir robot](https://x.com/leo114119/status/2128446068585382286) (yazan [@leo114119](https://x.com/leo114119))
+
+**İki kodlu animasyon sekansı, aşırı büyümüş harabelerdeki bir robot için farklı kamera hareketleri ve geçişleri kullanıyor.**
+
+İçerik oluşturucu, MiniMax M4'yi bildirilen bir Fable 5.5 önizlemesiyle karşılaştırır ve ekteki görüntüde bir etiketleme hatası olduğunu fark eder.
+
+<a href="https://x.com/leo114119/status/2128446068585382286"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp" alt="Önizleme · Harabelerdeki kodla canlandırılan bir robot" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4, Fable 5.5 as reported
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 42 beğeniler, 11,845 görüntülemeler
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-254"></a>
+### Örnek 254: [Üç adet tek dosyalı HTML kar küresi](https://x.com/Kashiko_AIart/status/2128444263742742633) (yazan [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**Aynı özet, her biri tek bir HTML dosyasında uygulanan üç animasyonlu kar küresine dönüşür.**
+
+Yaratıcı, MiniMax M4, Opus 5.5 ve Gemini 4 Neon'u karşılaştırıyor ve MiniMax'ın geliştirici-ortak programı aracılığıyla erken erişimi açıklıyor.
+
+<a href="https://x.com/Kashiko_AIart/status/2128444263742742633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp" alt="Önizleme · Üç adet tek dosyalı HTML kar küresi" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4, Opus 5.5, Gemini 4 Neon
+- Araçlar · HTML
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 47 beğeniler, 1,701 görüntülemeler
+
+Type: Evaluation | Date: 2026-12-03
 
 ---

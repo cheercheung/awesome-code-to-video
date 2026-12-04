@@ -46,6 +46,11 @@
 | [運動中的書法機](#case-108) | Demo |
 | [單檔音樂動畫](#case-109) | Demo |
 | [奔跑的牛動畫測試](#case-110) | Demo |
+| [用文字繪製悟空](#case-240) | Demo |
+| [用程式碼製作二手商店音樂短片](#case-247) | Demo |
+| [從 ASCII 到 3D 的吉祥物](#case-248) | Demo |
+| [像素城市從黃昏到下雨](#case-252) | Demo |
+| [二十四節氣](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### 案例 18: [點印風格水母、燈塔、戒指](https://x.com/kevin_t_ngo/status/2099477219877978289) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -658,5 +663,88 @@ Type: Demo | Date: 2026-11-25
 - 報告型號 · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### 案例 240: [用文字繪製悟空](https://x.com/chetaslua/status/2128522897891414082) (作者 [@chetaslua](https://x.com/chetaslua))
+
+**動畫文字在一個印刷短片中形成了人物、山脈、月亮和能量束。**
+
+創作者表示，角色名稱和故事情節標題兼作繪圖元素，並將圖形和聲音歸因於代碼。
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="預覽 · 用文字繪製悟空" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 資產 · 音樂和聲音
+- 來源指標快照 (2026-12-04) · 213 喜歡, 11,589 瀏覽次數
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### 案例 247: [用程式碼製作二手商店音樂短片](https://x.com/RebeccahAdson/status/2128476505743524154) (作者 [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**服裝插圖、標籤和價格成為舊貨店音樂影片中的動畫版。**
+
+創作者將此識別為 MiniMax M4 程式碼到影片測試，並指出整個場景的顏色和字體一致。沒有給出音樂製作方法。
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="預覽 · 用程式碼製作二手商店音樂短片" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 資產 · 音樂和聲音
+- 來源指標快照 (2026-12-04) · 48 喜歡, 45,100 瀏覽次數
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### 案例 248: [從 ASCII 到 3D 的吉祥物](https://x.com/SaniAiTech/status/2128471303430832192) (作者 [@SaniAiTech](https://x.com/SaniAiTech))
+
+**一個簡短的展示在吉祥物的基於文字、繪製和三維版本之間切換。**
+
+创建者将代码驱动的动作设计归功于 M4，并使用该剪辑来比较不同风格的面部表情和动作。
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="預覽 · 從 ASCII 到 3D 的吉祥物" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 來源指標快照 (2026-12-04) · 101 喜歡, 10,926 瀏覽次數
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### 案例 252: [像素城市從黃昏到下雨](https://x.com/KylieHopkinsX/status/2128455596253102454) (作者 [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**固定的像素艺术城市景观在日落、夜间交通和暴雨中移动。**
+
+創作者將其描述為早期訪問 MiniMax M4 的程式碼到視訊測試，螢幕上顯示汽車、路燈和天氣變化。
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="預覽 · 像素城市從黃昏到下雨" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 來源指標快照 (2026-12-04) · 56 喜歡, 50,179 瀏覽次數
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### 案例 262: [二十四節氣](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (作者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**自訂渲染器將程式景觀轉換為水墨場景，並以粒子標題結束。**
+
+MiniMax 描述了為 24 節氣生成 3D 景觀，並在渲染器中使用自訂輪廓、墨水出血和紙張紋理。
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="預覽 · 二十四節氣" width="520"></a>
+
+- 報告型號 · MiniMax M4
+
+[製作資料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

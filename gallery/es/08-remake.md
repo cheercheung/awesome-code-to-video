@@ -17,6 +17,7 @@
 | [Reproduzca un anuncio del iPhone 17 Pro, toma a toma, y proporcione una línea de tiempo editable](#case-179) | Demo |
 | [Una referencia de anime reconstruida como un corto de Three.js](#case-180) | Demo |
 | [Reconstrucción de código de animación de referencia](#case-181) | Demo |
+| [Una persecución de bolas de masa en vóxeles 3D](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### Caso 33: [Una animación de tendencia reconstruida con código](https://x.com/alexandr_wang/status/2109904717027627374) (por [@alexandr_wang](https://x.com/alexandr_wang))
@@ -201,5 +202,22 @@ El segundo párrafo es la animación de referencia original.
 A (2026-10-06) · 22 le gusta, 2,477 vistas
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### Caso 235: [Una persecución de bolas de masa en vóxeles 3D](https://x.com/aimlapi/status/2128557948427198756) (por [@aimlapi](https://x.com/aimlapi))
+
+**La plataforma anima una nueva versión de una pelea de bolas de masa en vóxeles 3D y muestra dos versiones una al lado de la otra.**
+
+La comparación pública muestra diferentes tiempos y movimientos de personajes. La plataforma reporta un costo de $2.06 para M4 y $12.81 para Opus 5.5 para esta ejecución.
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="Vista previa · Una persecución de bolas de masa en vóxeles 3D" width="520"></a>
+
+- Modelos reportados · MiniMax M4, Opus 5.5
+- Instantánea de métricas de origen
+A (2026-12-04) · 36 le gusta, 1,836 vistas
+
+Type: Demo | Date: 2026-12-04
 
 ---

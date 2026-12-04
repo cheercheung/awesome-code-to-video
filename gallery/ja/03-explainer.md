@@ -14,6 +14,10 @@
 | [クローンナレーション付きの 3D 溶接解説ビデオを作成する](#case-71) | Tutorial |
 | [5つの筋力トレーニング立体解説動画](#case-72) | Tutorial |
 | [合成ナレーション付き Excalidraw 説明者](#case-73) | Tutorial |
+| [Three.js の星型エンジンの説明](#case-229) | Demo |
+| [視覚的な光の歴史](#case-245) | Demo |
+| [7 つの Antigravity ツールのアニメーション ガイド](#case-255) | Demo |
+| [チューリングとコード戦争](#case-260) | Demo |
 
 <a id="case-8"></a>
 ### ケース 8: [1 つの記事が 2 つのアニメーション解説に変わりました](https://x.com/koumei_ai5566/status/2108319598735130977) (投稿者 [@koumei_ai5566](https://x.com/koumei_ai5566))
@@ -138,5 +142,72 @@ Type: Tutorial | Date: 2026-09-07
 - ソースメトリクスのスナップショット (2026-09-06) · 12 の「いいね！」, 5,533 再生数
 
 Type: Tutorial | Date: 2026-09-06
+
+---
+
+<a id="case-229"></a>
+### ケース 229: [Three.js の星型エンジンの説明](https://x.com/exploraX_/status/2128152511726891075) (投稿者 [@exploraX_](https://x.com/exploraX_))
+
+**3D 説明者は、航空機のシルエットからアニメーション化されたエンジンの断面図に移行します。**
+
+作成者は、ジオメトリとアニメーションが外部アセットなしで Three.js で生成されたことを報告し、その実行を Opus 5.6 ルートに帰属させます。
+
+<a href="https://x.com/exploraX_/status/2128152511726891075"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0683-1-7fcfa9b3cf43248f.webp" alt="プレビュー · Three.js の星型エンジンの説明" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 as reported
+- スタック · Three.js
+- ソースメトリクスのスナップショット (2026-12-04) · 61 の「いいね！」, 3,506 再生数
+
+Type: Demo | Date: 2026-12-02
+
+---
+
+<a id="case-245"></a>
+### ケース 245: [視覚的な光の歴史](https://x.com/gippp69/status/2128486818169381361) (投稿者 [@gippp69](https://x.com/gippp69))
+
+**コードで作成されたビジュアル エッセイは、アニメーション タイポグラフィーとトランジションを使用して、光に関するシーンを接続します。**
+
+作成者は、映画の MiniMax M4 のプロンプトについて説明し、タイミングとタイプがどのように説明を裏付けるかを強調しています。
+
+<a href="https://x.com/gippp69/status/2128486818169381361"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0699-1-71690da0417a4063.webp" alt="プレビュー · 視覚的な光の歴史" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- ソースメトリクスのスナップショット (2026-12-04) · 64 の「いいね！」, 2,092 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-255"></a>
+### ケース 255: [7 つの Antigravity ツールのアニメーション ガイド](https://x.com/xueyu1125/status/2128436585158914531) (投稿者 [@xueyu1125](https://x.com/xueyu1125))
+
+**MiniMax M4 は、7 つの開発者ツールの短いモーション グラフィック概要を作成します。**
+
+作成者は、エフェクトとビデオを生成するコードを M4 に明示的にクレジットしています。アートワークは、ツールごとに短いイラストのカードを循環します。
+
+<a href="https://x.com/xueyu1125/status/2128436585158914531"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0709-1-60573126d3f299a2.webp" alt="プレビュー · 7 つの Antigravity ツールのアニメーション ガイド" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- ソースメトリクスのスナップショット (2026-12-04) · 35 の「いいね！」, 9,766 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-260"></a>
+### ケース 260: [チューリングとコード戦争](https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4) (投稿者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**パーティクル ポートレートは、アラン チューリングに関する 7 シーンの短編ドキュメンタリーの始まりです。**
+
+MiniMaxによると、64秒のドキュメンタリーはビジュアル、カメラ効果、音楽、サウンドデザインを含むコードで組み込まれているという。
+
+<a href="https://file.cdn.minimax.io/public/m4-alan-turing-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0714-1-51def3610168db52.webp" alt="プレビュー · チューリングとコード戦争" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- アセット · 音楽とサウンド
+
+[制作資料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

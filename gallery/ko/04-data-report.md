@@ -13,6 +13,7 @@
 | [한 세기의 영화 장르가 움직이고 있습니다.](#case-17) | Demo |
 | [협주곡 악보에서 애니메이션으로 제작된 랜턴](#case-74) | Demo |
 | [Direct3D 12 렌더에서 USD 부엌 장면](#case-75) | Demo |
+| [1초만에 인터넷](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### 사례 13: [LilyPond 표기법](https://x.com/imjustnewatai/status/2119919644836347926) (작성자 [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - 소스 측정항목 스냅샷 (2026-09-10) · 17 가 좋아요, 924 조회수
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### 사례 259: [1초만에 인터넷](https://x.com/zeng_wt/status/2128336399099187504) (작성자 [@zeng_wt](https://x.com/zeng_wt))
+
+**긴 데이터 필름은 코딩된 시각적 자료를 사용하여 1초에 맞는 온라인 활동의 양을 보여줍니다.**
+
+제작자는 M4가 2분 22초짜리 영화를 코딩, 렌더링 및 채점했다고 말합니다. 데이터 청구는 게시된 예시에 속합니다.
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="미리보기 · 1초만에 인터넷" width="520"></a>
+
+- 보고된 모델 · MiniMax M4
+- 자산 · 음악과 소리
+- 소스 측정항목 스냅샷 (2026-12-04) · 48 가 좋아요, 4,003 조회수
+
+**프롬프트:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[프롬프트](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

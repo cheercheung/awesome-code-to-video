@@ -46,6 +46,11 @@
 | [動くカリグラフィーマシン](#case-108) | Demo |
 | [単一ファイルの音楽アニメーション](#case-109) | Demo |
 | [走る牛のアニメーション テスト](#case-110) | Demo |
+| [タイポグラフィーで描いた悟空](#case-240) | Demo |
+| [コードで書かれたリサイクル ストアのミュージック ビデオ](#case-247) | Demo |
+| [ASCII と 3D にわたる 1 つのマスコット](#case-248) | Demo |
+| [夕暮れから雨までのピクセルシティ](#case-252) | Demo |
+| [二十四節気](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### ケース 18: [ドットプリント風クラゲ、灯台、リング](https://x.com/kevin_t_ngo/status/2099477219877978289) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -658,5 +663,88 @@ Type: Demo | Date: 2026-11-25
 - 報告されたモデル · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### ケース 240: [タイポグラフィーで描いた悟空](https://x.com/chetaslua/status/2128522897891414082) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**アニメーション テキストは、文字、山、月、エネルギー ビームを単一の活版印刷の短編で形成します。**
+
+作成者は、キャラクター名とストーリーアークのタイトルが描画要素を兼ねており、グラフィックスとサウンドの両方がコードによるものであると述べています。
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="プレビュー · タイポグラフィーで描いた悟空" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- アセット · 音楽とサウンド
+- ソースメトリクスのスナップショット (2026-12-04) · 213 の「いいね！」, 11,589 再生数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### ケース 247: [コードで書かれたリサイクル ストアのミュージック ビデオ](https://x.com/RebeccahAdson/status/2128476505743524154) (投稿者 [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**衣類のイラスト、ラベル、価格が、リサイクル ストアのミュージック ビデオでアニメーション タイポグラフィーになります。**
+
+作成者は、これを MiniMax M4 コードからビデオへのテストとして特定し、シーン全体で一貫した色とレタリングを指摘しました。音楽制作方法については明らかにされていない。
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="プレビュー · コードで書かれたリサイクル ストアのミュージック ビデオ" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- アセット · 音楽とサウンド
+- ソースメトリクスのスナップショット (2026-12-04) · 48 の「いいね！」, 45,100 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### ケース 248: [ASCII と 3D にわたる 1 つのマスコット](https://x.com/SaniAiTech/status/2128471303430832192) (投稿者 [@SaniAiTech](https://x.com/SaniAiTech))
+
+**短いショーケースは、マスコットのテキストベース、描画バージョン、および 3D バージョンを切り替えます。**
+
+作成者は、コード駆動のモーション デザインは M4 の功績であり、そのクリップを使用してスタイル間の顔の表情や動きを比較しています。
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="プレビュー · ASCII と 3D にわたる 1 つのマスコット" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- ソースメトリクスのスナップショット (2026-12-04) · 101 の「いいね！」, 10,926 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### ケース 252: [夕暮れから雨までのピクセルシティ](https://x.com/KylieHopkinsX/status/2128455596253102454) (投稿者 [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**固定ピクセル アートの都市ビューが、日没、夜の交通、暴風雨の中を移動します。**
+
+作成者は、これを早期アクセス MiniMax M4 のコードからビデオへのテストとして説明しており、画面上で車、街灯、天気が変化します。
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="プレビュー · 夕暮れから雨までのピクセルシティ" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- ソースメトリクスのスナップショット (2026-12-04) · 56 の「いいね！」, 50,179 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### ケース 262: [二十四節気](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (投稿者 [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**カスタム レンダラは、手続き型の風景を水墨画のシーンに変換し、パーティクル タイトルで終了します。**
+
+MiniMax では、24 節気の 3D 風景を生成し、レンダラーでカスタム アウトライン、インクのにじみ、紙のテクスチャを使用する方法について説明します。
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="プレビュー · 二十四節気" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+
+[制作資料](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

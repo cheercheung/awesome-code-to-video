@@ -8,6 +8,7 @@
 | --- | --- |
 | [Journal des modifications visuel pour trois fonctionnalités du référentiel](#case-6) | Demo |
 | [Utilisez la compétence de saveur de mouvement pour créer la vidéo de sortie d'Atomik Growth](#case-7) | Demo |
+| [Un film de 38 secondes pour un outil de portrait open source](#case-249) | Demo |
 
 <a id="case-6"></a>
 ### Cas 6: [Journal des modifications visuel pour trois fonctionnalités du référentiel](https://x.com/nateparrott/status/2108331084660592900) (par [@nateparrott](https://x.com/nateparrott))
@@ -45,5 +46,22 @@ Astra a été généré avec les compétences de l'auteur en matière de saveur 
 - Instantané des métriques sources (2026-09-08) · 59 aime, 4,566 vues
 
 Type: Demo | Date: 2026-09-06
+
+---
+
+<a id="case-249"></a>
+### Cas 249: [Un film de 38 secondes pour un outil de portrait open source](https://x.com/liyue_ai/status/2128466836656459785) (par [@liyue_ai](https://x.com/liyue_ai))
+
+**Un film de lancement codé utilise une rédaction, du texte cinétique, des images de référentiel et une commande d'installation saisie.**
+
+L'auteur dit que M4 a animé le type et les transitions, s'est inspiré de six exemples d'images du référentiel et a pu effectuer un nouveau rendu après des modifications de copie.
+
+<a href="https://x.com/liyue_ai/status/2128466836656459785"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0703-1-e125f769bdabcd1b.webp" alt="Aperçu · Un film de 38 secondes pour un outil de portrait open source" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Actifs · Images, Musique et son
+- Instantané des métriques sources (2026-12-04) · 53 aime, 15,658 vues
+
+Type: Demo | Date: 2026-12-03
 
 ---

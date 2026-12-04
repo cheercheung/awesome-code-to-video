@@ -13,6 +13,7 @@
 | [Hareket halindeki film türlerinin yüzyılı](#case-17) | Demo |
 | [Fenerler bir konçerto notasından canlandırılmıştır](#case-74) | Demo |
 | [Direct3D 12 Render'da USD mutfak sahnesi](#case-75) | Demo |
+| [Bir saniyede internet](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### Örnek 13: [LilyPond notasyonu sonata senkronize edildi](https://x.com/imjustnewatai/status/2119919644836347926) (yazan [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - Kaynak metriklerinin anlık görüntüsü (2026-09-10) · 17 beğeniler, 924 görüntülemeler
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### Örnek 259: [Bir saniyede internet](https://x.com/zeng_wt/status/2128336399099187504) (yazan [@zeng_wt](https://x.com/zeng_wt))
+
+**Uzun bir veri filmi, bir saniyeye sığan çevrimiçi etkinlik miktarını göstermek için kodlanmış görseller kullanır.**
+
+Yaratıcı, iki dakika 22 saniyelik filmi M4'ün kodladığını, render ettiğini ve müziklerini kaydettiğini söylüyor. Veri iddiaları yayınlanan örneğe aittir.
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="Önizleme · Bir saniyede internet" width="520"></a>
+
+- Bildirilen modeller · MiniMax M4
+- Varlıklar · Müzik ve ses
+- Kaynak metriklerinin anlık görüntüsü (2026-12-04) · 48 beğeniler, 4,003 görüntülemeler
+
+**İstem:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[İstem](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

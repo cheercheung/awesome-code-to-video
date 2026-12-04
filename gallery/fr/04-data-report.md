@@ -13,6 +13,7 @@
 | [Un siècle de genres cinématographiques en mouvement](#case-17) | Demo |
 | [Lanternes animées d'une partition de concerto](#case-74) | Demo |
 | [Une scène de cuisine USD dans un rendu Direct3D 12](#case-75) | Demo |
+| [Internet en une seconde](#case-259) | Demo |
 
 <a id="case-13"></a>
 ### Cas 13: [LilyPond synchronisée avec une sonate](https://x.com/imjustnewatai/status/2119919644836347926) (par [@imjustnewatai](https://x.com/imjustnewatai))
@@ -126,5 +127,30 @@ Type: Demo | Date: 2026-09-06
 - Instantané des métriques sources (2026-09-10) · 17 aime, 924 vues
 
 Type: Demo | Date: 2026-09-09
+
+---
+
+<a id="case-259"></a>
+### Cas 259: [Internet en une seconde](https://x.com/zeng_wt/status/2128336399099187504) (par [@zeng_wt](https://x.com/zeng_wt))
+
+**Un long film de données utilise des visuels codés pour illustrer la quantité d'activité en ligne qui tient en une seconde.**
+
+Le créateur affirme que M4 a codé, rendu et composé le film de deux minutes et 22 secondes. Les revendications de données appartiennent à l'exemple publié.
+
+<a href="https://x.com/zeng_wt/status/2128336399099187504"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0713-1-a242c308184e919b.webp" alt="Aperçu · Internet en une seconde" width="520"></a>
+
+- Modèles signalés · MiniMax M4
+- Actifs · Musique et son
+- Instantané des métriques sources (2026-12-04) · 48 aime, 4,003 vues
+
+**Prompt:**
+
+```
+Make a cinematic video showing everything that happens on the internet in one second. Use real data. Surprise me.
+```
+
+[Prompt](../../prompts/ctv-0713.md)
+
+Type: Demo | Date: 2026-12-03
 
 ---

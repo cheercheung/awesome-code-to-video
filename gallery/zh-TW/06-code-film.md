@@ -34,6 +34,12 @@
 | [Three.js 的茶道之旅](#case-131) | Demo |
 | [程式碼渲染動畫短片](#case-132) | Demo |
 | [體素中的紐約四個世紀](#case-133) | Demo |
+| [保暖（Keep Warm）](#case-227) | Demo |
+| [《The Loom》燈塔預覽](#case-228) | Demo |
+| [多個代理程式製作的香蕉追逐動畫](#case-236) | Demo |
+| [海洋記得的地方](#case-238) | Demo |
+| [發條太陽系坍縮成黑洞](#case-251) | Demo |
+| [《吾／悟》七龍珠同人動畫](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### 案例 23: [JavaScript 中果蠅的生活](https://x.com/kevin_t_ngo/status/2099858454043349342) (作者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - 報告型號 · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### 案例 227: [保暖（Keep Warm）](https://x.com/chetaslua/status/2127470136512954771) (作者 [@chetaslua](https://x.com/chetaslua))
+
+**Blender 腳本將一顆隕落的星星和一隻小企鵝變成了 21 秒的動畫短片。**
+
+公共專案包含模型、毛髮、裝備、燈光、動畫、音效和樂譜的程式碼。創建者將模型路線描述為 Opus 5.6 或 Next。
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="預覽 · 保暖（Keep Warm）" width="520"></a>
+
+- 報告型號 · Opus 5.6 or Next
+- 技術組合 · Blender, Python
+- 資產 · 音樂和聲音
+- 來源指標快照 (2026-12-04) · 5,312 喜歡, 688,538 瀏覽次數
+
+[製作資料](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### 案例 228: [《The Loom》燈塔預覽](https://x.com/RileyRalmuto/status/2127586819520999555) (作者 [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**三個預覽使用重複出現的燈塔光束來講述海上陌生光線的故事。**
+
+電影製片人表示，這些鏡頭是用代碼製作的，包括燈塔鏡頭的特寫。這些剪輯預覽了正在進行的作品，創作者用問號標記了模型 Opus 5.6。
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="預覽 · 《The Loom》燈塔預覽" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="預覽 · 《The Loom》燈塔預覽" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="預覽 · 《The Loom》燈塔預覽" width="520"></a></td>
+</tr></table>
+
+- 報告型號 · Opus 5.6 as reported
+- 來源指標快照 (2026-12-04) · 35 喜歡, 1,388 瀏覽次數
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### 案例 236: [多個代理程式製作的香蕉追逐動畫](https://x.com/atomicagent_io/status/2128552379872334188) (作者 [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4 計劃進行一場動畫追逐，而當地 Qwen 工人則搭建場景。**
+
+此平台將相同剪輯中的協作版本與僅 MiniMax 版本進行比較。據報告，運行成本分別為 1.39 美元和 6.24 美元。
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="預覽 · 多個代理程式製作的香蕉追逐動畫" width="520"></a>
+
+- 報告型號 · MiniMax M4, Qwen 3.8 27B
+- 來源指標快照 (2026-12-04) · 61 喜歡, 4,828 瀏覽次數
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### 案例 238: [海洋記得的地方](https://x.com/abhinavflac/status/2128534505120272767) (作者 [@abhinavflac](https://x.com/abhinavflac))
+
+**一個 67 秒的海獺故事，使用編碼角色、動畫機械和合成鋼琴樂譜。**
+
+作者報告說，動畫、繪畫背景和聲音以 1080p 和 24 fps 的速度組合在一個 HTML 檔案中。
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="預覽 · 海洋記得的地方" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 技術組合 · HTML
+- 資產 · 音樂和聲音
+- 來源指標快照 (2026-12-04) · 114 喜歡, 3,667 瀏覽次數
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### 案例 251: [發條太陽系坍縮成黑洞](https://x.com/aijoey/status/2128463470991425735) (作者 [@aijoey](https://x.com/aijoey))
+
+**WebGPU 動畫從嚙合的黃銅齒輪轉變為黑洞，使周圍的房間彎曲。**
+
+创建者描述了对行星齿轮比、材料和折叠着色器进行编码。該序列是即時渲染的。
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="預覽 · 發條太陽系坍縮成黑洞" width="520"></a>
+
+- 報告型號 · MiniMax M4
+- 技術組合 · WebGPU
+- 來源指標快照 (2026-12-04) · 34 喜歡, 4,549 瀏覽次數
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### 案例 267: [《吾／悟》七龍珠同人動畫](https://x.com/chetaslua/status/2127406307703652481) (作者 [@chetaslua](https://x.com/chetaslua))
+
+**動畫粉絲電影使用 Python 進行繪圖，使用 JavaScript 進行配樂和合成聲音。**
+
+創建者發布了生產代碼並將運行歸因於 Opus 5.6 或 Next 路線。公開項目描述了 118 秒的剪輯。
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="預覽 · 《吾／悟》七龍珠同人動畫" width="520"></a>
+
+- 報告型號 · Opus 5.6 or Next
+- 技術組合 · Python, JavaScript
+- 資產 · 音樂和聲音, 語音
+- 來源指標快照 (2026-12-04) · 297 喜歡, 21,710 瀏覽次數
+
+[製作資料](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

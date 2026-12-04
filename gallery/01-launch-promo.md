@@ -35,6 +35,8 @@
 | [Create a 30 to 60 second introductory video for AdCar TV](#case-68) | Demo |
 | [Create 3D e-book ads for J-POP 3.0 books](#case-69) | Demo |
 | [24-second space-themed release celebration short film](#case-70) | Demo |
+| [A code-rendered interface spot](#case-256) | Demo |
+| [MiniMax M4 brand film](#case-261) | Demo |
 
 <a id="case-1"></a>
 ### Case 1: [Brand Remotion Marketing Video](https://x.com/bridgemindai/status/2095963477542056143) (by [@bridgemindai](https://x.com/bridgemindai))
@@ -487,5 +489,39 @@ The author created a 24-second universe celebration video around Astra’s launc
 - Source metrics snapshot (2026-09-06) · 11 likes, 1,055 views
 
 Type: Demo | Date: 2026-09-05
+
+---
+
+<a id="case-256"></a>
+### Case 256: [A code-rendered interface spot](https://x.com/cfenghub/status/2128414688421847412) (by [@cfenghub](https://x.com/cfenghub))
+
+**A short promotional reel uses animated components and camera motion to present a blue interface.**
+
+The author credits MiniMax M4 with writing the code and arranging the cuts and camera movement.
+
+<a href="https://x.com/cfenghub/status/2128414688421847412"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0710-1-3f5e5229bee8cf10.webp" alt="Preview · A code-rendered interface spot" width="520"></a>
+
+- Reported models · MiniMax M4
+- Source metrics snapshot (2026-12-04) · 113 likes, 16,572 views
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-261"></a>
+### Case 261: [MiniMax M4 brand film](https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4) (by [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Eight coded scenes cut to the soundtrack in the official thirty-second brand film.**
+
+MiniMax describes rendering the scenes frame by frame and applying custom film grain, glow and light-leak effects.
+
+<a href="https://file.cdn.minimax.io/public/m4-brand-film-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0715-1-3debdf2f0e7bbd53.webp" alt="Preview · MiniMax M4 brand film" width="520"></a>
+
+- Reported models · MiniMax M4
+- Assets · Music and sound
+
+[Production source](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

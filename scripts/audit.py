@@ -11,7 +11,7 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = ("en", "es", "pt", "ja", "ko", "de", "fr", "tr", "zh-TW", "zh-CN", "ru")
 README_FILES = ["README.md", *(f"README_{x}.md" for x in LOCALES[1:])]
-CASE = re.compile(r'^<a id="case-(\d+)"></a>\n### [^:\n]+ \1: \[([^\n\]]+)\]\((https://x\.com/[^\s)]+)\) \([^\n()]+ \[(@[^\s\]]+)\]\((https://x\.com/[^\s)]+)\)\)\n', re.M)
+CASE = re.compile(r'^<a id="case-(\d+)"></a>\n### [^:\n]+ \1: \[([^\n\]]+)\]\((https://[^\s)]+)\) \([^\n()]+ \[(@[^\s\]]+)\]\((https://x\.com/[^\s)]+)\)\)\n', re.M)
 CASES_IN_MENU = re.compile(r'^\| \[([^\n\]]+)\]\(#case-(\d+)\) \|', re.M)
 FENCE = re.compile(r'^\x60{3,}[^\n]*\n.*?^\x60{3,}\s*$', re.M | re.S)
 PROMPT_BYTES = re.compile(r'^\x60{3}\n(.*?)\n\x60{3}$', re.M | re.S)
@@ -20,6 +20,9 @@ LINKS = re.compile(r'\]\(([^\s)]+)\)|\bhref="([^"]+)"')
 BADGES = re.compile(r'\[!\[[^\]]+\]\(https://img\.shields\.io/[^)]+\)\]\((README[^)]+)\)')
 ANCHOR = re.compile(r'\bid="([^"]+)"')
 POST = re.compile(r"^https://x\.com/([A-Za-z0-9_]+)/status/([0-9]{15,22})$")
+POST_VIDEO = re.compile(r"^https://x\.com/[A-Za-z0-9_]+/status/[0-9]{15,22}/video/[1-9][0-9]*$")
+MINIMAX_VIDEO = re.compile(r"^https://file\.cdn\.minimax\.io/public/m4-[a-z-]+-[0-9]+\.mp4$")
+MINIMAX_SOURCE = "https://www.minimax.io/blog/m4"
 OBJECT_NAMESPACE = "/github-repo-media/awesome-code-to-video/"
 BRANDING = re.compile(r'dashboard/keys|utm_campaign', re.I)
 
@@ -35,21 +38,32 @@ def check_inventory(data, rows):
     numbers = list(range(1, len(rows)+1))
     require([row["number"] for row in rows] == numbers, "Case numbering is not contiguous")
     require(len({r["id"] for r in rows}) == len(rows), "Duplicate candidate identifier")
-    require(len({r["source_post_id"] for r in rows}) == len(rows), "Duplicate source post")
+    post_ids = [row["source_post_id"] for row in rows if row["source_post_id"] is not None]
+    require(len(set(post_ids)) == len(post_ids), "Duplicate source post")
+    require(len({row["source_url"] for row in rows}) == len(rows), "Duplicate source URL")
     require(data["published_count"] == len(rows), "Published count differs from inventory")
     featured = [row for row in rows if row["featured"]]
     require(data["featured_count"] == len(featured) and featured == rows[:len(featured)],
             "Featured inventory or numbering differs from the published catalog")
     require(data["categories"] == dict(Counter(row["category"] for row in rows)), "Category counts differ from inventory")
     for row in rows:
-        post = POST.fullmatch(row["source_url"])
-        require(post and post.groups() == (row["author"], row["source_post_id"]),
-                f'Invalid source attribution on {row["id"]}')
+        official_video = row["source_post_id"] is None
+        if official_video:
+            require(MINIMAX_VIDEO.fullmatch(row["source_url"]) and row["author"] == "MiniMax_AI"
+                    and row.get("evidence_url") == MINIMAX_SOURCE, f'Invalid official source on {row["id"]}')
+        else:
+            post = POST.fullmatch(row["source_url"])
+            require(post and post.groups() == (row["author"], row["source_post_id"]),
+                    f'Invalid source attribution on {row["id"]}')
         require(row["author_url"] == "https://x.com/"+row["author"], f'Profile mismatch on {row["id"]}')
         require(date.fromisoformat(row["date"]).isoformat() == row["date"], f'Invalid date on {row["id"]}')
         require(bool(row["media"]), f'No media on {row["id"]}')
         for asset in row["media"]:
-            require(POST.fullmatch(asset["play_at"]), f'Invalid source playback on {row["id"]}')
+            playback = asset["play_at"]
+            require(playback == row["source_url"] if official_video else
+                    (POST.fullmatch(playback) or
+                     (POST_VIDEO.fullmatch(playback) and playback.rsplit("/video/", 1)[0] == row["source_url"])),
+                    f'Invalid source playback on {row["id"]}')
             path = urlsplit(asset["preview_url"])
             require(path.scheme=="https" and path.hostname and path.hostname.endswith(".r2.dev")
                     and path.path.startswith(OBJECT_NAMESPACE) and path.path.endswith(".webp"),
@@ -59,7 +73,7 @@ def check_inventory(data, rows):
             require(PROMPT_BYTES.findall(prompt)==[row["prompt_text"]], f'Prompt data mismatch on {row["id"]}')
             require(row["source_url"] in prompt, f'Prompt source absent on {row["id"]}')
     index = json.loads((ROOT/"data/ingested_tweets.json").read_text())
-    require(index == [row["source_post_id"] for row in rows], "Post ID index differs from inventory")
+    require(index == post_ids, "Post ID index differs from inventory")
     with (ROOT/"data/cases.csv").open(newline="") as stream:
         csv_rows = list(csv.DictReader(stream))
     require(len(csv_rows)==len(rows), "Invalid CSV row count")
@@ -112,6 +126,8 @@ def check_detail(path, readme, lang, item):
             f"{path}: invalid original post, creator or back link")
     require(IMAGES.findall(body) == [m["preview_url"] for m in item["media"]], f"{path}: media mismatch")
     require(all(m["play_at"] in refs for m in item["media"]), f"{path}: source playback missing")
+    if item.get("evidence_url"):
+        require(item["evidence_url"] in refs, f"{path}: production evidence missing")
     require(PROMPT_BYTES.findall(body) == ([item["prompt_text"]] if item["prompt_text"] else []),
             f"{path}: original prompt bytes changed")
 
@@ -135,6 +151,9 @@ def check_case_page(path, lang, rows):
         require(IMAGES.findall(case_content) == [m["preview_url"] for m in row["media"]], f"{item}: preview inventory mismatch")
         require([href for _,href in LINKS.findall(case_content) if href] == [m["play_at"] for m in row["media"]],
                 f"{item}: original playback URLs differ from inventory")
+        if row.get("evidence_url"):
+            require(row["evidence_url"] in {url for url, _ in LINKS.findall(case_content)},
+                    f"{item}: production evidence missing")
     require(PROMPT_BYTES.findall(text) == [x["prompt_text"] for x in rows if x["prompt_text"]],
             f"{path.name}: prompt bytes or ordering changed")
 

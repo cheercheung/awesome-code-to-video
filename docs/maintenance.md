@@ -4,16 +4,16 @@
 
 ## Review a source
 
-1. Open the original post and verify the author, date, video attachment, and whether the video can be watched.
+1. Verify the author, date, and playback against the original post or the publisher's release page. When a release page documents several films, use each film's official video URL and link the release page as production evidence.
 2. Find evidence of the code–video connection. A narrated walkthrough of a coded workflow is eligible when the output is a separate video. A browser recording that only demonstrates an interactive app is outside the collection.
 3. Deduplicate by post ID and check for identical footage shared by multiple accounts. Credit any separate media source.
 4. Record the model, stack, and voice, music, image, or shot tooling as reported where the evidence supports it. Date any captured engagement metrics and attribute cost, timing, and effort to the source.
 5. Copy a prompt verbatim only if it can be verified in a public creator source. Preserve any dependencies or references necessary to interpret it.
-6. Use a short animated GIF sourced from the original video for the README card. Keep it at or below 3 MB and 10 fps. Use a separate poster on the detail page and link it to the original post so the full video plays at the source.
+6. Use a short animated GIF sourced from the original video for the README card. Keep it at or below 3 MB and 10 fps. Link the separate detail-page poster to the original video at its source.
 
 ## Update the catalog
 
-Keep the numeric case anchor, the source-linked heading, a practical takeaway, evidence notes and the Type and Date line. Retain the English type value across translations. Match each gallery Menu, locale heading, author link and optional prompt path with the case data. Use the same three-column order and stable case numbers in the eleven README editions. Regenerate the public content-layout index and link each card to its corresponding detail page. Update the source ID index and CSV when you add a case.
+Keep the numeric case anchor, the source-linked heading, a practical takeaway, evidence notes and the Type and Date line. Retain the English type value across translations. Match each gallery Menu, locale heading, author link and optional prompt path with the case data. Use the same three-column order and stable case numbers in the eleven README editions. Regenerate the public content-layout index and link each card to its corresponding detail page. Update the CSV and add X post IDs to the post index as applicable.
 
 Use the canonical language order in the README badges. Translate titles and visible prose and preserve source URLs, media references, stable anchors, dates and exact prompt bytes.
 

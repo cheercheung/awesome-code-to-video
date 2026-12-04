@@ -34,6 +34,12 @@
 | [Чайная поездка в Three.js](#case-131) | Demo |
 | [Короткометражное аниме с кодовой визуализацией](#case-132) | Demo |
 | [Четыре столетия Нью-Йорка в вокселях](#case-133) | Demo |
+| [Согреться](#case-227) | Demo |
+| [Предварительный просмотр маяка The Loom](#case-228) | Demo |
+| [Погоня за бананами, организованная несколькими агентами](#case-236) | Demo |
+| [Там, где помнит океан](#case-238) | Demo |
+| [Солнечная система, работающая как часовой механизм, рушится](#case-251) | Demo |
+| [GO, анимация фаната Dragon Ball](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### Пример 23: [Жизнь плодовой мухи в JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (автор [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - Опубликованные модели · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### Пример 227: [Согреться](https://x.com/chetaslua/status/2127470136512954771) (автор [@chetaslua](https://x.com/chetaslua))
+
+**Скрипты Blender превращают упавшую звезду и птенца пингвина в 21-секундный короткометражный мультфильм.**
+
+Публичный проект содержит код моделей, меха, оснастки, освещения, анимации, звуковых эффектов и музыки. Создатель описывает маршрут модели как Opus 5.6 или Next.
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="Кадр из видео · Согреться" width="520"></a>
+
+- Опубликованные модели · Opus 5.6 or Next
+- Инструменты · Blender, Python
+- активы · Музыка и звук
+- Источник метрики snapshot (2026-12-04) · 5,312 Любим, 688,538 взгляды
+
+[Источник о создании ролика](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### Пример 228: [Предварительный просмотр маяка The Loom](https://x.com/RileyRalmuto/status/2127586819520999555) (автор [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**В трех превью повторяющийся луч маяка используется для создания истории о незнакомом свете в море.**
+
+По словам режиссера, кадры сделаны в коде, включая крупный план линзы маяка. Эти ролики демонстрируют незавершенную работу, а создатель помечает модель Opus 5.6 вопросительным знаком.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="Кадр из видео · Предварительный просмотр маяка The Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="Кадр из видео · Предварительный просмотр маяка The Loom" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="Кадр из видео · Предварительный просмотр маяка The Loom" width="520"></a></td>
+</tr></table>
+
+- Опубликованные модели · Opus 5.6 as reported
+- Источник метрики snapshot (2026-12-04) · 35 Любим, 1,388 взгляды
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### Пример 236: [Погоня за бананами, организованная несколькими агентами](https://x.com/atomicagent_io/status/2128552379872334188) (автор [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4 планирует анимированную погоню, пока местные рабочие Квен строят сцены.**
+
+Платформа сравнивает совместную версию с версией только для MiniMax в том же клипе. Сообщается, что эксплуатационные расходы составляют $1,39 и $6,24 соответственно.
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="Кадр из видео · Погоня за бананами, организованная несколькими агентами" width="520"></a>
+
+- Опубликованные модели · MiniMax M4, Qwen 3.8 27B
+- Источник метрики snapshot (2026-12-04) · 61 Любим, 4,828 взгляды
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### Пример 238: [Там, где помнит океан](https://x.com/abhinavflac/status/2128534505120272767) (автор [@abhinavflac](https://x.com/abhinavflac))
+
+**В 67-секундной истории о калане используются закодированные персонажи, анимированные механизмы и синтезированная фортепианная партитура.**
+
+Автор сообщает, что анимация, живописные фоны и звук собраны в один файл HTML с разрешением 1080p и частотой 24 кадра в секунду.
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="Кадр из видео · Там, где помнит океан" width="520"></a>
+
+- Опубликованные модели · MiniMax M4
+- Инструменты · HTML
+- активы · Музыка и звук
+- Источник метрики snapshot (2026-12-04) · 114 Любим, 3,667 взгляды
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### Пример 251: [Солнечная система, работающая как часовой механизм, рушится](https://x.com/aijoey/status/2128463470991425735) (автор [@aijoey](https://x.com/aijoey))
+
+**Анимация WebGPU переходит от сцепленных латунных шестеренок к черной дыре, которая огибает комнату.**
+
+Создатель описывает кодирование передаточных чисел планетарных передач, материалы и шейдер для развала. Последовательность отображается в реальном времени.
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="Кадр из видео · Солнечная система, работающая как часовой механизм, рушится" width="520"></a>
+
+- Опубликованные модели · MiniMax M4
+- Инструменты · WebGPU
+- Источник метрики snapshot (2026-12-04) · 34 Любим, 4,549 взгляды
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### Пример 267: [GO, анимация фаната Dragon Ball](https://x.com/chetaslua/status/2127406307703652481) (автор [@chetaslua](https://x.com/chetaslua))
+
+**В фан-анимационном фильме Python используется для рисунков, а JavaScript — для музыки и синтезированного вокала.**
+
+Создатель опубликовал производственный код и приписал запуск маршруту Opus 5.6 или Next. Публичный проект описывает 118-секундную версию.
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="Кадр из видео · GO, анимация фаната Dragon Ball" width="520"></a>
+
+- Опубликованные модели · Opus 5.6 or Next
+- Инструменты · Python, JavaScript
+- активы · Музыка и звук, Голос
+- Источник метрики snapshot (2026-12-04) · 297 Любим, 21,710 взгляды
+
+[Источник о создании ролика](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

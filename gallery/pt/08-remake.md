@@ -17,6 +17,7 @@
 | [Reproduza anúncio do iPhone 17 Pro cena por cena e forneça uma linha do tempo editável](#case-179) | Demo |
 | [Uma referência de anime reconstruída como um curta Three.js](#case-180) | Demo |
 | [Reconstrução de código de animação de referência](#case-181) | Demo |
+| [Uma perseguição de bolinhos de massa em voxels 3D](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### Caso 33: [Uma animação de tendências reconstruída com código](https://x.com/alexandr_wang/status/2109904717027627374) (por [@alexandr_wang](https://x.com/alexandr_wang))
@@ -191,5 +192,21 @@ O segundo parágrafo é a animação de referência original.
 - Fonte Métrique snapshot (2026-10-06) · 22 Gosto de, 2,477 Visão
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### Caso 235: [Uma perseguição de bolinhos de massa em voxels 3D](https://x.com/aimlapi/status/2128557948427198756) (por [@aimlapi](https://x.com/aimlapi))
+
+**A plataforma anima um remake de luta de bolinhos em voxels 3D e mostra duas versões lado a lado.**
+
+A comparação pública exibe diferentes tempos e movimentos dos personagens. A plataforma relata um custo de US$ 2,06 para M4 e US$ 12,81 para Opus 5.5 para esta execução.
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="Prévia · Uma perseguição de bolinhos de massa em voxels 3D" width="520"></a>
+
+- Modelos relatados · MiniMax M4, Opus 5.5
+- Fonte Métrique snapshot (2026-12-04) · 36 Gosto de, 1,836 Visão
+
+Type: Demo | Date: 2026-12-04
 
 ---

@@ -34,6 +34,12 @@
 | [The Tea Ride in Three.js](#case-131) | Demo |
 | [Code-rendered anime short](#case-132) | Demo |
 | [Four centuries of New York in voxels](#case-133) | Demo |
+| [Keep Warm](#case-227) | Demo |
+| [The Loom lighthouse previews](#case-228) | Demo |
+| [A banana chase built by multiple agents](#case-236) | Demo |
+| [Where the Ocean Remembers](#case-238) | Demo |
+| [A clockwork solar system collapses](#case-251) | Demo |
+| [GO, a Dragon Ball fan animation](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### Case 23: [A fruit fly's life in JavaScript](https://x.com/kevin_t_ngo/status/2099858454043349342) (by [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - Reported models · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### Case 227: [Keep Warm](https://x.com/chetaslua/status/2127470136512954771) (by [@chetaslua](https://x.com/chetaslua))
+
+**Blender scripts turn a fallen star and a penguin chick into a 21-second animated short.**
+
+The public project contains the code for the models, fur, rig, lighting, animation, sound effects and score. The creator describes the model route as Opus 5.6 or Next.
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="Preview · Keep Warm" width="520"></a>
+
+- Reported models · Opus 5.6 or Next
+- Stack · Blender, Python
+- Assets · Music and sound
+- Source metrics snapshot (2026-12-04) · 5,312 likes, 688,538 views
+
+[Production source](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### Case 228: [The Loom lighthouse previews](https://x.com/RileyRalmuto/status/2127586819520999555) (by [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**Three previews use a recurring lighthouse beam to set up a story about an unfamiliar light at sea.**
+
+The filmmaker says the shots are made in code, including the close-up of the lighthouse lens. These clips preview a work in progress, and the creator labels the model Opus 5.6 with a question mark.
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="Preview · The Loom lighthouse previews" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="Preview · The Loom lighthouse previews" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="Preview · The Loom lighthouse previews" width="520"></a></td>
+</tr></table>
+
+- Reported models · Opus 5.6 as reported
+- Source metrics snapshot (2026-12-04) · 35 likes, 1,388 views
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### Case 236: [A banana chase built by multiple agents](https://x.com/atomicagent_io/status/2128552379872334188) (by [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4 plans an animated chase while local Qwen workers build its scenes.**
+
+The platform compares the collaborative version against a MiniMax-only version in the same clip. It reports run costs of $1.39 and $6.24 respectively.
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="Preview · A banana chase built by multiple agents" width="520"></a>
+
+- Reported models · MiniMax M4, Qwen 3.8 27B
+- Source metrics snapshot (2026-12-04) · 61 likes, 4,828 views
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### Case 238: [Where the Ocean Remembers](https://x.com/abhinavflac/status/2128534505120272767) (by [@abhinavflac](https://x.com/abhinavflac))
+
+**A 67-second sea-otter story uses coded characters, animated machinery and a synthesized piano score.**
+
+The author reports that the animation, painterly backgrounds and sound are assembled in one HTML file at 1080p and 24 fps.
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="Preview · Where the Ocean Remembers" width="520"></a>
+
+- Reported models · MiniMax M4
+- Stack · HTML
+- Assets · Music and sound
+- Source metrics snapshot (2026-12-04) · 114 likes, 3,667 views
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### Case 251: [A clockwork solar system collapses](https://x.com/aijoey/status/2128463470991425735) (by [@aijoey](https://x.com/aijoey))
+
+**A WebGPU animation shifts from meshing brass gears to a black hole that bends the room around it.**
+
+The creator describes coding the planetary gear ratios, the materials and a shader for the collapse. The sequence is rendered in real time.
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="Preview · A clockwork solar system collapses" width="520"></a>
+
+- Reported models · MiniMax M4
+- Stack · WebGPU
+- Source metrics snapshot (2026-12-04) · 34 likes, 4,549 views
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### Case 267: [GO, a Dragon Ball fan animation](https://x.com/chetaslua/status/2127406307703652481) (by [@chetaslua](https://x.com/chetaslua))
+
+**An animated fan film uses Python for its drawings and JavaScript for its score and synthesized vocals.**
+
+The creator published the production code and attributes the run to an Opus 5.6 or Next route. The public project describes a 118-second cut.
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="Preview · GO, a Dragon Ball fan animation" width="520"></a>
+
+- Reported models · Opus 5.6 or Next
+- Stack · Python, JavaScript
+- Assets · Music and sound, Voice
+- Source metrics snapshot (2026-12-04) · 297 likes, 21,710 views
+
+[Production source](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

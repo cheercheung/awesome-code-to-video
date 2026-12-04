@@ -46,6 +46,11 @@
 | [Eine Kalligraphiemaschine in Bewegung](#case-108) | Demo |
 | [Einzeldatei-Musikanimation](#case-109) | Demo |
 | [Ein laufender Kuhanimationstest](#case-110) | Demo |
+| [Goku mit Typografie gezeichnet](#case-240) | Demo |
+| [Ein Secondhand-Musikvideo im Code](#case-247) | Demo |
+| [Ein Maskottchen in ASCII und 3D](#case-248) | Demo |
+| [Eine Pixelstadt von der Dämmerung bis zum Regen](#case-252) | Demo |
+| [Die 24 Solarbegriffe](#case-262) | Demo |
 
 <a id="case-18"></a>
 ### Fall 18: [Punktdruck-Stil: Qualle, Leuchtturm, Ring](https://x.com/kevin_t_ngo/status/2099477219877978289) (von [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -658,5 +663,88 @@ Type: Demo | Date: 2026-11-25
 - Gemeldete Modelle · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-240"></a>
+### Fall 240: [Goku mit Typografie gezeichnet](https://x.com/chetaslua/status/2128522897891414082) (von [@chetaslua](https://x.com/chetaslua))
+
+**Animierter Text formt die Figur, die Berge, den Mond und den Energiestrahl in einem einzigen typografischen Kurzfilm.**
+
+Der Ersteller sagt, dass die Charakternamen und Handlungsbogentitel gleichzeitig als Zeichenelemente dienen und dass sowohl die Grafiken als auch der Ton dem Code zugeschrieben werden.
+
+<a href="https://x.com/chetaslua/status/2128522897891414082"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0694-1-d2aa100e79d393c2.webp" alt="Vorschau · Goku mit Typografie gezeichnet" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Vermögenswerte · Musik und Ton
+- Quellmetrik-Snapshot (2026-12-04) · 213 gefällt, 11,589 -Ansichten
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-247"></a>
+### Fall 247: [Ein Secondhand-Musikvideo im Code](https://x.com/RebeccahAdson/status/2128476505743524154) (von [@RebeccahAdson](https://x.com/RebeccahAdson))
+
+**Kleidungsillustrationen, Etiketten und Preise werden in einem Secondhand-Laden-Musikvideo zu animierter Typografie.**
+
+Der Ersteller identifiziert dies als einen MiniMax M4-Code-zu-Video-Test und weist auf einheitliche Farben und Beschriftungen in allen Szenen hin. Die Art und Weise der Musikproduktion wurde nicht angegeben.
+
+<a href="https://x.com/RebeccahAdson/status/2128476505743524154"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0701-1-f53a0bdec24b42a0.webp" alt="Vorschau · Ein Secondhand-Musikvideo im Code" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Vermögenswerte · Musik und Ton
+- Quellmetrik-Snapshot (2026-12-04) · 48 gefällt, 45,100 -Ansichten
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-248"></a>
+### Fall 248: [Ein Maskottchen in ASCII und 3D](https://x.com/SaniAiTech/status/2128471303430832192) (von [@SaniAiTech](https://x.com/SaniAiTech))
+
+**Eine kurze Präsentation wechselt zwischen textbasierten, gezeichneten und dreidimensionalen Versionen eines Maskottchens.**
+
+Der Schöpfer schreibt M4 das Code-gesteuerte Bewegungsdesign zu und verwendet den Clip, um Gesichtsausdrücke und Bewegungen verschiedener Stile zu vergleichen.
+
+<a href="https://x.com/SaniAiTech/status/2128471303430832192"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0702-1-785a756b60a2fa30.webp" alt="Vorschau · Ein Maskottchen in ASCII und 3D" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Quellmetrik-Snapshot (2026-12-04) · 101 gefällt, 10,926 -Ansichten
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-252"></a>
+### Fall 252: [Eine Pixelstadt von der Dämmerung bis zum Regen](https://x.com/KylieHopkinsX/status/2128455596253102454) (von [@KylieHopkinsX](https://x.com/KylieHopkinsX))
+
+**Eine Stadtansicht mit fester Pixelkunst bewegt sich durch Sonnenuntergang, Nachtverkehr und einen Regensturm.**
+
+Der Ersteller beschreibt es als einen Code-zu-Video-Test des Early-Access-Spiels MiniMax M4, bei dem sich die Autos, Straßenlaternen und das Wetter auf dem Bildschirm ändern.
+
+<a href="https://x.com/KylieHopkinsX/status/2128455596253102454"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0706-1-53330b739fb9dd42.webp" alt="Vorschau · Eine Pixelstadt von der Dämmerung bis zum Regen" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+- Quellmetrik-Snapshot (2026-12-04) · 56 gefällt, 50,179 -Ansichten
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-262"></a>
+### Fall 262: [Die 24 Solarbegriffe](https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4) (von [@MiniMax_AI](https://x.com/MiniMax_AI))
+
+**Ein benutzerdefinierter Renderer verwandelt prozedurale Landschaften in Ink-Wash-Szenen und endet mit einem Partikeltitel.**
+
+MiniMax beschreibt die Erstellung von 3D-Landschaften für die 24 Sonnenbegriffe und die Verwendung benutzerdefinierter Konturen, Tintenauslauf und Papiertextur im Renderer.
+
+<a href="https://file.cdn.minimax.io/public/m4-twenty-four-seasons-1796305772349.mp4"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0716-1-4ebcca64cf5e397e.webp" alt="Vorschau · Die 24 Solarbegriffe" width="520"></a>
+
+- Gemeldete Modelle · MiniMax M4
+
+[Quelle zur Produktion](https://www.minimax.io/blog/m4)
+
+Type: Demo | Date: 2026-12-03
 
 ---

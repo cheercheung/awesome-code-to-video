@@ -34,6 +34,12 @@
 | [Three.js のティーライド](#case-131) | Demo |
 | [コードレンダリングされた短編アニメ](#case-132) | Demo |
 | [ボクセルで表現されたニューヨークの 4 世紀](#case-133) | Demo |
+| [保温](#case-227) | Demo |
+| [The Loom 灯台のプレビュー](#case-228) | Demo |
+| [複数のエージェントによって構築されたバナナ チェイス](#case-236) | Demo |
+| [海が思い出す場所](#case-238) | Demo |
+| [時計じかけの太陽系が崩壊](#case-251) | Demo |
+| [GO、ドラゴンボールファンアニメーション](#case-267) | Demo |
 
 <a id="case-23"></a>
 ### ケース 23: [JavaScript におけるショウジョウバエの生活](https://x.com/kevin_t_ngo/status/2099858454043349342) (投稿者 [@kevin_t_ngo](https://x.com/kevin_t_ngo))
@@ -478,5 +484,116 @@ Type: Demo | Date: 2026-11-24
 - 報告されたモデル · Opus 5.6
 
 Type: Demo | Date: 2026-11-24
+
+---
+
+<a id="case-227"></a>
+### ケース 227: [保温](https://x.com/chetaslua/status/2127470136512954771) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**Blender スクリプトは、落ちた星とペンギンのひよこを 21 秒の短編アニメーションに変えます。**
+
+公開プロジェクトには、モデル、ファー、リグ、ライティング、アニメーション、サウンドエフェクト、スコアのコードが含まれています。作成者はモデルルートをOpus 5.6またはNextと記述しています。
+
+<a href="https://x.com/chetaslua/status/2127470136512954771"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0681-1-40b75e8a8b589370.webp" alt="プレビュー · 保温" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 or Next
+- スタック · Blender, Python
+- アセット · 音楽とサウンド
+- ソースメトリクスのスナップショット (2026-12-04) · 5,312 の「いいね！」, 688,538 再生数
+
+[制作資料](https://github.com/awesomeguy2323/keep-warm)
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-228"></a>
+### ケース 228: [The Loom 灯台のプレビュー](https://x.com/RileyRalmuto/status/2127586819520999555) (投稿者 [@RileyRalmuto](https://x.com/RileyRalmuto))
+
+**3 つのプレビューでは、繰り返し灯台の光を使用して、海上の見慣れない光に関するストーリーを設定します。**
+
+映画製作者は、灯台のレンズのクローズアップを含め、ショットはコードで作成されたと述べています。これらのクリップは進行中の作業をプレビューしており、作成者はモデル Opus 5.6 に疑問符のラベルを付けます。
+
+<table><tr>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/1"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-1-9698f57e080acc1c.webp" alt="プレビュー · The Loom 灯台のプレビュー" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/2"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-2-81e363d3a62986c7.webp" alt="プレビュー · The Loom 灯台のプレビュー" width="520"></a></td>
+<td valign="top"><a href="https://x.com/RileyRalmuto/status/2127586819520999555/video/3"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0682-3-498719c5eb74096e.webp" alt="プレビュー · The Loom 灯台のプレビュー" width="520"></a></td>
+</tr></table>
+
+- 報告されたモデル · Opus 5.6 as reported
+- ソースメトリクスのスナップショット (2026-12-04) · 35 の「いいね！」, 1,388 再生数
+
+Type: Demo | Date: 2026-12-01
+
+---
+
+<a id="case-236"></a>
+### ケース 236: [複数のエージェントによって構築されたバナナ チェイス](https://x.com/atomicagent_io/status/2128552379872334188) (投稿者 [@atomicagent_io](https://x.com/atomicagent_io))
+
+**MiniMax M4 は、地元の Qwen 労働者がシーンを構築している間、アニメーション チェイスを計画しています。**
+
+プラットフォームは、同じクリップ内の共同バージョンと MiniMax のみのバージョンを比較します。ランニングコストはそれぞれ 1.39 ドルと 6.24 ドルと報告されています。
+
+<a href="https://x.com/atomicagent_io/status/2128552379872334188"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0690-1-a6ce175f0d818391.webp" alt="プレビュー · 複数のエージェントによって構築されたバナナ チェイス" width="520"></a>
+
+- 報告されたモデル · MiniMax M4, Qwen 3.8 27B
+- ソースメトリクスのスナップショット (2026-12-04) · 61 の「いいね！」, 4,828 再生数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-238"></a>
+### ケース 238: [海が思い出す場所](https://x.com/abhinavflac/status/2128534505120272767) (投稿者 [@abhinavflac](https://x.com/abhinavflac))
+
+**67 秒のラッコの物語では、コード化されたキャラクター、アニメーションの機械、合成ピアノの楽譜が使用されています。**
+
+著者は、アニメーション、絵画的な背景、サウンドが 1080p および 24 fps で 1 つの HTML ファイルにまとめられていると報告しています。
+
+<a href="https://x.com/abhinavflac/status/2128534505120272767"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0692-1-e5efd748b69f7be2.webp" alt="プレビュー · 海が思い出す場所" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · HTML
+- アセット · 音楽とサウンド
+- ソースメトリクスのスナップショット (2026-12-04) · 114 の「いいね！」, 3,667 再生数
+
+Type: Demo | Date: 2026-12-04
+
+---
+
+<a id="case-251"></a>
+### ケース 251: [時計じかけの太陽系が崩壊](https://x.com/aijoey/status/2128463470991425735) (投稿者 [@aijoey](https://x.com/aijoey))
+
+**WebGPU アニメーションは、真鍮の歯車の噛み合いから、周囲の部屋を曲げるブラック ホールへと移ります。**
+
+作成者は、コラプス用の遊星歯車比、マテリアル、シェーダのコーディングについて説明しています。シーケンスはリアルタイムでレンダリングされます。
+
+<a href="https://x.com/aijoey/status/2128463470991425735"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0705-1-5531bec4aa3b8128.webp" alt="プレビュー · 時計じかけの太陽系が崩壊" width="520"></a>
+
+- 報告されたモデル · MiniMax M4
+- スタック · WebGPU
+- ソースメトリクスのスナップショット (2026-12-04) · 34 の「いいね！」, 4,549 再生数
+
+Type: Demo | Date: 2026-12-03
+
+---
+
+<a id="case-267"></a>
+### ケース 267: [GO、ドラゴンボールファンアニメーション](https://x.com/chetaslua/status/2127406307703652481) (投稿者 [@chetaslua](https://x.com/chetaslua))
+
+**アニメーション ファン フィルムは、描画に Python を使用し、スコアと合成ボーカルに JavaScript を使用します。**
+
+作成者は製品コードを公開し、その実行を Opus 5.6 または次のルートに関連付けました。公開プロジェクトでは118秒のカットについて説明されている。
+
+<a href="https://x.com/chetaslua/status/2127406307703652481"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0721-1-58bd617a1bc5dd9e.webp" alt="プレビュー · GO、ドラゴンボールファンアニメーション" width="520"></a>
+
+- 報告されたモデル · Opus 5.6 or Next
+- スタック · Python, JavaScript
+- アセット · 音楽とサウンド, 音声
+- ソースメトリクスのスナップショット (2026-12-04) · 297 の「いいね！」, 21,710 再生数
+
+[制作資料](https://github.com/ChetasLua/go-satori)
+
+Type: Demo | Date: 2026-11-30
 
 ---

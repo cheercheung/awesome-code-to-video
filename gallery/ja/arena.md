@@ -19,6 +19,11 @@
 | [4 つのコード ペインティングのデュアル モデル アニメーション テスト](#case-224) | Evaluation |
 | [プロダクト・フィルム・ブリュッセルが2回リリース](#case-225) | Evaluation |
 | [Fox SVG ループの比較](#case-226) | Evaluation |
+| [B300 チップの製造方法](#case-233) | Evaluation |
+| [夕暮れの灯台島](#case-234) | Evaluation |
+| [モーション デザインの概要に関する 3 つのモデル](#case-246) | Evaluation |
+| [コードでアニメーション化された廃墟のロボット](#case-253) | Evaluation |
+| [シングルファイル HTML スノー グローブ 3 個](#case-254) | Evaluation |
 
 <a id="case-43"></a>
 ### ケース 43: [シングルファイル Three.js テスト 3 つのモデル](https://x.com/AI_Screening/status/2113688082474221830) (投稿者 [@AI_Screening](https://x.com/AI_Screening))
@@ -234,5 +239,87 @@ Type: Evaluation | Date: 2026-10-16
 - スタック · SVG
 
 Type: Evaluation | Date: 2026-11-24
+
+---
+
+<a id="case-233"></a>
+### ケース 233: [B300 チップの製造方法](https://x.com/NFT_Chen/status/2128608828610752568) (投稿者 [@NFT_Chen](https://x.com/NFT_Chen))
+
+**2 つのコード生成された説明者が、同じチップ製造トピックを異なるペースと強調で視覚化します。**
+
+作成者は両方のビデオをコードで生成されたものとして説明し、並列編集を使用して 2 つのモデルがプロセスをどのように説明するかを比較します。
+
+<a href="https://x.com/NFT_Chen/status/2128608828610752568"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp" alt="プレビュー · B300 チップの製造方法" width="520"></a>
+
+- 報告されたモデル · MiniMax M4, Fable 5.2
+- ソースメトリクスのスナップショット (2026-12-04) · 50 の「いいね！」, 4,662 再生数
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-234"></a>
+### ケース 234: [夕暮れの灯台島](https://x.com/atomic_chat_hq/status/2128560602037854438) (投稿者 [@atomic_chat_hq](https://x.com/atomic_chat_hq))
+
+**灯台島の 2 つの Blender バージョンは、カメラ パス中に異なる照明、水、海岸線の処理を示します。**
+
+プラットフォームは、この特定のテストについて、MiniMax M4 のコストが 10.79 ドル、Amazon Ergo のコストが 14.84 ドルであると報告します。
+
+<a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp" alt="プレビュー · 夕暮れの灯台島" width="520"></a>
+
+- 報告されたモデル · MiniMax M4, Amazon Ergo
+- スタック · Blender
+- ソースメトリクスのスナップショット (2026-12-04) · 224 の「いいね！」, 11,284 再生数
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-246"></a>
+### ケース 246: [モーション デザインの概要に関する 3 つのモデル](https://x.com/SUOHA_AI/status/2128480680418144363) (投稿者 [@SUOHA_AI](https://x.com/SUOHA_AI))
+
+**リールを並べて、コード生成されたタイミング、タイプ、および視覚的な構成を 3 つのモデル間で比較します。**
+
+作成者は、実験のモデルとして MiniMax M4 、 Gemini 4 、および Opus 5.5 を提示し、映像は完全にコードで作成されたものであると説明しています。
+
+<a href="https://x.com/SUOHA_AI/status/2128480680418144363"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp" alt="プレビュー · モーション デザインの概要に関する 3 つのモデル" width="520"></a>
+
+- 報告されたモデル · MiniMax M4, Gemini 4, Opus 5.5
+- ソースメトリクスのスナップショット (2026-12-04) · 152 の「いいね！」, 29,347 再生数
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-253"></a>
+### ケース 253: [コードでアニメーション化された廃墟のロボット](https://x.com/leo114119/status/2128446068585382286) (投稿者 [@leo114119](https://x.com/leo114119))
+
+**2 つのコード化されたアニメーション シーケンスでは、草が生い茂った廃墟のロボットに対して、異なるカメラの動きとトランジションを使用しています。**
+
+作成者は MiniMax M4 と報告された Fable 5.5 プレビューを比較し、添付された映像にラベル付けの誤りがあることに気づきました。
+
+<a href="https://x.com/leo114119/status/2128446068585382286"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp" alt="プレビュー · コードでアニメーション化された廃墟のロボット" width="520"></a>
+
+- 報告されたモデル · MiniMax M4, Fable 5.5 as reported
+- ソースメトリクスのスナップショット (2026-12-04) · 42 の「いいね！」, 11,845 再生数
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-254"></a>
+### ケース 254: [シングルファイル HTML スノー グローブ 3 個](https://x.com/Kashiko_AIart/status/2128444263742742633) (投稿者 [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**同じブリーフが 3 つのアニメーション スノー グローブになり、それぞれが 1 つの HTML ファイルに実装されます。**
+
+作成者は MiniMax M4 、 Opus 5.5 、および Gemini 4 Neon を比較し、MiniMax の開発者パートナー プログラムによる早期アクセスを公開しています。
+
+<a href="https://x.com/Kashiko_AIart/status/2128444263742742633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp" alt="プレビュー · シングルファイル HTML スノー グローブ 3 個" width="520"></a>
+
+- 報告されたモデル · MiniMax M4, Opus 5.5, Gemini 4 Neon
+- スタック · HTML
+- ソースメトリクスのスナップショット (2026-12-04) · 47 の「いいね！」, 1,701 再生数
+
+Type: Evaluation | Date: 2026-12-03
 
 ---

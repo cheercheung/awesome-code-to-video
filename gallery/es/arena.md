@@ -19,6 +19,11 @@
 | [Prueba de animación de modelo dual de cuatro pinturas de código](#case-224) | Evaluation |
 | [Una breve película producida dos veces en Remotion](#case-225) | Evaluation |
 | [Comparación de bucles Fox SVG](#case-226) | Evaluation |
+| [Cómo se fabrica un chip B300](#case-233) | Evaluation |
+| [Isla del faro al atardecer](#case-234) | Evaluation |
+| [Tres modelos en un resumen de diseño de movimiento](#case-246) | Evaluation |
+| [Un robot en las ruinas animado en código](#case-253) | Evaluation |
+| [Tres bolas de nieve de una sola fila HTML](#case-254) | Evaluation |
 
 <a id="case-43"></a>
 ### Caso 43: [Un único archivo Three.js prueba en tres modelos](https://x.com/AI_Screening/status/2113688082474221830) (por [@AI_Screening](https://x.com/AI_Screening))
@@ -242,5 +247,92 @@ Ambos generan un corto SVG con bucles animados y una estética publicitaria.
 - Herramientas · SVG
 
 Type: Evaluation | Date: 2026-11-24
+
+---
+
+<a id="case-233"></a>
+### Caso 233: [Cómo se fabrica un chip B300](https://x.com/NFT_Chen/status/2128608828610752568) (por [@NFT_Chen](https://x.com/NFT_Chen))
+
+**Dos explicadores generados por código visualizan el mismo tema de fabricación de chips con diferente ritmo y énfasis.**
+
+El creador describe ambos videos como producidos con código y utiliza la edición en paralelo para comparar cómo los dos modelos explican el proceso.
+
+<a href="https://x.com/NFT_Chen/status/2128608828610752568"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0687-1-0049a50ade31350a.webp" alt="Vista previa · Cómo se fabrica un chip B300" width="520"></a>
+
+- Modelos reportados · MiniMax M4, Fable 5.2
+- Instantánea de métricas de origen
+A (2026-12-04) · 50 le gusta, 4,662 vistas
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-234"></a>
+### Caso 234: [Isla del faro al atardecer](https://x.com/atomic_chat_hq/status/2128560602037854438) (por [@atomic_chat_hq](https://x.com/atomic_chat_hq))
+
+**Dos versiones Blender de una isla faro muestran diferentes tratamientos de iluminación, agua y costa durante un pase de cámara.**
+
+La plataforma reporta costos de $10.79 para MiniMax M4 y $14.84 para Amazon Ergo para esta prueba en particular.
+
+<a href="https://x.com/atomic_chat_hq/status/2128560602037854438"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0688-1-2207546f26972a63.webp" alt="Vista previa · Isla del faro al atardecer" width="520"></a>
+
+- Modelos reportados · MiniMax M4, Amazon Ergo
+- Herramientas · Blender
+- Instantánea de métricas de origen
+A (2026-12-04) · 224 le gusta, 11,284 vistas
+
+Type: Evaluation | Date: 2026-12-04
+
+---
+
+<a id="case-246"></a>
+### Caso 246: [Tres modelos en un resumen de diseño de movimiento](https://x.com/SUOHA_AI/status/2128480680418144363) (por [@SUOHA_AI](https://x.com/SUOHA_AI))
+
+**Un carrete en paralelo compara la sincronización, el tipo y la composición visual generados por código en tres modelos.**
+
+El creador presenta MiniMax M4, Gemini 4 y Opus 5.5 como modelos en el experimento y describe el metraje como producido íntegramente en código.
+
+<a href="https://x.com/SUOHA_AI/status/2128480680418144363"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0700-1-64c7543a205e8598.webp" alt="Vista previa · Tres modelos en un resumen de diseño de movimiento" width="520"></a>
+
+- Modelos reportados · MiniMax M4, Gemini 4, Opus 5.5
+- Instantánea de métricas de origen
+A (2026-12-04) · 152 le gusta, 29,347 vistas
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-253"></a>
+### Caso 253: [Un robot en las ruinas animado en código](https://x.com/leo114119/status/2128446068585382286) (por [@leo114119](https://x.com/leo114119))
+
+**Dos secuencias animadas codificadas utilizan diferentes movimientos de cámara y transiciones para un robot en ruinas cubiertas de maleza.**
+
+El creador compara MiniMax M4 con una vista previa informada de Fable 5.5 y observa un error de etiquetado en el metraje adjunto.
+
+<a href="https://x.com/leo114119/status/2128446068585382286"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0707-1-dd5edc798048615b.webp" alt="Vista previa · Un robot en las ruinas animado en código" width="520"></a>
+
+- Modelos reportados · MiniMax M4, Fable 5.5 as reported
+- Instantánea de métricas de origen
+A (2026-12-04) · 42 le gusta, 11,845 vistas
+
+Type: Evaluation | Date: 2026-12-03
+
+---
+
+<a id="case-254"></a>
+### Caso 254: [Tres bolas de nieve de una sola fila HTML](https://x.com/Kashiko_AIart/status/2128444263742742633) (por [@Kashiko_AIart](https://x.com/Kashiko_AIart))
+
+**El mismo resumen se convierte en tres bolas de nieve animadas, cada una implementada en un único archivo HTML.**
+
+El creador compara MiniMax M4, Opus 5.5 y Gemini 4 Neon y revela el acceso temprano a través del programa de socios desarrolladores de MiniMax.
+
+<a href="https://x.com/Kashiko_AIart/status/2128444263742742633"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0708-1-aa4c635ca04efbbe.webp" alt="Vista previa · Tres bolas de nieve de una sola fila HTML" width="520"></a>
+
+- Modelos reportados · MiniMax M4, Opus 5.5, Gemini 4 Neon
+- Herramientas · HTML
+- Instantánea de métricas de origen
+A (2026-12-04) · 47 le gusta, 1,701 vistas
+
+Type: Evaluation | Date: 2026-12-03
 
 ---

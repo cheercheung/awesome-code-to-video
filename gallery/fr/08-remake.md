@@ -17,6 +17,7 @@
 | [Reproduire la publicité iPhone 17 Pro plan par plan et fournir une chronologie modifiable](#case-179) | Demo |
 | [Une référence d'anime reconstruite en court métrage Three.js](#case-180) | Demo |
 | [Reconstruction du code de l'animation de référence](#case-181) | Demo |
+| [Une poursuite de boulettes dans des voxels 3D](#case-235) | Demo |
 
 <a id="case-33"></a>
 ### Cas 33: [Une animation tendance reconstruite avec du code](https://x.com/alexandr_wang/status/2109904717027627374) (par [@alexandr_wang](https://x.com/alexandr_wang))
@@ -191,5 +192,21 @@ Le deuxième paragraphe est l'animation de référence originale.
 - Instantané des métriques sources (2026-10-06) · 22 aime, 2,477 vues
 
 Type: Demo | Date: 2026-10-05
+
+---
+
+<a id="case-235"></a>
+### Cas 235: [Une poursuite de boulettes dans des voxels 3D](https://x.com/aimlapi/status/2128557948427198756) (par [@aimlapi](https://x.com/aimlapi))
+
+**La plateforme anime un remake de combat de boulettes en voxels 3D et présente deux versions côte à côte.**
+
+La comparaison publique affiche différents timings et mouvements de personnages. La plateforme rapporte un coût de 2,06 $ pour M4 et de 12,81 $ pour Opus 5.5 pour cette exécution.
+
+<a href="https://x.com/aimlapi/status/2128557948427198756"><img src="https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-code-to-video/ctv-0689-1-d33a625e2752541b.webp" alt="Aperçu · Une poursuite de boulettes dans des voxels 3D" width="520"></a>
+
+- Modèles signalés · MiniMax M4, Opus 5.5
+- Instantané des métriques sources (2026-12-04) · 36 aime, 1,836 vues
+
+Type: Demo | Date: 2026-12-04
 
 ---
